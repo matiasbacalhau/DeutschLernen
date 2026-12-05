@@ -290,3 +290,55 @@ test('handler: cuando APP_TOKEN está configurado, rechaza con 401 sin token vá
   const ok = await req({text: TEXT, token: 'mi-secreto'});
   assert.equal(ok.status, 200);
 });
+
+// judge mode
+
+import { buildJudgePrompt, judgeInput, judgeOutput } from '../proxy/judge.js';
+
+test('judge: buildJudgePrompt exige concordancia alemana y schema cerrado', () => {
+  const p = buildJudgePrompt({
+    context: 'Sentence: Ich habe ein Hund.',
+    expected: ['Ich habe einen Hund.'],
+    answer: 'Ich habe ein Hund.',
+  });
+  assert.deepEqual(p.schema.properties.verdict.enum, ['correct', 'content', 'grammar', 'spelling', 'accent']);
+  assert.deepEqual(p.schema.required, ['verdict', 'quote']);
+  assert.match(p.system, /V2|case|gender/i);
+  assert.match(p.user, /<answer>\nIch habe ein Hund\.\n<\/answer>/);
+});
+
+test('judgeInput y judgeOutput validan límites y subcadena exacta', () => {
+  assert.equal(judgeInput({ context: 'c', expected: [], answer: 'a' }), null);
+  assert.equal(judgeInput({ context: 'c', expected: ['a'], answer: 'x'.repeat(501) }), 'too_long');
+  assert.deepEqual(judgeOutput({ verdict: 'grammar', quote: 'ein' }, 'Ich habe ein Hund.'), { verdict: 'grammar', quote: 'ein' });
+  assert.deepEqual(judgeOutput({ verdict: 'grammar', quote: 'nope' }, 'Ich habe ein Hund.'), { verdict: 'grammar', quote: '' });
+  assert.equal(judgeOutput({ verdict: 'invented', quote: '' }, 'a'), null);
+});
+
+test('handler: modo judge valida APP_TOKEN, responde veredicto y nunca loguea el texto', async () => {
+  const lines = [];
+  const deps = {
+    catalog,
+    nouns,
+    providers: {
+      fake: {
+        key: 'FAKE_KEY',
+        correct: async () => ({ model: 'fake-j', verdict: 'correct', quote: '' }),
+      },
+    },
+    log: (level, msg, fields) => lines.push({ level, msg, ...fields }),
+    hits: new Map(),
+  };
+  const envJudge = { ...env, APP_TOKEN: 'sec' };
+  const call = (body) => handle(new Request('https://proxy.example/', {
+    method: 'POST',
+    headers: { origin: ORIGIN, 'cf-connecting-ip': '1.2.3.4', 'cf-ray': 'ray-j', 'content-type': 'application/json' },
+    body: JSON.stringify(body),
+  }), envJudge, deps);
+
+  assert.equal((await call({ mode: 'judge', context: 'c', expected: ['a'], answer: 'Geheimnis' })).status, 401);
+  const ok = await call({ mode: 'judge', token: 'sec', context: 'c', expected: ['a'], answer: 'Geheimnis' });
+  assert.equal(ok.status, 200);
+  assert.deepEqual(await ok.json(), { provider: 'fake', model: 'fake-j', version: 'v1', traceId: 'ray-j', verdict: 'correct', quote: '' });
+  assert.ok(!JSON.stringify(lines).includes('Geheimnis'));
+});

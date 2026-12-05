@@ -26,3 +26,23 @@ export const withGrammar = (ltCheck, grammarCheck = check, opts = {}) => async t
   const [lt, grammar] = await Promise.all([ltCheck(text), grammarCheck(text, opts)]);
   return [...lt, ...grammar];
 };
+
+// Nivel 4 (juez): pide veredicto cerrado para una respuesta corta apelada. Devuelve {verdict, quote, src} o null sin token.
+export async function judge({ context, expected, answer }, { url = API, token = '', timeout = 15000 } = {}) {
+  if (!url || !token) return null;
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeout);
+  try {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ mode: 'judge', context, expected, answer, token }),
+      signal: ctrl.signal,
+    });
+    if (!res.ok) throw Object.assign(new Error(`El juez respondió ${res.status}.`), { status: res.status });
+    const { provider, model, traceId, verdict, quote } = await res.json();
+    return { verdict, quote, src: { provider, model, trace: traceId } };
+  } finally {
+    clearTimeout(timer);
+  }
+}
