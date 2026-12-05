@@ -1,8 +1,9 @@
 import { h } from './dom.js';
+import { buildInterventionReport } from '../core/interventions.js';
 
 // En iOS el menú Compartir es la forma fiable de guardar un archivo; en otros navegadores, descarga directa.
-async function saveFile(name, text) {
-  const file = new File([text], name, { type: 'application/json' });
+async function saveFile(name, text, type = 'application/json') {
+  const file = new File([text], name, { type });
   if (navigator.canShare?.({ files: [file] })) {
     await navigator.share({ files: [file] });
     return;
@@ -15,7 +16,7 @@ async function saveFile(name, text) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-export default async function ajustes(el, { store }) {
+export default async function ajustes(el, { store, content }) {
   const meta = await store.get('meta');
   const status = h('p', { class: 'status', role: 'status' });
   const last = meta?.lastBackupAt ? new Date(meta.lastBackupAt).toLocaleString('es-AR') : 'nunca';
@@ -96,6 +97,20 @@ export default async function ajustes(el, { store }) {
     }
   };
 
+  const exportarInforme = async () => {
+    try {
+      const date = new Date().toISOString().slice(0, 10);
+      const [reports, log, C] = await Promise.all([store.get('reports'), store.get('log'), content()]);
+      const md = buildInterventionReport({ reports: reports ?? [], log: log ?? [], curriculum: C.curriculum });
+      await saveFile(`aleman-intervenciones-${date}.md`, md, 'text/markdown');
+      status.className = 'status ok';
+      status.textContent = 'Informe didáctico exportado.';
+    } catch (e) {
+      status.className = 'status bad';
+      status.textContent = e.name === 'AbortError' ? 'Exportación cancelada.' : `No se pudo exportar: ${e.message}`;
+    }
+  };
+
   el.append(
     h('h1', {}, 'Ajustes'),
     h('div', { class: 'card' },
@@ -124,8 +139,9 @@ export default async function ajustes(el, { store }) {
     ),
     h('div', { class: 'card' },
       h('h2', {}, 'Reportes'),
-      h('p', { class: 'muted' }, 'Los ejercicios que marcaste con ⚑. El archivo no incluye tu progreso.'),
-      h('button', { onclick: exportarReportes }, 'Exportar reportes ⚑'),
+      h('p', { class: 'muted' }, 'Los ejercicios que marcaste con ⚑ o revisaste con IA. El archivo no incluye tu progreso.'),
+      h('button', { onclick: exportarInforme }, 'Exportar informe didáctico (.md)'),
+      h('button', { class: 'secondary', onclick: exportarReportes }, 'Exportar reportes crudos (.json)'),
     ),
     h('a', { class: 'button secondary', href: '#/pruebas' }, 'Pruebas del iPhone'),
     h('p', { class: 'muted' }, 'Pictogramas: ', h('a', { href: 'https://openmoji.org', target: '_blank', rel: 'noopener' }, 'OpenMoji'), ' (CC BY-SA 4.0)'),

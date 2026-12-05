@@ -3,6 +3,7 @@
 import { buildPrompt } from './prompt.js';
 import { validate } from './validate.js';
 import { recategorize } from './genders.js';
+import { buildJudgePrompt, judgeInput, judgeOutput } from './judge.js';
 
 const MAX_TEXT = 2000;
 const RATE = {max: 20, windowMs: 60_000};
@@ -28,9 +29,20 @@ export async function handle(request, env, {catalog, nouns, providers, log, hits
 
   let body;
   try { body = await request.json(); } catch { body = null; }
-  if (typeof body?.text !== 'string') return reject(400, 'bad_body');
+  if (!body || typeof body !== 'object') return reject(400, 'bad_body');
   if (env.APP_TOKEN && (request.headers.get('x-app-token') ?? body.token) !== env.APP_TOKEN) return reject(401, 'unauthorized');
-  if (body.text.length > MAX_TEXT) return reject(413, 'too_long', {chars: body.text.length});
+
+  const isJudge = body.mode === 'judge';
+  let judgeReq = null;
+  if (isJudge) {
+    judgeReq = judgeInput(body);
+    if (!judgeReq) return reject(400, 'bad_body');
+    if (judgeReq === 'too_long') return reject(413, 'too_long');
+  } else {
+    if (typeof body.text !== 'string') return reject(400, 'bad_body');
+    if (body.text.length > MAX_TEXT) return reject(413, 'too_long', {chars: body.text.length});
+  }
+
   const name = body.provider ?? env.PROVIDER ?? 'claude';
   const provider = Object.hasOwn(providers, name) ? providers[name] : null;
   if (!provider) return reject(400, 'unknown_provider');
@@ -39,17 +51,26 @@ export async function handle(request, env, {catalog, nouns, providers, log, hits
   const started = Date.now();
   let out;
   try {
-    out = await provider.correct(buildPrompt(body.text, catalog), env);
+    out = await provider.correct(isJudge ? buildJudgePrompt(judgeReq) : buildPrompt(body.text, catalog), env);
   } catch (e) {
     // Sin e.message: el de un JSON.parse fallido puede citar la respuesta del modelo, y con ella el texto del usuario.
     log('warn', 'provider failed', {traceId, provider: name, status: e.status ?? null, stopReason: e.stopReason ?? null, error: e.name, ms: Date.now() - started});
     return reply(502, {error: 'provider_failed', traceId});
   }
+  const version = env.CF_VERSION_METADATA?.id ?? 'dev';
+  if (isJudge) {
+    const judged = judgeOutput(out, judgeReq.answer);
+    if (!judged) {
+      log('warn', 'judge invalid output', {traceId, provider: name, model: out.model});
+      return reply(502, {error: 'provider_failed', traceId});
+    }
+    log('info', 'answer judged', {traceId, provider: name, model: out.model, version, verdict: judged.verdict, ms: Date.now() - started});
+    return reply(200, {provider: name, model: out.model, version, traceId, ...judged});
+  }
   const errors = (out.errors ?? []).map(e => recategorize(e, nouns));
   const recategorized = errors.filter((e, i) => e.category !== out.errors[i].category).length;
   const {marks, dropped} = validate(body.text, errors, catalog);
   if (Object.keys(dropped).length) log('warn', 'marks dropped', {traceId, provider: name, model: out.model, dropped});
-  const version = env.CF_VERSION_METADATA?.id ?? 'dev';
   log('info', 'grammar corrected', {traceId, provider: name, model: out.model, version, chars: body.text.length, marks: marks.length, recategorized, ms: Date.now() - started});
   return reply(200, {provider: name, model: out.model, version, traceId, marks});
 }

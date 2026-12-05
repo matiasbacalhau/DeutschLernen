@@ -61,3 +61,29 @@ test('mastery y ejemplo: solo un error del tema cuenta', () => {
   assert.equal(exampleFor(ex, { ...res, errorType: 'content' }, opts), null);
   assert.ok(exampleFor(ex, { ...res, errorType: 'grammar-tag' }, opts));
 });
+
+import { appealContext, appealExpected, applyVerdict, canAppeal } from '../js/core/appeal.js';
+
+test('revisión con IA: contexto del ítem, veredicto correcto acepta, gramática ubica el tema y subraya la cita', () => {
+  const ex = { id: 'tf', type: 'transform', tag: 'a1.praesens.regular', source: 'Ich wohne in Madrid.', instruction: 'Jetzt mit *wir*.', answers: ['Wir wohnen in Madrid.'] };
+  assert.match(appealContext(ex, 'tf'), /Sentence: Ich wohne in Madrid\.\nChange: Jetzt mit \*wir\*\./);
+  assert.deepEqual(appealExpected(ex, 'tf'), ['Wir wohnen in Madrid.']);
+
+  const prev = checkWritten('tf', ex, 'Wir wohnt in Madrid.', ctx);
+  const ok = applyVerdict(ex, prev, { verdict: 'correct', quote: '' }, ctx);
+  assert.deepEqual([ok.ok, ok.rule, ok.appealed, ok.wrong], [true, null, true, undefined]);
+
+  const g = applyVerdict(ex, prev, { verdict: 'grammar', quote: 'wohnt' }, ctx);
+  assert.deepEqual([g.ok, g.errorType, g.rule, g.wrong], [false, 'grammar-tag', 'Regla presente regular.', [{ offset: 4, length: 5 }]]);
+
+  const c = applyVerdict({ ...ex, type: 'reading' }, prev, { verdict: 'content', quote: 'Madrid' }, ctx);
+  assert.deepEqual([c.errorType, c.rule], ['content', TYPED.reading.rule]);
+
+  assert.equal(canAppeal(ex, 'tf'), true);
+  assert.equal(canAppeal({ id: 'card:Sonne:2:read', type: 'card', rung: 2 }, 'card:Sonne:2:read'), false);
+  assert.equal(canAppeal({ id: 'dict:0', type: 'dictation', text: 'Ich bin hier.' }, 'dict:0'), false);
+
+  const nfdPrev = { ...prev, given: 'Sie ist scho\u0308n.' };
+  const nfdRes = applyVerdict(ex, nfdPrev, { verdict: 'accent', quote: 'schön' }, ctx);
+  assert.deepEqual(nfdRes.wrong, [{ offset: 8, length: 5 }]);
+});

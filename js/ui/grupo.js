@@ -12,6 +12,7 @@ import { gradeWriting, countSentences, isAcceptedWord, buildAcceptedWordsSet } f
 import { buildGroup, commitNext, activeTagsFor } from '../core/progress.js';
 import { pickGlossary } from '../core/glossary.js';
 import { reviewCandidates, itemInfo, exampleFor, curiosityFor, correctSentence, needsFicha, applyCommit, closeSaved, recordAnswer, carryResolved, segments, stopwatch, skipExercise, applyRewrite } from '../core/runner.js';
+import { appealContext, appealExpected, applyVerdict, canAppeal } from '../core/appeal.js';
 import { marked, markList, verdict, extras } from './escritura.js';
 import { addWords } from '../core/srs.js';
 import { withoutAudio, cardReveal } from '../core/cards.js';
@@ -20,7 +21,7 @@ import { buildExtras } from '../core/extras.js';
 import { dictationPool } from '../core/dictation.js';
 import * as tts from '../services/tts.js';
 import * as lt from '../services/languagetool.js';
-import { withGrammar } from '../services/grammar.js';
+import { withGrammar, judge } from '../services/grammar.js';
 
 const WRITING = new Set(['writing-guided', 'writing-free']);
 const EMPTY_MASTERY = { tags: {}, pairs: {} };
@@ -314,6 +315,7 @@ export default async function grupo(el, { store, content, params }) {
         ),
         example && h('p', { class: 'example' }, 'Por ejemplo: ', h('em', { lang: 'de' }, example.de), ` (${example.es}) `, listenButton(example.de)),
         r.notice && h('p', { class: 'muted' }, r.notice),
+        appealButton(ex, answer, results, r),
       );
     });
     const curiosity = curiosityFor(ex, results, C.curriculum, rng);
@@ -329,6 +331,40 @@ export default async function grupo(el, { store, content, params }) {
       !(allOk && multi) && listen,
       curiosity && h('p', { class: 'curiosity' }, rich(curiosity)),
     ];
+  }
+
+  // Revisión con IA a pedido (cascada, nivel 4): si la devolución no corresponde con el error, el juez decide el tipo de
+  // error (o que la respuesta estaba bien) y la devolución se rehace con ese tipo. Una por ítem; queda en los reportes.
+  function appealButton(ex, answer, results, r) {
+    if (r.ok || r.given == null || r.appealed || !canAppeal(ex, r.key) || !settings.grammarToken || !navigator.onLine) return null;
+    const status = h('span', { class: 'muted' });
+    const btn = h('button', { type: 'button', class: 'secondary small', onclick: async () => {
+      if (btn.disabled) return;
+      btn.disabled = true;
+      btn.textContent = 'Prüfe…';
+      try {
+        const expected = appealExpected(ex, r.key);
+        const v = await judge({ context: appealContext(ex, r.key), expected, answer: r.given }, { token: settings.grammarToken });
+        if (!v) throw new Error('sin token');
+        const revised = applyVerdict(ex, r, v, { curriculum: C.curriculum, lexicon: C.lexicon });
+        const at = group.results.map(x => x.key).lastIndexOf(r.key);
+        group = { ...group, results: group.results.map((x, i) => (i === at ? revised : x)) };
+        await save();
+        const reports = (await store.get('reports')) ?? [];
+        await store.set('reports', [...reports, {
+          exerciseId: ex.id, key: r.key, answer: r.given, expected, note: 'Revisión con IA',
+          local: r.errorType ?? null, judge: v.verdict, quote: v.quote, src: v.src, at: Date.now(),
+        }]);
+        feedback(ex, answer, results.map(x => (x.key === r.key ? revised : x)));
+        announcer.textContent = revised.ok ? 'Richtig' : 'Falsch';
+      } catch {
+        btn.disabled = false;
+        btn.textContent = 'Mit KI prüfen';
+        status.textContent = 'No se pudo revisar ahora. Probá de nuevo.';
+        announcer.textContent = status.textContent;
+      }
+    } }, 'Mit KI prüfen');
+    return h('p', { class: 'appeal' }, btn, ' ', status);
   }
 
   // La frase del usuario con las palabras que no coinciden con ninguna respuesta válida, subrayadas sin corregirlas.
