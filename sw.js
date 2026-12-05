@@ -26,6 +26,7 @@ const SHELL = [
   'js/core/checks/translate.js',
   'js/core/checks/writing.js',
   'js/core/checks.js',
+  'js/core/classify.js',
   'js/core/content.js',
   'js/core/diagnose.js',
   'js/core/dictation.js',

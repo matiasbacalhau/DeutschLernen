@@ -1,0 +1,63 @@
+// Cascada de corrección: el tipo de error elige la devolución (classify.js), y solo un error del tema
+// baja el mastery y muestra el ejemplo.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { classifyMiss, grammarScope } from '../js/core/classify.js';
+import { checkWritten, TYPED, EVALUATED_OK } from '../js/core/checks/common.js';
+import { applyResult } from '../js/core/mastery.js';
+import { exampleFor } from '../js/core/runner.js';
+
+const lexicon = JSON.parse(readFileSync(new URL('../data/lexicon.json', import.meta.url)));
+const type = (answer, accepted, tag, reading = false) => classifyMiss(answer, accepted, { tag, reading, lexicon }).type;
+
+const tags = {
+  'a1.sein.praesens': { rule: 'Regla de sein.', rule_de: 'Regel für sein.' },
+  'a1.akk.mask': { rule: 'Regla del acusativo masculino.', rule_de: 'Regel für Akkusativ maskulin.', examples: [{ de: 'Ich habe einen Hund.', es: 'Tengo un perro.' }] },
+  'a1.praesens.regular': { rule: 'Regla presente regular.', rule_de: 'Regel für Präsens.' },
+};
+const ctx = { curriculum: { tags }, lexicon };
+
+test('tipos: ortografía, diacrítico, contenido, gramática del tema y de otro tema', () => {
+  assert.equal(type('Ich bin aus Spanine.', ['Ich bin aus Spanien.'], 'a1.sein.praesens'), 'spelling');
+  assert.equal(type('Ich wohne in Madriid.', ['Ich wohne in Madrid.'], 'a1.praesens.regular'), 'spelling');
+  assert.equal(type('Sie ist schon.', ['Sie ist schön.'], 'a1.sein.praesens'), 'accent');
+  assert.equal(type('Sie ist aus Mexiko.', ['Sie ist aus Spanien.'], 'a1.sein.praesens', true), 'content');
+  assert.equal(type('Ich bist hier.', ['Ich bin hier.'], 'a1.sein.praesens'), 'grammar-tag');
+  assert.equal(type('Ich habe der Hund.', ['Ich habe einen Hund.'], 'a1.akk.mask'), 'grammar-tag');
+  assert.equal(type('Wir sind in ein Zimmer.', ['Wir sind in einem Zimmer.'], 'a1.sein.praesens'), 'grammar-other');
+  assert.equal(type('Ich gehe heute ins Kino mit Freunden.', ['Das Buch liegt auf dem Tisch.'], 'a1.sein.praesens'), 'unknown');
+});
+
+test('devolución por tipo: nunca la regla del tema si el error no es del tema', () => {
+  const q = { tag: 'a1.akk.mask', answers: ['Sie sucht einen Schlüssel.'] };
+  const r = checkWritten('k', q, 'Sie sucht eine Lampe.', ctx, { reading: true });
+  assert.deepEqual([r.errorType, r.rule], ['content', TYPED.reading.rule]);
+
+  const s = checkWritten('k', { tag: 'a1.akk.mask', answers: ['Ich brauche einen Tisch.'] }, 'Ich brauche einen Tiisch.', ctx);
+  assert.deepEqual([s.errorType, s.rule], ['spelling', TYPED.spelling.rule]);
+  assert.equal(s.rule_de, TYPED.spelling.rule_de);
+
+  const g = checkWritten('k', { tag: 'a1.akk.mask', answers: ['Ich habe einen Hund.'] }, 'Ich habe der Hund.', ctx);
+  assert.deepEqual([g.errorType, g.rule], ['grammar-tag', 'Regla del acusativo masculino.']);
+
+  const o = checkWritten('k', { tag: 'a1.sein.praesens', answers: ['Ich bin im Zimmer.'] }, 'Ich bin der Zimmer.', ctx);
+  assert.equal(o.rule, EVALUATED_OK);
+  assert.equal(grammarScope('der', 'a1.sein.praesens', lexicon), 'grammar-other');
+});
+
+test('mastery y ejemplo: solo un error del tema cuenta', () => {
+  const empty = { tags: {}, pairs: {} };
+  const base = { tag: 'a1.akk.mask', type: 'reading', ok: false, exerciseId: 'x' };
+  assert.deepEqual(applyResult(empty, { ...base, errorType: 'content' }, { now: 1 }), empty);
+  assert.deepEqual(applyResult(empty, { ...base, errorType: 'spelling' }, { now: 1 }), empty);
+  assert.deepEqual(applyResult(empty, { ...base, errorType: 'grammar-other' }, { now: 1 }), empty);
+  assert.notDeepEqual(applyResult(empty, { ...base, errorType: 'grammar-tag' }, { now: 1 }), empty);
+  assert.notDeepEqual(applyResult(empty, base, { now: 1 }), empty);
+
+  const ex = { id: 'r', type: 'gap', tag: 'a1.akk.mask', text: '___', answers: ['den'] };
+  const res = { key: 'r', ok: false, tag: 'a1.akk.mask' };
+  const opts = { results: [res], answer: 'x', curriculum: { tags }, rng: () => 0 };
+  assert.equal(exampleFor(ex, { ...res, errorType: 'content' }, opts), null);
+  assert.ok(exampleFor(ex, { ...res, errorType: 'grammar-tag' }, opts));
+});

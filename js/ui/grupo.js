@@ -297,7 +297,7 @@ export default async function grupo(el, { store, content, params }) {
         multi && info.label && h('p', { class: 'item-label', lang: 'de' }, rich(info.label)),
         r.ok ? h('span', { class: 'tag-ok' }, 'Richtig') : h('span', { class: 'tag-bad' }, 'Falsch'),
         // Lo que escribió el usuario: la frase con lo que difiere subrayado, o la palabra suelta (la situación ya la muestra).
-        r.wrong ? underlined(r.given, r.wrong, r.rule !== EVALUATED_OK)
+        r.wrong ? underlined(r.given, r.wrong, r.rule !== EVALUATED_OK && (!r.errorType || r.errorType === 'grammar-tag'))
           : !r.ok && r.given && ex.type !== 'situation' && h('p', { class: 'muted' }, 'Escribiste: ', h('em', { lang: 'de' }, r.given)),
         // El dictado es una tarea abierta: después de responder se muestra la frase original (regla 2).
         ex.type === 'dictation' && h('p', {}, 'La frase: ', h('em', { lang: 'de' }, ex.text)),
