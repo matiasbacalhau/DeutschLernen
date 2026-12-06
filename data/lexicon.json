@@ -7,7 +7,8 @@
   "es": "hostel",
   "field": "hostel",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F3E8"
  },
  {
   "lemma": "Zimmer",
@@ -49,7 +50,8 @@
   "es": "recepción",
   "field": "hostel",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F6CE"
  },
  {
   "lemma": "Gast",
@@ -112,7 +114,8 @@
   "es": "baño",
   "field": "hostel",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F6C1"
  },
  {
   "lemma": "Schrank",
@@ -122,7 +125,8 @@
   "es": "armario, placard",
   "field": "hostel",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F5C4"
  },
  {
   "lemma": "Tasche",
@@ -143,7 +147,8 @@
   "es": "pasaporte",
   "field": "hostel",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F6C2"
  },
  {
   "lemma": "Ausweis",
@@ -164,7 +169,8 @@
   "es": "reserva",
   "field": "hostel",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4C5"
  },
  {
   "lemma": "Nacht",
@@ -174,7 +180,8 @@
   "es": "noche",
   "field": "hostel",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F303"
  },
  {
   "lemma": "Frühstück",
@@ -184,7 +191,8 @@
   "es": "desayuno",
   "field": "hostel",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F95E"
  },
  {
   "lemma": "Passwort",
@@ -194,7 +202,8 @@
   "es": "contraseña",
   "field": "hostel",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F512"
  },
  {
   "lemma": "WLAN",
@@ -256,7 +265,8 @@
   "es": "casillero (con llave)",
   "field": "hostel",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F6C5"
  },
  {
   "lemma": "Ohrstöpsel",
@@ -276,7 +286,8 @@
   "es": "departamento",
   "field": "wohnung",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F3E2"
  },
  {
   "lemma": "Küche",
@@ -369,7 +380,8 @@
   "es": "sofá",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F6CB"
  },
  {
   "lemma": "Regal",
@@ -410,7 +422,8 @@
   "es": "lámpara",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4A1"
  },
  {
   "lemma": "Waschmaschine",
@@ -420,7 +433,8 @@
   "es": "lavarropas",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "E1CF"
  },
  {
   "lemma": "Bild",
@@ -430,7 +444,8 @@
   "es": "cuadro, imagen",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F5BC"
  },
  {
   "lemma": "Uhr",
@@ -451,7 +466,8 @@
   "es": "jardín",
   "field": "wohnung",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F333"
  },
  {
   "lemma": "Treppe",
@@ -494,7 +510,8 @@
   "es": "tenedor",
   "field": "kueche",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F374"
  },
  {
   "lemma": "Messer",
@@ -515,7 +532,8 @@
   "es": "plato",
   "field": "kueche",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F37D"
  },
  {
   "lemma": "Tasse",
@@ -525,7 +543,8 @@
   "es": "taza",
   "field": "kueche",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "2615"
  },
  {
   "lemma": "Glas",
@@ -546,7 +565,8 @@
   "es": "botella",
   "field": "kueche",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F37E"
  },
  {
   "lemma": "Topf",
@@ -556,7 +576,8 @@
   "es": "olla",
   "field": "kueche",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F372"
  },
  {
   "lemma": "Pfanne",
@@ -566,7 +587,8 @@
   "es": "sartén",
   "field": "kueche",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F373"
  },
  {
   "lemma": "Schüssel",
@@ -576,7 +598,8 @@
   "es": "bol, fuente",
   "field": "kueche",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F963"
  },
  {
   "lemma": "Kühlschrank",
@@ -586,7 +609,8 @@
   "es": "heladera",
   "field": "kueche",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F9CA"
  },
  {
   "lemma": "Herd",
@@ -596,7 +620,8 @@
   "es": "cocina (artefacto)",
   "field": "kueche",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F525"
  },
  {
   "lemma": "Ofen",
@@ -627,7 +652,8 @@
   "es": "pava eléctrica",
   "field": "kueche",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1FAD6"
  },
  {
   "lemma": "Brot",
@@ -648,7 +674,8 @@
   "es": "panecillo",
   "field": "essen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F950"
  },
  {
   "lemma": "Butter",
@@ -691,7 +718,8 @@
   "es": "agua",
   "field": "getraenke",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4A7"
  },
  {
   "lemma": "Kaffee",
@@ -701,7 +729,8 @@
   "es": "café",
   "field": "getraenke",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "2615"
  },
  {
   "lemma": "Tee",
@@ -711,7 +740,8 @@
   "es": "té",
   "field": "getraenke",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F375"
  },
  {
   "lemma": "Saft",
@@ -721,7 +751,8 @@
   "es": "jugo",
   "field": "getraenke",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F9C3"
  },
  {
   "lemma": "Bier",
@@ -852,7 +883,8 @@
   "es": "arroz",
   "field": "vorrat",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F35A"
  },
  {
   "lemma": "Suppe",
@@ -862,7 +894,8 @@
   "es": "sopa",
   "field": "gerichte",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F963"
  },
  {
   "lemma": "Salat",
@@ -894,7 +927,8 @@
   "es": "azúcar",
   "field": "vorrat",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F9C1"
  },
  {
   "lemma": "Salz",
@@ -915,7 +949,8 @@
   "es": "salchicha, fiambre",
   "field": "essen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F32D"
  },
  {
   "lemma": "Schokolade",
@@ -936,7 +971,8 @@
   "es": "mermelada",
   "field": "essen",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1FAD9"
  },
  {
   "lemma": "Gemüse",
@@ -946,7 +982,8 @@
   "es": "verdura",
   "field": "essen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F966"
  },
  {
   "lemma": "Obst",
@@ -956,7 +993,8 @@
   "es": "fruta",
   "field": "essen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F353"
  },
  {
   "lemma": "Mehl",
@@ -966,7 +1004,8 @@
   "es": "harina",
   "field": "vorrat",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F33E"
  },
  {
   "lemma": "Öl",
@@ -976,7 +1015,8 @@
   "es": "aceite",
   "field": "vorrat",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1FAD2"
  },
  {
   "lemma": "Supermarkt",
@@ -986,7 +1026,8 @@
   "es": "supermercado",
   "field": "einkaufen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F6D2"
  },
  {
   "lemma": "Bäckerei",
@@ -996,7 +1037,8 @@
   "es": "panadería",
   "field": "einkaufen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F968"
  },
  {
   "lemma": "Kiosk",
@@ -1026,7 +1068,8 @@
   "es": "negocio, tienda",
   "field": "einkaufen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F3EA"
  },
  {
   "lemma": "Geld",
@@ -1036,7 +1079,8 @@
   "es": "plata",
   "field": "einkaufen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4B5"
  },
  {
   "lemma": "Euro",
@@ -1057,7 +1101,8 @@
   "es": "precio",
   "field": "einkaufen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F3F7"
  },
  {
   "lemma": "Kasse",
@@ -1067,7 +1112,8 @@
   "es": "caja",
   "field": "einkaufen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4B0"
  },
  {
   "lemma": "Tüte",
@@ -1077,7 +1123,8 @@
   "es": "bolsita",
   "field": "einkaufen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F6CD"
  },
  {
   "lemma": "Korb",
@@ -1098,7 +1145,8 @@
   "es": "lista",
   "field": "einkaufen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4DD"
  },
  {
   "lemma": "Rechnung",
@@ -1108,7 +1156,8 @@
   "es": "cuenta, factura",
   "field": "einkaufen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F9FE"
  },
  {
   "lemma": "Quittung",
@@ -1140,7 +1189,8 @@
   "es": "estampilla",
   "field": "einkaufen",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "2709"
  },
  {
   "lemma": "Packung",
@@ -1150,7 +1200,8 @@
   "es": "paquete",
   "field": "einkaufen",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4E6"
  },
  {
   "lemma": "Karte",
@@ -1160,7 +1211,8 @@
   "es": "tarjeta, mapa",
   "field": "einkaufen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4B3"
  },
  {
   "lemma": "Mann",
@@ -1203,7 +1255,8 @@
   "es": "amigo",
   "field": "personen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F91D"
  },
  {
   "lemma": "Freundin",
@@ -1213,7 +1266,8 @@
   "es": "amiga",
   "field": "personen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F46D"
  },
  {
   "lemma": "Vermieter",
@@ -1243,7 +1297,8 @@
   "es": "nombre",
   "field": "personen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4DB"
  },
  {
   "lemma": "Mensch",
@@ -1253,7 +1308,8 @@
   "es": "persona",
   "field": "personen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F9D1"
  },
  {
   "lemma": "Lehrer",
@@ -1285,7 +1341,8 @@
   "es": "hermano",
   "field": "personen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F466"
  },
  {
   "lemma": "Schwester",
@@ -1295,7 +1352,8 @@
   "es": "hermana",
   "field": "personen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F467"
  },
  {
   "lemma": "Student",
@@ -1347,7 +1405,8 @@
   "es": "Alemania",
   "field": "laender",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1E9-1F1EA"
  },
  {
   "lemma": "Österreich",
@@ -1357,7 +1416,8 @@
   "es": "Austria",
   "field": "laender",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1E6-1F1F9"
  },
  {
   "lemma": "Schweiz",
@@ -1367,7 +1427,8 @@
   "es": "Suiza",
   "field": "laender",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1E8-1F1ED"
  },
  {
   "lemma": "Brasilien",
@@ -1377,7 +1438,8 @@
   "es": "Brasil",
   "field": "laender",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1E7-1F1F7"
  },
  {
   "lemma": "Argentinien",
@@ -1387,7 +1449,8 @@
   "es": "Argentina",
   "field": "laender",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1E6-1F1F7"
  },
  {
   "lemma": "Uruguay",
@@ -1397,7 +1460,8 @@
   "es": "Uruguay",
   "field": "laender",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1FA-1F1FE"
  },
  {
   "lemma": "Chile",
@@ -1407,7 +1471,8 @@
   "es": "Chile",
   "field": "laender",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1E8-1F1F1"
  },
  {
   "lemma": "Mexiko",
@@ -1417,7 +1482,8 @@
   "es": "México",
   "field": "laender",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1F2-1F1FD"
  },
  {
   "lemma": "Spanien",
@@ -1427,7 +1493,8 @@
   "es": "España",
   "field": "laender",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1EA-1F1F8"
  },
  {
   "lemma": "Italien",
@@ -1437,7 +1504,8 @@
   "es": "Italia",
   "field": "laender",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1EE-1F1F9"
  },
  {
   "lemma": "Frankreich",
@@ -1447,7 +1515,8 @@
   "es": "Francia",
   "field": "laender",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F1EB-1F1F7"
  },
  {
   "lemma": "Land",
@@ -1457,7 +1526,8 @@
   "es": "país",
   "field": "laender",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F30D"
  },
  {
   "lemma": "Stadt",
@@ -1467,7 +1537,8 @@
   "es": "ciudad",
   "field": "laender",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F3D9"
  },
  {
   "lemma": "Hauptstadt",
@@ -1477,7 +1548,8 @@
   "es": "capital",
   "field": "laender",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F3DB"
  },
  {
   "lemma": "Sprache",
@@ -1487,7 +1559,8 @@
   "es": "idioma",
   "field": "laender",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4AC"
  },
  {
   "lemma": "Heizung",
@@ -1497,7 +1570,8 @@
   "es": "calefacción",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F321"
  },
  {
   "lemma": "Hausordnung",
@@ -1507,7 +1581,8 @@
   "es": "reglamento del edificio",
   "field": "wohnung",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4DC"
  },
  {
   "lemma": "Briefkasten",
@@ -1558,7 +1633,8 @@
   "es": "basura",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "E162"
  },
  {
   "lemma": "Mülltonne",
@@ -1568,7 +1644,8 @@
   "es": "tacho de basura (del edificio)",
   "field": "wohnung",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F5D1"
  },
  {
   "lemma": "Klingel",
@@ -1578,7 +1655,8 @@
   "es": "timbre",
   "field": "wohnung",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F514"
  },
  {
   "lemma": "Erdgeschoss",
@@ -1598,7 +1676,8 @@
   "es": "caja (de cartón)",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4E6"
  },
  {
   "lemma": "Umzug",
@@ -1608,7 +1687,8 @@
   "es": "mudanza",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F69A"
  },
  {
   "lemma": "Fahrrad",
@@ -1640,7 +1720,8 @@
   "es": "escritorio",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F5A5"
  },
  {
   "lemma": "Kleiderschrank",
@@ -1670,7 +1751,8 @@
   "es": "pileta de la cocina",
   "field": "kueche",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F6B0"
  },
  {
   "lemma": "Mikrowelle",
@@ -1700,7 +1782,8 @@
   "es": "cubiertos",
   "field": "kueche",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F374"
  },
  {
   "lemma": "Päckchen",
@@ -1732,7 +1815,8 @@
   "es": "técnico",
   "field": "personen",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F9D1-200D-1F527"
  },
  {
   "lemma": "Mieter",
@@ -1763,7 +1847,8 @@
   "es": "gatito",
   "field": "tiere",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F431"
  },
  {
   "lemma": "sein",
@@ -1819,7 +1904,8 @@
   "es": "vivir, residir",
   "field": "laender",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F3E0"
  },
  {
   "lemma": "kommen",
@@ -1827,7 +1913,8 @@
   "es": "venir, ser de",
   "field": "laender",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F686"
  },
  {
   "lemma": "heißen",
@@ -1835,7 +1922,8 @@
   "es": "llamarse",
   "field": "personen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4DB"
  },
  {
   "lemma": "arbeiten",
@@ -1843,7 +1931,8 @@
   "es": "trabajar",
   "field": "personen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4BC"
  },
  {
   "lemma": "lernen",
@@ -1851,7 +1940,8 @@
   "es": "aprender, estudiar",
   "field": "personen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4DA"
  },
  {
   "lemma": "sprechen",
@@ -1863,7 +1953,8 @@
   "irregular": {
    "du": "sprichst",
    "er": "spricht"
-  }
+  },
+  "image": "1F5E3"
  },
  {
   "lemma": "essen",
@@ -1875,7 +1966,8 @@
   "irregular": {
    "du": "isst",
    "er": "isst"
-  }
+  },
+  "image": "1F60B"
  },
  {
   "lemma": "trinken",
@@ -1883,7 +1975,8 @@
   "es": "tomar, beber",
   "field": "getraenke",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F964"
  },
  {
   "lemma": "kaufen",
@@ -1891,7 +1984,8 @@
   "es": "comprar",
   "field": "einkaufen",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F6CD"
  },
  {
   "lemma": "nehmen",
@@ -1903,7 +1997,8 @@
   "irregular": {
    "du": "nimmst",
    "er": "nimmt"
-  }
+  },
+  "image": "1F961"
  },
  {
   "lemma": "machen",
@@ -1911,7 +2006,8 @@
   "es": "hacer",
   "field": "wohnung",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F528"
  },
  {
   "lemma": "gehen",
@@ -1919,7 +2015,8 @@
   "es": "ir",
   "field": "wohnung",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F6B6"
  },
  {
   "lemma": "suchen",
@@ -1927,7 +2024,8 @@
   "es": "buscar",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F50D"
  },
  {
   "lemma": "bezahlen",
@@ -1935,7 +2033,8 @@
   "es": "pagar",
   "field": "hostel",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4B8"
  },
  {
   "lemma": "Sonne",
@@ -1945,7 +2044,8 @@
   "es": "sol",
   "field": "lieder",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "2600"
  },
  {
   "lemma": "Stern",
@@ -1955,7 +2055,8 @@
   "es": "estrella",
   "field": "lieder",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "2B50"
  },
  {
   "lemma": "Lust",
@@ -1965,7 +2066,8 @@
   "es": "ganas",
   "field": "lieder",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "2728"
  },
  {
   "lemma": "scheinen",
@@ -1973,7 +2075,8 @@
   "es": "brillar, parecer",
   "field": "lieder",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F31F"
  },
  {
   "lemma": "fragen",
@@ -1981,7 +2084,8 @@
   "es": "preguntar",
   "field": "lieder",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "2753"
  },
  {
   "lemma": "sagen",
@@ -1989,7 +2093,8 @@
   "es": "decir",
   "field": "lieder",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4AC"
  },
  {
   "lemma": "wollen",
@@ -2010,7 +2115,8 @@
   "es": "escuchar, oír",
   "field": "lieder",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F442"
  },
  {
   "lemma": "sehen",
@@ -2022,7 +2128,8 @@
   "irregular": {
    "du": "siehst",
    "er": "sieht"
-  }
+  },
+  "image": "1F440"
  },
  {
   "lemma": "verstehen",
@@ -2030,7 +2137,8 @@
   "es": "entender",
   "field": "lieder",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F4A1"
  },
  {
   "lemma": "zählen",
@@ -2038,7 +2146,8 @@
   "es": "contar",
   "field": "lieder",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F522"
  },
  {
   "lemma": "schwimmen",
@@ -2046,7 +2155,8 @@
   "es": "nadar",
   "field": "lieder",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F3CA"
  },
  {
   "lemma": "frieren",
@@ -2054,7 +2164,8 @@
   "es": "tener frío, congelarse",
   "field": "lieder",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "1F976"
  },
  {
   "lemma": "schlafen",
@@ -2066,6 +2177,7 @@
   "irregular": {
    "du": "schläfst",
    "er": "schläft"
-  }
+  },
+  "image": "1F634"
  }
 ]
