@@ -78,6 +78,18 @@
   "url": "https://openmoji.org/library/emoji-1F30D/"
  },
  {
+  "file": "1F31F.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F31F/"
+ },
+ {
+  "file": "1F321.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F321/"
+ },
+ {
   "file": "1F32D.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -88,6 +100,12 @@
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F333/"
+ },
+ {
+  "file": "1F33E.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F33E/"
  },
  {
   "file": "1F345.svg",
@@ -210,6 +228,18 @@
   "url": "https://openmoji.org/library/emoji-1F3D9/"
  },
  {
+  "file": "1F3DB.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F3DB/"
+ },
+ {
+  "file": "1F3E0.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F3E0/"
+ },
+ {
   "file": "1F3E2.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -226,6 +256,12 @@
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F3EA/"
+ },
+ {
+  "file": "1F3F7.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F3F7/"
  },
  {
   "file": "1F408.svg",
@@ -264,6 +300,12 @@
   "url": "https://openmoji.org/library/emoji-1F45C/"
  },
  {
+  "file": "1F466.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F466/"
+ },
+ {
   "file": "1F467.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -288,6 +330,12 @@
   "url": "https://openmoji.org/library/emoji-1F46A/"
  },
  {
+  "file": "1F46D.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F46D/"
+ },
+ {
   "file": "1F4A1.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -304,6 +352,12 @@
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F4AC/"
+ },
+ {
+  "file": "1F4B0.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F4B0/"
  },
  {
   "file": "1F4B3.svg",
@@ -324,16 +378,40 @@
   "url": "https://openmoji.org/library/emoji-1F4B6/"
  },
  {
+  "file": "1F4B8.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F4B8/"
+ },
+ {
   "file": "1F4BC.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F4BC/"
  },
  {
+  "file": "1F4C5.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F4C5/"
+ },
+ {
   "file": "1F4DA.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F4DA/"
+ },
+ {
+  "file": "1F4DB.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F4DB/"
+ },
+ {
+  "file": "1F4DC.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F4DC/"
  },
  {
   "file": "1F4DD.svg",
@@ -360,16 +438,46 @@
   "url": "https://openmoji.org/library/emoji-1F4F0/"
  },
  {
+  "file": "1F50D.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F50D/"
+ },
+ {
   "file": "1F511.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F511/"
  },
  {
+  "file": "1F512.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F512/"
+ },
+ {
   "file": "1F514.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F514/"
+ },
+ {
+  "file": "1F522.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F522/"
+ },
+ {
+  "file": "1F525.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F525/"
+ },
+ {
+  "file": "1F528.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F528/"
  },
  {
   "file": "1F52A.svg",
@@ -384,10 +492,22 @@
   "url": "https://openmoji.org/library/emoji-1F570/"
  },
  {
+  "file": "1F5A5.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F5A5/"
+ },
+ {
   "file": "1F5BC.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F5BC/"
+ },
+ {
+  "file": "1F5C4.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F5C4/"
  },
  {
   "file": "1F5D1.svg",
@@ -396,10 +516,34 @@
   "url": "https://openmoji.org/library/emoji-1F5D1/"
  },
  {
+  "file": "1F5E3.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F5E3/"
+ },
+ {
+  "file": "1F60B.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F60B/"
+ },
+ {
   "file": "1F634.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F634/"
+ },
+ {
+  "file": "1F686.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F686/"
+ },
+ {
+  "file": "1F69A.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F69A/"
  },
  {
   "file": "1F6AA.svg",
@@ -408,10 +552,22 @@
   "url": "https://openmoji.org/library/emoji-1F6AA/"
  },
  {
+  "file": "1F6B0.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F6B0/"
+ },
+ {
   "file": "1F6B2.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F6B2/"
+ },
+ {
+  "file": "1F6B6.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F6B6/"
  },
  {
   "file": "1F6BF.svg",
@@ -432,6 +588,12 @@
   "url": "https://openmoji.org/library/emoji-1F6C2/"
  },
  {
+  "file": "1F6C5.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F6C5/"
+ },
+ {
   "file": "1F6CB.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -442,6 +604,12 @@
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F6CD/"
+ },
+ {
+  "file": "1F6CE.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F6CE/"
  },
  {
   "file": "1F6CF.svg",
@@ -460,6 +628,12 @@
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F6D7/"
+ },
+ {
+  "file": "1F91D.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F91D/"
  },
  {
   "file": "1F943.svg",
@@ -510,6 +684,12 @@
   "url": "https://openmoji.org/library/emoji-1F95E/"
  },
  {
+  "file": "1F961.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F961/"
+ },
+ {
   "file": "1F963.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -552,6 +732,12 @@
   "url": "https://openmoji.org/library/emoji-1F9C0/"
  },
  {
+  "file": "1F9C1.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F9C1/"
+ },
+ {
   "file": "1F9C2.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -576,6 +762,18 @@
   "url": "https://openmoji.org/library/emoji-1F9C8/"
  },
  {
+  "file": "1F9CA.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F9CA/"
+ },
+ {
+  "file": "1F9D1.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F9D1/"
+ },
+ {
   "file": "1F9D1-200D-1F393.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -586,6 +784,12 @@
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F9D1-200D-1F3EB/"
+ },
+ {
+  "file": "1F9D1-200D-1F527.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1F9D1-200D-1F527/"
  },
  {
   "file": "1F9D1-200D-2695-FE0F.svg",
@@ -648,6 +852,18 @@
   "url": "https://openmoji.org/library/emoji-1FAB4/"
  },
  {
+  "file": "1FAD2.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1FAD2/"
+ },
+ {
+  "file": "1FAD6.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-1FAD6/"
+ },
+ {
   "file": "1FAD9.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -666,6 +882,24 @@
   "url": "https://openmoji.org/library/emoji-2615/"
  },
  {
+  "file": "2709.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-2709/"
+ },
+ {
+  "file": "2728.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-2728/"
+ },
+ {
+  "file": "2753.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-2753/"
+ },
+ {
   "file": "2B50.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -682,6 +916,18 @@
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-E155/"
+ },
+ {
+  "file": "E162.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-E162/"
+ },
+ {
+  "file": "E1CF.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-E1CF/"
  },
  {
   "file": "E202.svg",
