@@ -1,5 +1,5 @@
 - {lemma: Hostel, pos: noun, article: das, plural: Hostels, es: "hostel", field: hostel, freq: 1, level: A1, image: 1F3E8}
-- {lemma: Zimmer, pos: noun, article: das, plural: Zimmer, es: "cuarto, habitación", field: hostel, freq: 1, level: A1}
+- {lemma: Zimmer, pos: noun, article: das, plural: Zimmer, es: "cuarto, habitación", field: hostel, freq: 1, level: A1, image: DL-ZIMMER}
 - {lemma: Bett, pos: noun, article: das, plural: Betten, es: "cama", field: hostel, freq: 1, level: A1, image: 1F6CF}
 - {lemma: Schlüssel, pos: noun, article: der, plural: Schlüssel, es: "llave", field: hostel, freq: 1, level: A1, image: 1F511}
 - {lemma: Rezeption, pos: noun, article: die, plural: Rezeptionen, es: "recepción", field: hostel, freq: 1, level: A1, image: 1F6CE}
@@ -54,7 +54,7 @@
 - {lemma: Topf, pos: noun, article: der, plural: Töpfe, es: "olla", field: kueche, freq: 2, level: A1, image: 1F372}
 - {lemma: Pfanne, pos: noun, article: die, plural: Pfannen, es: "sartén", field: kueche, freq: 2, level: A1, image: 1F373}
 - {lemma: Schüssel, pos: noun, article: die, plural: Schüsseln, es: "bol, fuente", field: kueche, freq: 3, level: A1, image: 1F963}
-- {lemma: Kühlschrank, pos: noun, article: der, plural: Kühlschränke, es: "heladera", field: kueche, freq: 1, level: A1, image: 1F9CA}
+- {lemma: Kühlschrank, pos: noun, article: der, plural: Kühlschränke, es: "heladera", field: kueche, freq: 1, level: A1, image: DL-KUEHLSCHRANK}
 - {lemma: Herd, pos: noun, article: der, plural: Herde, es: "cocina (artefacto)", field: kueche, freq: 2, level: A1, image: 1F525}
 - {lemma: Ofen, pos: noun, article: der, plural: Öfen, es: "horno", field: kueche, freq: 2, level: A1}
 - {lemma: Kaffeemaschine, pos: noun, article: die, plural: Kaffeemaschinen, es: "cafetera", field: kueche, freq: 3, level: A1, image: E155}
@@ -178,7 +178,7 @@
 - {lemma: heißen, pos: verb, es: "llamarse", field: personen, freq: 1, level: A1, image: 1F4DB}
 - {lemma: arbeiten, pos: verb, es: "trabajar", field: personen, freq: 1, level: A1, image: 1F4BC}
 - {lemma: lernen, pos: verb, es: "aprender, estudiar", field: personen, freq: 1, level: A1, image: 1F4DA}
-- {lemma: sprechen, pos: verb, es: "hablar", field: personen, freq: 1, level: A1, irregular: {du: sprichst, er: spricht}, image: 1F5E3}
+- {lemma: sprechen, pos: verb, es: "hablar", field: personen, freq: 1, level: A1, irregular: {du: sprichst, er: spricht}, image: DL-SPRECHEN}
 - {lemma: essen, pos: verb, es: "comer", field: essen, freq: 1, level: A1, irregular: {du: isst, er: isst}, image: 1F60B}
 - {lemma: trinken, pos: verb, es: "tomar, beber", field: getraenke, freq: 1, level: A1, image: 1F964}
 - {lemma: kaufen, pos: verb, es: "comprar", field: einkaufen, freq: 1, level: A1, image: 1F6CD}
@@ -193,10 +193,10 @@
 - {lemma: Stern, pos: noun, article: der, plural: Sterne, es: "estrella", field: lieder, freq: 2, level: A1, image: 2B50}
 - {lemma: Lust, pos: noun, article: die, plural: null, es: "ganas", field: lieder, freq: 2, level: A1, image: "2728"}
 - {lemma: scheinen, pos: verb, es: "brillar, parecer", field: lieder, freq: 2, level: A1, image: 1F31F}
-- {lemma: fragen, pos: verb, es: "preguntar", field: lieder, freq: 1, level: A1, image: "2753"}
+- {lemma: fragen, pos: verb, es: "preguntar", field: lieder, freq: 1, level: A1, image: DL-FRAGEN}
 - {lemma: sagen, pos: verb, es: "decir", field: lieder, freq: 1, level: A1, image: 1F4AC}
 - {lemma: wollen, pos: verb, es: "querer", field: lieder, freq: 1, level: A1, irregular: {ich: will, du: willst, er: will}}
-- {lemma: hören, pos: verb, es: "escuchar, oír", field: lieder, freq: 1, level: A1, image: 1F442}
+- {lemma: hören, pos: verb, es: "escuchar, oír", field: lieder, freq: 1, level: A1, image: DL-HOEREN}
 - {lemma: sehen, pos: verb, es: "ver", field: lieder, freq: 1, level: A1, irregular: {du: siehst, er: sieht}, image: 1F440}
 - {lemma: verstehen, pos: verb, es: "entender", field: lieder, freq: 1, level: A1, image: 1F4A1}
 - {lemma: zählen, pos: verb, es: "contar", field: lieder, freq: 2, level: A1, image: 1F522}

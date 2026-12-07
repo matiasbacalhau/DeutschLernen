@@ -18,7 +18,8 @@
   "es": "cuarto, habitación",
   "field": "hostel",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-ZIMMER"
  },
  {
   "lemma": "Bett",
@@ -610,7 +611,7 @@
   "field": "kueche",
   "freq": 1,
   "level": "A1",
-  "image": "1F9CA"
+  "image": "DL-KUEHLSCHRANK"
  },
  {
   "lemma": "Herd",
@@ -1954,7 +1955,7 @@
    "du": "sprichst",
    "er": "spricht"
   },
-  "image": "1F5E3"
+  "image": "DL-SPRECHEN"
  },
  {
   "lemma": "essen",
@@ -2085,7 +2086,7 @@
   "field": "lieder",
   "freq": 1,
   "level": "A1",
-  "image": "2753"
+  "image": "DL-FRAGEN"
  },
  {
   "lemma": "sagen",
@@ -2116,7 +2117,7 @@
   "field": "lieder",
   "freq": 1,
   "level": "A1",
-  "image": "1F442"
+  "image": "DL-HOEREN"
  },
  {
   "lemma": "sehen",

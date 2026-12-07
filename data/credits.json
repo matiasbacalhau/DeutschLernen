@@ -288,12 +288,6 @@
   "url": "https://openmoji.org/library/emoji-1F440/"
  },
  {
-  "file": "1F442.svg",
-  "source": "OpenMoji",
-  "license": "CC BY-SA 4.0",
-  "url": "https://openmoji.org/library/emoji-1F442/"
- },
- {
   "file": "1F45C.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -514,12 +508,6 @@
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-1F5D1/"
- },
- {
-  "file": "1F5E3.svg",
-  "source": "OpenMoji",
-  "license": "CC BY-SA 4.0",
-  "url": "https://openmoji.org/library/emoji-1F5E3/"
  },
  {
   "file": "1F60B.svg",
@@ -762,12 +750,6 @@
   "url": "https://openmoji.org/library/emoji-1F9C8/"
  },
  {
-  "file": "1F9CA.svg",
-  "source": "OpenMoji",
-  "license": "CC BY-SA 4.0",
-  "url": "https://openmoji.org/library/emoji-1F9CA/"
- },
- {
   "file": "1F9D1.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
@@ -894,16 +876,40 @@
   "url": "https://openmoji.org/library/emoji-2728/"
  },
  {
-  "file": "2753.svg",
-  "source": "OpenMoji",
-  "license": "CC BY-SA 4.0",
-  "url": "https://openmoji.org/library/emoji-2753/"
- },
- {
   "file": "2B50.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-2B50/"
+ },
+ {
+  "file": "DL-FRAGEN.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-FRAGEN/"
+ },
+ {
+  "file": "DL-HOEREN.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-HOEREN/"
+ },
+ {
+  "file": "DL-KUEHLSCHRANK.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-KUEHLSCHRANK/"
+ },
+ {
+  "file": "DL-SPRECHEN.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-SPRECHEN/"
+ },
+ {
+  "file": "DL-ZIMMER.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-ZIMMER/"
  },
  {
   "file": "E144.svg",
