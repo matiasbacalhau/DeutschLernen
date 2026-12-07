@@ -1,12 +1,12 @@
 - {lemma: Hostel, pos: noun, article: das, plural: Hostels, es: "hostel", field: hostel, freq: 1, level: A1, image: 1F3E8}
-- {lemma: Zimmer, pos: noun, article: das, plural: Zimmer, es: "cuarto, habitación", field: hostel, freq: 1, level: A1}
+- {lemma: Zimmer, pos: noun, article: das, plural: Zimmer, es: "cuarto, habitación", field: hostel, freq: 1, level: A1, image: DL-ZIMMER}
 - {lemma: Bett, pos: noun, article: das, plural: Betten, es: "cama", field: hostel, freq: 1, level: A1, image: 1F6CF}
 - {lemma: Schlüssel, pos: noun, article: der, plural: Schlüssel, es: "llave", field: hostel, freq: 1, level: A1, image: 1F511}
 - {lemma: Rezeption, pos: noun, article: die, plural: Rezeptionen, es: "recepción", field: hostel, freq: 1, level: A1, image: 1F6CE}
 - {lemma: Gast, pos: noun, article: der, plural: Gäste, es: "huésped", field: hostel, freq: 2, level: A1}
 - {lemma: Rucksack, pos: noun, article: der, plural: Rucksäcke, es: "mochila", field: hostel, freq: 1, level: A1, image: 1F392}
 - {lemma: Koffer, pos: noun, article: der, plural: Koffer, es: "valija", field: hostel, freq: 2, level: A1, image: 1F9F3}
-- {lemma: Handtuch, pos: noun, article: das, plural: Handtücher, es: "toalla", field: hostel, freq: 2, level: A1}
+- {lemma: Handtuch, pos: noun, article: das, plural: Handtücher, es: "toalla", field: hostel, freq: 2, level: A1, image: DL-HANDTUCH}
 - {lemma: Dusche, pos: noun, article: die, plural: Duschen, es: "ducha", field: hostel, freq: 2, level: A1, image: 1F6BF}
 - {lemma: Bad, pos: noun, article: das, plural: Bäder, es: "baño", field: hostel, freq: 2, level: A1, image: 1F6C1}
 - {lemma: Schrank, pos: noun, article: der, plural: Schränke, es: "armario, placard", field: hostel, freq: 2, level: A1, image: 1F5C4}
@@ -19,23 +19,23 @@
 - {lemma: Passwort, pos: noun, article: das, plural: Passwörter, es: "contraseña", field: hostel, freq: 2, level: A1, image: 1F512}
 - {lemma: WLAN, pos: noun, article: das, plural: null, es: "wifi", field: hostel, freq: 1, level: A1, image: E254}
 - {lemma: Steckdose, pos: noun, article: die, plural: Steckdosen, es: "enchufe", field: hostel, freq: 3, level: A1, image: E144}
-- {lemma: Decke, pos: noun, article: die, plural: Decken, es: "manta", field: hostel, freq: 3, level: A1}
-- {lemma: Kissen, pos: noun, article: das, plural: Kissen, es: "almohada", field: hostel, freq: 3, level: A1}
-- {lemma: Etagenbett, pos: noun, article: das, plural: Etagenbetten, es: "cucheta", field: hostel, freq: 3, level: A1}
+- {lemma: Decke, pos: noun, article: die, plural: Decken, es: "manta", field: hostel, freq: 3, level: A1, image: DL-DECKE}
+- {lemma: Kissen, pos: noun, article: das, plural: Kissen, es: "almohada", field: hostel, freq: 3, level: A1, image: DL-KISSEN}
+- {lemma: Etagenbett, pos: noun, article: das, plural: Etagenbetten, es: "cucheta", field: hostel, freq: 3, level: A1, image: DL-ETAGENBETT}
 - {lemma: Schließfach, pos: noun, article: das, plural: Schließfächer, es: "casillero (con llave)", field: hostel, freq: 3, level: A1, image: 1F6C5}
-- {lemma: Ohrstöpsel, pos: noun, article: der, plural: Ohrstöpsel, es: "tapón para los oídos", field: hostel, freq: 3, level: A1}
+- {lemma: Ohrstöpsel, pos: noun, article: der, plural: Ohrstöpsel, es: "tapón para los oídos", field: hostel, freq: 3, level: A1, image: DL-OHRSTOEPSEL}
 - {lemma: Wohnung, pos: noun, article: die, plural: Wohnungen, es: "departamento", field: wohnung, freq: 1, level: A1, image: 1F3E2}
-- {lemma: Küche, pos: noun, article: die, plural: Küchen, es: "cocina (el ambiente)", field: wohnung, freq: 1, level: A1}
-- {lemma: Wohnzimmer, pos: noun, article: das, plural: Wohnzimmer, es: "living", field: wohnung, freq: 2, level: A1}
-- {lemma: Schlafzimmer, pos: noun, article: das, plural: Schlafzimmer, es: "dormitorio", field: wohnung, freq: 2, level: A1}
-- {lemma: Balkon, pos: noun, article: der, plural: Balkone, es: "balcón", field: wohnung, freq: 2, level: A1}
+- {lemma: Küche, pos: noun, article: die, plural: Küchen, es: "cocina (el ambiente)", field: wohnung, freq: 1, level: A1, image: DL-KUECHE}
+- {lemma: Wohnzimmer, pos: noun, article: das, plural: Wohnzimmer, es: "living", field: wohnung, freq: 2, level: A1, image: DL-WOHNZIMMER}
+- {lemma: Schlafzimmer, pos: noun, article: das, plural: Schlafzimmer, es: "dormitorio", field: wohnung, freq: 2, level: A1, image: DL-SCHLAFZIMMER}
+- {lemma: Balkon, pos: noun, article: der, plural: Balkone, es: "balcón", field: wohnung, freq: 2, level: A1, image: DL-BALKON}
 - {lemma: Tür, pos: noun, article: die, plural: Türen, es: "puerta", field: wohnung, freq: 1, level: A1, image: 1F6AA}
 - {lemma: Fenster, pos: noun, article: das, plural: Fenster, es: "ventana", field: wohnung, freq: 1, level: A1, image: 1FA9F}
-- {lemma: Tisch, pos: noun, article: der, plural: Tische, es: "mesa", field: wohnung, freq: 1, level: A1}
+- {lemma: Tisch, pos: noun, article: der, plural: Tische, es: "mesa", field: wohnung, freq: 1, level: A1, image: DL-TISCH}
 - {lemma: Stuhl, pos: noun, article: der, plural: Stühle, es: "silla", field: wohnung, freq: 1, level: A1, image: 1FA91}
 - {lemma: Sofa, pos: noun, article: das, plural: Sofas, es: "sofá", field: wohnung, freq: 2, level: A1, image: 1F6CB}
-- {lemma: Regal, pos: noun, article: das, plural: Regale, es: "estante", field: wohnung, freq: 2, level: A1}
-- {lemma: Teppich, pos: noun, article: der, plural: Teppiche, es: "alfombra", field: wohnung, freq: 3, level: A1}
+- {lemma: Regal, pos: noun, article: das, plural: Regale, es: "estante", field: wohnung, freq: 2, level: A1, image: DL-REGAL}
+- {lemma: Teppich, pos: noun, article: der, plural: Teppiche, es: "alfombra", field: wohnung, freq: 3, level: A1, image: DL-TEPPICH}
 - {lemma: Spiegel, pos: noun, article: der, plural: Spiegel, es: "espejo", field: wohnung, freq: 3, level: A1, image: 1FA9E}
 - {lemma: Lampe, pos: noun, article: die, plural: Lampen, es: "lámpara", field: wohnung, freq: 2, level: A1, image: 1F4A1}
 - {lemma: Waschmaschine, pos: noun, article: die, plural: Waschmaschinen, es: "lavarropas", field: wohnung, freq: 2, level: A1, image: E1CF}
@@ -54,9 +54,9 @@
 - {lemma: Topf, pos: noun, article: der, plural: Töpfe, es: "olla", field: kueche, freq: 2, level: A1, image: 1F372}
 - {lemma: Pfanne, pos: noun, article: die, plural: Pfannen, es: "sartén", field: kueche, freq: 2, level: A1, image: 1F373}
 - {lemma: Schüssel, pos: noun, article: die, plural: Schüsseln, es: "bol, fuente", field: kueche, freq: 3, level: A1, image: 1F963}
-- {lemma: Kühlschrank, pos: noun, article: der, plural: Kühlschränke, es: "heladera", field: kueche, freq: 1, level: A1, image: 1F9CA}
+- {lemma: Kühlschrank, pos: noun, article: der, plural: Kühlschränke, es: "heladera", field: kueche, freq: 1, level: A1, image: DL-KUEHLSCHRANK}
 - {lemma: Herd, pos: noun, article: der, plural: Herde, es: "cocina (artefacto)", field: kueche, freq: 2, level: A1, image: 1F525}
-- {lemma: Ofen, pos: noun, article: der, plural: Öfen, es: "horno", field: kueche, freq: 2, level: A1}
+- {lemma: Ofen, pos: noun, article: der, plural: Öfen, es: "horno", field: kueche, freq: 2, level: A1, image: DL-OFEN}
 - {lemma: Kaffeemaschine, pos: noun, article: die, plural: Kaffeemaschinen, es: "cafetera", field: kueche, freq: 3, level: A1, image: E155}
 - {lemma: Wasserkocher, pos: noun, article: der, plural: Wasserkocher, es: "pava eléctrica", field: kueche, freq: 3, level: A1, image: 1FAD6}
 - {lemma: Brot, pos: noun, article: das, plural: Brote, es: "pan", field: essen, freq: 1, level: A1, image: 1F35E}
@@ -94,8 +94,8 @@
 - {lemma: Öl, pos: noun, article: das, plural: Öle, es: "aceite", field: vorrat, freq: 3, level: A1, image: 1FAD2}
 - {lemma: Supermarkt, pos: noun, article: der, plural: Supermärkte, es: "supermercado", field: einkaufen, freq: 1, level: A1, image: 1F6D2}
 - {lemma: Bäckerei, pos: noun, article: die, plural: Bäckereien, es: "panadería", field: einkaufen, freq: 1, level: A1, image: 1F968}
-- {lemma: Kiosk, pos: noun, article: der, plural: Kioske, es: "kiosco", field: einkaufen, freq: 2, level: A1}
-- {lemma: Markt, pos: noun, article: der, plural: Märkte, es: "mercado, feria", field: einkaufen, freq: 2, level: A1}
+- {lemma: Kiosk, pos: noun, article: der, plural: Kioske, es: "kiosco", field: einkaufen, freq: 2, level: A1, image: DL-KIOSK}
+- {lemma: Markt, pos: noun, article: der, plural: Märkte, es: "mercado, feria", field: einkaufen, freq: 2, level: A1, image: DL-MARKT}
 - {lemma: Laden, pos: noun, article: der, plural: Läden, es: "negocio, tienda", field: einkaufen, freq: 2, level: A1, image: 1F3EA}
 - {lemma: Geld, pos: noun, article: das, plural: null, es: "plata", field: einkaufen, freq: 1, level: A1, image: 1F4B5}
 - {lemma: Euro, pos: noun, article: der, plural: Euro, es: "euro", field: einkaufen, freq: 1, level: A1, image: 1F4B6}
@@ -145,23 +145,23 @@
 - {lemma: Heizung, pos: noun, article: die, plural: Heizungen, es: "calefacción", field: wohnung, freq: 2, level: A1, image: 1F321}
 - {lemma: Hausordnung, pos: noun, article: die, plural: Hausordnungen, es: "reglamento del edificio", field: wohnung, freq: 3, level: A1, image: 1F4DC}
 - {lemma: Briefkasten, pos: noun, article: der, plural: Briefkästen, es: "buzón", field: wohnung, freq: 2, level: A1, image: 1F4EB}
-- {lemma: Keller, pos: noun, article: der, plural: Keller, es: "sótano", field: wohnung, freq: 2, level: A1}
+- {lemma: Keller, pos: noun, article: der, plural: Keller, es: "sótano", field: wohnung, freq: 2, level: A1, image: DL-KELLER}
 - {lemma: Flur, pos: noun, article: der, plural: Flure, es: "pasillo", field: wohnung, freq: 2, level: A1}
 - {lemma: Hof, pos: noun, article: der, plural: Höfe, es: "patio", field: wohnung, freq: 3, level: A1}
 - {lemma: Müll, pos: noun, article: der, plural: null, es: "basura", field: wohnung, freq: 2, level: A1, image: E162}
 - {lemma: Mülltonne, pos: noun, article: die, plural: Mülltonnen, es: "tacho de basura (del edificio)", field: wohnung, freq: 3, level: A1, image: 1F5D1}
 - {lemma: Klingel, pos: noun, article: die, plural: Klingeln, es: "timbre", field: wohnung, freq: 3, level: A1, image: 1F514}
-- {lemma: Erdgeschoss, pos: noun, article: das, plural: Erdgeschosse, es: "planta baja", field: wohnung, freq: 3, level: A1}
+- {lemma: Erdgeschoss, pos: noun, article: das, plural: Erdgeschosse, es: "planta baja", field: wohnung, freq: 3, level: A1, image: DL-ERDGESCHOSS}
 - {lemma: Karton, pos: noun, article: der, plural: Kartons, es: "caja (de cartón)", field: wohnung, freq: 2, level: A1, image: 1F4E6}
 - {lemma: Umzug, pos: noun, article: der, plural: Umzüge, es: "mudanza", field: wohnung, freq: 2, level: A1, image: 1F69A}
 - {lemma: Fahrrad, pos: noun, article: das, plural: Fahrräder, es: "bicicleta", field: wohnung, freq: 1, level: A1, image: 1F6B2}
 - {lemma: Pflanze, pos: noun, article: die, plural: Pflanzen, es: "planta", field: wohnung, freq: 3, level: A1, image: 1FAB4}
 - {lemma: Schreibtisch, pos: noun, article: der, plural: Schreibtische, es: "escritorio", field: wohnung, freq: 2, level: A1, image: 1F5A5}
-- {lemma: Kleiderschrank, pos: noun, article: der, plural: Kleiderschränke, es: "ropero", field: wohnung, freq: 3, level: A1}
-- {lemma: Tischchen, pos: noun, article: das, plural: Tischchen, es: "mesita", field: wohnung, freq: 3, level: A1}
+- {lemma: Kleiderschrank, pos: noun, article: der, plural: Kleiderschränke, es: "ropero", field: wohnung, freq: 3, level: A1, image: DL-KLEIDERSCHRANK}
+- {lemma: Tischchen, pos: noun, article: das, plural: Tischchen, es: "mesita", field: wohnung, freq: 3, level: A1, image: DL-TISCHCHEN}
 - {lemma: Spüle, pos: noun, article: die, plural: Spülen, es: "pileta de la cocina", field: kueche, freq: 2, level: A1, image: 1F6B0}
-- {lemma: Mikrowelle, pos: noun, article: die, plural: Mikrowellen, es: "microondas", field: kueche, freq: 2, level: A1}
-- {lemma: Toaster, pos: noun, article: der, plural: Toaster, es: "tostadora", field: kueche, freq: 2, level: A1}
+- {lemma: Mikrowelle, pos: noun, article: die, plural: Mikrowellen, es: "microondas", field: kueche, freq: 2, level: A1, image: DL-MIKROWELLE}
+- {lemma: Toaster, pos: noun, article: der, plural: Toaster, es: "tostadora", field: kueche, freq: 2, level: A1, image: DL-TOASTER}
 - {lemma: Besteck, pos: noun, article: das, plural: Bestecke, es: "cubiertos", field: kueche, freq: 2, level: A1, image: 1F374}
 - {lemma: Päckchen, pos: noun, article: das, plural: Päckchen, es: "paquetito", field: einkaufen, freq: 3, level: A1, image: 1F4E6}
 - {lemma: Mädchen, pos: noun, article: das, plural: Mädchen, es: "chica, nena", field: personen, freq: 1, level: A1, image: 1F467}
@@ -178,7 +178,7 @@
 - {lemma: heißen, pos: verb, es: "llamarse", field: personen, freq: 1, level: A1, image: 1F4DB}
 - {lemma: arbeiten, pos: verb, es: "trabajar", field: personen, freq: 1, level: A1, image: 1F4BC}
 - {lemma: lernen, pos: verb, es: "aprender, estudiar", field: personen, freq: 1, level: A1, image: 1F4DA}
-- {lemma: sprechen, pos: verb, es: "hablar", field: personen, freq: 1, level: A1, irregular: {du: sprichst, er: spricht}, image: 1F5E3}
+- {lemma: sprechen, pos: verb, es: "hablar", field: personen, freq: 1, level: A1, irregular: {du: sprichst, er: spricht}, image: DL-SPRECHEN}
 - {lemma: essen, pos: verb, es: "comer", field: essen, freq: 1, level: A1, irregular: {du: isst, er: isst}, image: 1F60B}
 - {lemma: trinken, pos: verb, es: "tomar, beber", field: getraenke, freq: 1, level: A1, image: 1F964}
 - {lemma: kaufen, pos: verb, es: "comprar", field: einkaufen, freq: 1, level: A1, image: 1F6CD}
@@ -193,10 +193,10 @@
 - {lemma: Stern, pos: noun, article: der, plural: Sterne, es: "estrella", field: lieder, freq: 2, level: A1, image: 2B50}
 - {lemma: Lust, pos: noun, article: die, plural: null, es: "ganas", field: lieder, freq: 2, level: A1, image: "2728"}
 - {lemma: scheinen, pos: verb, es: "brillar, parecer", field: lieder, freq: 2, level: A1, image: 1F31F}
-- {lemma: fragen, pos: verb, es: "preguntar", field: lieder, freq: 1, level: A1, image: "2753"}
+- {lemma: fragen, pos: verb, es: "preguntar", field: lieder, freq: 1, level: A1, image: DL-FRAGEN}
 - {lemma: sagen, pos: verb, es: "decir", field: lieder, freq: 1, level: A1, image: 1F4AC}
 - {lemma: wollen, pos: verb, es: "querer", field: lieder, freq: 1, level: A1, irregular: {ich: will, du: willst, er: will}}
-- {lemma: hören, pos: verb, es: "escuchar, oír", field: lieder, freq: 1, level: A1, image: 1F442}
+- {lemma: hören, pos: verb, es: "escuchar, oír", field: lieder, freq: 1, level: A1, image: DL-HOEREN}
 - {lemma: sehen, pos: verb, es: "ver", field: lieder, freq: 1, level: A1, irregular: {du: siehst, er: sieht}, image: 1F440}
 - {lemma: verstehen, pos: verb, es: "entender", field: lieder, freq: 1, level: A1, image: 1F4A1}
 - {lemma: zählen, pos: verb, es: "contar", field: lieder, freq: 2, level: A1, image: 1F522}
