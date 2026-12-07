@@ -94,7 +94,8 @@
   "es": "toalla",
   "field": "hostel",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-HANDTUCH"
  },
  {
   "lemma": "Dusche",
@@ -236,7 +237,8 @@
   "es": "manta",
   "field": "hostel",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-DECKE"
  },
  {
   "lemma": "Kissen",
@@ -246,7 +248,8 @@
   "es": "almohada",
   "field": "hostel",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-KISSEN"
  },
  {
   "lemma": "Etagenbett",
@@ -256,7 +259,8 @@
   "es": "cucheta",
   "field": "hostel",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-ETAGENBETT"
  },
  {
   "lemma": "Schließfach",
@@ -277,7 +281,8 @@
   "es": "tapón para los oídos",
   "field": "hostel",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-OHRSTOEPSEL"
  },
  {
   "lemma": "Wohnung",
@@ -298,7 +303,8 @@
   "es": "cocina (el ambiente)",
   "field": "wohnung",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-KUECHE"
  },
  {
   "lemma": "Wohnzimmer",
@@ -308,7 +314,8 @@
   "es": "living",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-WOHNZIMMER"
  },
  {
   "lemma": "Schlafzimmer",
@@ -318,7 +325,8 @@
   "es": "dormitorio",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-SCHLAFZIMMER"
  },
  {
   "lemma": "Balkon",
@@ -328,7 +336,8 @@
   "es": "balcón",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-BALKON"
  },
  {
   "lemma": "Tür",
@@ -360,7 +369,8 @@
   "es": "mesa",
   "field": "wohnung",
   "freq": 1,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-TISCH"
  },
  {
   "lemma": "Stuhl",
@@ -392,7 +402,8 @@
   "es": "estante",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-REGAL"
  },
  {
   "lemma": "Teppich",
@@ -402,7 +413,8 @@
   "es": "alfombra",
   "field": "wohnung",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-TEPPICH"
  },
  {
   "lemma": "Spiegel",
@@ -632,7 +644,8 @@
   "es": "horno",
   "field": "kueche",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-OFEN"
  },
  {
   "lemma": "Kaffeemaschine",
@@ -1049,7 +1062,8 @@
   "es": "kiosco",
   "field": "einkaufen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-KIOSK"
  },
  {
   "lemma": "Markt",
@@ -1059,7 +1073,8 @@
   "es": "mercado, feria",
   "field": "einkaufen",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-MARKT"
  },
  {
   "lemma": "Laden",
@@ -1604,7 +1619,8 @@
   "es": "sótano",
   "field": "wohnung",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-KELLER"
  },
  {
   "lemma": "Flur",
@@ -1667,7 +1683,8 @@
   "es": "planta baja",
   "field": "wohnung",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-ERDGESCHOSS"
  },
  {
   "lemma": "Karton",
@@ -1732,7 +1749,8 @@
   "es": "ropero",
   "field": "wohnung",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-KLEIDERSCHRANK"
  },
  {
   "lemma": "Tischchen",
@@ -1742,7 +1760,8 @@
   "es": "mesita",
   "field": "wohnung",
   "freq": 3,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-TISCHCHEN"
  },
  {
   "lemma": "Spüle",
@@ -1763,7 +1782,8 @@
   "es": "microondas",
   "field": "kueche",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-MIKROWELLE"
  },
  {
   "lemma": "Toaster",
@@ -1773,7 +1793,8 @@
   "es": "tostadora",
   "field": "kueche",
   "freq": 2,
-  "level": "A1"
+  "level": "A1",
+  "image": "DL-TOASTER"
  },
  {
   "lemma": "Besteck",

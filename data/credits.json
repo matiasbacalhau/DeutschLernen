@@ -882,10 +882,40 @@
   "url": "https://openmoji.org/library/emoji-2B50/"
  },
  {
+  "file": "DL-BALKON.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-BALKON/"
+ },
+ {
+  "file": "DL-DECKE.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-DECKE/"
+ },
+ {
+  "file": "DL-ERDGESCHOSS.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-ERDGESCHOSS/"
+ },
+ {
+  "file": "DL-ETAGENBETT.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-ETAGENBETT/"
+ },
+ {
   "file": "DL-FRAGEN.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-DL-FRAGEN/"
+ },
+ {
+  "file": "DL-HANDTUCH.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-HANDTUCH/"
  },
  {
   "file": "DL-HOEREN.svg",
@@ -894,16 +924,112 @@
   "url": "https://openmoji.org/library/emoji-DL-HOEREN/"
  },
  {
+  "file": "DL-KELLER.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-KELLER/"
+ },
+ {
+  "file": "DL-KIOSK.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-KIOSK/"
+ },
+ {
+  "file": "DL-KISSEN.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-KISSEN/"
+ },
+ {
+  "file": "DL-KLEIDERSCHRANK.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-KLEIDERSCHRANK/"
+ },
+ {
+  "file": "DL-KUECHE.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-KUECHE/"
+ },
+ {
   "file": "DL-KUEHLSCHRANK.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-DL-KUEHLSCHRANK/"
  },
  {
+  "file": "DL-MARKT.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-MARKT/"
+ },
+ {
+  "file": "DL-MIKROWELLE.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-MIKROWELLE/"
+ },
+ {
+  "file": "DL-OFEN.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-OFEN/"
+ },
+ {
+  "file": "DL-OHRSTOEPSEL.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-OHRSTOEPSEL/"
+ },
+ {
+  "file": "DL-REGAL.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-REGAL/"
+ },
+ {
+  "file": "DL-SCHLAFZIMMER.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-SCHLAFZIMMER/"
+ },
+ {
   "file": "DL-SPRECHEN.svg",
   "source": "OpenMoji",
   "license": "CC BY-SA 4.0",
   "url": "https://openmoji.org/library/emoji-DL-SPRECHEN/"
+ },
+ {
+  "file": "DL-TEPPICH.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-TEPPICH/"
+ },
+ {
+  "file": "DL-TISCH.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-TISCH/"
+ },
+ {
+  "file": "DL-TISCHCHEN.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-TISCHCHEN/"
+ },
+ {
+  "file": "DL-TOASTER.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-TOASTER/"
+ },
+ {
+  "file": "DL-WOHNZIMMER.svg",
+  "source": "OpenMoji",
+  "license": "CC BY-SA 4.0",
+  "url": "https://openmoji.org/library/emoji-DL-WOHNZIMMER/"
  },
  {
   "file": "DL-ZIMMER.svg",
