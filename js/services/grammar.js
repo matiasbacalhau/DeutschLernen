@@ -46,3 +46,18 @@ export async function judge({ context, expected, answer }, { url = API, token = 
     clearTimeout(timer);
   }
 }
+
+// ¿El Worker acepta esta clave? Pide un proveedor inexistente: el Worker mira la clave antes que el proveedor, así que responde
+// 401 (incorrecta) o `unknown_provider` (correcta) sin llegar al LLM ni gastar saldo. Lanza si no se pudo comprobar.
+export async function checkToken(token, { url = API, timeout = 15000 } = {}) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeout);
+  try {
+    const res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text: '', provider: 'none', token }), signal: ctrl.signal });
+    if (res.status === 401) return false;
+    if (res.status === 400 && (await res.json()).error === 'unknown_provider') return true;
+    throw Object.assign(new Error(`El corrector respondió ${res.status}.`), { status: res.status });
+  } finally {
+    clearTimeout(timer);
+  }
+}
