@@ -8,6 +8,7 @@ import { buildPrompt } from '../proxy/prompt.js';
 import { makeClaude } from '../proxy/providers/claude.js';
 import { makeGemini } from '../proxy/providers/gemini.js';
 import { handle } from '../proxy/worker.js';
+import { checkToken } from '../js/services/grammar.js';
 
 const catalog = {
   AKK_MASK: {tag: 'a1.akk.mask', es: 'Regla del acusativo masculino.', hint: 'Accusative masculine article or ending is wrong.'},
@@ -341,4 +342,18 @@ test('handler: modo judge valida APP_TOKEN, responde veredicto y nunca loguea el
   assert.equal(ok.status, 200);
   assert.deepEqual(await ok.json(), { provider: 'fake', model: 'fake-j', version: 'v1', traceId: 'ray-j', verdict: 'correct', quote: '' });
   assert.ok(!JSON.stringify(lines).includes('Geheimnis'));
+});
+
+test('checkToken: el Worker distingue la clave correcta de la incorrecta sin llamar al proveedor', async () => {
+  const deps = {catalog, nouns, providers: {claude: {key: 'FAKE_KEY', correct: async () => { throw new Error('no debería llamar'); }}}, log: () => {}, hits: new Map()};
+  const orig = globalThis.fetch;
+  globalThis.fetch = (url, init) => handle(new Request(url, {...init, signal: undefined, headers: {...init.headers, origin: ORIGIN}}), {...env, APP_TOKEN: 's'}, deps);
+  try {
+    assert.equal(await checkToken('s'), true);
+    assert.equal(await checkToken('malo'), false);
+    globalThis.fetch = async () => new Response('{}', {status: 429});
+    await assert.rejects(checkToken('s'), e => e.status === 429);
+  } finally {
+    globalThis.fetch = orig;
+  }
 });

@@ -1,4 +1,5 @@
 import { h } from './dom.js';
+import { checkToken } from '../services/grammar.js';
 import { buildInterventionReport } from '../core/interventions.js';
 
 // En iOS el menú Compartir es la forma fiable de guardar un archivo; en otros navegadores, descarga directa.
@@ -64,8 +65,30 @@ export default async function ajustes(el, { store, content }) {
     autocapitalize: 'off',
     spellcheck: 'false',
     placeholder: 'Opcional (APP_TOKEN del Worker)',
-    onchange: async e => store.set('settings', { ...((await store.get('settings')) ?? {}), grammarToken: e.target.value.trim() }),
+    oninput: () => { tokenStatus.textContent = ''; },
   });
+  const tokenStatus = h('p', { class: 'status', role: 'status' });
+  const tokenButton = h('button', { type: 'submit' }, 'Aceptar');
+  // Solo se guarda una clave que el Worker aceptó: si falla, sigue valiendo la anterior.
+  const aceptarToken = async e => {
+    e.preventDefault();
+    const token = grammarToken.value.trim();
+    const say = (kind, text) => { tokenStatus.className = `status ${kind}`; tokenStatus.textContent = text; };
+    tokenButton.disabled = grammarToken.disabled = true;
+    say('', 'Comprobando…');
+    try {
+      if (token && !await checkToken(token)) {
+        say('bad', 'Clave incorrecta. No se guardó.');
+        return;
+      }
+      await store.set('settings', { ...((await store.get('settings')) ?? {}), grammarToken: token });
+      say('ok', token ? 'Clave correcta. Guardada.' : 'Sin clave: la app corrige solo con LanguageTool.');
+    } catch (err) {
+      say('bad', `No se pudo comprobar la clave y no se guardó. ${err.status ? err.message : 'Revisá la conexión y probá de nuevo.'}`);
+    } finally {
+      tokenButton.disabled = grammarToken.disabled = false;
+    }
+  };
 
   const customWordsArea = h('textarea', {
     id: 'custom-words',
@@ -123,11 +146,13 @@ export default async function ajustes(el, { store, content }) {
       h('label', { for: 'custom-words' }, 'Tus palabras y nombres:'),
       customWordsArea,
     ),
-    h('div', { class: 'card' },
+    h('form', { class: 'card', onsubmit: aceptarToken },
       h('h2', {}, 'Corrector de gramática (IA)'),
       h('p', { class: 'muted' }, 'Clave personal para usar tu Worker con Claude/Gemini. Si queda vacía, la app corrige gratis solo con LanguageTool.'),
       h('label', { for: 'grammar-token' }, 'Clave del Worker (APP_TOKEN):'),
       grammarToken,
+      tokenButton,
+      tokenStatus,
     ),
     h('div', { class: 'card' },
       h('h2', {}, 'Backup'),
