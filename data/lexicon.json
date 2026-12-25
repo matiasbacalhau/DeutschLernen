@@ -4248,5 +4248,250 @@
   "field": "geschenke",
   "freq": 2,
   "level": "A2"
+ },
+ {
+  "lemma": "Sessel",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Sessel",
+  "es": "sillón",
+  "field": "moebel",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Kommode",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Kommoden",
+  "es": "cómoda",
+  "field": "moebel",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Vorhang",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Vorhänge",
+  "es": "cortina",
+  "field": "moebel",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Papierkorb",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Papierkörbe",
+  "es": "papelero",
+  "field": "moebel",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Hocker",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Hocker",
+  "es": "banquito",
+  "field": "moebel",
+  "freq": 3,
+  "level": "A2"
+ },
+ {
+  "lemma": "Klavier",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Klaviere",
+  "es": "piano",
+  "field": "moebel",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Vase",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Vasen",
+  "es": "florero",
+  "field": "moebel",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Truhe",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Truhen",
+  "es": "baúl",
+  "field": "moebel",
+  "freq": 3,
+  "level": "A2"
+ },
+ {
+  "lemma": "Aquarium",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Aquarien",
+  "es": "pecera",
+  "field": "moebel",
+  "freq": 3,
+  "level": "A2"
+ },
+ {
+  "lemma": "Bücherregal",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Bücherregale",
+  "es": "biblioteca (mueble)",
+  "field": "moebel",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "springen",
+  "pos": "verb",
+  "es": "saltar",
+  "field": "moebel",
+  "freq": 2,
+  "level": "A2",
+  "partizip": "gesprungen"
+ },
+ {
+  "lemma": "fallen",
+  "pos": "verb",
+  "es": "caerse",
+  "field": "moebel",
+  "freq": 1,
+  "level": "A2",
+  "irregular": {
+   "du": "fällst",
+   "er": "fällt"
+  },
+  "partizip": "gefallen"
+ },
+ {
+  "lemma": "Wand",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Wände",
+  "es": "pared",
+  "field": "ordnung",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Boden",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Böden",
+  "es": "piso, suelo",
+  "field": "ordnung",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Ecke",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Ecken",
+  "es": "rincón, esquina",
+  "field": "ordnung",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Schublade",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Schubladen",
+  "es": "cajón (de un mueble)",
+  "field": "ordnung",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Nagel",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Nägel",
+  "es": "clavo",
+  "field": "ordnung",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Kabel",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Kabel",
+  "es": "cable",
+  "field": "ordnung",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "stellen",
+  "pos": "verb",
+  "es": "poner (parado)",
+  "field": "ordnung",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gestellt"
+ },
+ {
+  "lemma": "stehen",
+  "pos": "verb",
+  "es": "estar (parado)",
+  "field": "ordnung",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gestanden"
+ },
+ {
+  "lemma": "legen",
+  "pos": "verb",
+  "es": "poner (acostado)",
+  "field": "ordnung",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gelegt"
+ },
+ {
+  "lemma": "liegen",
+  "pos": "verb",
+  "es": "estar (acostado)",
+  "field": "ordnung",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gelegen"
+ },
+ {
+  "lemma": "setzen",
+  "pos": "verb",
+  "es": "sentar, poner (sentado)",
+  "field": "ordnung",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gesetzt"
+ },
+ {
+  "lemma": "sitzen",
+  "pos": "verb",
+  "es": "estar sentado",
+  "field": "ordnung",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gesessen"
+ },
+ {
+  "lemma": "hängen",
+  "pos": "verb",
+  "es": "colgar; estar colgado",
+  "field": "ordnung",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gehängt"
  }
 ]

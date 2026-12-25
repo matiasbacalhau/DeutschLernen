@@ -50,3 +50,22 @@ test('konnte y könnte no son un simple olvido de diéresis', () => {
   const r = checkWritten('k', q, 'Ich könnte nicht kommen.', {curriculum: {tags}, lexicon});
   assert.deepEqual([r.ok, r.errorType], [false, 'grammar-tag']);
 });
+
+test('Wechselpräpositionen: el tag es fijo y el diagnóstico nombra la pregunta, no la preposición', () => {
+  const tpls = templates.filter(t => /^tpl-(wo|wohin)-/.test(t.id));
+  assert.equal(tpls.length, 4);
+  for (const t of tpls) {
+    const all = instancesOf(t, lexicon);
+    assert.ok(all.length >= 8 && all.every(e => e.tag === t.tag && tags[e.tag]), t.id);
+  }
+  const wo = {tag: 'a2.wechsel.wo', dims: {gender: 'm', kase: 'dat', det: 'def'}, noun: 'Sessel', verb: 'hinter'};
+  const wohin = {...wo, tag: 'a2.wechsel.wohin', dims: {...wo.dims, kase: 'akk'}};
+  assert.match(diagnose(wo, 'den', tags, lexicon).rule, /\*Wo\?\*/);
+  assert.match(diagnose(wohin, 'dem', tags, lexicon).rule, /\*Wohin\?\*/);
+  assert.match(diagnose(wo, 'der', tags, lexicon).rule, /\*Wo\?\*|género/);
+});
+
+test('ans / am es un error del tema en Wechselpräpositionen', () => {
+  const q = {tag: 'a2.wechsel.wohin', answers: ['Wir fahren ans Meer.']};
+  assert.equal(checkWritten('k', q, 'Wir fahren am Meer.', {curriculum: {tags}, lexicon}).errorType, 'grammar-tag');
+});

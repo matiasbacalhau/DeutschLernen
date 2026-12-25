@@ -1,0 +1,671 @@
+# A2, unidad 3, tema 1: Wechselpräpositionen (in, an, auf, unter, über, vor, hinter, neben, zwischen).
+# Personajes: Luna (la gata perdida de Frau Keller), Leo (vos), Paul, Jana, Mia, Tom, Frau Keller y Waldi.
+# Política de respuestas:
+# - La preposición está siempre dada o fijada por la consigna; se aceptan las contracciones y la forma entera (*im* / *in dem*).
+# - No se usan como error frases posibles con otro sentido (*springt auf dem Tisch*): los verbos de *Wohin?* son
+#   ir, llevar, traer y caerse; los de *Wo?*, ser, dormir, vivir, esperar y trabajar.
+# - Los verbos de posición (stellen/stehen…) son el tema 2: acá no aparecen.
+# - Las reglas de error nombran la pregunta (*Wo?* / *Wohin?*) o el género; nunca el artículo que va.
+topic: a2.u3.t1
+tags: [a2.wechsel.wo, a2.wechsel.wohin]
+arbitrary: false
+hides: [article]
+ficha:
+  short:
+    - "Nueve preposiciones usan dos casos: *in, an, auf, unter, über, vor, hinter, neben, zwischen*."
+    - "*Wo?* (dónde está o pasa algo): Dativ. *Luna schläft unter dem Bett.*"
+    - "*Wohin?* (algo cambia de lugar y termina ahí): Akkusativ. *Luna läuft unter das Bett.*"
+    - "Contracciones: *in dem = im*, *in das = ins*, *an dem = am*, *an das = ans*."
+  table:
+    head: ["", "Wo? (Dativ)", "Wohin? (Akkusativ)"]
+    rows:
+      - ["masculino", "im Garten, auf de*m* Tisch", "in de*n* Garten, auf de*n* Tisch"]
+      - ["femenino", "in de*r* Küche", "in di*e* Küche"]
+      - ["neutro", "i*m* Haus, unter de*m* Bett", "in*s* Haus, unter da*s* Bett"]
+      - ["plural", "neben de*n* Kisten", "neben di*e* Kisten"]
+  more:
+    - "Lo que cuenta no es si hay movimiento, sino si se cambia de lugar. *Wir tanzen in der Küche*: te movés, pero no salís de ahí."
+    - "*auf* es encima y apoyado; *über*, encima sin tocar; *an*, pegado o al borde: *am Fenster, am See, an der Wand*."
+    - "*zwischen* necesita dos cosas, y las dos van en el mismo caso: *zwischen dem Sofa und der Lampe*."
+    - "El inglés tuvo la misma idea y le quedó un resto: *in* contra *into*, *on* contra *onto*."
+    - "Con personas no se usa *in* ni *an* para ir: *Ich gehe zu Oma*, *Ich gehe zum Arzt*."
+    - "*vor* también es tiempo: *vor einem Jahr* es 'hace un año', y ahí va siempre Dativ."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Luna ist weg", context: "Lunes · 18:00 · Frau Keller agita una lata de atún en la escalera; aparecen Paul y Waldi, pero no la gata"}
+    exercises:
+      - id: a2u3t1-1-det-frage
+        type: detective
+        tag: a2.wechsel.wo
+        sentences:
+          - {de: "Wohin läuft Luna? In den Garten.", highlight: "den"}
+          - {de: "Wo ist Luna? In dem Garten.", highlight: "dem"}
+          - {de: "Wohin geht Paul? In die Küche.", highlight: "die"}
+          - {de: "Wo ist Paul? In der Küche.", highlight: "der"}
+          - {de: "Wohin fällt der Schlüssel? Unter das Sofa.", highlight: "das"}
+          - {de: "Wo ist der Schlüssel? Unter dem Sofa.", highlight: "dem"}
+        rules:
+          - {text: "La misma preposición lleva Dativ con *Wo?* y Akkusativ con *Wohin?*.", correct: true}
+          - {text: "Cada preposición lleva siempre el mismo caso."}
+          - {text: "El Dativ es para personas y el Akkusativ para cosas."}
+          - {text: "El caso depende del género del sustantivo."}
+        apply:
+          - {text: "Wo ist Waldi? In ___ Keller.", answers: ["dem"], dims: {gender: m, kase: dat, det: def}}
+          - {text: "Wohin geht Waldi? In ___ Keller.", answers: ["den"], dims: {gender: m, kase: akk, det: def}}
+          - {text: "Wo wartet Frau Keller? Vor ___ Tür.", answers: ["der"], dims: {gender: f, kase: dat, det: def}}
+        curiosities: ["*Wechsel* es 'cambio'. *Wechselpräpositionen* son, literalmente, las preposiciones que cambian."]
+        reviewed: true
+      - id: a2u3t1-1-ch-bett
+        type: choice
+        tag: a2.wechsel.wo
+        prompt: "Paul oye un ronquido debajo de la cama. Es Tom."
+        options:
+          - {text: "Tom schläft unter dem Bett.", correct: true}
+          - {text: "Tom schläft unter das Bett.", rule: "Tom no va a ningún lado: la frase contesta *Wo?*, y esa forma es del otro caso."}
+          - {text: "Tom schläft unter der Bett.", rule: "El caso está bien, pero esa forma es del femenino: revisá el género de *Bett*."}
+        dims: {gender: n, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-1-det-bewegung
+        type: detective
+        tag: a2.wechsel.wohin
+        sentences:
+          - {de: "Die Kinder tanzen in der Küche.", highlight: "der"}
+          - {de: "Die Kinder gehen in die Küche.", highlight: "die"}
+          - {de: "Waldi spielt im Garten.", highlight: "im"}
+          - {de: "Paul bringt Waldi in den Garten.", highlight: "den"}
+        rules:
+          - {text: "El Akkusativ pide un cambio de lugar: moverse sin salir de ahí sigue siendo *Wo?*.", correct: true}
+          - {text: "Con cualquier verbo de movimiento va Akkusativ."}
+          - {text: "Con los chicos y los perros va Dativ."}
+        apply:
+          - {text: "Mia bringt die Tassen in ___ Küche.", answers: ["die"], dims: {gender: f, kase: akk, det: def}}
+          - {text: "Tom arbeitet in ___ Garten.", answers: ["dem"], dims: {gender: m, kase: dat, det: def}}
+        reviewed: true
+      - id: a2u3t1-1-ch-park
+        type: choice
+        tag: a2.wechsel.wohin
+        prompt: "Jana sale a buscar a la gata al parque."
+        options:
+          - {text: "Jana geht in den Park.", correct: true}
+          - {text: "Jana geht im Park.", rule: "Esa contracción contesta *Wo?*: así Jana ya está ahí, caminando."}
+          - {text: "Jana geht ins Park.", rule: "El caso está bien, pero esa contracción es del neutro: revisá el género de *Park*."}
+        dims: {gender: m, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-1-ch-fenster
+        type: choice
+        tag: a2.wechsel.wo
+        prompt: "Frau Keller espera pegada a la ventana."
+        options:
+          - {text: "Frau Keller wartet am Fenster.", correct: true}
+          - {text: "Frau Keller wartet ans Fenster.", rule: "Esa contracción contesta *Wohin?*, y ella no se mueve de ahí."}
+          - {text: "Frau Keller wartet über dem Fenster.", rule: "El caso está bien, pero esa preposición la deja flotando más arriba."}
+        dims: {gender: n, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-1-det-praep
+        type: detective
+        tag: a2.wechsel.wo
+        reserve: true
+        sentences:
+          - {de: "Das Buch ist auf dem Tisch.", highlight: "auf"}
+          - {de: "Die Lampe ist über dem Tisch.", highlight: "über"}
+          - {de: "Der Stuhl ist am Tisch.", highlight: "am"}
+          - {de: "Der Teppich ist unter dem Tisch.", highlight: "unter"}
+        rules:
+          - {text: "*auf* es encima tocando, *über* encima sin tocar y *an* al borde o al lado, pegado.", correct: true}
+          - {text: "*auf* y *über* significan lo mismo."}
+          - {text: "*an* se usa solo con personas."}
+        apply:
+          - {text: "Der Hund schläft auf ___ Teppich.", answers: ["dem"], dims: {gender: m, kase: dat, det: def}}
+          - {text: "Das Flugzeug ist über ___ Stadt.", answers: ["der"], dims: {gender: f, kase: dat, det: def}}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Spuren", context: "Lunes · 19:00 · hay huellas de harina desde la cocina hasta el pasillo; son de Paul, pero nadie lo sabe todavía"}
+    exercises:
+      - id: a2u3t1-2-ord-kueche
+        type: order
+        tag: a2.wechsel.wo
+        prompt: "Contá dónde está la harina. Empezá por *das Mehl*."
+        chunks: ["der", "das Mehl", "in", "Küche", "ist"]
+        answers: [["das Mehl", "ist", "in", "der", "Küche"]]
+        dims: {gender: f, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-2-se-keller
+        type: spot-error
+        tag: a2.wechsel.wohin
+        prompt: "Tom organiza la búsqueda. Tiene un error."
+        tokens: ["Paul,", "bring", "die", "Lampe", "in", "dem", "Keller!"]
+        wrong: 5
+        corrections: ["den"]
+        rule: "La lámpara cambia de lugar: la frase contesta *Wohin?*, y esa forma es del otro caso."
+        dims: {gender: m, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-2-ord-garten
+        type: order
+        tag: a2.wechsel.wohin
+        prompt: "Preguntá si Mia va al jardín. Empezá por el verbo."
+        chunks: ["in", "geht", "Garten", "Mia", "den"]
+        answers: [["geht", "Mia", "in", "den", "Garten"]]
+        dims: {gender: m, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-2-ch-zwischen
+        type: choice
+        tag: a2.wechsel.wo
+        prompt: "Waldi duerme entre el sofá y la lámpara."
+        options:
+          - {text: "Waldi schläft zwischen dem Sofa und der Lampe.", correct: true}
+          - {text: "Waldi schläft zwischen dem Sofa und die Lampe.", rule: "Las dos cosas van en el mismo caso, y la segunda se escapó."}
+          - {text: "Waldi schläft zwischen das Sofa und die Lampe.", rule: "Waldi no va a ningún lado: la frase contesta *Wo?*, y esas formas son del otro caso."}
+        dims: {gender: n, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-2-se-schlaeft
+        type: spot-error
+        tag: a2.wechsel.wo
+        prompt: "Jana cree haber encontrado algo. Tiene un error."
+        tokens: ["Eine", "Katze", "schläft", "auf", "das", "Auto!"]
+        wrong: 4
+        corrections: ["dem"]
+        rule: "La gata no va a ningún lado: la frase contesta *Wo?*, y esa forma es del otro caso."
+        dims: {gender: n, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-2-ord-tuer
+        type: order
+        tag: a2.wechsel.wo
+        prompt: "Contá dónde espera Waldi: delante de la puerta. Empezá por *Waldi*."
+        chunks: ["Tür", "Waldi", "der", "wartet", "vor"]
+        answers: [["Waldi", "wartet", "vor", "der", "Tür"]]
+        dims: {gender: f, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-2-se-kino
+        type: spot-error
+        tag: a2.wechsel.wohin
+        prompt: "Lea se disculpa por mensaje. Tiene un error."
+        tokens: ["Ich", "gehe", "heute", "Abend", "im", "Kino,", "tut", "mir", "leid!"]
+        wrong: 4
+        corrections: ["ins"]
+        rule: "Lea todavía tiene que llegar: la frase contesta *Wohin?*, y esa contracción es del otro caso."
+        dims: {gender: n, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-2-ord-schluessel
+        type: order
+        tag: a2.wechsel.wohin
+        prompt: "Contá qué pasó: la llave se cayó atrás del sofá. Empezá por *der Schlüssel*."
+        chunks: ["das Sofa", "der Schlüssel", "gefallen", "hinter", "ist"]
+        answers: [["der Schlüssel", "ist", "hinter", "das Sofa", "gefallen"]]
+        dims: {gender: n, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-2-ch-balkon
+        type: choice
+        tag: a2.wechsel.wohin
+        prompt: "Mia lleva una taza de leche al balcón, por si acaso."
+        options:
+          - {text: "Mia bringt die Milch auf den Balkon.", correct: true}
+          - {text: "Mia bringt die Milch auf dem Balkon.", rule: "La leche cambia de lugar: la frase contesta *Wohin?*, y esa forma es del otro caso."}
+          - {text: "Mia bringt die Milch auf das Balkon.", rule: "El caso está bien, pero esa forma es del neutro: revisá el género de *Balkon*."}
+        dims: {gender: m, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-2-se-wohnt
+        type: spot-error
+        tag: a2.wechsel.wo
+        prompt: "Frau Keller da datos. Tiene un error."
+        tokens: ["Luna", "wohnt", "seit", "Jahren", "in", "diese", "Wohnung."]
+        wrong: 5
+        corrections: ["dieser"]
+        rule: "Vivir no es ir: la frase contesta *Wo?*, y esa forma es del otro caso."
+        dims: {gender: f, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-2-ord-tisch
+        type: order
+        tag: a2.wechsel.wo
+        prompt: "Preguntá qué hay debajo de la mesa. Empezá por *was*."
+        chunks: ["dem Tisch", "ist", "unter", "was"]
+        answers: [["was", "ist", "unter", "dem Tisch"]]
+        dims: {gender: m, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-2-se-boden
+        type: spot-error
+        tag: a2.wechsel.wohin
+        prompt: "Paul confiesa lo de la harina. Tiene un error."
+        tokens: ["Das", "Mehl", "ist", "auf", "dem", "Boden", "gefallen."]
+        wrong: 4
+        corrections: ["den"]
+        rule: "Al caer, la harina cambió de lugar: la frase contesta *Wohin?*, y esa forma es del otro caso."
+        dims: {gender: m, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-2-ord-keller
+        type: order
+        tag: a2.wechsel.wo
+        prompt: "Contá dónde trabaja Tom hoy: en el sótano. Empezá por *heute*."
+        chunks: ["im", "heute", "Keller", "Tom", "arbeitet"]
+        answers: [["heute", "arbeitet", "Tom", "im", "Keller"]]
+        dims: {gender: m, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-2-se-neben
+        type: spot-error
+        tag: a2.wechsel.wo
+        prompt: "Mia mira por la ventana. Tiene un error."
+        tokens: ["Neben", "die", "Garage", "ist", "etwas", "Graues!"]
+        wrong: 1
+        corrections: ["der"]
+        rule: "Lo gris está ahí quieto: la frase contesta *Wo?*, y esa forma es del otro caso."
+        dims: {gender: f, kase: dat, det: def}
+        reviewed: true
+      # Reserva
+      - id: a2u3t1-2-ord-meer
+        type: order
+        tag: a2.wechsel.wohin
+        reserve: true
+        prompt: "Contá adónde viajan ustedes: al mar. Empezá por *wir*."
+        chunks: ["Meer", "wir", "ans", "fahren"]
+        answers: [["wir", "fahren", "ans", "Meer"]]
+        dims: {gender: n, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-2-se-wohnung
+        type: spot-error
+        tag: a2.wechsel.wohin
+        reserve: true
+        prompt: "Tom le pide algo a Jana. Tiene un error."
+        tokens: ["Kannst", "du", "Waldi", "in", "der", "Wohnung", "bringen?"]
+        wrong: 4
+        corrections: ["die"]
+        rule: "Waldi cambia de lugar: la frase contesta *Wohin?*, y esa forma es del otro caso."
+        dims: {gender: f, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-2-ord-regal
+        type: order
+        tag: a2.wechsel.wo
+        reserve: true
+        prompt: "Contá dónde duerme el gato de Tom: arriba del estante, sobre él. Empezá por *die Katze*."
+        chunks: ["dem", "auf", "schläft", "die Katze", "Regal"]
+        answers: [["die Katze", "schläft", "auf", "dem", "Regal"]]
+        dims: {gender: n, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-2-se-kisten
+        type: spot-error
+        tag: a2.wechsel.wo
+        reserve: true
+        prompt: "Lea sigue sin desempacar. Tiene un error."
+        tokens: ["Unsere", "Tassen", "sind", "noch", "in", "die", "Kisten."]
+        wrong: 5
+        corrections: ["den"]
+        rule: "Las tazas no se mueven hace una semana: la frase contesta *Wo?*, y esa forma es del otro caso."
+        dims: {gender: pl, kase: dat, det: def}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Katze gesucht", context: "Martes · 9:00 · hay un cartel en cada poste de la cuadra; en la foto, Luna parece ofendida"}
+    exercises:
+      - id: a2u3t1-3-read-zettel
+        type: reading
+        title: "Wer hat Luna gesehen?"
+        text: |
+          Meine Katze Luna ist seit Montag weg! Sie ist grau, acht Jahre alt und sehr neugierig. Am Nachmittag war sie noch auf dem Balkon. Dann ist ein Vogel in den Hof geflogen, und Luna war auch im Hof. Eine Nachbarin hat sie später vor der Bäckerei gesehen. Luna geht gern in fremde Keller und schläft gern unter Autos. Bitte schauen Sie auch in Ihre Garage! Haben Sie Luna gefunden? Dann bringen Sie sie bitte in den ersten Stock.
+          Vielen Dank! Frau Keller
+        questions:
+          - tag: a2.wechsel.wo
+            prompt: "Wo war Luna am Montagnachmittag zuerst?"
+            answers: ["Auf dem Balkon", "Sie war auf dem Balkon", "Luna war auf dem Balkon", "Zuerst war sie auf dem Balkon", "Zuerst war Luna auf dem Balkon"]
+            errors:
+              - {answer: "Auf den Balkon", rule: "La pregunta es *Wo?*, y esa forma, en singular, es del otro caso."}
+              - {answer: "Im Hof", rule: "La forma está bien, pero eso fue después: releé el orden de los hechos."}
+            dims: {gender: m, kase: dat, det: def}
+          - tag: a2.wechsel.wohin
+            prompt: "Wohin ist der Vogel geflogen?"
+            options:
+              - {text: "In den Hof.", correct: true}
+              - {text: "Im Hof.", rule: "La pregunta es *Wohin?*, y esa contracción es del otro caso."}
+              - {text: "Auf den Balkon.", rule: "La forma está bien, pero ahí estaba la gata, no el destino del pájaro."}
+            dims: {gender: m, kase: akk, det: def}
+          - tag: a2.wechsel.wo
+            prompt: "Wo hat die Nachbarin Luna gesehen?"
+            answers: ["Vor der Bäckerei", "Sie hat Luna vor der Bäckerei gesehen", "Die Nachbarin hat Luna vor der Bäckerei gesehen", "Sie hat sie vor der Bäckerei gesehen", "Die Nachbarin hat sie vor der Bäckerei gesehen"]
+            errors:
+              - {answer: "Vor die Bäckerei", rule: "La pregunta es *Wo?*, y esa forma es del otro caso."}
+              - {answer: "In der Bäckerei", rule: "El caso está bien, pero la gata no entró: fijate en la preposición del cartel."}
+            dims: {gender: f, kase: dat, det: def}
+          - tag: a2.wechsel.wohin
+            prompt: "Wohin soll man Luna bringen?"
+            options:
+              - {text: "In den ersten Stock.", correct: true}
+              - {text: "Im ersten Stock.", rule: "La pregunta es *Wohin?*, y esa contracción es del otro caso."}
+              - {text: "In die Garage.", rule: "La forma está bien, pero ahí solo hay que mirar."}
+            dims: {gender: m, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-3-tr-jardin
+        type: translate
+        tag: a2.wechsel.wo
+        from: es
+        source: "Los chicos están en el jardín."
+        answers: ["Die Kinder sind im Garten.", "Die Kinder sind in dem Garten.", "Im Garten sind die Kinder."]
+        dims: {gender: m, kase: dat, det: def}
+        errors:
+          - {answer: "Die Kinder sind in den Garten.", rule: "Ya están ahí: la frase contesta *Wo?*, y esa forma, en singular, es del otro caso."}
+          - {answer: "Die Kinder sind in der Garten.", rule: "Esa forma es Nominativ masculino o Dativ femenino: *Garten* es masculino, y acá no es el sujeto."}
+        reviewed: true
+      - id: a2u3t1-3-se-anruf
+        type: spot-error
+        tag: a2.wechsel.wo
+        prompt: "Alguien llama por el cartel. Tiene un error."
+        tokens: ["Hallo!", "Eine", "Katze", "ist", "in", "meine", "Küche."]
+        wrong: 5
+        corrections: ["meiner"]
+        rule: "La gata ya está ahí: la frase contesta *Wo?*, y esa forma es del otro caso."
+        dims: {gender: f, kase: dat, det: poss}
+        reviewed: true
+      - id: a2u3t1-3-tr-supermarket
+        type: translate
+        tag: a2.wechsel.wohin
+        from: en
+        source: "I'm going to the supermarket now. (*in*)"
+        answers: ["Ich gehe jetzt in den Supermarkt.", "Jetzt gehe ich in den Supermarkt.", "Ich gehe gerade in den Supermarkt."]
+        dims: {gender: m, kase: akk, det: def}
+        errors:
+          - {answer: "Ich gehe jetzt im Supermarkt.", rule: "Todavía tenés que llegar: la frase contesta *Wohin?*, y esa contracción es del otro caso."}
+          - {answer: "Ich gehe jetzt in der Supermarkt.", rule: "Esa forma es Nominativ masculino o Dativ femenino, y acá hace falta otra."}
+          - {answer: "Ich gehe jetzt ins Supermarkt.", rule: "El caso está bien, pero esa contracción es del neutro: revisá el género de *Supermarkt*."}
+        reviewed: true
+      - id: a2u3t1-3-se-paul
+        type: spot-error
+        tag: a2.wechsel.wohin
+        prompt: "Paul manda un mensaje al grupo. Tiene un error."
+        tokens: ["Wir", "bringen", "die", "Katze", "jetzt", "im", "Haus!"]
+        wrong: 5
+        corrections: ["ins"]
+        rule: "La gata cambia de lugar: la frase contesta *Wohin?*, y esa contracción es del otro caso."
+        dims: {gender: n, kase: akk, det: def}
+        reviewed: true
+      - id: a2u3t1-3-tr-llave
+        type: translate
+        tag: a2.wechsel.wo
+        from: es
+        source: "Tu llave está debajo del diario."
+        answers: ["Dein Schlüssel ist unter der Zeitung.", "Dein Schlüssel liegt unter der Zeitung.", "Unter der Zeitung ist dein Schlüssel.", "Unter der Zeitung liegt dein Schlüssel."]
+        dims: {gender: f, kase: dat, det: def}
+        errors:
+          - {answer: "Dein Schlüssel ist unter die Zeitung.", rule: "La llave está quieta: la frase contesta *Wo?*, y esa forma es del otro caso."}
+          - {answer: "Dein Schlüssel ist unter dem Zeitung.", rule: "El caso está bien, pero esa forma es del masculino y del neutro: revisá el género de *Zeitung*."}
+        reviewed: true
+      - id: a2u3t1-3-se-falsch
+        type: spot-error
+        tag: a2.wechsel.wo
+        prompt: "Frau Keller mira a la gata. Tiene un error."
+        tokens: ["Das", "ist", "nicht", "Luna!", "Luna", "hat", "einen", "Punkt", "über", "das", "Auge."]
+        wrong: 9
+        corrections: ["dem"]
+        rule: "El punto está siempre ahí: la frase contesta *Wo?*, y esa forma es del otro caso."
+        dims: {gender: n, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-3-tr-fell
+        type: translate
+        tag: a2.wechsel.wohin
+        from: en
+        source: "The book fell behind the bed. (Perfekt)"
+        answers: ["Das Buch ist hinter das Bett gefallen.", "Das Buch ist hinters Bett gefallen."]
+        dims: {gender: n, kase: akk, det: def}
+        errors:
+          - {answer: "Das Buch ist hinter dem Bett gefallen.", rule: "Al caer cambió de lugar: la frase contesta *Wohin?*, y esa forma es del otro caso."}
+          - {answer: "Das Buch hat hinter das Bett gefallen.", rule: "El caso está bien; caerse te lleva a otro lado, y esos verbos no van con *haben*."}
+        reviewed: true
+      - id: a2u3t1-3-se-jana
+        type: spot-error
+        tag: a2.wechsel.wohin
+        prompt: "Jana ya no quiere más gatas. Tiene un error."
+        tokens: ["Bring", "sie", "bitte", "wieder", "auf", "der", "Straße!"]
+        wrong: 5
+        corrections: ["die"]
+        rule: "La gata cambia de lugar: la frase contesta *Wohin?*, y esa forma es del otro caso."
+        dims: {gender: f, kase: akk, det: def}
+        reviewed: true
+      # Reserva
+      - id: a2u3t1-3-se-lea
+        type: spot-error
+        tag: a2.wechsel.wo
+        reserve: true
+        prompt: "Lea pregunta. Tiene un error."
+        tokens: ["Warst", "du", "schon", "hinter", "das", "Haus?"]
+        wrong: 4
+        corrections: ["dem"]
+        rule: "*sein* no lleva a ningún lado: la frase contesta *Wo?*, y esa forma es del otro caso."
+        dims: {gender: n, kase: dat, det: def}
+        reviewed: true
+      - id: a2u3t1-3-tr-ciudad
+        type: translate
+        tag: a2.wechsel.wohin
+        reserve: true
+        from: es
+        source: "¿Vamos a la ciudad? (*fahren*, *in*, *Stadt*)"
+        answers: ["Fahren wir in die Stadt?"]
+        dims: {gender: f, kase: akk, det: def}
+        errors:
+          - {answer: "Fahren wir in der Stadt?", rule: "Así ya están en la ciudad, dando vueltas: acá se pregunta *Wohin?*."}
+          - {answer: "Fahren wir in den Stadt?", rule: "El caso está bien, pero esa forma es del masculino: revisá el género de *Stadt*."}
+        reviewed: true
+      - id: a2u3t1-3-tr-next
+        type: translate
+        tag: a2.wechsel.wo
+        reserve: true
+        from: en
+        source: "The bank is next to the hotel."
+        answers: ["Die Bank ist neben dem Hotel.", "Die Bank liegt neben dem Hotel.", "Die Bank steht neben dem Hotel.", "Neben dem Hotel ist die Bank."]
+        dims: {gender: n, kase: dat, det: def}
+        errors:
+          - {answer: "Die Bank ist neben das Hotel.", rule: "El banco no se mueve: la frase contesta *Wo?*, y esa forma es del otro caso."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Die Suche geht weiter", context: "Miércoles · 20:00 · se arman equipos con linternas; Paul trajo una pizza 'para atraerla'"}
+    field: moebel
+    generated: 4
+    exercises:
+      - id: a2u3t1-4-sit-telefon
+        type: situation
+        scene: {title: "Am Telefon", context: "20:10 · Jana llama desde la calle; vos estás en el departamento"}
+        prompt: "Completá con el artículo definido."
+        bubbles:
+          - {who: them, text: "Hast du etwas gefunden? Wo bist du?"}
+          - {who: me, text: "Nein. Ich bin noch in ___ Küche."}
+          - {who: them, text: "Und was machst du jetzt?"}
+          - {who: me, text: "Ich gehe jetzt in ___ Keller."}
+        gaps:
+          - tag: a2.wechsel.wo
+            answers: ["der"]
+            dims: {gender: f, kase: dat, det: def}
+            errors:
+              - {answer: "die", rule: "Jana preguntó *Wo?*, y esa forma es del otro caso."}
+              - {answer: "dem", rule: "El caso está bien, pero esa forma es del masculino y del neutro: revisá el género de *Küche*."}
+          - tag: a2.wechsel.wohin
+            answers: ["den"]
+            dims: {gender: m, kase: akk, det: def}
+            errors:
+              - {answer: "dem", rule: "Todavía tenés que llegar: la frase contesta *Wohin?*, y esa forma es del otro caso."}
+              - {answer: "der", rule: "Esa forma es Nominativ masculino o Dativ femenino, y acá hace falta otra."}
+        reviewed: true
+      - id: a2u3t1-4-tf-gehen
+        type: transform
+        tag: a2.wechsel.wohin
+        source: "Mia ist im Garten."
+        instruction: "Schreib neu mit *gehen* statt *sein*."
+        answers: ["Mia geht in den Garten."]
+        dims: {gender: m, kase: akk, det: def}
+        errors:
+          - {answer: "Mia geht im Garten.", rule: "Cambió el verbo, y con él la pregunta: ahora es *Wohin?*."}
+          - {answer: "Mia geht ins Garten.", rule: "El caso está bien, pero esa contracción es del neutro: revisá el género de *Garten*."}
+        reviewed: true
+      - id: a2u3t1-4-tf-sein
+        type: transform
+        tag: a2.wechsel.wo
+        source: "Paul geht in die Garage."
+        instruction: "Schreib neu mit *sein* statt *gehen*."
+        answers: ["Paul ist in der Garage."]
+        dims: {gender: f, kase: dat, det: def}
+        errors:
+          - {answer: "Paul ist in die Garage.", rule: "Cambió el verbo, y con él la pregunta: ahora es *Wo?*."}
+          - {answer: "Paul ist in dem Garage.", rule: "El caso está bien, pero esa forma es del masculino y del neutro: revisá el género de *Garage*."}
+        reviewed: true
+      - id: a2u3t1-4-sit-pizza
+        type: situation
+        scene: {title: "Die Pizza ist weg", context: "20:40 · quedó la caja vacía y un olor a queso que se aleja"}
+        prompt: "Completá con el artículo definido."
+        bubbles:
+          - {who: them, text: "Wo ist denn meine Pizza? Sie war hier!"}
+          - {who: me, text: "Sie ist unter ___ Tisch gefallen."}
+          - {who: them, text: "Dort ist sie aber nicht mehr."}
+          - {who: me, text: "Stimmt. Waldi schläft unter ___ Tisch, und er ist sehr dick!"}
+        gaps:
+          - tag: a2.wechsel.wohin
+            answers: ["den"]
+            dims: {gender: m, kase: akk, det: def}
+            errors:
+              - {answer: "dem", rule: "Al caer, la pizza cambió de lugar: la frase contesta *Wohin?*, y esa forma es del otro caso."}
+          - tag: a2.wechsel.wo
+            answers: ["dem"]
+            dims: {gender: m, kase: dat, det: def}
+            errors:
+              - {answer: "den", rule: "Waldi no va a ningún lado: la frase contesta *Wo?*, y esa forma, en singular, es del otro caso."}
+        reviewed: true
+      - id: a2u3t1-4-tf-bringen
+        type: transform
+        tag: a2.wechsel.wohin
+        source: "Die Kisten sind im Schlafzimmer."
+        instruction: "Schreib neu: *Wir bringen …*"
+        answers: ["Wir bringen die Kisten ins Schlafzimmer.", "Wir bringen die Kisten in das Schlafzimmer."]
+        dims: {gender: n, kase: akk, det: def}
+        errors:
+          - {answer: "Wir bringen die Kisten im Schlafzimmer.", rule: "Ahora las cajas cambian de lugar: la pregunta es *Wohin?*."}
+          - {answer: "Wir bringen die Kisten in den Schlafzimmer.", rule: "El caso está bien, pero esa forma es del masculino: revisá el género de *Schlafzimmer*."}
+        reviewed: true
+      - id: a2u3t1-4-gap-zwischen
+        type: gap
+        tag: a2.wechsel.wo
+        context: "Mia encontró un pelo gris y describe el lugar exacto. Completá con el artículo definido."
+        text: "Das Haar war zwischen dem Herd und ___ Wand."
+        answers: ["der"]
+        dims: {gender: f, kase: dat, det: def}
+        errors:
+          - {answer: "die", rule: "Las dos cosas van en el mismo caso, y la primera ya te lo muestra."}
+          - {answer: "dem", rule: "El caso está bien, pero esa forma es del masculino y del neutro: revisá el género de *Wand*."}
+        reviewed: true
+      - id: a2u3t1-4-gap-tasche
+        type: gap
+        tag: a2.wechsel.wohin
+        context: "Tom revisa el piso: su celular se le cayó y no aparece. Completá con *mein-*."
+        text: "Vielleicht ist es in ___ Tasche gefallen."
+        answers: ["meine"]
+        dims: {gender: f, kase: akk, det: poss}
+        errors:
+          - {answer: "meiner", rule: "Al caer cambió de lugar: la frase contesta *Wohin?*, y esa forma es del otro caso."}
+          - {answer: "meinen", rule: "El caso está bien, pero esa forma es del masculino: revisá el género de *Tasche*."}
+        reviewed: true
+      - id: a2u3t1-4-tf-wo
+        type: transform
+        tag: a2.wechsel.wo
+        source: "Jana fährt ans Meer."
+        instruction: "Schreib neu: *Jana wohnt …*"
+        answers: ["Jana wohnt am Meer.", "Jana wohnt an dem Meer."]
+        dims: {gender: n, kase: dat, det: def}
+        errors:
+          - {answer: "Jana wohnt ans Meer.", rule: "Vivir no es ir: ahora la pregunta es *Wo?*."}
+          - {answer: "Jana wohnt im Meer.", rule: "El caso está bien, pero con esa preposición Jana es un pez."}
+        reviewed: true
+      # Reserva
+      - id: a2u3t1-4-sit-luna
+        type: situation
+        reserve: true
+        scene: {title: "Gefunden!", context: "22:00 · Frau Keller abre su propio placard para guardar el abrigo"}
+        prompt: "Completá con *mein-* y con el artículo definido."
+        bubbles:
+          - {who: them, text: "Ich habe sie! Luna war die ganze Zeit in ___ Schrank!"}
+          - {who: me, text: "Im Schrank? Seit Montag?"}
+          - {who: them, text: "Ja! Auf dem Pullover. Kommen Sie, ich mache Tee."}
+          - {who: me, text: "Gern! Ich bringe nur schnell Waldi in ___ Hof."}
+        gaps:
+          - tag: a2.wechsel.wo
+            answers: ["meinem"]
+            dims: {gender: m, kase: dat, det: poss}
+            errors:
+              - {answer: "meinen", rule: "La gata estaba quieta ahí: la frase contesta *Wo?*, y esa forma, en singular, es del otro caso."}
+              - {answer: "meiner", rule: "El caso está bien, pero esa forma es del femenino: revisá el género de *Schrank*."}
+          - tag: a2.wechsel.wohin
+            answers: ["den"]
+            dims: {gender: m, kase: akk, det: def}
+            errors:
+              - {answer: "dem", rule: "Waldi cambia de lugar: la frase contesta *Wohin?*, y esa forma es del otro caso."}
+        reviewed: true
+      - id: a2u3t1-4-tf-frage
+        type: transform
+        tag: a2.wechsel.wohin
+        reserve: true
+        source: "Bist du in der Bibliothek?"
+        instruction: "Schreib neu mit *gehen* statt *sein*."
+        answers: ["Gehst du in die Bibliothek?"]
+        dims: {gender: f, kase: akk, det: def}
+        errors:
+          - {answer: "Gehst du in der Bibliothek?", rule: "Cambió el verbo, y con él la pregunta: ahora es *Wohin?*."}
+        reviewed: true
+      - id: a2u3t1-4-gap-buero
+        type: gap
+        tag: a2.wechsel.wo
+        reserve: true
+        context: "Lea explica por qué no puede buscar ahora. Completá con *unser-*."
+        text: "Ich arbeite heute allein in ___ Büro."
+        answers: ["unserem"]
+        dims: {gender: n, kase: dat, det: poss}
+        errors:
+          - {answer: "unser", rule: "Lea ya está ahí: la frase contesta *Wo?*, y esa forma es de otro caso."}
+          - {answer: "unserer", rule: "El caso está bien, pero esa forma es del femenino: revisá el género de *Büro*."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Mein Zuhause", context: "Jueves · 19:00 · Luna duerme, el barrio descansa y vos tenés una hoja en blanco"}
+    exercises:
+      - id: a2u3t1-5-wg-gesucht
+        type: writing-guided
+        topic: a2.u3.t1
+        prompt: "Perdiste algo (o a alguien) en tu casa. Escribile a quien vive con vos: dónde estaba, dónde ya buscaste y adónde puede haber ido a parar."
+        constraints:
+          - "Entre 40 y 60 palabras."
+          - "Al menos 4 lugares que contesten *Wo?* y 2 que contesten *Wohin?*."
+        tips:
+          - "Para lo que ya miraste: *Ich habe schon unter dem Bett gesucht.*"
+          - "Para la sospecha: *Vielleicht ist er hinter das Sofa gefallen.*"
+        checklist:
+          - "En cada lugar me pregunté *Wo?* o *Wohin?*."
+          - "Usé al menos cuatro preposiciones distintas."
+          - "Quien lo lee sabe por dónde empezar."
+        model: "Liebe Mia, mein Ring ist weg! Gestern war er noch auf dem Tisch in der Küche. Ich habe schon unter dem Sofa und im Bad gesucht. Vielleicht ist er hinter den Herd gefallen. Oder Waldi hat ihn in den Garten gebracht. Kannst du bitte auch in deiner Tasche suchen? Dein Leo"
+        reviewed: true
+      - id: a2u3t1-5-wg-weg
+        type: writing-guided
+        topic: a2.u3.t1
+        prompt: "Un amigo cuida tu casa una semana. Explicale dónde está cada cosa y adónde tiene que llevar otras."
+        constraints:
+          - "Al menos 5 lugares que contesten *Wo?*."
+          - "Al menos 2 pedidos con *bring* o *geh* y un lugar que conteste *Wohin?*."
+        tips:
+          - "Para ubicar: *Der Kaffee ist im Schrank über dem Herd.*"
+          - "Para pedir: *Bring bitte den Müll in den Hof!*"
+        checklist:
+          - "Los lugares fijos están en Dativ."
+          - "Los destinos están en Akkusativ."
+          - "Mi amigo no tiene que llamarme."
+        model: "Hallo Tom, danke für deine Hilfe! Der Schlüssel ist bei der Nachbarin neben dem Aufzug. Den Kaffee findest du im Schrank über dem Herd. Handtücher sind im Bad hinter der Tür. Bring bitte am Dienstag den Müll in den Hof! Geh auch mal auf den Balkon, denn meine Pflanzen haben immer Durst. Dein Leo"
+        reviewed: true
+      - id: a2u3t1-5-wf-zimmer
+        type: writing-free
+        topic: a2.u3.t1
+        prompt: "Describí tu habitación favorita, real o inventada: qué hay, dónde está cada cosa y qué hacés ahí."
+        tips:
+          - "Empezá algunas frases por el lugar: *Neben dem Bett ist … / Über dem Sofa ist …*"
+          - "El verbo sigue en segundo lugar."
+        checklist:
+          - "Usé al menos cinco preposiciones de lugar distintas."
+          - "Las descripciones contestan *Wo?* y están en Dativ."
+          - "Alguien podría dibujarla."
+        model: "Mein Lieblingszimmer ist die Küche von meiner Oma. In der Mitte ist ein großer Tisch, und unter dem Tisch schläft immer der Hund. Über dem Herd sind viele Töpfe. Am Fenster sind Pflanzen, und zwischen den Pflanzen ist ein altes Radio. Meine Oma tanzt in der Küche. Nach dem Essen gehen wir zusammen in den Garten."
+        reviewed: true

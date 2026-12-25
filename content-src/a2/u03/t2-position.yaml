@@ -1,0 +1,718 @@
+# A2, unidad 3, tema 2: stellen/stehen, legen/liegen, setzen/sitzen y hängen (transitivo e intransitivo).
+# Personajes: Tom y Lea (arman el living), Leo (vos), Paul (tiene opiniones de decorador), Jana, Mia, Oma Hilde, Waldi y Luna.
+# Política de respuestas:
+# - Los huecos muestran el par (*stellen / stehen*), así una sola lectura es correcta: poner o estar.
+# - Cuando se elige la posición (parado, acostado…), el objeto la fija: florero parado, alfombra acostada, cuadro colgado.
+# - En las traducciones la consigna nombra el verbo.
+# - Las reglas de error dicen qué cuenta el verbo escrito (poner o estar; parado o acostado); nunca la forma que va.
+topic: a2.u3.t2
+tags: [a2.position.aktion, a2.position.zustand]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "El español dice *poner* y *estar* para todo; el alemán dice en qué posición: parado, acostado, sentado o colgado."
+    - "Poner: *stellen, legen, setzen, hängen*. Contestan *Wohin?* y el lugar va en Akkusativ."
+    - "Estar: *stehen, liegen, sitzen, hängen*. Contestan *Wo?* y el lugar va en Dativ."
+    - "Los de poner son regulares (*gestellt, gelegt, gesetzt, gehängt*); los de estar, irregulares (*gestanden, gelegen, gesessen, gehangen*)."
+  table:
+    head: ["Posición", "poner (Wohin?)", "estar (Wo?)"]
+    rows:
+      - ["parado", "stellen, hat gestellt", "stehen, hat gestanden"]
+      - ["acostado", "legen, hat gelegt", "liegen, hat gelegen"]
+      - ["sentado", "setzen, hat gesetzt", "sitzen, hat gesessen"]
+      - ["colgado", "hängen, hat gehängt", "hängen, hat gehangen"]
+  more:
+    - "Truco: los de poner siempre tienen un objeto (*¿qué pongo?*). Si no lo encontrás, el verbo que buscás es el de estar."
+    - "Lo que tiene base está parado, aunque sea bajito: *Der Teller steht auf dem Tisch.*"
+    - "Lo que se escribe está parado: *Was steht im Text? In der Zeitung steht …*"
+    - "Las ciudades están acostadas: *Hamburg liegt an der Elbe.*"
+    - "En el sur, en Austria y en Suiza, estos verbos van con *sein*: *Ich bin gesessen.* En el resto, con *haben*."
+    - "El inglés tiene los mismos pares, *set/sit* y *lay/lie*, y sus hablantes también los confunden."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Das Wohnzimmer", context: "Sábado · 10:00 · Tom y Lea ubican los muebles; Paul mira desde el sofá, que también hay que mover"}
+    exercises:
+      - id: a2u3t2-1-det-paar
+        type: detective
+        tag: a2.position.aktion
+        sentences:
+          - {de: "Tom stellt die Lampe in die Ecke.", highlight: "stellt"}
+          - {de: "Die Lampe steht in der Ecke.", highlight: "steht"}
+          - {de: "Lea legt den Teppich auf den Boden.", highlight: "legt"}
+          - {de: "Der Teppich liegt auf dem Boden.", highlight: "liegt"}
+          - {de: "Mia setzt das Kind auf das Sofa.", highlight: "setzt"}
+          - {de: "Das Kind sitzt auf dem Sofa.", highlight: "sitzt"}
+        rules:
+          - {text: "Un verbo del par dice que alguien pone la cosa; el otro, que la cosa ya está ahí.", correct: true}
+          - {text: "Un verbo del par es para personas y el otro para cosas."}
+          - {text: "Un verbo del par es presente y el otro pasado."}
+          - {text: "Los dos verbos del par significan lo mismo."}
+        apply:
+          - {text: "Paul ___ die Flasche auf den Tisch. (stellen / stehen)", answers: ["stellt"], dims: {verb: stellen}}
+          - {text: "Die Flasche ___ auf dem Tisch. (stellen / stehen)", answers: ["steht"], dims: {verb: stehen}}
+          - {text: "Das Buch ___ auf dem Bett. (legen / liegen)", answers: ["liegt"], dims: {verb: liegen}}
+        curiosities: ["En alemán las ciudades también tienen posición: *Berlin liegt an der Spree*. Lleva unos ochocientos años acostada."]
+        reviewed: true
+      - id: a2u3t2-1-ch-vase
+        type: choice
+        tag: a2.position.aktion
+        prompt: "Lea pone el florero en la mesa, con las flores para arriba."
+        options:
+          - {text: "Lea stellt die Vase auf den Tisch.", correct: true}
+          - {text: "Lea legt die Vase auf den Tisch.", rule: "Ese verbo la deja acostada, y el agua ya está en el piso."}
+          - {text: "Lea steht die Vase auf den Tisch.", rule: "Ese verbo dice que algo está parado; acá alguien pone."}
+        dims: {verb: stellen}
+        reviewed: true
+      - id: a2u3t2-1-det-position
+        type: detective
+        tag: a2.position.zustand
+        sentences:
+          - {de: "Der Stuhl steht in der Küche.", highlight: "steht"}
+          - {de: "Die Flasche steht im Kühlschrank.", highlight: "steht"}
+          - {de: "Die Zeitung liegt auf dem Sofa.", highlight: "liegt"}
+          - {de: "Die Decke liegt auf dem Bett.", highlight: "liegt"}
+          - {de: "Das Bild hängt an der Wand.", highlight: "hängt"}
+        rules:
+          - {text: "El verbo depende de cómo está la cosa: parada, acostada o colgada.", correct: true}
+          - {text: "El verbo depende del género de la cosa."}
+          - {text: "El verbo depende de la habitación."}
+        apply:
+          - {text: "Der Schrank ___ im Flur. (stehen / liegen)", answers: ["steht"], dims: {verb: stehen}}
+          - {text: "Der Teppich ___ vor dem Sofa. (stehen / liegen)", answers: ["liegt"], dims: {verb: liegen}}
+        reviewed: true
+      - id: a2u3t2-1-ch-paul
+        type: choice
+        tag: a2.position.zustand
+        prompt: "Paul no ayuda: está sentado en el sofá."
+        options:
+          - {text: "Paul sitzt auf dem Sofa.", correct: true}
+          - {text: "Paul setzt auf dem Sofa.", rule: "Ese verbo es sentar a alguien: falta a quién, y Paul no trabaja."}
+          - {text: "Paul sitzt auf das Sofa.", rule: "El verbo está bien; pero contesta *Wo?*, y esa forma es del otro caso."}
+        dims: {verb: sitzen}
+        reviewed: true
+      - id: a2u3t2-1-ch-bild
+        type: choice
+        tag: a2.position.aktion
+        prompt: "Tom cuelga un cuadro en la pared."
+        options:
+          - {text: "Tom hängt das Bild an die Wand.", correct: true}
+          - {text: "Tom hängt das Bild an der Wand.", rule: "El verbo está bien; acá alguien pone, la pregunta es *Wohin?*, y esa forma es del otro caso."}
+          - {text: "Tom stellt das Bild an die Wand.", rule: "Ese verbo lo deja parado en el piso, apoyado: no hace falta el clavo."}
+        dims: {verb: hängen}
+        reviewed: true
+      - id: a2u3t2-1-det-perfekt
+        type: detective
+        tag: a2.position.aktion
+        reserve: true
+        sentences:
+          - {de: "Ich habe die Vase auf den Tisch gestellt.", highlight: "gestellt"}
+          - {de: "Die Vase hat auf dem Tisch gestanden.", highlight: "gestanden"}
+          - {de: "Ich habe das Buch ins Regal gelegt.", highlight: "gelegt"}
+          - {de: "Das Buch hat im Regal gelegen.", highlight: "gelegen"}
+        rules:
+          - {text: "Los de poner tienen participio regular; los de estar, irregular.", correct: true}
+          - {text: "Los de poner tienen participio irregular; los de estar, regular."}
+          - {text: "Los dos tipos tienen el mismo participio."}
+        apply:
+          - {text: "Mia hat das Kind auf den Stuhl ___. (setzen)", answers: ["gesetzt"], dims: {verb: setzen}}
+          - {text: "Wir haben lange im Café ___. (sitzen)", answers: ["gesessen"], dims: {verb: sitzen}}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Links oder rechts?", context: "Sábado · 12:00 · el sofá ya estuvo en cuatro lugares; en el tercero estaba bien"}
+    exercises:
+      - id: a2u3t2-2-ord-stellen
+        type: order
+        tag: a2.position.aktion
+        prompt: "Contá dónde pone Tom la silla: en la cocina. Empezá por *Tom*."
+        chunks: ["stellt", "in die Küche", "den Stuhl", "Tom"]
+        answers: [["Tom", "stellt", "den Stuhl", "in die Küche"]]
+        dims: {verb: stellen}
+        reviewed: true
+      - id: a2u3t2-2-se-steht
+        type: spot-error
+        tag: a2.position.zustand
+        prompt: "Lea hace inventario. Tiene un error."
+        tokens: ["Der", "Kühlschrank", "stellt", "schon", "in", "der", "Küche."]
+        wrong: 2
+        corrections: ["steht"]
+        rule: "Ese verbo es poner, y la heladera no pone nada: ya está ahí."
+        dims: {verb: stehen}
+        reviewed: true
+      - id: a2u3t2-2-ord-liegen
+        type: order
+        tag: a2.position.zustand
+        prompt: "Preguntá dónde está el martillo. Empezá por *wo*."
+        chunks: ["der Hammer", "liegt", "wo"]
+        answers: [["wo", "liegt", "der Hammer"]]
+        dims: {verb: liegen}
+        reviewed: true
+      - id: a2u3t2-2-ch-legen
+        type: choice
+        tag: a2.position.aktion
+        prompt: "Mia pone la manta sobre la cama."
+        options:
+          - {text: "Mia legt die Decke auf das Bett.", correct: true}
+          - {text: "Mia liegt die Decke auf das Bett.", rule: "Ese verbo es estar acostado: acá alguien pone algo."}
+          - {text: "Mia stellt die Decke auf das Bett.", rule: "Ese verbo la deja parada, y una manta no puede."}
+        dims: {verb: legen}
+        reviewed: true
+      - id: a2u3t2-2-se-legt
+        type: spot-error
+        tag: a2.position.aktion
+        prompt: "Tom pide ayuda con la alfombra. Tiene un error."
+        tokens: ["Komm,", "wir", "liegen", "den", "Teppich", "auf", "den", "Boden!"]
+        wrong: 2
+        corrections: ["legen"]
+        rule: "Ese verbo es estar acostado, y acá alguien pone algo."
+        dims: {verb: legen}
+        reviewed: true
+      - id: a2u3t2-2-ord-sitzen
+        type: order
+        tag: a2.position.zustand
+        prompt: "Contá dónde está sentada Luna: en la ventana. Empezá por ella."
+        chunks: ["am Fenster", "sitzt", "Luna"]
+        answers: [["Luna", "sitzt", "am Fenster"]]
+        dims: {verb: sitzen}
+        reviewed: true
+      - id: a2u3t2-2-se-setzt
+        type: spot-error
+        tag: a2.position.aktion
+        prompt: "Mia cuida al hijo de la vecina. Tiene un error."
+        tokens: ["Ich", "sitze", "den", "Kleinen", "auf", "den", "Teppich."]
+        wrong: 1
+        corrections: ["setze"]
+        rule: "Ese verbo es estar sentado: acá Mia sienta a otro."
+        dims: {verb: setzen}
+        reviewed: true
+      - id: a2u3t2-2-ord-haengen
+        type: order
+        tag: a2.position.aktion
+        prompt: "Preguntale a Lea si cuelga la lámpara sobre la mesa."
+        chunks: ["die Lampe", "du", "über den Tisch", "hängst"]
+        answers: [["hängst", "du", "die Lampe", "über den Tisch"]]
+        dims: {verb: hängen}
+        reviewed: true
+      - id: a2u3t2-2-ch-stadt
+        type: choice
+        tag: a2.position.zustand
+        prompt: "Nina explica dónde queda Hamburgo."
+        options:
+          - {text: "Hamburg liegt an der Elbe.", correct: true}
+          - {text: "Hamburg legt an der Elbe.", rule: "Ese verbo es poner, y la ciudad no pone nada."}
+          - {text: "Hamburg sitzt an der Elbe.", rule: "Ese verbo es para quien puede sentarse: las ciudades están acostadas."}
+        dims: {verb: liegen}
+        reviewed: true
+      - id: a2u3t2-2-se-kasus
+        type: spot-error
+        tag: a2.position.zustand
+        prompt: "Paul opina desde lejos. Tiene un error."
+        tokens: ["Das", "Regal", "steht", "besser", "neben", "die", "Tür."]
+        wrong: 5
+        corrections: ["der"]
+        rule: "El verbo dice que algo está, no que alguien lo pone: contesta *Wo?*, y esa forma es del otro caso."
+        dims: {verb: stehen}
+        reviewed: true
+      - id: a2u3t2-2-ord-perfekt
+        type: order
+        tag: a2.position.aktion
+        prompt: "Contá qué hiciste con las llaves: las pusiste en la mesa. Empezá por *ich*."
+        chunks: ["gelegt", "die Schlüssel", "ich", "auf den Tisch", "habe"]
+        answers: [["ich", "habe", "die Schlüssel", "auf den Tisch", "gelegt"]]
+        dims: {verb: legen}
+        reviewed: true
+      - id: a2u3t2-2-se-partizip
+        type: spot-error
+        tag: a2.position.zustand
+        prompt: "Oma Hilde ya no espera más. Tiene un error."
+        tokens: ["Ich", "habe", "zwei", "Stunden", "im", "Bus", "gesitzt!"]
+        wrong: 6
+        corrections: ["gesessen"]
+        rule: "Los verbos de estar son irregulares: esa terminación es de los regulares."
+        dims: {verb: sitzen}
+        reviewed: true
+      - id: a2u3t2-2-ord-steht
+        type: order
+        tag: a2.position.zustand
+        prompt: "Contá dónde está el piano: al lado de la puerta. Empezá por *das Klavier*."
+        chunks: ["der Tür", "das Klavier", "neben", "steht"]
+        answers: [["das Klavier", "steht", "neben", "der Tür"]]
+        dims: {verb: stehen}
+        reviewed: true
+      - id: a2u3t2-2-se-stell
+        type: spot-error
+        tag: a2.position.aktion
+        prompt: "Lea le da una orden a Paul. Tiene un error."
+        tokens: ["Paul,", "steh", "die", "Gläser", "bitte", "in", "den", "Schrank!"]
+        wrong: 1
+        corrections: ["stell", "stelle"]
+        rule: "Ese verbo es estar parado: acá Paul tiene que poner algo."
+        dims: {verb: stellen}
+        reviewed: true
+      # Reserva
+      - id: a2u3t2-2-ord-haengt
+        type: order
+        tag: a2.position.zustand
+        reserve: true
+        prompt: "Contá dónde está colgada tu campera: atrás de la puerta. Empezá por *meine Jacke*."
+        chunks: ["hängt", "hinter", "meine Jacke", "der Tür"]
+        answers: [["meine Jacke", "hängt", "hinter", "der Tür"]]
+        dims: {verb: hängen}
+        reviewed: true
+      - id: a2u3t2-2-se-liegt
+        type: spot-error
+        tag: a2.position.zustand
+        reserve: true
+        prompt: "Tom busca su billete. Tiene un error."
+        tokens: ["Mein", "Geld", "legt", "nicht", "mehr", "auf", "dem", "Tisch!"]
+        wrong: 2
+        corrections: ["liegt"]
+        rule: "Ese verbo es poner, y la plata no pone nada: está o no está."
+        dims: {verb: liegen}
+        reviewed: true
+      - id: a2u3t2-2-ord-setzen
+        type: order
+        tag: a2.position.aktion
+        reserve: true
+        prompt: "Contá dónde sienta la mamá al bebé: en la silla. Empezá por *die Mutter*."
+        chunks: ["setzt", "auf den Stuhl", "die Mutter", "das Baby"]
+        answers: [["die Mutter", "setzt", "das Baby", "auf den Stuhl"]]
+        dims: {verb: setzen}
+        reviewed: true
+      - id: a2u3t2-2-se-kasus2
+        type: spot-error
+        tag: a2.position.aktion
+        reserve: true
+        prompt: "Mia ordena la heladera. Tiene un error."
+        tokens: ["Ich", "stelle", "die", "Milch", "im", "Kühlschrank."]
+        wrong: 4
+        corrections: ["in den"]
+        rule: "El verbo es poner y contesta *Wohin?*: esa contracción es del otro caso."
+        dims: {verb: stellen}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Lea ist kurz weg", context: "Sábado · 15:00 · Lea dejó instrucciones pegadas en la heladera; Tom y Paul las leyeron por la mitad"}
+    exercises:
+      - id: a2u3t2-3-read-zettel
+        type: reading
+        title: "Bitte so!"
+        text: |
+          Lieber Tom, lieber Paul,
+          ich bin um fünf wieder da. Bitte stellt das Sofa ans Fenster, nicht vor die Heizung! Der Teppich liegt noch im Flur. Legt ihn bitte vor das Sofa. Das große Bild steht hinter der Tür. Hängt es über die Kommode, aber bitte gerade! Die Bücher könnt ihr ins Regal stellen. Auf dem Küchentisch steht ein Kuchen. Er ist für heute Abend. Paul, setz dich nicht neben den Kuchen!
+          Lea
+        questions:
+          - tag: a2.position.zustand
+            prompt: "Wo liegt der Teppich jetzt?"
+            answers: ["Im Flur", "In dem Flur", "Er liegt im Flur", "Der Teppich liegt im Flur", "Er liegt noch im Flur", "Der Teppich liegt noch im Flur"]
+            errors:
+              - {answer: "Er legt im Flur", rule: "Ese verbo es poner, y la alfombra no pone nada."}
+              - {answer: "Vor dem Sofa", rule: "La forma está bien, pero ahí va a estar después: la pregunta es por ahora."}
+            dims: {verb: liegen}
+          - tag: a2.position.aktion
+            prompt: "Was sollen Tom und Paul mit dem Bild machen?"
+            options:
+              - {text: "Sie sollen es über die Kommode hängen.", correct: true}
+              - {text: "Sie sollen es über der Kommode hängen.", rule: "Acá alguien pone: la pregunta es *Wohin?*, y esa forma es del otro caso."}
+              - {text: "Sie sollen es hinter die Tür stellen.", rule: "La forma está bien, pero ahí ya está: releé qué pide Lea."}
+            dims: {verb: hängen}
+          - tag: a2.position.zustand
+            prompt: "Was steht auf dem Küchentisch?"
+            answers: ["Ein Kuchen", "Der Kuchen", "Auf dem Küchentisch steht ein Kuchen", "Da steht ein Kuchen", "Dort steht ein Kuchen", "Ein Kuchen steht auf dem Küchentisch"]
+            errors:
+              - {answer: "Dort stellt ein Kuchen", rule: "Ese verbo es poner, y la torta no pone nada."}
+              - {answer: "Einen Kuchen", rule: "La torta es el sujeto de *stehen*, y esa forma es Akkusativ."}
+            dims: {verb: stehen}
+          - tag: a2.position.aktion
+            prompt: "Wohin sollen sie das Sofa stellen?"
+            options:
+              - {text: "Ans Fenster.", correct: true}
+              - {text: "Am Fenster.", rule: "La pregunta es *Wohin?*, y esa contracción es del otro caso."}
+              - {text: "Vor die Heizung.", rule: "La forma está bien, pero eso es justo lo que Lea no quiere."}
+            dims: {verb: stellen}
+        reviewed: true
+      - id: a2u3t2-3-tr-pongo
+        type: translate
+        tag: a2.position.aktion
+        from: es
+        source: "Pongo los vasos en la mesa. (*stellen*)"
+        answers: ["Ich stelle die Gläser auf den Tisch.", "Die Gläser stelle ich auf den Tisch."]
+        dims: {verb: stellen}
+        errors:
+          - {answer: "Ich stelle die Gläser auf dem Tisch.", rule: "El verbo es poner y contesta *Wohin?*: esa forma es del otro caso."}
+          - {answer: "Ich stehe die Gläser auf den Tisch.", rule: "Ese verbo es estar parado: acá alguien pone algo."}
+        reviewed: true
+      - id: a2u3t2-3-se-tom
+        type: spot-error
+        tag: a2.position.zustand
+        prompt: "Tom informa por mensaje. Tiene un error."
+        tokens: ["Das", "Sofa", "steht", "jetzt", "ans", "Fenster."]
+        wrong: 4
+        corrections: ["am"]
+        rule: "El verbo dice que algo está, no que alguien lo pone: contesta *Wo?*, y esa contracción es del otro caso."
+        dims: {verb: stehen}
+        reviewed: true
+      - id: a2u3t2-3-tr-lying
+        type: translate
+        tag: a2.position.zustand
+        from: en
+        source: "The dog is lying under the table."
+        answers: ["Der Hund liegt unter dem Tisch.", "Unter dem Tisch liegt der Hund."]
+        dims: {verb: liegen}
+        errors:
+          - {answer: "Der Hund legt unter dem Tisch.", rule: "Ese verbo es poner, y el perro no pone nada: descansa."}
+          - {answer: "Der Hund liegt unter den Tisch.", rule: "El verbo está bien y contesta *Wo?*: esa forma, en singular, es del otro caso."}
+        reviewed: true
+      - id: a2u3t2-3-se-paul
+        type: spot-error
+        tag: a2.position.aktion
+        prompt: "Paul agrega un detalle. Tiene un error."
+        tokens: ["Und", "ich", "habe", "das", "Bild", "über", "das", "Sofa", "gehangen."]
+        wrong: 8
+        corrections: ["gehängt"]
+        rule: "Cuando alguien pone, el verbo es regular: ese participio es del cuadro que ya está colgado."
+        dims: {verb: hängen}
+        reviewed: true
+      - id: a2u3t2-3-tr-sentado
+        type: translate
+        tag: a2.position.zustand
+        from: es
+        source: "Oma está sentada en el jardín."
+        answers: ["Oma sitzt im Garten.", "Oma sitzt in dem Garten.", "Im Garten sitzt Oma."]
+        dims: {verb: sitzen}
+        errors:
+          - {answer: "Oma setzt im Garten.", rule: "Ese verbo es sentar a alguien; Oma ya está sentada."}
+          - {answer: "Oma sitzt in den Garten.", rule: "El verbo está bien y contesta *Wo?*: esa forma, en singular, es del otro caso."}
+          - {answer: "Oma ist im Garten gesetzt.", rule: "El español usa *estar* y participio; el alemán tiene un verbo que ya lo dice todo."}
+        reviewed: true
+      - id: a2u3t2-3-se-lea
+        type: spot-error
+        tag: a2.position.zustand
+        prompt: "Lea vuelve y mira. Tiene un error."
+        tokens: ["Warum", "legt", "der", "Teppich", "an", "der", "Wand?"]
+        wrong: 1
+        corrections: ["liegt", "hängt", "steht"]
+        rule: "Ese verbo es poner, y la alfombra no pone nada."
+        dims: {verb: liegen}
+        reviewed: true
+      - id: a2u3t2-3-tr-put
+        type: translate
+        tag: a2.position.aktion
+        from: en
+        source: "I put the newspaper on the sofa. (*legen*, Perfekt)"
+        answers: ["Ich habe die Zeitung auf das Sofa gelegt.", "Ich habe die Zeitung aufs Sofa gelegt.", "Ich hab die Zeitung auf das Sofa gelegt.", "Ich hab die Zeitung aufs Sofa gelegt.", "Die Zeitung habe ich auf das Sofa gelegt.", "Die Zeitung habe ich aufs Sofa gelegt."]
+        dims: {verb: legen}
+        errors:
+          - {answer: "Ich habe die Zeitung auf dem Sofa gelegt.", rule: "El verbo es poner y contesta *Wohin?*: esa forma es del otro caso."}
+          - {answer: "Ich habe die Zeitung auf das Sofa gelegen.", rule: "Ese participio es del verbo de estar acostado: acá alguien puso algo."}
+        reviewed: true
+      - id: a2u3t2-3-se-kuchen
+        type: spot-error
+        tag: a2.position.aktion
+        prompt: "Paul se defiende. Tiene un error."
+        tokens: ["Ich", "habe", "den", "Kuchen", "nur", "in", "den", "Kühlschrank", "gestanden!"]
+        wrong: 8
+        corrections: ["gestellt"]
+        rule: "Ese participio es del verbo de estar parado: acá Paul puso algo."
+        dims: {verb: stellen}
+        reviewed: true
+      # Reserva
+      - id: a2u3t2-3-se-mia
+        type: spot-error
+        tag: a2.position.aktion
+        reserve: true
+        prompt: "Mia pide permiso. Tiene un error."
+        tokens: ["Darf", "ich", "meine", "Jacke", "auf", "dein", "Bett", "liegen?"]
+        wrong: 7
+        corrections: ["legen"]
+        rule: "Ese verbo es estar acostado: acá Mia quiere poner algo."
+        dims: {verb: legen}
+        reviewed: true
+      - id: a2u3t2-3-tr-cuadro
+        type: translate
+        tag: a2.position.zustand
+        reserve: true
+        from: es
+        source: "El cuadro está colgado en la cocina."
+        answers: ["Das Bild hängt in der Küche.", "In der Küche hängt das Bild."]
+        dims: {verb: hängen}
+        errors:
+          - {answer: "Das Bild hängt in die Küche.", rule: "El verbo está bien y acá contesta *Wo?*: esa forma es del otro caso."}
+        reviewed: true
+      - id: a2u3t2-3-tr-stood
+        type: translate
+        tag: a2.position.zustand
+        reserve: true
+        from: en
+        source: "The chair is next to the bed. (*stehen*)"
+        answers: ["Der Stuhl steht neben dem Bett.", "Neben dem Bett steht der Stuhl."]
+        dims: {verb: stehen}
+        errors:
+          - {answer: "Der Stuhl stellt neben dem Bett.", rule: "Ese verbo es poner, y la silla no pone nada."}
+          - {answer: "Der Stuhl steht neben das Bett.", rule: "El verbo está bien y contesta *Wo?*: esa forma es del otro caso."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Fast fertig", context: "Sábado · 18:00 · quedan tres cajas, un clavo torcido y la mitad de una torta"}
+    field: ordnung
+    exercises:
+      - id: a2u3t2-4-sit-kisten
+        type: situation
+        scene: {title: "Die letzten Kisten", context: "18:05 · Lea dirige, vos cargás"}
+        prompt: "Completá con *stellen* y con *stehen*, cada uno donde corresponde."
+        bubbles:
+          - {who: them, text: "Wohin kommt die Lampe?"}
+          - {who: me, text: "Ich ___ sie neben das Sofa."}
+          - {who: them, text: "Und wo ist der Werkzeugkasten?"}
+          - {who: me, text: "Der ___ noch im Flur."}
+        gaps:
+          - tag: a2.position.aktion
+            answers: ["stelle", "stell"]
+            dims: {verb: stellen}
+            errors:
+              - {answer: "stehe", rule: "Ese verbo es estar parado: acá ponés algo."}
+              - {answer: "stellt", rule: "El verbo está bien, pero esa forma es la de *er/sie/es*."}
+          - tag: a2.position.zustand
+            answers: ["steht"]
+            dims: {verb: stehen}
+            errors:
+              - {answer: "stellt", rule: "Ese verbo es poner, y la caja de herramientas no pone nada."}
+              - {answer: "stehe", rule: "El verbo está bien, pero esa forma es la de *ich*."}
+        reviewed: true
+      - id: a2u3t2-4-tf-steht
+        type: transform
+        tag: a2.position.zustand
+        source: "Ich stelle die Vase auf den Tisch."
+        instruction: "Schreib neu mit *stehen*: *Die Vase …*"
+        answers: ["Die Vase steht auf dem Tisch."]
+        dims: {verb: stehen}
+        errors:
+          - {answer: "Die Vase steht auf den Tisch.", rule: "Cambió el verbo, y con él la pregunta: ahora es *Wo?*."}
+          - {answer: "Die Vase stellt auf dem Tisch.", rule: "El caso está bien, pero ese verbo es poner."}
+        reviewed: true
+      - id: a2u3t2-4-tf-legt
+        type: transform
+        tag: a2.position.aktion
+        source: "Der Teppich liegt im Wohnzimmer."
+        instruction: "Schreib neu mit *legen*: *Wir …*"
+        answers: ["Wir legen den Teppich ins Wohnzimmer.", "Wir legen den Teppich in das Wohnzimmer."]
+        dims: {verb: legen}
+        errors:
+          - {answer: "Wir legen den Teppich im Wohnzimmer.", rule: "Cambió el verbo, y con él la pregunta: ahora es *Wohin?*."}
+          - {answer: "Wir legen der Teppich ins Wohnzimmer.", rule: "El lugar está bien; la alfombra ya no es el sujeto."}
+        reviewed: true
+      - id: a2u3t2-4-sit-katze
+        type: situation
+        scene: {title: "Besuch von Luna", context: "18:30 · la gata de Frau Keller entró por el balcón y eligió el mejor lugar"}
+        prompt: "Completá con *sitzen* y con *setzen*, cada uno donde corresponde."
+        bubbles:
+          - {who: them, text: "Leo, wo ist die Katze?"}
+          - {who: me, text: "Luna ___ auf deinem Stuhl."}
+          - {who: them, text: "Nicht schon wieder! Und was machst du jetzt?"}
+          - {who: me, text: "Ich ___ sie auf den Teppich."}
+        gaps:
+          - tag: a2.position.zustand
+            answers: ["sitzt"]
+            dims: {verb: sitzen}
+            errors:
+              - {answer: "setzt", rule: "Ese verbo es sentar a alguien; la gata ya está sentada."}
+          - tag: a2.position.aktion
+            answers: ["setze", "setz"]
+            dims: {verb: setzen}
+            errors:
+              - {answer: "sitze", rule: "Ese verbo es estar sentado: acá movés a la gata."}
+              - {answer: "setzt", rule: "El verbo está bien, pero esa forma es la de otra persona."}
+        reviewed: true
+      - id: a2u3t2-4-gap-bild
+        type: gap
+        tag: a2.position.zustand
+        context: "Lea mira la pared por fin terminada. (Verb: *hängen*)"
+        text: "Das Bild ___ ein bisschen schief."
+        answers: ["hängt"]
+        dims: {verb: hängen}
+        errors:
+          - {answer: "hängen", rule: "Ese es el infinitivo o el plural, y el cuadro es uno solo."}
+          - {answer: "gehängt", rule: "Ese es el participio, y acá no hay auxiliar."}
+        reviewed: true
+      - id: a2u3t2-4-tf-perfekt
+        type: transform
+        tag: a2.position.aktion
+        source: "Lea stellt die Bücher ins Regal."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Lea hat die Bücher ins Regal gestellt."]
+        dims: {verb: stellen}
+        errors:
+          - {answer: "Lea hat die Bücher ins Regal gestanden.", rule: "Ese participio es del verbo de estar parado: acá Lea pone algo."}
+          - {answer: "Lea hat die Bücher im Regal gestellt.", rule: "El participio está bien; el verbo es poner, y esa contracción contesta *Wo?*."}
+        reviewed: true
+      - id: a2u3t2-4-tf-gelegen
+        type: transform
+        tag: a2.position.zustand
+        source: "Der Brief liegt auf dem Boden."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Der Brief hat auf dem Boden gelegen.", "Der Brief ist auf dem Boden gelegen."]
+        dims: {verb: liegen}
+        errors:
+          - {answer: "Der Brief hat auf dem Boden gelegt.", rule: "Ese participio es del verbo de poner, y la carta no pone nada."}
+          - {answer: "Der Brief hat auf dem Boden geliegt.", rule: "Los verbos de estar son irregulares: esa terminación es de los regulares."}
+        reviewed: true
+      - id: a2u3t2-4-gap-zeitung
+        type: gap
+        tag: a2.position.zustand
+        context: "Paul lee el diario y encuentra a Luna en la página 5. Lo escrito, en alemán, está parado. (Präsens)"
+        text: "In der Zeitung ___ etwas über Luna!"
+        answers: ["steht"]
+        dims: {verb: stehen}
+        errors:
+          - {answer: "stellt", rule: "Ese verbo es poner: el texto ya está ahí."}
+          - {answer: "liegt", rule: "Ese verbo es estar acostado, y la consigna te dice cómo está lo escrito."}
+          - {answer: "ist", rule: "Se entiende, pero para lo escrito el alemán usa el verbo de la posición."}
+        reviewed: true
+      - id: a2u3t2-4-tf-haengt
+        type: transform
+        tag: a2.position.zustand
+        source: "Tom hängt die Uhr über die Tür."
+        instruction: "Schreib neu: *Die Uhr …*"
+        answers: ["Die Uhr hängt über der Tür."]
+        dims: {verb: hängen}
+        errors:
+          - {answer: "Die Uhr hängt über die Tür.", rule: "El verbo se escribe igual, pero ahora nadie pone nada: la pregunta es *Wo?*."}
+          - {answer: "Die Uhr hängt über dem Tür.", rule: "El caso está bien, pero esa forma es del masculino y del neutro: revisá el género de *Tür*."}
+        reviewed: true
+      - id: a2u3t2-4-gap-hand
+        type: gap
+        tag: a2.position.aktion
+        context: "Lea le habla a Paul, que tiene la torta en la mano. Imperativo. (stellen / stehen)"
+        text: "Paul, ___ den Kuchen sofort auf den Tisch!"
+        answers: ["stell", "stelle"]
+        dims: {verb: stellen}
+        errors:
+          - {answer: "steh", rule: "Ese verbo es estar parado: acá Paul tiene que poner algo."}
+          - {answer: "stellst", rule: "El verbo está bien, pero esa forma es la del presente con *du*: el imperativo pierde la terminación."}
+        reviewed: true
+      - id: a2u3t2-4-tf-setzen
+        type: transform
+        tag: a2.position.aktion
+        source: "Das Baby sitzt auf dem Teppich."
+        instruction: "Schreib neu mit *setzen*: *Mia …*"
+        answers: ["Mia setzt das Baby auf den Teppich."]
+        dims: {verb: setzen}
+        errors:
+          - {answer: "Mia setzt das Baby auf dem Teppich.", rule: "Cambió el verbo, y con él la pregunta: ahora es *Wohin?*."}
+          - {answer: "Mia sitzt das Baby auf den Teppich.", rule: "El caso está bien, pero ese verbo es estar sentado."}
+        reviewed: true
+      - id: a2u3t2-4-gap-schluessel
+        type: gap
+        tag: a2.position.aktion
+        context: "Tom perdió la llave nueva y repasa sus pasos. Falta el participio. (legen / liegen)"
+        text: "Ich habe den Schlüssel in die Schublade ___."
+        answers: ["gelegt"]
+        dims: {verb: legen}
+        errors:
+          - {answer: "gelegen", rule: "Ese participio es del verbo de estar acostado: acá Tom puso algo."}
+          - {answer: "legen", rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."}
+        reviewed: true
+      # Reserva
+      - id: a2u3t2-4-sit-abend
+        type: situation
+        reserve: true
+        scene: {title: "Feierabend", context: "21:00 · todo está en su lugar, incluido Paul, dormido en la alfombra"}
+        prompt: "Completá con *liegen* y con *legen*, cada uno donde corresponde."
+        bubbles:
+          - {who: them, text: "Wo ist Paul? Hilft er noch?"}
+          - {who: me, text: "Nein, er ___ auf dem Teppich und schläft."}
+          - {who: them, text: "Der Arme! Hat er eine Decke?"}
+          - {who: me, text: "Moment, ich ___ eine Decke auf seine Füße."}
+        gaps:
+          - tag: a2.position.zustand
+            answers: ["liegt"]
+            dims: {verb: liegen}
+            errors:
+              - {answer: "legt", rule: "Ese verbo es poner, y Paul no pone nada: duerme."}
+          - tag: a2.position.aktion
+            answers: ["lege", "leg"]
+            dims: {verb: legen}
+            errors:
+              - {answer: "liege", rule: "Ese verbo es estar acostado: acá ponés algo."}
+        reviewed: true
+      - id: a2u3t2-4-tf-sitzen
+        type: transform
+        tag: a2.position.zustand
+        reserve: true
+        source: "Wir sitzen lange am Tisch."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Wir haben lange am Tisch gesessen.", "Wir sind lange am Tisch gesessen."]
+        lt_ignore: "*ist gesessen* es estándar en el sur de Alemania, Austria y Suiza (Duden)"
+        dims: {verb: sitzen}
+        errors:
+          - {answer: "Wir haben lange am Tisch gesetzt.", rule: "Ese participio es del verbo de sentar a alguien."}
+          - {answer: "Wir haben lange am Tisch gesitzt.", rule: "Los verbos de estar son irregulares: esa terminación es de los regulares."}
+        reviewed: true
+      - id: a2u3t2-4-gap-teller
+        type: gap
+        tag: a2.position.zustand
+        reserve: true
+        context: "Mia pone la mesa y controla. (stellen / stehen)"
+        text: "Die Teller ___ schon auf dem Tisch."
+        answers: ["stehen"]
+        dims: {verb: stehen}
+        errors:
+          - {answer: "stellen", rule: "Ese verbo es poner, y los platos no ponen nada."}
+          - {answer: "steht", rule: "El verbo está bien, pero los platos son varios."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Vorher, nachher", context: "Domingo · 12:00 · todos quieren ver el living nuevo, y la cámara de Paul solo saca borroso"}
+    exercises:
+      - id: a2u3t2-5-wg-zimmer
+        type: writing-guided
+        topic: a2.u3.t2
+        prompt: "Reordenaste tu cuarto. Contale a Nina qué pusiste en otro lugar y cómo quedó."
+        constraints:
+          - "Al menos 3 verbos de poner en Perfekt y 3 de estar en presente."
+          - "Entre 50 y 70 palabras."
+        tips:
+          - "Para lo que hiciste: *Ich habe das Bett ans Fenster gestellt.*"
+          - "Para el resultado: *Jetzt steht es am Fenster.*"
+        checklist:
+          - "Con los verbos de poner, el lugar está en Akkusativ."
+          - "Con los de estar, en Dativ."
+          - "Nina se puede imaginar el cambio."
+        model: "Liebe Nina, mein Zimmer ist wie neu! Ich habe das Bett ans Fenster gestellt. Jetzt steht der Schreibtisch neben der Tür. Den Teppich habe ich vor das Bett gelegt. Dort liegt auch immer Waldi. Dein Bild habe ich über das Regal gehängt. Es hängt ein bisschen schief, aber es gefällt mir. Dein Leo"
+        reviewed: true
+      - id: a2u3t2-5-wg-anleitung
+        type: writing-guided
+        topic: a2.u3.t2
+        prompt: "Hay fiesta en tu casa y dos amigos llegan antes para preparar todo. Dejales instrucciones."
+        constraints:
+          - "Al menos 4 imperativos con *stellen, legen, setzen* o *hängen*."
+          - "Aclará dónde están ahora dos de las cosas."
+        tips:
+          - "Les hablás a dos: *Stellt … / Legt … / Hängt …*"
+          - "Para ubicar: *Die Gläser stehen im Schrank.*"
+        checklist:
+          - "Los imperativos son para *ihr*."
+          - "Cada destino contesta *Wohin?* y está en Akkusativ."
+          - "No van a tener que llamarme."
+        model: "Hallo ihr zwei, danke! Die Gläser stehen im Schrank über dem Herd. Stellt sie bitte auf den Tisch im Wohnzimmer. Die Decken liegen im Schlafzimmer. Legt sie bitte auf das Sofa. Hängt die Lampen auf den Balkon, aber nicht über den Grill! Und setzt die Katze bitte in die Küche. Bis gleich! Euer Leo"
+        reviewed: true
+      - id: a2u3t2-5-wf-foto
+        type: writing-free
+        topic: a2.u3.t2
+        prompt: "Elegí una foto tuya y describila para alguien que no la ve: quién está, en qué posición y qué cosas hay alrededor."
+        tips:
+          - "Para las personas: *sitzen, stehen, liegen*. Para las cosas, también."
+          - "Empezá por el lugar: *Links steht … / Vor dem Haus sitzt …*"
+        checklist:
+          - "Usé al menos tres verbos de posición distintos."
+          - "Los lugares contestan *Wo?* y están en Dativ."
+          - "Conté algo que en la foto no se ve."
+        model: "Auf dem Foto sind wir am See. Links steht mein Vater und hält einen kleinen Fisch. Meine Mutter sitzt auf einem Stuhl unter dem Baum. Ich liege im Gras und schlafe. Vor mir steht eine Tasche mit Broten. Neben der Tasche sitzt unser Hund. Man sieht es nicht, aber er hat schon alle Brote gegessen."
+        reviewed: true

@@ -291,6 +291,7 @@ const SHELL = [
   'data/levels/a1/unit-06.json',
   'data/levels/a2/unit-01.json',
   'data/levels/a2/unit-02.json',
+  'data/levels/a2/unit-03.json',
 ];
 
 self.addEventListener('install', e => {

@@ -16,7 +16,7 @@ function build(template, w) {
   return {
     id: `${template.id}:${w.lemma}`,
     type: 'gap',
-    tag: `${template.tag_prefix}.${TAG_SUFFIX[gender]}`,
+    tag: template.tag ?? `${template.tag_prefix}.${TAG_SUFFIX[gender]}`,
     context: template.context,
     text: template.text.replace('{noun}', w.lemma),
     answers: article(template.det, template.kase, gender),

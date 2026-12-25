@@ -2716,7 +2716,9 @@
         "Sofa",
         "Lampe",
         "Keller",
-        "Fahrrad"
+        "Fahrrad",
+        "stehen",
+        "hängen"
        ]
       }
      ]

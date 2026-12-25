@@ -112,11 +112,13 @@
   {
    "id": "a2.u3.t1",
    "level": "A2",
+   "unit": "a2.u03",
    "title": "Wechselpräpositionen: dónde y adónde"
   },
   {
    "id": "a2.u3.t2",
    "level": "A2",
+   "unit": "a2.u03",
    "title": "stellen/stehen, legen/liegen, setzen/sitzen"
   },
   {
@@ -1912,13 +1914,136 @@
     "*Das gefällt mir* funciona como *eso me gusta*: el español y el alemán ponen a la persona en el mismo lugar. El inglés, con *I like it*, no."
    ]
   },
-  "a2.praep": {
-   "title": "Preposiciones con Akk/Dat",
+  "a2.wechsel.wo": {
+   "title": "Preposiciones de lugar: dónde (Dativ)",
    "requires": [
     "a2.dativ.mask",
     "a2.dativ.fem"
    ],
-   "orthographic": false
+   "orthographic": false,
+   "rule": "*in, an, auf, unter, über, vor, hinter, neben, zwischen* cambian de caso según la pregunta. Si la frase contesta *Wo?* (dónde está o pasa algo), va Dativ.",
+   "rule_de": "Auf die Frage *Wo?* steht nach Wechselpräpositionen der Dativ.",
+   "examples": [
+    {
+     "de": "Die Katze schläft unter dem Tisch.",
+     "es": "La gata duerme debajo de la mesa.",
+     "dims": {
+      "gender": "m"
+     }
+    },
+    {
+     "de": "Wir essen in der Küche.",
+     "es": "Comemos en la cocina.",
+     "dims": {
+      "gender": "f"
+     }
+    },
+    {
+     "de": "Das Kind spielt vor dem Haus.",
+     "es": "El chico juega delante de la casa.",
+     "dims": {
+      "gender": "n"
+     }
+    }
+   ]
+  },
+  "a2.wechsel.wohin": {
+   "title": "Preposiciones de lugar: adónde (Akkusativ)",
+   "requires": [
+    "a2.wechsel.wo",
+    "a1.akk.mask",
+    "a1.akk.fem"
+   ],
+   "orthographic": false,
+   "rule": "Con esas mismas nueve preposiciones, si la frase contesta *Wohin?* (algo o alguien cambia de lugar y termina ahí), va Akkusativ.",
+   "rule_de": "Auf die Frage *Wohin?* steht nach Wechselpräpositionen der Akkusativ.",
+   "examples": [
+    {
+     "de": "Der Schlüssel ist unter den Tisch gefallen.",
+     "es": "La llave se cayó debajo de la mesa.",
+     "dims": {
+      "gender": "m"
+     }
+    },
+    {
+     "de": "Bring die Teller in die Küche!",
+     "es": "¡Llevá los platos a la cocina!",
+     "dims": {
+      "gender": "f"
+     }
+    },
+    {
+     "de": "Wir gehen heute ins Kino.",
+     "es": "Hoy vamos al cine.",
+     "dims": {
+      "gender": "n"
+     }
+    }
+   ]
+  },
+  "a2.position.aktion": {
+   "title": "Poner: stellen, legen, setzen, hängen",
+   "requires": [
+    "a2.wechsel.wohin"
+   ],
+   "orthographic": false,
+   "rule": "Para decir que alguien pone algo en un lugar, el alemán elige el verbo según cómo queda: parado, acostado, sentado o colgado. Son verbos regulares y el lugar va en Akkusativ.",
+   "rule_de": "*stellen, legen, setzen, hängen*: regelmäßige Verben, Ort im Akkusativ (*Wohin?*).",
+   "examples": [
+    {
+     "de": "Ich stelle die Flasche auf den Tisch.",
+     "es": "Pongo la botella en la mesa.",
+     "dims": {
+      "verb": "stellen"
+     }
+    },
+    {
+     "de": "Sie legt die Decke auf das Bett.",
+     "es": "Pone la manta en la cama.",
+     "dims": {
+      "verb": "legen"
+     }
+    },
+    {
+     "de": "Er setzt das Kind auf den Stuhl.",
+     "es": "Sienta al chico en la silla.",
+     "dims": {
+      "verb": "setzen"
+     }
+    }
+   ]
+  },
+  "a2.position.zustand": {
+   "title": "Estar: stehen, liegen, sitzen, hängen",
+   "requires": [
+    "a2.wechsel.wo"
+   ],
+   "orthographic": false,
+   "rule": "Para decir dónde está algo, el verbo cuenta en qué posición está: parado, acostado, sentado o colgado. Nadie mueve nada y el lugar va en Dativ.",
+   "rule_de": "*stehen, liegen, sitzen, hängen*: Position, Ort im Dativ (*Wo?*).",
+   "examples": [
+    {
+     "de": "Die Flasche steht auf dem Tisch.",
+     "es": "La botella está en la mesa.",
+     "dims": {
+      "verb": "stehen"
+     }
+    },
+    {
+     "de": "Die Decke liegt auf dem Bett.",
+     "es": "La manta está en la cama.",
+     "dims": {
+      "verb": "liegen"
+     }
+    },
+    {
+     "de": "Das Kind sitzt auf dem Stuhl.",
+     "es": "El chico está sentado en la silla.",
+     "dims": {
+      "verb": "sitzen"
+     }
+    }
+   ]
   },
   "a2.reflexiv": {
    "title": "Reflexivos",

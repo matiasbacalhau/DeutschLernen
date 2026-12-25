@@ -17,7 +17,7 @@ const ART = new Set([
   'kein', 'keine', 'keinen', 'keinem', 'keiner', 'keines',
 ]);
 const PREP = new Set([
-  'in', 'im', 'ins', 'beim', 'vom', 'bis', 'ab', 'an', 'am', 'auf', 'aus', 'bei', 'mit', 'nach', 'seit', 'von', 'zu', 'zum', 'zur',
+  'in', 'im', 'ins', 'beim', 'vom', 'bis', 'ab', 'an', 'am', 'ans', 'auf', 'aufs', 'aus', 'bei', 'mit', 'nach', 'seit', 'von', 'zu', 'zum', 'zur',
   'für', 'ohne', 'durch', 'gegen', 'um', 'unter', 'über', 'vor', 'hinter', 'neben', 'zwischen',
 ]);
 const forms = (stems, endings) => stems.flatMap(s => endings.map(e => s + e));
@@ -92,12 +92,12 @@ const sameGroup = (a, b) => a === b || (a?.startsWith('verb') && b?.startsWith('
 
 // Las familias de palabras que evalúa cada tag en DeutschLernen.
 export function tagFamilies(tag = '') {
-  if (/^a1\.(nom|akk|possessiv)/.test(tag) || /^a2\.dativ/.test(tag)) return ['det'];
+  if (/^a1\.(nom|akk|possessiv)/.test(tag) || /^a2\.(dativ|wechsel)/.test(tag)) return ['det'];
   if (tag === 'a2.pron.dativ') return ['pron'];
   if (tag === 'a2.verb.dativ') return ['det', 'pron'];
   if (tag === 'a1.sein.praesens') return ['verb:sein'];
   if (tag === 'a1.haben.praesens') return ['verb:haben'];
-  if (/^a1\.(praesens|modal|trennbar|imperativ|perfekt)/.test(tag) || /^a2\.(perfekt|praet)/.test(tag)) return ['verb', 'verb:sein', 'verb:haben'];
+  if (/^a1\.(praesens|modal|trennbar|imperativ|perfekt)/.test(tag) || /^a2\.(perfekt|praet|position)/.test(tag)) return ['verb', 'verb:sein', 'verb:haben'];
   if (tag === 'a1.pron.personal') return ['pron'];
   return [];
 }

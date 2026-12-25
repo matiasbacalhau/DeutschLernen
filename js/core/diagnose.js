@@ -66,7 +66,15 @@ export function diagnose(item, answer, tags = {}, lexicon = []) {
   // Fuera del Dativ, *der* con un femenino es un error de género (A1), no un Dativ: esas celdas solo cuentan si no hay otra.
   const known = kase === 'dat' ? all : all.filter(c => c.kase !== 'dat');
   const cells = known.length ? known : all;
-  if (cells.some(c => c.gender === gender && c.kase !== kase))
+  const otherCase = cells.some(c => c.gender === gender && c.kase !== kase);
+  // Wechselpräpositionen: la preposición admite los dos casos; decide la pregunta.
+  if (otherCase && item.tag.startsWith('a2.wechsel.'))
+    return {
+      rule: kase === 'dat' ? 'Nada cambia de lugar: la frase contesta *Wo?*, y esa forma no es de ese caso.' : 'Algo cambia de lugar: la frase contesta *Wohin?*, y esa forma no es de ese caso.',
+      rule_de: kase === 'dat' ? '*Wo?* verlangt den Dativ.' : '*Wohin?* verlangt den Akkusativ.',
+      prereq: null,
+    };
+  if (otherCase)
     return {
       rule: `*${item.verb ?? 'Este verbo'}* pide ${KASE_NAME[kase]}.`,
       rule_de: `${item.verb ? `*${item.verb}*` : 'Dieses Verb'} verlangt ${{nom: 'Nominativ', akk: 'Akkusativ', dat: 'Dativ'}[kase]}.`,

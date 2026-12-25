@@ -172,3 +172,15 @@
 - {id: tpl-dat-von-def, tag_prefix: a2.dativ, det: def, kase: dat, verb: von,
    context: "En el bar, Paul busca un culpable (con artículo definido, sin contraer).",
    text: "Von ___ {noun} hier bekomme ich Kopfschmerzen.", slot: {pos: noun, fields: [getraenke]}}
+- {id: tpl-wo-hinter-def, tag: a2.wechsel.wo, tag_prefix: a2.wechsel.wo, det: def, kase: dat, verb: hinter,
+   context: "La gata no aparece, pero se la oye roncar (con artículo definido).",
+   text: "Luna schläft hinter ___ {noun}.", slot: {pos: noun, fields: [moebel]}}
+- {id: tpl-wo-neben-indef, tag: a2.wechsel.wo, tag_prefix: a2.wechsel.wo, det: indef, kase: dat, verb: neben,
+   context: "Descripción de una foto borrosa (con artículo indefinido).",
+   text: "Auf dem Foto wartet Waldi neben ___ {noun}.", slot: {pos: noun, fields: [moebel], countable: true}}
+- {id: tpl-wohin-hinter-def, tag: a2.wechsel.wohin, tag_prefix: a2.wechsel.wohin, det: def, kase: akk, verb: hinter,
+   context: "Partido de fútbol en el living, y la pelota ya no está (con artículo definido).",
+   text: "Der Ball ist hinter ___ {noun} gefallen.", slot: {pos: noun, fields: [moebel]}}
+- {id: tpl-wohin-neben-indef, tag: a2.wechsel.wohin, tag_prefix: a2.wechsel.wohin, det: indef, kase: akk, verb: neben,
+   context: "En el mercado de pulgas se le cayó algo a Paul (con artículo indefinido).",
+   text: "Mein Handy ist neben ___ {noun} gefallen!", slot: {pos: noun, fields: [moebel], countable: true}}
