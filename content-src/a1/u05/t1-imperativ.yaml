@@ -1,0 +1,687 @@
+# Unidad 5, tema 1: imperativo (du, ihr, Sie).
+# Personajes: Paul (quiere aprender a cocinar), Leo (vos), Jana, Mia, Herr Lang (el profe de cocina, grita con cariño) y
+# Frau Sommer (la profe de alemán, la única de *Sie*).
+# Política de respuestas:
+# - A quién se le habla está siempre dicho (nombre, consigna o cantidad de gente), y el verbo se nombra en infinitivo.
+# - Con *du* se aceptan las dos variantes, con y sin -e, cuando existen (*mach/mache*); los e→i no la tienen.
+# - *bitte* se acepta donde diga; en las traducciones no se pide.
+# - Las reglas de error dicen a quién le habla la forma escrita o qué le sobra; nunca la forma que va.
+topic: a1.u5.t1
+tags: [a1.imperativ]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "El imperativo sirve para pedir, aconsejar y ordenar. El verbo va siempre primero: *Komm schnell!*"
+    - "Hay tres formas, según a quién le hablás. A uno de confianza: la raíz sola, sin *-st* y sin *du*. *Du kommst → Komm!*"
+    - "A varios de confianza: la forma de *ihr*, sin el pronombre. *Ihr kommt → Kommt!*"
+    - "De usted: el infinitivo más *Sie*, que acá sí se dice. *Kommen Sie!*"
+    - "Con *bitte* pasa de orden a pedido: *Komm bitte!*, *Bitte warten Sie!*"
+  table:
+    head: ["Infinitivo", "a Paul (du)", "a Paul y Mia (ihr)", "a Frau Sommer (Sie)"]
+    rows:
+      - ["machen", "Mach!", "Macht!", "Machen Sie!"]
+      - ["warten", "Wart*e*!", "Wartet!", "Warten Sie!"]
+      - ["nehmen (e → i)", "N*imm*!", "Nehmt!", "Nehmen Sie!"]
+      - ["fahren (a → ä)", "F*a*hr!", "Fahrt!", "Fahren Sie!"]
+      - ["aufmachen", "Mach … *auf*!", "Macht … *auf*!", "Machen Sie … *auf*!"]
+      - ["sein", "Sei!", "Seid!", "Seien Sie!"]
+  more:
+    - "Con *du* podés oír una *-e* final: *Mache das Fenster zu.* Es correcta, pero en la charla casi siempre se cae: *Mach das Fenster zu.*"
+    - "La *-e* es obligatoria cuando sin ella no se podría pronunciar: *arbeite, warte, öffne*. Son los mismos verbos que en presente llevan *-est*."
+    - "Los verbos con *e → i* conservan el cambio: *du nimmst → Nimm!*, *du liest → Lies!* Y nunca agregan *-e*."
+    - "Los de *a → ä* pierden la diéresis: *du fährst*, pero *Fahr!* Es lo que más se olvida."
+    - "Los separables se siguen separando: *Steh auf! Ruf mich an!*"
+    - "Para decir que no, el orden es el de siempre: *Vergiss den Schlüssel nicht!* No hay una forma negativa especial, como el *no olvides* del español."
+    - "El español también tiene *vení*, *vengan* y *venga*: tres formas para las mismas tres situaciones. El inglés, con *Come!*, perdió la distinción."
+    - "En carteles y recetas vas a ver el infinitivo solo: *Bitte nicht rauchen. Zwiebeln schneiden.* No le habla a nadie en particular."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Paul kocht", context: "Viernes · 18:30 · Paul encontró una receta en internet; Mia encontró el matafuegos"}
+    exercises:
+      - id: u5t1-1-det-form
+        type: detective
+        tag: a1.imperativ
+        sentences:
+          - {de: "Paul, komm schnell!", highlight: "komm"}
+          - {de: "Paul, hol bitte Wasser!", highlight: "hol"}
+          - {de: "Jana und Mia, kommt schnell!", highlight: "kommt"}
+          - {de: "Jungs, holt bitte Wasser!", highlight: "holt"}
+          - {de: "Frau Sommer, kommen Sie schnell!", highlight: "kommen Sie"}
+          - {de: "Herr Lang, holen Sie bitte Wasser!", highlight: "holen Sie"}
+        rules:
+          - {text: "La forma cambia según a quién le hablás: a uno, a varios o de usted.", correct: true}
+          - {text: "La forma cambia según lo urgente que sea el pedido."}
+          - {text: "La forma es siempre el infinitivo."}
+          - {text: "La forma cambia según si el pedido lleva *bitte*."}
+        apply:
+          - {text: "Paul, ___ bitte die Tomaten! (kaufen)", answers: ["kauf", "kaufe"], dims: {person: du, verb: kaufen}}
+          - {text: "Jana und Mia, ___ bitte die Tomaten! (kaufen)", answers: ["kauft"], dims: {person: ihr, verb: kaufen}}
+          - {text: "Frau Sommer, ___ Sie bitte die Tomaten! (kaufen)", answers: ["kaufen"], dims: {person: Sie, verb: kaufen}}
+        curiosities: ["Las recetas alemanas no usan el imperativo sino el infinitivo: *Zwiebeln schneiden, Wasser kochen*. Le hablan a cualquiera, y a nadie."]
+        reviewed: true
+
+      - id: u5t1-1-ch-deckel
+        type: choice
+        tag: a1.imperativ
+        prompt: "La olla está por rebalsar. Decile a Paul que traiga la tapa."
+        options:
+          - {text: "Hol den Deckel!", correct: true}
+          - {text: "Holst den Deckel!", rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación."}
+          - {text: "Du hol den Deckel!", rule: "En el imperativo el verbo abre la oración, y el *du* no se dice."}
+        dims: {person: du, verb: holen}
+        reviewed: true
+
+      - id: u5t1-1-det-vokal
+        type: detective
+        tag: a1.imperativ
+        sentences:
+          - {de: "Du nimmst den Topf. Nimm den Topf!", highlight: "Nimm"}
+          - {de: "Du liest das Rezept. Lies das Rezept!", highlight: "Lies"}
+          - {de: "Du sprichst laut. Sprich laut!", highlight: "Sprich"}
+          - {de: "Du fährst zum Markt. Fahr zum Markt!", highlight: "Fahr"}
+          - {de: "Du schläfst lange. Schlaf gut!", highlight: "Schlaf"}
+        rules:
+          - {text: "Con *du*, el cambio de *e* a *i* se mantiene, pero la *ä* vuelve a ser *a*.", correct: true}
+          - {text: "Con *du*, todos los verbos conservan la vocal del presente."}
+          - {text: "Con *du*, todos los verbos vuelven a la vocal del infinitivo."}
+        apply:
+          - {text: "Paul, ___ mir bitte! (helfen)", answers: ["hilf"], dims: {person: du, verb: helfen}}
+          - {text: "Mia, ___ nicht so schnell! (laufen)", answers: ["lauf", "laufe"], dims: {person: du, verb: laufen}}
+        reviewed: true
+
+      - id: u5t1-1-ch-sie
+        type: choice
+        tag: a1.imperativ
+        prompt: "Frau Sommer pasó a saludar y hay humo. Pedile que espere afuera."
+        options:
+          - {text: "Bitte warten Sie draußen!", correct: true}
+          - {text: "Bitte warten draußen!", rule: "De usted, el pronombre no se omite: va justo después del verbo."}
+          - {text: "Bitte warte draußen!", rule: "Así le hablás a un amigo: a Frau Sommer la tratás de usted."}
+        dims: {person: Sie, verb: warten}
+        reviewed: true
+
+      - id: u5t1-1-ch-ihr
+        type: choice
+        tag: a1.imperativ
+        prompt: "Jana y Mia miran desde la puerta. Pediles a las dos que ayuden."
+        options:
+          - {text: "Helft uns bitte!", correct: true}
+          - {text: "Hilf uns bitte!", rule: "Así le hablás a una sola persona, y ellas son dos."}
+          - {text: "Helfen uns bitte!", rule: "Ese es el infinitivo: a varias personas de confianza se les habla con la forma de *ihr*."}
+        dims: {person: ihr, verb: helfen}
+        reviewed: true
+
+      - id: u5t1-1-det-trennbar
+        type: detective
+        tag: a1.imperativ
+        reserve: true
+        sentences:
+          - {de: "Mach das Fenster auf!", highlight: "auf"}
+          - {de: "Ruf deine Mutter an!", highlight: "an"}
+          - {de: "Räumt bitte die Küche auf!", highlight: "auf"}
+          - {de: "Kommen Sie bitte mit!", highlight: "mit"}
+        rules:
+          - {text: "Los separables se parten también en el imperativo: el prefijo va al final.", correct: true}
+          - {text: "En el imperativo los separables van enteros al principio."}
+          - {text: "En el imperativo el prefijo desaparece."}
+        apply:
+          - {text: "Paul, ruf bitte Herrn Lang ___! (anrufen)", answers: ["an"], dims: {person: du, verb: anrufen}}
+          - {text: "Mia und Jana, ___ jetzt auf! (aufstehen)", answers: ["steht"], dims: {person: ihr, verb: aufstehen}}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Kochkurs für Anfänger", context: "Sábado · 11:00 · Herr Lang tiene un gorro altísimo y muy poca paciencia"}
+    exercises:
+      - id: u5t1-2-ord-salat
+        type: order
+        tag: a1.imperativ
+        prompt: "Herr Lang les habla a Paul y a Leo: que laven la ensalada."
+        chunks: ["den Salat", "bitte", "wascht"]
+        answers: [["wascht", "bitte", "den Salat"], ["wascht", "den Salat", "bitte"], ["bitte", "wascht", "den Salat"]]
+        dims: {person: ihr, verb: waschen}
+        reviewed: true
+      - id: u5t1-2-se-schneidest
+        type: spot-error
+        tag: a1.imperativ
+        prompt: "Herr Lang a Paul. Tiene un error."
+        tokens: ["Paul,", "schneidest", "bitte", "die", "Zwiebel!"]
+        wrong: 1
+        corrections: ["schneide"]
+        rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación."
+        dims: {person: du, verb: schneiden}
+        reviewed: true
+      - id: u5t1-2-ord-messer
+        type: order
+        tag: a1.imperativ
+        prompt: "Paul agarró el cuchillo al revés. Decile que tome el otro."
+        chunks: ["Messer", "nimm", "andere", "das"]
+        answers: [["nimm", "das", "andere", "Messer"]]
+        dims: {person: du, verb: nehmen}
+        reviewed: true
+      - id: u5t1-2-ch-probieren
+        type: choice
+        tag: a1.imperativ
+        prompt: "Una señora del curso duda frente a la sopa. ¿Cómo le dice Herr Lang, de usted, que pruebe?"
+        options:
+          - {text: "Probieren Sie die Suppe!", correct: true}
+          - {text: "Sie probieren die Suppe!", rule: "Así es una afirmación ('usted prueba'): en el imperativo el verbo va primero."}
+          - {text: "Probier die Suppe!", rule: "Así le hablás a alguien de confianza: a la señora la trata de usted."}
+        dims: {person: Sie, verb: probieren}
+        reviewed: true
+      - id: u5t1-2-se-nehm
+        type: spot-error
+        tag: a1.imperativ
+        prompt: "Leo ayuda a Paul. Tiene un error."
+        tokens: ["Halt!", "Nehm", "nicht", "so", "viel", "Salz!"]
+        wrong: 1
+        corrections: ["Nimm"]
+        rule: "*nehmen* cambia la raíz con *du*, y en el imperativo ese cambio se mantiene."
+        dims: {person: du, verb: nehmen}
+        reviewed: true
+      - id: u5t1-2-ord-fenster
+        type: order
+        tag: a1.imperativ
+        prompt: "Humo otra vez. Pedile a Mia que abra la ventana."
+        chunks: ["auf", "das Fenster", "mach"]
+        answers: [["mach", "das Fenster", "auf"]]
+        dims: {person: du, verb: aufmachen}
+        reviewed: true
+      - id: u5t1-2-se-ihr
+        type: spot-error
+        tag: a1.imperativ
+        prompt: "Herr Lang a todo el grupo, de confianza. Tiene un error."
+        tokens: ["Leute,", "warte", "bitte", "fünf", "Minuten!"]
+        wrong: 1
+        corrections: ["wartet"]
+        rule: "Así se le habla a una sola persona, y *Leute* son muchas."
+        dims: {person: ihr, verb: warten}
+        reviewed: true
+      - id: u5t1-2-ord-sie
+        type: order
+        tag: a1.imperativ
+        prompt: "Decile a Frau Sommer, de usted, que pruebe la torta."
+        chunks: ["Sie", "den Kuchen", "probieren"]
+        answers: [["probieren", "Sie", "den Kuchen"]]
+        dims: {person: Sie, verb: probieren}
+        reviewed: true
+      - id: u5t1-2-se-faehr
+        type: spot-error
+        tag: a1.imperativ
+        prompt: "Falta manteca, y Jana manda a Leo al súper. Tiene un error."
+        tokens: ["Leo,", "fähr", "schnell", "zum", "Supermarkt!"]
+        wrong: 1
+        corrections: ["fahr", "fahre"]
+        rule: "Los verbos de *a* con diéresis en el presente la pierden en el imperativo."
+        dims: {person: du, verb: fahren}
+        reviewed: true
+      - id: u5t1-2-ch-lesen
+        type: choice
+        tag: a1.imperativ
+        prompt: "Paul puso azúcar en vez de sal. ¿Qué le dice Mia?"
+        options:
+          - {text: "Lies das Rezept!", correct: true}
+          - {text: "Les das Rezept!", rule: "*lesen* cambia la raíz con *du*, y en el imperativo ese cambio se mantiene."}
+          - {text: "Liest das Rezept!", rule: "La vocal está bien, pero esa forma es la del presente: falta quitar la terminación."}
+        dims: {person: du, verb: lesen}
+        reviewed: true
+      - id: u5t1-2-ord-nicht
+        type: order
+        tag: a1.imperativ
+        prompt: "Decile a Paul que no se olvide de la torta (está en el horno)."
+        chunks: ["nicht", "vergiss", "den Kuchen"]
+        answers: [["vergiss", "den Kuchen", "nicht"]]
+        dims: {person: du, verb: vergessen}
+        reviewed: true
+      - id: u5t1-2-se-sie
+        type: spot-error
+        tag: a1.imperativ
+        prompt: "Herr Lang a una alumna, de usted. Tiene un error."
+        tokens: ["Frau", "Berger,", "schneidet", "Sie", "die", "Tomaten", "klein!"]
+        wrong: 2
+        corrections: ["schneiden"]
+        rule: "Con *Sie* el imperativo es igual al infinitivo; esa forma es la que se usa con varios amigos."
+        dims: {person: Sie, verb: schneiden}
+        reviewed: true
+      - id: u5t1-2-ord-anrufen
+        type: order
+        tag: a1.imperativ
+        prompt: "Se quemó todo. Pedile a Jana que llame a la pizzería."
+        chunks: ["die Pizzeria", "ruf", "an"]
+        answers: [["ruf", "die Pizzeria", "an"]]
+        dims: {person: du, verb: anrufen}
+        reviewed: true
+      - id: u5t1-2-se-seid
+        type: spot-error
+        tag: a1.imperativ
+        prompt: "Herr Lang, con dolor de cabeza, a todo el grupo. Tiene un error."
+        tokens: ["Kinder,", "sei", "bitte", "leise!"]
+        wrong: 1
+        corrections: ["seid"]
+        rule: "Así se le habla a una sola persona, y *Kinder* es plural."
+        dims: {person: ihr, verb: sein}
+        curiosities: ["*Kinder* no siempre son chicos: en alemán se usa también para retar con cariño a un grupo de adultos."]
+        reviewed: true
+      # Reserva
+      - id: u5t1-2-ord-essen
+        type: order
+        tag: a1.imperativ
+        reserve: true
+        prompt: "Deciles a Tom y a Lea que coman más ensalada."
+        chunks: ["Salat", "esst", "mehr"]
+        answers: [["esst", "mehr", "Salat"]]
+        dims: {person: ihr, verb: essen}
+        reviewed: true
+      - id: u5t1-2-ord-helfen
+        type: order
+        tag: a1.imperativ
+        reserve: true
+        prompt: "Pedile a Mia que te ayude."
+        chunks: ["mir", "hilf", "bitte"]
+        answers: [["hilf", "mir", "bitte"], ["bitte", "hilf", "mir"]]
+        dims: {person: du, verb: helfen}
+        reviewed: true
+      - id: u5t1-2-se-geb
+        type: spot-error
+        tag: a1.imperativ
+        reserve: true
+        prompt: "Mia a Leo, con las manos llenas de harina. Tiene un error."
+        tokens: ["Geb", "mir", "bitte", "den", "Löffel!"]
+        wrong: 0
+        corrections: ["Gib"]
+        rule: "*geben* cambia la vocal con *du*, y en el imperativo ese cambio se mantiene."
+        dims: {person: du, verb: geben}
+        reviewed: true
+      - id: u5t1-2-se-putzen
+        type: spot-error
+        tag: a1.imperativ
+        reserve: true
+        prompt: "Jana a Paul, mirando el piso. Tiene un error."
+        tokens: ["Paul,", "putzt", "bitte", "den", "Herd!"]
+        wrong: 1
+        corrections: ["putz", "putze"]
+        rule: "Esa terminación es para hablarles a varios (o la del presente): Paul es uno solo."
+        dims: {person: du, verb: putzen}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Ein Zettel an der Tür", context: "Domingo · 9:00 · Jana se fue tres días y dejó instrucciones; las plantas ya se despidieron"}
+    exercises:
+      - id: u5t1-3-read-zettel
+        type: reading
+        title: "Für Leo, Paul und Mia"
+        text: |
+          Guten Morgen, ihr drei!
+          Ich bin bis Mittwoch bei meiner Oma. Bitte lest diesen Zettel! Leo, gib den Pflanzen Wasser, aber nicht zu viel. Mia, kauf bitte Milch und Brot. Paul, koch nicht allein! Ruf Herrn Lang an oder bestell eine Pizza. Macht nachts die Fenster zu, es wird kalt. Und vergesst den Müll nicht: Er muss am Dienstag raus. Seid nett zu Frau Keller im ersten Stock. Sie schläft früh.
+          Viel Spaß ohne mich!
+          Jana
+        questions:
+          - tag: a1.imperativ
+            prompt: "Was sagt Jana zu Leo?"
+            options:
+              - {text: "Gib den Pflanzen Wasser!", correct: true}
+              - {text: "Geb den Pflanzen Wasser!", rule: "*geben* cambia la vocal con *du*, y en el imperativo ese cambio se mantiene."}
+              - {text: "Kauf bitte Milch und Brot!", rule: "La forma está bien, pero ese pedido es para otra persona: releé la nota."}
+            dims: {person: du, verb: geben}
+          - tag: a1.imperativ
+            prompt: "Wer kauft Milch und Brot?"
+            answers: ["Mia", "Mia kauft Milch und Brot", "Mia kauft Brot und Milch", "Mia macht das", "Das macht Mia"]
+            dims: {person: du, verb: kaufen}
+          - tag: a1.imperativ
+            prompt: "Wann muss der Müll raus?"
+            answers: ["Am Dienstag", "Dienstag", "Er muss am Dienstag raus", "Der Müll muss am Dienstag raus", "Am Dienstag muss er raus", "Am Dienstag muss der Müll raus"]
+            dims: {person: ihr, verb: vergessen}
+          - tag: a1.imperativ
+            prompt: "Was sagt Jana zu allen drei?"
+            options:
+              - {text: "Macht nachts die Fenster zu!", correct: true}
+              - {text: "Mach nachts die Fenster zu!", rule: "Así se le habla a una sola persona: el pedido es para los tres."}
+              - {text: "Bestellt Paul eine Pizza!", rule: "Eso no está en la nota: la pizza es una idea para que Paul no cocine."}
+            dims: {person: ihr, verb: zumachen}
+        reviewed: true
+      - id: u5t1-3-tr-komm
+        type: translate
+        tag: a1.imperativ
+        from: es
+        source: "¡Vení a la cocina, Paul!"
+        answers: ["Komm in die Küche, Paul!", "Komme in die Küche, Paul!", "Paul, komm in die Küche!", "Paul, komme in die Küche!", "Komm in die Küche!", "Komm mal in die Küche, Paul!"]
+        dims: {person: du, verb: kommen}
+        errors:
+          - {answer: "Kommst in die Küche, Paul!", rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación."}
+          - {answer: "Kommt in die Küche, Paul!", rule: "Así se les habla a varios, y Paul es uno solo."}
+          - {answer: "Kommen in die Küche, Paul!", rule: "Ese es el infinitivo: a una persona de confianza se le habla con la raíz sola."}
+        reviewed: true
+      - id: u5t1-3-se-paul
+        type: spot-error
+        tag: a1.imperativ
+        prompt: "Paul le escribe a Herr Lang, de usted. Tiene un error."
+        tokens: ["Lieber", "Herr", "Lang,", "bitte", "hilf", "Sie", "mir!"]
+        wrong: 4
+        corrections: ["helfen"]
+        rule: "Con *Sie* el imperativo es igual al infinitivo; esa forma es la que se usa con un amigo."
+        dims: {person: Sie, verb: helfen}
+        reviewed: true
+      - id: u5t1-3-tr-wait
+        type: translate
+        tag: a1.imperativ
+        from: en
+        source: "Wait here, please! (to two friends)"
+        answers: ["Wartet hier bitte!", "Wartet bitte hier!", "Bitte wartet hier!", "Wartet hier!"]
+        dims: {person: ihr, verb: warten}
+        errors:
+          - {answer: "Warte bitte hier!", rule: "Así se le habla a una sola persona, y ellos son dos."}
+          - {answer: "Warten Sie bitte hier!", rule: "Así se habla de usted: son dos amigos."}
+          - {answer: "Ihr wartet bitte hier!", rule: "En el imperativo el pronombre de varios no se dice, y el verbo va primero."}
+        reviewed: true
+      - id: u5t1-3-se-pflanze
+        type: spot-error
+        tag: a1.imperativ
+        prompt: "Mensaje de Jana desde lo de Oma Gerda. Tiene un error."
+        tokens: ["Leo,", "sprech", "bitte", "mit", "den", "Pflanzen!", "Sie", "mögen", "das."]
+        wrong: 1
+        corrections: ["sprich"]
+        rule: "*sprechen* cambia la vocal con *du*, y en el imperativo ese cambio se mantiene."
+        dims: {person: du, verb: sprechen}
+        reviewed: true
+      - id: u5t1-3-tr-tuer
+        type: translate
+        tag: a1.imperativ
+        from: es
+        source: "¡Cerrá la puerta! (a un amigo)"
+        answers: ["Mach die Tür zu!", "Mache die Tür zu!", "Schließ die Tür!", "Schließe die Tür!", "Mach bitte die Tür zu!", "Mach die Tür bitte zu!"]
+        dims: {person: du, verb: zumachen}
+        errors:
+          - {answer: "Zumach die Tür!", rule: "Los separables se parten también en el imperativo: el prefijo va al final."}
+          - {answer: "Machst die Tür zu!", rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación."}
+          - {answer: "Mach die Tür auf!", rule: "La forma está bien, pero ese prefijo hace lo contrario."}
+        reviewed: true
+      - id: u5t1-3-se-muell
+        type: spot-error
+        tag: a1.imperativ
+        prompt: "Mia, el martes a la noche, a Leo y Paul. Tiene un error."
+        tokens: ["Jungs,", "vergiss", "den", "Müll", "nicht!"]
+        wrong: 1
+        corrections: ["vergesst"]
+        rule: "Así se le habla a una sola persona, y *Jungs* es plural."
+        dims: {person: ihr, verb: vergessen}
+        reviewed: true
+      - id: u5t1-3-tr-sleep
+        type: translate
+        tag: a1.imperativ
+        from: en
+        source: "Sleep well, Mia!"
+        answers: ["Schlaf gut, Mia!", "Schlafe gut, Mia!", "Mia, schlaf gut!", "Mia, schlafe gut!", "Schlaf gut!", "Schlaf schön, Mia!"]
+        dims: {person: du, verb: schlafen}
+        errors:
+          - {answer: "Schläf gut, Mia!", rule: "Los verbos de *a* con diéresis en el presente la pierden en el imperativo."}
+          - {answer: "Schlaft gut, Mia!", rule: "Así se les habla a varios, y Mia es una sola."}
+        reviewed: true
+      - id: u5t1-3-se-keller
+        type: spot-error
+        tag: a1.imperativ
+        prompt: "Frau Keller, desde el primer piso, a los tres. Tiene un error."
+        tokens: ["Es", "ist", "zehn", "Uhr!", "Macht", "bitte", "die", "Musik", "aus", "und", "schlaf", "endlich!"]
+        wrong: 10
+        corrections: ["schlaft"]
+        rule: "Les habla a los tres, y esa forma es para una sola persona."
+        dims: {person: ihr, verb: schlafen}
+        reviewed: true
+      # Reserva
+      - id: u5t1-3-se-warten
+        type: spot-error
+        tag: a1.imperativ
+        reserve: true
+        prompt: "En el teléfono de la pizzería. Tiene un error."
+        tokens: ["Guten", "Abend!", "Bitte", "wartest", "Sie", "einen", "Moment."]
+        wrong: 3
+        corrections: ["warten"]
+        rule: "Con *Sie* el imperativo es igual al infinitivo; esa forma es la del presente con *du*."
+        dims: {person: Sie, verb: warten}
+        reviewed: true
+      - id: u5t1-3-tr-essen
+        type: translate
+        tag: a1.imperativ
+        reserve: true
+        from: es
+        source: "¡Comé la sopa, Paul!"
+        answers: ["Iss die Suppe, Paul!", "Paul, iss die Suppe!", "Iss die Suppe!", "Iss deine Suppe, Paul!"]
+        dims: {person: du, verb: essen}
+        errors:
+          - {answer: "Ess die Suppe, Paul!", rule: "*essen* cambia la vocal con *du*, y en el imperativo ese cambio se mantiene."}
+          - {answer: "Isst die Suppe, Paul!", rule: "La vocal está bien, pero esa forma es la del presente: falta quitar la terminación."}
+        reviewed: true
+      - id: u5t1-3-tr-formal
+        type: translate
+        tag: a1.imperativ
+        reserve: true
+        from: es
+        source: "¡Pruebe la torta, Frau Sommer!"
+        answers: ["Probieren Sie den Kuchen, Frau Sommer!", "Frau Sommer, probieren Sie den Kuchen!", "Probieren Sie den Kuchen!", "Probieren Sie die Torte, Frau Sommer!", "Frau Sommer, probieren Sie die Torte!"]
+        dims: {person: Sie, verb: probieren}
+        errors:
+          - {answer: "Probieren den Kuchen, Frau Sommer!", rule: "De usted, el pronombre no se omite: va justo después del verbo."}
+          - {answer: "Probier den Kuchen, Frau Sommer!", rule: "Así le hablás a un amigo: a Frau Sommer la tratás de usted."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Die große Party", context: "Sábado · 16:00 · en cuatro horas llegan treinta invitados y Paul está en la ducha"}
+    field: anweisungen
+    generated: 4
+    exercises:
+      - id: u5t1-4-sit-party
+        type: situation
+        scene: {title: "In der Küche", context: "16:10 · Paul apareció, por fin, con una toalla en la cabeza"}
+        prompt: "Completá con *waschen* y con *helfen*: le hablás a Paul."
+        bubbles:
+          - {who: them, text: "Hier bin ich! Was kann ich machen?"}
+          - {who: me, text: "Super! ___ bitte die Tomaten."}
+          - {who: them, text: "Fertig. Und jetzt?"}
+          - {who: me, text: "Jetzt ___ Mia mit den Stühlen!"}
+        gaps:
+          - tag: a1.imperativ
+            answers: ["Wasch", "Wasche"]
+            dims: {person: du, verb: waschen}
+            errors:
+              - {answer: "Wäsch", rule: "Los verbos de *a* con diéresis en el presente la pierden en el imperativo."}
+              - {answer: "Wäschst", rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación, y la diéresis."}
+              - {answer: "Wascht", rule: "Así se les habla a varios, y Paul es uno solo."}
+          - tag: a1.imperativ
+            answers: ["hilf"]
+            dims: {person: du, verb: helfen}
+            errors:
+              - {answer: "helf", rule: "*helfen* cambia la vocal con *du*, y en el imperativo ese cambio se mantiene."}
+              - {answer: "hilfst", rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación."}
+        reviewed: true
+      - id: u5t1-4-tf-du
+        type: transform
+        tag: a1.imperativ
+        source: "Du kaufst noch Brot."
+        instruction: "Mach einen Imperativ."
+        answers: ["Kauf noch Brot!", "Kaufe noch Brot!"]
+        dims: {person: du, verb: kaufen}
+        errors:
+          - {answer: "Kaufst noch Brot!", rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación."}
+          - {answer: "Kauf du noch Brot!", rule: "En el imperativo el *du* no se dice."}
+        reviewed: true
+      - id: u5t1-4-tf-ihr
+        type: transform
+        tag: a1.imperativ
+        source: "Ihr putzt das Bad."
+        instruction: "Mach einen Imperativ."
+        answers: ["Putzt das Bad!"]
+        dims: {person: ihr, verb: putzen}
+        errors:
+          - {answer: "Putz das Bad!", rule: "Así se le habla a una sola persona: la oración original le habla a varias."}
+          - {answer: "Ihr putzt das Bad!", rule: "En el imperativo el pronombre de varios no se dice."}
+        reviewed: true
+      - id: u5t1-4-sit-gaeste
+        type: situation
+        scene: {title: "Die ersten Gäste", context: "19:45 · Frau Sommer llega temprano; Tom y Lea, detrás, con una guitarra"}
+        prompt: "Completá con *kommen* (a Frau Sommer) y con *spielen* (a Tom y Lea)."
+        bubbles:
+          - {who: them, text: "Guten Abend, Leo! Bin ich zu früh?"}
+          - {who: me, text: "Nein, nein! ___ Sie herein, Frau Sommer!"}
+          - {who: them, text: "Und wir? Wir haben die Gitarre dabei!"}
+          - {who: me, text: "Tom, Lea, super! ___ etwas für uns!"}
+        gaps:
+          - tag: a1.imperativ
+            answers: ["Kommen"]
+            dims: {person: Sie, verb: kommen}
+            errors:
+              - {answer: "Komm", rule: "Así le hablás a un amigo: a Frau Sommer la tratás de usted."}
+              - {answer: "Kommt", rule: "Así se les habla a varios amigos: a Frau Sommer la tratás de usted."}
+          - tag: a1.imperativ
+            answers: ["Spielt"]
+            dims: {person: ihr, verb: spielen}
+            errors:
+              - {answer: "Spiel", rule: "Así se le habla a una sola persona, y ellos son dos."}
+              - {answer: "Spielen", rule: "Ese es el infinitivo: a varias personas de confianza se les habla con la forma de *ihr*."}
+        reviewed: true
+      - id: u5t1-4-tf-nehmen
+        type: transform
+        tag: a1.imperativ
+        source: "Du nimmst die Gläser."
+        instruction: "Mach einen Imperativ."
+        answers: ["Nimm die Gläser!"]
+        dims: {person: du, verb: nehmen}
+        errors:
+          - {answer: "Nehm die Gläser!", rule: "*nehmen* cambia la raíz con *du*, y en el imperativo ese cambio se mantiene."}
+          - {answer: "Nimmst die Gläser!", rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación."}
+        reviewed: true
+      - id: u5t1-4-tf-sie
+        type: transform
+        tag: a1.imperativ
+        source: "Bleib hier!"
+        instruction: "Sag das zu *Frau Sommer*."
+        answers: ["Bleiben Sie hier!", "Bleiben Sie hier, Frau Sommer!", "Frau Sommer, bleiben Sie hier!", "Bleiben Sie bitte hier!"]
+        dims: {person: Sie, verb: bleiben}
+        errors:
+          - {answer: "Bleiben hier!", rule: "De usted, el pronombre no se omite: va justo después del verbo."}
+          - {answer: "Sie bleiben hier!", rule: "Así es una afirmación: en el imperativo el verbo va primero."}
+        reviewed: true
+      - id: u5t1-4-gap-musik
+        type: gap
+        tag: a1.imperativ
+        context: "Paul canta en el balcón a medianoche. (Verb: *sein*)"
+        text: "Paul, ___ bitte leise! Frau Keller schläft."
+        answers: ["sei"]
+        dims: {person: du, verb: sein}
+        errors:
+          - {answer: "bist", rule: "Esa forma es la del presente con *du*: *sein* tiene un imperativo propio."}
+          - {answer: "seid", rule: "Así se les habla a varios, y Paul es uno solo."}
+        reviewed: true
+      - id: u5t1-4-tf-anrufen
+        type: transform
+        tag: a1.imperativ
+        source: "Du rufst mich morgen an."
+        instruction: "Mach einen Imperativ."
+        answers: ["Ruf mich morgen an!", "Rufe mich morgen an!"]
+        dims: {person: du, verb: anrufen}
+        errors:
+          - {answer: "Anruf mich morgen!", rule: "Los separables se parten también en el imperativo: el prefijo va al final."}
+          - {answer: "Rufst mich morgen an!", rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación."}
+        reviewed: true
+      # Reserva
+      - id: u5t1-4-sit-ende
+        type: situation
+        reserve: true
+        scene: {title: "Drei Uhr morgens", context: "3:00 · quedan Tom, Lea y una montaña de vasos"}
+        prompt: "Completá con *fahren* (a Tom y Lea) y con *vergessen* (a Tom)."
+        bubbles:
+          - {who: them, text: "Tschüss, Leo! Wir nehmen die Fahrräder."}
+          - {who: me, text: "Gute Nacht! ___ vorsichtig, ihr zwei!"}
+          - {who: them, text: "Klar. Tom, hast du alles?"}
+          - {who: me, text: "Tom, ___ die Gitarre nicht!"}
+        gaps:
+          - tag: a1.imperativ
+            answers: ["Fahrt"]
+            dims: {person: ihr, verb: fahren}
+            errors:
+              - {answer: "Fahr", rule: "Así se le habla a una sola persona, y ellos son dos."}
+              - {answer: "Fährt", rule: "Esa forma es la de *er/sie/es* en presente: con *ihr* la vocal no cambia."}
+          - tag: a1.imperativ
+            answers: ["vergiss"]
+            dims: {person: du, verb: vergessen}
+            errors:
+              - {answer: "vergess", rule: "*vergessen* cambia la vocal con *du*, y en el imperativo ese cambio se mantiene."}
+              - {answer: "vergesst", rule: "Así se les habla a varios: esto va solo para Tom."}
+        reviewed: true
+      - id: u5t1-4-tf-arbeiten
+        type: transform
+        tag: a1.imperativ
+        reserve: true
+        source: "Du arbeitest nicht so viel."
+        instruction: "Mach einen Imperativ."
+        answers: ["Arbeite nicht so viel!"]
+        dims: {person: du, verb: arbeiten}
+        errors:
+          - {answer: "Arbeit nicht so viel!", rule: "Esta raíz termina en *t*: sola no se deja pronunciar, y necesita una vocal al final."}
+          - {answer: "Arbeitest nicht so viel!", rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación."}
+        reviewed: true
+      - id: u5t1-4-gap-geben
+        type: gap
+        tag: a1.imperativ
+        reserve: true
+        context: "Mia tiene el único sacacorchos. (Verb: *geben*)"
+        text: "Mia, ___ mir bitte die Flasche!"
+        answers: ["gib"]
+        dims: {person: du, verb: geben}
+        errors:
+          - {answer: "geb", rule: "*geben* cambia la vocal con *du*, y en el imperativo ese cambio se mantiene."}
+          - {answer: "gibst", rule: "Esa forma es la del presente con *du*: en el imperativo pierde la terminación."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Gute Tipps", context: "Domingo · 12:00 · la casa sobrevivió, y ahora todos te piden consejos"}
+    exercises:
+      - id: u5t1-5-wg-zettel
+        type: writing-guided
+        topic: a1.u5.t1
+        prompt: "Te vas una semana. Dejales una nota a Paul y a Mia con lo que tienen que hacer."
+        constraints:
+          - "Al menos 2 pedidos para los dos, 1 solo para Paul y 1 solo para Mia."
+          - "Al menos uno con *nicht* o *kein*."
+        tips:
+          - "Para los dos, la forma de *ihr* sin pronombre: *Macht…*, *Kauft…*"
+          - "Para uno solo, nombralo primero: *Paul, …*"
+        checklist:
+          - "En cada pedido miré a quién le hablo."
+          - "Los separables están partidos."
+          - "Hay algún *bitte*."
+        model: "Hallo ihr zwei! Ich bin bis Sonntag in Hamburg. Kauft bitte Milch und macht nachts die Fenster zu. Paul, koch nicht ohne Mia! Mia, gib den Pflanzen Wasser. Vergesst den Müll nicht! Viele Grüße von Leo"
+        reviewed: true
+      - id: u5t1-5-wg-rezept
+        type: writing-guided
+        topic: a1.u5.t1
+        prompt: "Explicale a Paul, paso a paso, cómo se hace un plato fácil."
+        constraints:
+          - "Entre 5 y 7 pasos, todos hablándole a Paul."
+          - "Al menos un verbo que cambie la vocal (*nehmen*, *geben*, *essen*, *lesen*…)."
+        tips:
+          - "Verbos útiles: *waschen, schneiden, kochen, nehmen, warten, probieren*."
+          - "Para ordenar los pasos: *zuerst, dann, danach*. Van después del verbo: *Wasch zuerst…*"
+        checklist:
+          - "Ningún verbo termina en *-st*."
+          - "*waschen* no lleva diéresis acá."
+          - "Paul podría hacerlo sin incendiar nada."
+        model: "Lieber Paul, das ist ganz einfach! Wasch zuerst die Tomaten. Schneide dann die Zwiebel. Nimm einen Topf und koch die Nudeln. Warte zehn Minuten. Gib die Tomaten in die Pfanne und probier die Soße. Iss alles warm und ruf mich nicht an!"
+        reviewed: true
+      - id: u5t1-5-wf-tipps
+        type: writing-free
+        topic: a1.u5.t1
+        prompt: "Frau Sommer viaja a tu ciudad y no conoce nada. Escribile con consejos: qué ver, qué comer, qué evitar."
+        tips:
+          - "Es de *Sie*: infinitivo más *Sie*, con el verbo adelante."
+          - "Para evitar algo: *Nehmen Sie kein Taxi…*, *Gehen Sie nicht…*"
+        checklist:
+          - "Todos los consejos llevan *Sie* después del verbo."
+          - "Hay al menos un consejo negativo."
+          - "Frau Sommer tiene plan para un día entero."
+        model: "Liebe Frau Sommer, besuchen Sie zuerst den Markt am Hafen. Essen Sie dort Fisch, er ist sehr gut! Nehmen Sie kein Taxi, das ist teuer. Fahren Sie mit dem Bus. Gehen Sie am Abend in den Park und hören Sie die Musik. Vergessen Sie Ihre Kamera nicht! Viele Grüße von Leo"
+        reviewed: true

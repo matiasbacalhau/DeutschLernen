@@ -1,0 +1,3845 @@
+{
+ "id": "a1.u06",
+ "level": "A1",
+ "title": "Sommer am See",
+ "topics": [
+  {
+   "topic": "a1.u6.t1",
+   "tags": [
+    "a1.konnektor",
+    "a1.konnektor.position"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "*und* suma, *aber* contrasta, *oder* da a elegir y *denn* explica el motivo.",
+     "Los cuatro unen dos oraciones completas y no cambian nada: después del conector, el sujeto y el verbo siguen como siempre. *Es regnet, aber wir schwimmen.*",
+     "Con *aber* y *denn* va coma siempre. Con *und* y *oder*, no hace falta.",
+     "Si el sujeto es el mismo, con *und*, *aber* y *oder* podés no repetirlo: *Ich koche und singe.* Con *denn* hay que decirlo: *Ich bleibe hier, denn ich bin müde.*"
+    ],
+    "table": {
+     "head": [
+      "Oración 1",
+      "Conector",
+      "Lugar 1",
+      "Verbo",
+      "Resto"
+     ],
+     "rows": [
+      [
+       "Paul kocht",
+       "*und*",
+       "Mia",
+       "liest",
+       "ein Buch."
+      ],
+      [
+       "Es regnet,",
+       "*aber*",
+       "wir",
+       "gehen",
+       "zum See."
+      ],
+      [
+       "Bleibst du hier",
+       "*oder*",
+       "",
+       "kommst",
+       "du mit?"
+      ],
+      [
+       "Ich bleibe hier,",
+       "*denn*",
+       "ich",
+       "bin",
+       "müde."
+      ]
+     ]
+    },
+    "more": [
+     "El conector no ocupa lugar. Por eso el verbo sigue segundo contando desde lo que viene después: *…, aber heute regnet es.* Si empezás por *heute*, el sujeto pasa atrás del verbo, igual que en cualquier oración.",
+     "En una pregunta, la segunda parte también es pregunta: *Bleibst du hier oder kommst du mit?*",
+     "*denn* es el *for* del inglés escrito: *I stayed, for I was tired*. En inglés suena a novela; en alemán es normal, sobre todo por escrito.",
+     "*denn* no puede abrir la respuesta: primero va lo que pasa y después el motivo.",
+     "Vas a oír *weil* más que *denn*. Significa lo mismo, pero manda el verbo al final. Es tema de A2; con *denn* ya podés dar cualquier motivo.",
+     "El *denn* de las preguntas es otro: *Wo bist du denn?* No explica nada; suaviza la pregunta, como nuestro *¿y dónde estás?*",
+     "*aber* es siempre 'pero'. Cuando corregís algo que negaste ('no es té sino café'), el alemán usa otra palabra: *sondern*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Entdecken",
+     "scene": {
+      "title": "Camping am See",
+      "context": "Viernes · 17:00 · pronóstico: lluvia. Paul trajo tres sombreros de sol y ningún paraguas"
+     },
+     "exercises": [
+      {
+       "id": "u6t1-1-det-sinn",
+       "type": "detective",
+       "tag": "a1.konnektor",
+       "sentences": [
+        {
+         "de": "Paul kocht und Mia baut das Zelt auf.",
+         "highlight": "und"
+        },
+        {
+         "de": "Der See ist schön, aber das Wasser ist kalt.",
+         "highlight": "aber"
+        },
+        {
+         "de": "Schwimmst du heute oder schläfst du?",
+         "highlight": "oder"
+        },
+        {
+         "de": "Jana schläft schon, denn sie ist müde.",
+         "highlight": "denn"
+        },
+        {
+         "de": "Wir haben Brot, aber wir haben keine Butter.",
+         "highlight": "aber"
+        },
+        {
+         "de": "Ich trage Stiefel, denn es regnet.",
+         "highlight": "denn"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*und* suma, *aber* contrasta, *oder* da a elegir y *denn* explica el motivo.",
+         "correct": true
+        },
+        {
+         "text": "*und* contrasta, *aber* explica el motivo, *oder* suma y *denn* da a elegir."
+        },
+        {
+         "text": "Los cuatro significan casi lo mismo: se eligen por cómo suenan."
+        },
+        {
+         "text": "*aber* y *denn* solo sirven para el clima."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Die Sonne scheint, ___ es ist kalt. (Gegensatz)",
+         "answers": [
+          "aber",
+          "doch"
+         ],
+         "dims": {
+          "konn": "aber"
+         }
+        },
+        {
+         "text": "Möchtest du Tee ___ Kaffee? (Wahl)",
+         "answers": [
+          "oder"
+         ],
+         "dims": {
+          "konn": "oder"
+         }
+        },
+        {
+         "text": "Wir gehen ins Zelt, ___ es regnet. (Grund)",
+         "answers": [
+          "denn"
+         ],
+         "dims": {
+          "konn": "denn"
+         }
+        }
+       ],
+       "curiosities": [
+        "En alemán no existe el mal tiempo, dice el refrán, solo la ropa equivocada: *Es gibt kein schlechtes Wetter, nur falsche Kleidung.*"
+       ],
+       "reviewed": true,
+       "words": [
+        "Brot",
+        "Butter",
+        "Wasser",
+        "Kaffee",
+        "Tee",
+        "haben",
+        "gehen",
+        "Sonne",
+        "See",
+        "Zelt",
+        "Stiefel"
+       ]
+      },
+      {
+       "id": "u6t1-1-ch-grund",
+       "type": "choice",
+       "tag": "a1.konnektor",
+       "prompt": "Paul no quiere nadar. Elegí la oración que da el motivo.",
+       "options": [
+        {
+         "text": "Paul schwimmt nicht, denn das Wasser ist kalt.",
+         "correct": true
+        },
+        {
+         "text": "Paul schwimmt nicht, aber das Wasser ist kalt.",
+         "rule": "Ese conector contrasta: acá el agua fría es la causa, no una sorpresa."
+        },
+        {
+         "text": "Paul schwimmt nicht oder das Wasser ist kalt.",
+         "rule": "Ese conector da a elegir entre dos cosas: acá una explica la otra."
+        }
+       ],
+       "dims": {
+        "konn": "denn"
+       },
+       "reviewed": true,
+       "words": [
+        "Wasser"
+       ]
+      },
+      {
+       "id": "u6t1-1-det-position",
+       "type": "detective",
+       "tag": "a1.konnektor.position",
+       "sentences": [
+        {
+         "de": "Es regnet, aber wir gehen zum See.",
+         "highlight": "wir gehen"
+        },
+        {
+         "de": "Ich bleibe hier, denn ich bin müde.",
+         "highlight": "ich bin"
+        },
+        {
+         "de": "Tom spielt Gitarre und Lea singt.",
+         "highlight": "Lea singt"
+        },
+        {
+         "de": "Heute regnet es, aber morgen scheint die Sonne.",
+         "highlight": "morgen scheint"
+        },
+        {
+         "de": "Am Tag ist es warm, aber nachts ist es kalt.",
+         "highlight": "nachts ist"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El conector no cuenta: después de él, el verbo sigue en el segundo lugar.",
+         "correct": true
+        },
+        {
+         "text": "Después del conector, el verbo va siempre pegado a él."
+        },
+        {
+         "text": "Después del conector, el verbo va al final."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Es ist spät, aber Paul ___ noch. (kochen)",
+         "answers": [
+          "kocht"
+         ],
+         "dims": {
+          "konn": "aber"
+         }
+        },
+        {
+         "text": "Ich esse viel, denn ich ___ Hunger. (haben)",
+         "answers": [
+          "habe",
+          "hab"
+         ],
+         "dims": {
+          "konn": "denn"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "haben",
+        "gehen",
+        "Sonne",
+        "Gitarre",
+        "kochen",
+        "See"
+       ]
+      },
+      {
+       "id": "u6t1-1-ch-ordnung",
+       "type": "choice",
+       "tag": "a1.konnektor.position",
+       "prompt": "Llueve, y ustedes nadan igual. ¿Cuál está bien ordenada?",
+       "options": [
+        {
+         "text": "Es regnet, aber wir schwimmen.",
+         "correct": true
+        },
+        {
+         "text": "Es regnet, aber schwimmen wir.",
+         "rule": "El conector no ocupa lugar: falta algo en el primer puesto, antes del verbo."
+        },
+        {
+         "text": "Es regnet, wir aber schwimmen nicht.",
+         "rule": "Esta dice lo contrario: acá ustedes no nadan."
+        }
+       ],
+       "dims": {
+        "konn": "aber"
+       },
+       "reviewed": true,
+       "words": [
+        "schwimmen"
+       ]
+      },
+      {
+       "id": "u6t1-1-ch-subjekt",
+       "type": "choice",
+       "tag": "a1.konnektor.position",
+       "prompt": "Mia se va a dormir y dice por qué.",
+       "options": [
+        {
+         "text": "Ich gehe schlafen, denn ich bin müde.",
+         "correct": true
+        },
+        {
+         "text": "Ich gehe schlafen, denn bin müde.",
+         "rule": "Con este conector el sujeto se repite siempre, aunque sea el mismo."
+        },
+        {
+         "text": "Ich gehe schlafen, denn ich müde bin.",
+         "rule": "Con este conector el verbo no se va al final: queda segundo, como siempre."
+        }
+       ],
+       "dims": {
+        "konn": "denn"
+       },
+       "reviewed": true,
+       "words": [
+        "schlafen"
+       ]
+      },
+      {
+       "id": "u6t1-1-det-frage",
+       "type": "detective",
+       "tag": "a1.konnektor.position",
+       "reserve": true,
+       "sentences": [
+        {
+         "de": "Kommst du mit oder bleibst du hier?",
+         "highlight": "bleibst du"
+        },
+        {
+         "de": "Kochen wir oder bestellen wir Pizza?",
+         "highlight": "bestellen wir"
+        },
+        {
+         "de": "Regnet es oder scheint die Sonne?",
+         "highlight": "scheint die Sonne"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En una pregunta sin palabra interrogativa, después de *oder* el verbo vuelve a ir primero.",
+         "correct": true
+        },
+        {
+         "text": "Después de *oder* la pregunta se convierte en afirmación."
+        },
+        {
+         "text": "Después de *oder* el verbo va al final."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Schläfst du oder ___ du? (lesen)",
+         "answers": [
+          "liest"
+         ],
+         "dims": {
+          "konn": "oder"
+         }
+        },
+        {
+         "text": "Trinken wir Tee ___ trinken wir Kaffee?",
+         "answers": [
+          "oder"
+         ],
+         "dims": {
+          "konn": "oder"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "Tee",
+        "trinken",
+        "Sonne",
+        "kochen",
+        "lesen"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Erkennen",
+     "scene": {
+      "title": "Regen, Regen, Regen",
+      "context": "Sábado · 8:00 · la carpa de Paul ya es una pileta; Paul dice que es 'de cinco estrellas'"
+     },
+     "exercises": [
+      {
+       "id": "u6t1-2-ord-zelt",
+       "type": "order",
+       "tag": "a1.konnektor",
+       "prompt": "Contá quién hace qué: Mia lee; después, Paul duerme.",
+       "chunks": [
+        "Paul",
+        "und",
+        "Mia",
+        "schläft",
+        "liest"
+       ],
+       "answers": [
+        [
+         "Mia",
+         "liest",
+         "und",
+         "Paul",
+         "schläft"
+        ]
+       ],
+       "dims": {
+        "konn": "und"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-2-se-grund",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "prompt": "Paul explica por qué está mojado. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "bin",
+        "nass,",
+        "oder",
+        "mein",
+        "Zelt",
+        "ist",
+        "kaputt."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "denn"
+       ],
+       "rule": "Ese conector da a elegir: acá la carpa rota es el motivo.",
+       "dims": {
+        "konn": "denn"
+       },
+       "reviewed": true,
+       "words": [
+        "Zelt"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-kalt",
+       "type": "order",
+       "tag": "a1.konnektor.position",
+       "prompt": "Contrastá: el sol brilla y sin embargo hace frío. Empezá por *die Sonne*.",
+       "chunks": [
+        "kalt",
+        "die Sonne",
+        "es",
+        "scheint,",
+        "ist",
+        "aber"
+       ],
+       "answers": [
+        [
+         "die Sonne",
+         "scheint,",
+         "aber",
+         "es",
+         "ist",
+         "kalt"
+        ]
+       ],
+       "dims": {
+        "konn": "aber"
+       },
+       "reviewed": true,
+       "words": [
+        "Sonne"
+       ]
+      },
+      {
+       "id": "u6t1-2-ch-wahl",
+       "type": "choice",
+       "tag": "a1.konnektor",
+       "prompt": "Hay una sola porción de torta y dos hambrientos. ¿Qué pregunta Jana?",
+       "options": [
+        {
+         "text": "Wer isst den Kuchen, Paul oder Leo?",
+         "correct": true
+        },
+        {
+         "text": "Wer isst den Kuchen, Paul denn Leo?",
+         "rule": "Ese conector introduce un motivo, y acá hay que elegir."
+        },
+        {
+         "text": "Wer isst den Kuchen, Paul aber Leo?",
+         "rule": "Ese conector contrasta dos ideas, y acá hay que elegir."
+        }
+       ],
+       "dims": {
+        "konn": "oder"
+       },
+       "reviewed": true,
+       "words": [
+        "Kuchen"
+       ]
+      },
+      {
+       "id": "u6t1-2-se-verb",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "prompt": "Jana escribe a casa. Tiene un error.",
+       "tokens": [
+        "Das",
+        "Wetter",
+        "ist",
+        "schlecht,",
+        "denn",
+        "wir",
+        "haben",
+        "viel",
+        "Spaß!"
+       ],
+       "wrong": 4,
+       "corrections": [
+        "aber",
+        "doch"
+       ],
+       "rule": "Ese conector da el motivo: nadie se divierte por el mal tiempo; las dos ideas chocan.",
+       "dims": {
+        "konn": "aber"
+       },
+       "reviewed": true,
+       "words": [
+        "haben"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-denn",
+       "type": "order",
+       "tag": "a1.konnektor.position",
+       "prompt": "Ustedes se quedan en la carpa; el motivo es la lluvia. Empezá por *wir*.",
+       "chunks": [
+        "es",
+        "wir",
+        "denn",
+        "bleiben",
+        "im Zelt,",
+        "regnet"
+       ],
+       "answers": [
+        [
+         "wir",
+         "bleiben",
+         "im Zelt,",
+         "denn",
+         "es",
+         "regnet"
+        ]
+       ],
+       "dims": {
+        "konn": "denn"
+       },
+       "reviewed": true,
+       "words": [
+        "bleiben",
+        "Zelt"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-morgen",
+       "type": "order",
+       "tag": "a1.konnektor.position",
+       "prompt": "Hoy llueve; contrastá con mañana. Empezá cada parte por el momento.",
+       "chunks": [
+        "die Sonne",
+        "aber",
+        "heute",
+        "scheint",
+        "regnet es,",
+        "morgen"
+       ],
+       "answers": [
+        [
+         "heute",
+         "regnet es,",
+         "aber",
+         "morgen",
+         "scheint",
+         "die Sonne"
+        ]
+       ],
+       "dims": {
+        "konn": "aber"
+       },
+       "reviewed": true,
+       "words": [
+        "Sonne"
+       ]
+      },
+      {
+       "id": "u6t1-2-ch-position",
+       "type": "choice",
+       "tag": "a1.konnektor.position",
+       "prompt": "Tom toca y Lea canta. ¿Cuál está bien ordenada?",
+       "options": [
+        {
+         "text": "Tom spielt Gitarre und Lea singt.",
+         "correct": true
+        },
+        {
+         "text": "Tom spielt Gitarre und singt Lea.",
+         "rule": "El conector no ocupa lugar: falta algo en el primer puesto, antes del verbo."
+        },
+        {
+         "text": "Tom Gitarre spielt und Lea singt.",
+         "rule": "La segunda parte está bien; en la primera, el verbo no está en el segundo lugar."
+        }
+       ],
+       "dims": {
+        "konn": "und"
+       },
+       "reviewed": true,
+       "words": [
+        "Gitarre"
+       ]
+      },
+      {
+       "id": "u6t1-2-se-wahl",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "prompt": "Lea pregunta por el desayuno; hay una sola taza. Tiene un error.",
+       "tokens": [
+        "Was",
+        "möchtest",
+        "du,",
+        "Tee",
+        "denn",
+        "Kaffee?"
+       ],
+       "wrong": 4,
+       "corrections": [
+        "oder"
+       ],
+       "rule": "Ese conector introduce un motivo: Lea te da a elegir.",
+       "dims": {
+        "konn": "oder"
+       },
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "Tee"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-oder",
+       "type": "order",
+       "tag": "a1.konnektor.position",
+       "prompt": "Preguntale a Mia: ¿viene con ustedes o se queda? Empezá por *kommst*.",
+       "chunks": [
+        "bleibst",
+        "oder",
+        "kommst",
+        "du",
+        "du mit",
+        "hier"
+       ],
+       "answers": [
+        [
+         "kommst",
+         "du mit",
+         "oder",
+         "bleibst",
+         "du",
+         "hier"
+        ]
+       ],
+       "dims": {
+        "konn": "oder"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-2-se-ist",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "prompt": "Mia mira el cielo y suma malas noticias. Tiene un error.",
+       "tokens": [
+        "Der",
+        "Himmel",
+        "ist",
+        "grau",
+        "oder",
+        "der",
+        "Wind",
+        "ist",
+        "auch",
+        "kalt."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "und"
+       ],
+       "rule": "Ese conector da a elegir, y el *auch* muestra que Mia suma.",
+       "dims": {
+        "konn": "und"
+       },
+       "reviewed": true,
+       "words": [
+        "Wind",
+        "Himmel"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-hunger",
+       "type": "order",
+       "tag": "a1.konnektor.position",
+       "prompt": "Paul cocina; el motivo es que tiene hambre. Empezá por *Paul*.",
+       "chunks": [
+        "er",
+        "Hunger",
+        "Paul",
+        "denn",
+        "kocht,",
+        "hat"
+       ],
+       "answers": [
+        [
+         "Paul",
+         "kocht,",
+         "denn",
+         "er",
+         "hat",
+         "Hunger"
+        ]
+       ],
+       "dims": {
+        "konn": "denn"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-2-se-weil",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "prompt": "Tom explica por qué hace ruido a las tres de la mañana. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "spiele",
+        "Gitarre,",
+        "aber",
+        "ich",
+        "kann",
+        "nicht",
+        "schlafen."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "denn"
+       ],
+       "rule": "Ese conector contrasta: Tom toca justamente a causa del insomnio.",
+       "dims": {
+        "konn": "denn"
+       },
+       "reviewed": true,
+       "words": [
+        "schlafen",
+        "Gitarre",
+        "Spiel"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-singen",
+       "type": "order",
+       "tag": "a1.konnektor",
+       "prompt": "Contá las dos cosas que hace Lea: primero cocina, después canta. No repitas el sujeto.",
+       "chunks": [
+        "singt",
+        "Lea",
+        "und",
+        "kocht"
+       ],
+       "answers": [
+        [
+         "Lea",
+         "kocht",
+         "und",
+         "singt"
+        ]
+       ],
+       "dims": {
+        "konn": "und"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-2-ord-boot",
+       "type": "order",
+       "tag": "a1.konnektor.position",
+       "reserve": true,
+       "prompt": "El lago es lindo; contrastá con la temperatura del agua. Empezá por *der See*.",
+       "chunks": [
+        "das Wasser",
+        "ist schön,",
+        "der See",
+        "kalt",
+        "aber",
+        "ist"
+       ],
+       "answers": [
+        [
+         "der See",
+         "ist schön,",
+         "aber",
+         "das Wasser",
+         "ist",
+         "kalt"
+        ]
+       ],
+       "dims": {
+        "konn": "aber"
+       },
+       "reviewed": true,
+       "words": [
+        "Wasser",
+        "See"
+       ]
+      },
+      {
+       "id": "u6t1-2-se-arzt",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "reserve": true,
+       "prompt": "Paul dice adónde va y por qué. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "gehe",
+        "zum",
+        "Arzt,",
+        "aber",
+        "ich",
+        "habe",
+        "Fieber."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "denn"
+       ],
+       "rule": "Ese conector contrasta: la fiebre es la causa de la visita, no una sorpresa.",
+       "dims": {
+        "konn": "denn"
+       },
+       "reviewed": true,
+       "words": [
+        "Arzt"
+       ]
+      },
+      {
+       "id": "u6t1-2-ord-pizza",
+       "type": "order",
+       "tag": "a1.konnektor.position",
+       "reserve": true,
+       "prompt": "Preguntá al grupo: ¿cocinamos o pedimos pizza? Empezá por *kochen*.",
+       "chunks": [
+        "wir",
+        "bestellen",
+        "oder",
+        "kochen",
+        "wir Pizza"
+       ],
+       "answers": [
+        [
+         "kochen",
+         "wir",
+         "oder",
+         "bestellen",
+         "wir Pizza"
+        ]
+       ],
+       "dims": {
+        "konn": "oder"
+       },
+       "reviewed": true,
+       "words": [
+        "kochen"
+       ]
+      },
+      {
+       "id": "u6t1-2-se-stiefel",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "reserve": true,
+       "prompt": "Jana hace el inventario: una buena noticia y, en contraste, una mala. Tiene un error.",
+       "tokens": [
+        "Wir",
+        "haben",
+        "Stiefel,",
+        "oder",
+        "wir",
+        "haben",
+        "keinen",
+        "Regenschirm."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "aber",
+        "doch"
+       ],
+       "rule": "Ese conector da a elegir: acá hay una buena noticia contra una mala.",
+       "dims": {
+        "konn": "aber"
+       },
+       "reviewed": true,
+       "words": [
+        "haben",
+        "Regenschirm",
+        "Stiefel"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Im Kontext anwenden",
+     "scene": {
+      "title": "Pauls Reiseblog",
+      "context": "Sábado · 21:00 · Paul escribe con una linterna en la boca; tiene cuatro lectores, y tres están en la carpa"
+     },
+     "exercises": [
+      {
+       "id": "u6t1-3-read-blog",
+       "type": "reading",
+       "title": "Tag zwei am See",
+       "text": "Hallo, Leute!\nHeute regnet es wieder, aber wir haben gute Laune. Tom spielt Gitarre und Lea singt. Mia ist nicht hier, denn sie kauft im Dorf einen Regenschirm. Mein Zelt ist nass, denn es hat ein Loch. Jetzt schlafe ich bei Leo. Er sagt, ich spreche nachts, aber das glaube ich nicht. Morgen scheint die Sonne! Schwimmen wir dann oder gehen wir in den Wald? Ich möchte schwimmen, aber Jana findet den See zu kalt.\nEuer Paul\n",
+       "questions": [
+        {
+         "tag": "a1.konnektor",
+         "prompt": "Warum ist Pauls Zelt nass?",
+         "answers": [
+          "Es hat ein Loch",
+          "Das Zelt hat ein Loch",
+          "Denn es hat ein Loch",
+          "Sein Zelt hat ein Loch",
+          "Das Zelt ist nass, denn es hat ein Loch",
+          "Es ist nass, denn es hat ein Loch",
+          "Weil es ein Loch hat"
+         ],
+         "dims": {
+          "konn": "denn"
+         }
+        },
+        {
+         "tag": "a1.konnektor",
+         "prompt": "Warum ist Mia nicht da?",
+         "options": [
+          {
+           "text": "Sie ist nicht da, denn sie kauft einen Regenschirm.",
+           "correct": true
+          },
+          {
+           "text": "Sie ist nicht da, aber sie kauft einen Regenschirm.",
+           "rule": "Ese conector contrasta, y la pregunta pide un motivo."
+          },
+          {
+           "text": "Sie ist nicht da, denn sie schläft bei Leo.",
+           "rule": "El conector está bien, pero el que duerme ahí es otro: releé el blog."
+          }
+         ],
+         "dims": {
+          "konn": "denn"
+         }
+        },
+        {
+         "tag": "a1.konnektor",
+         "prompt": "Was macht Lea?",
+         "answers": [
+          "Sie singt",
+          "Lea singt",
+          "Singen"
+         ],
+         "dims": {
+          "konn": "und"
+         }
+        },
+        {
+         "tag": "a1.konnektor.position",
+         "prompt": "Was sagt Paul über morgen?",
+         "options": [
+          {
+           "text": "Er möchte schwimmen, aber Jana findet das Wasser zu kalt.",
+           "correct": true
+          },
+          {
+           "text": "Er möchte schwimmen, aber findet Jana das Wasser zu kalt.",
+           "rule": "El conector no ocupa lugar: falta algo en el primer puesto, antes del verbo."
+          },
+          {
+           "text": "Er möchte schlafen, denn morgen regnet es.",
+           "rule": "El orden está bien, pero Paul dice otra cosa del tiempo: releé el final."
+          }
+         ],
+         "dims": {
+          "konn": "aber"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Wasser",
+        "sein",
+        "haben",
+        "gehen",
+        "Sonne",
+        "schwimmen",
+        "schlafen",
+        "Gitarre",
+        "Regenschirm",
+        "See",
+        "Wald",
+        "Zelt",
+        "Dorf"
+       ]
+      },
+      {
+       "id": "u6t1-3-tr-pero",
+       "type": "translate",
+       "tag": "a1.konnektor.position",
+       "from": "es",
+       "source": "Llueve, pero vamos al lago.",
+       "answers": [
+        "Es regnet, aber wir gehen zum See.",
+        "Es regnet, doch wir gehen zum See.",
+        "Es regnet, aber wir fahren zum See.",
+        "Es regnet, aber wir gehen an den See.",
+        "Es regnet, aber wir fahren an den See."
+       ],
+       "dims": {
+        "konn": "aber"
+       },
+       "errors": [
+        {
+         "answer": "Es regnet, aber gehen wir zum See.",
+         "rule": "El conector no ocupa lugar: falta algo en el primer puesto, antes del verbo."
+        },
+        {
+         "answer": "Es regnet, denn wir gehen zum See.",
+         "rule": "Ese conector da un motivo: la lluvia no viene porque ustedes vayan al lago."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "gehen",
+        "fahren",
+        "See"
+       ]
+      },
+      {
+       "id": "u6t1-3-se-mia",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "prompt": "Mia escribe desde el pueblo. Tiene un error.",
+       "tokens": [
+        "Der",
+        "Regenschirm",
+        "ist",
+        "teuer,",
+        "denn",
+        "ich",
+        "brauche",
+        "ihn."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "aber",
+        "doch"
+       ],
+       "rule": "Ese conector da un motivo: no es caro porque Mia lo necesite; las dos ideas chocan.",
+       "dims": {
+        "konn": "aber"
+       },
+       "reviewed": true,
+       "words": [
+        "Regenschirm"
+       ]
+      },
+      {
+       "id": "u6t1-3-tr-because",
+       "type": "translate",
+       "tag": "a1.konnektor.position",
+       "from": "en",
+       "source": "I'm staying here because I'm tired.",
+       "answers": [
+        "Ich bleibe hier, denn ich bin müde.",
+        "Ich bleibe hier, weil ich müde bin."
+       ],
+       "dims": {
+        "konn": "denn"
+       },
+       "errors": [
+        {
+         "answer": "Ich bleibe hier, denn ich müde bin.",
+         "rule": "Con este conector el verbo no se va al final: queda segundo, como siempre."
+        },
+        {
+         "answer": "Ich bleibe hier, denn bin ich müde.",
+         "rule": "El conector no ocupa lugar: falta algo en el primer puesto, antes del verbo."
+        },
+        {
+         "answer": "Ich bleibe hier, denn bin müde.",
+         "rule": "Con este conector el sujeto se repite siempre, aunque sea el mismo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-3-se-jana",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "prompt": "Jana pregunta por el plan del domingo. Tiene un error.",
+       "tokens": [
+        "Gehen",
+        "wir",
+        "morgen",
+        "in",
+        "den",
+        "Wald",
+        "aber",
+        "bleiben",
+        "wir",
+        "am",
+        "See?"
+       ],
+       "wrong": 6,
+       "corrections": [
+        "oder"
+       ],
+       "rule": "Ese conector contrasta: Jana ofrece dos planes para elegir uno.",
+       "dims": {
+        "konn": "oder"
+       },
+       "reviewed": true,
+       "words": [
+        "gehen",
+        "bleiben",
+        "See",
+        "Wald"
+       ]
+      },
+      {
+       "id": "u6t1-3-tr-y",
+       "type": "translate",
+       "tag": "a1.konnektor",
+       "from": "es",
+       "source": "Paul cocina y Lea canta.",
+       "answers": [
+        "Paul kocht und Lea singt.",
+        "Paul kocht, und Lea singt."
+       ],
+       "dims": {
+        "konn": "und"
+       },
+       "errors": [
+        {
+         "answer": "Paul kocht und singt Lea.",
+         "rule": "El conector no ocupa lugar: falta algo en el primer puesto, antes del verbo."
+        },
+        {
+         "answer": "Paul kocht oder Lea singt.",
+         "rule": "Ese conector da a elegir, y acá pasan las dos cosas."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-3-se-tom",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "prompt": "Tom deja un comentario en el blog. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "singe",
+        "nicht,",
+        "oder",
+        "ich",
+        "habe",
+        "Halsschmerzen."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "denn"
+       ],
+       "rule": "Ese conector da a elegir: el dolor de garganta es el motivo.",
+       "dims": {
+        "konn": "denn"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-3-tr-or",
+       "type": "translate",
+       "tag": "a1.konnektor.position",
+       "from": "en",
+       "source": "Are you sleeping or reading? (to a friend)",
+       "answers": [
+        "Schläfst du oder liest du?",
+        "Schläfst du oder liest du gerade?",
+        "Schläfst oder liest du?"
+       ],
+       "dims": {
+        "konn": "oder"
+       },
+       "errors": [
+        {
+         "answer": "Schläfst du oder du liest?",
+         "rule": "La segunda parte también es una pregunta: el verbo va antes del sujeto."
+        },
+        {
+         "answer": "Schläfst du und liest du?",
+         "rule": "Ese conector suma, y la pregunta da a elegir."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-3-se-leser",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "prompt": "La mamá de Paul comenta el blog. Tiene un error.",
+       "tokens": [
+        "Lieber",
+        "Paul,",
+        "iss",
+        "viel",
+        "Suppe",
+        "denn",
+        "trag",
+        "auch",
+        "einen",
+        "Pullover!"
+       ],
+       "wrong": 5,
+       "corrections": [
+        "und"
+       ],
+       "rule": "Ese conector da un motivo: con *auch*, la mamá suma un consejo a otro.",
+       "dims": {
+        "konn": "und"
+       },
+       "reviewed": true,
+       "words": [
+        "Suppe",
+        "Pullover"
+       ]
+      },
+      {
+       "id": "u6t1-3-se-kalt",
+       "type": "spot-error",
+       "tag": "a1.konnektor",
+       "reserve": true,
+       "prompt": "Lea contesta desde su bolsa de dormir. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "trage",
+        "zwei",
+        "Pullover,",
+        "oder",
+        "die",
+        "Nacht",
+        "ist",
+        "kalt."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "denn"
+       ],
+       "rule": "Ese conector da a elegir: la noche fría es el motivo de los dos pulóveres.",
+       "dims": {
+        "konn": "denn"
+       },
+       "reviewed": true,
+       "words": [
+        "Nacht",
+        "Pullover"
+       ]
+      },
+      {
+       "id": "u6t1-3-tr-porque",
+       "type": "translate",
+       "tag": "a1.konnektor.position",
+       "reserve": true,
+       "from": "es",
+       "source": "Mia come mucho porque tiene hambre.",
+       "answers": [
+        "Mia isst viel, denn sie hat Hunger.",
+        "Mia isst viel, weil sie Hunger hat."
+       ],
+       "dims": {
+        "konn": "denn"
+       },
+       "errors": [
+        {
+         "answer": "Mia isst viel, denn hat Hunger.",
+         "rule": "Con este conector el sujeto se repite siempre, aunque sea el mismo."
+        },
+        {
+         "answer": "Mia isst viel, denn sie Hunger hat.",
+         "rule": "Con este conector el verbo no se va al final: queda segundo, como siempre."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-3-tr-but",
+       "type": "translate",
+       "tag": "a1.konnektor.position",
+       "reserve": true,
+       "from": "en",
+       "source": "The lake is beautiful, but the water is cold.",
+       "answers": [
+        "Der See ist schön, aber das Wasser ist kalt.",
+        "Der See ist schön, doch das Wasser ist kalt.",
+        "Der See ist wunderschön, aber das Wasser ist kalt."
+       ],
+       "dims": {
+        "konn": "aber"
+       },
+       "errors": [
+        {
+         "answer": "Der See ist schön, aber ist das Wasser kalt.",
+         "rule": "El conector no ocupa lugar: falta algo en el primer puesto, antes del verbo."
+        },
+        {
+         "answer": "Der See ist schön, denn das Wasser ist kalt.",
+         "rule": "Ese conector da un motivo: el frío no es lo que hace lindo al lago."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Wasser",
+        "See"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Angeleitet produzieren",
+     "scene": {
+      "title": "Endlich Sonne",
+      "context": "Domingo · 10:00 · salió el sol y nadie encuentra los sombreros; Paul los usó para tapar el agujero"
+     },
+     "field": "wetter",
+     "exercises": [
+      {
+       "id": "u6t1-4-sit-fruehstueck",
+       "type": "situation",
+       "scene": {
+        "title": "Frühstück am See",
+        "context": "10:05 · Lea reparte lo que queda; no es mucho"
+       },
+       "prompt": "Completá con el conector que corresponde.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Guten Morgen! Es gibt nur noch ein Ei. Nimmst du das Ei ___ den Käse?"
+        },
+        {
+         "who": "me",
+         "text": "Den Käse, bitte. Haben wir Brot?"
+        },
+        {
+         "who": "them",
+         "text": "Ja, aber es ist nass."
+        },
+        {
+         "who": "me",
+         "text": "Dann esse ich nur Käse, ___ nasses Brot mag ich nicht."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.konnektor",
+         "answers": [
+          "oder"
+         ],
+         "dims": {
+          "konn": "oder"
+         },
+         "errors": [
+          {
+           "answer": "und",
+           "rule": "Ese conector suma, y Lea te hace elegir."
+          },
+          {
+           "answer": "aber",
+           "rule": "Ese conector contrasta, y Lea te hace elegir."
+          }
+         ]
+        },
+        {
+         "tag": "a1.konnektor",
+         "answers": [
+          "denn"
+         ],
+         "dims": {
+          "konn": "denn"
+         },
+         "errors": [
+          {
+           "answer": "aber",
+           "rule": "Ese conector contrasta: acá explicás por qué comés solo queso."
+          },
+          {
+           "answer": "weil",
+           "rule": "El sentido está bien, pero ese conector manda el verbo al final, y acá quedó segundo."
+          },
+          {
+           "answer": "oder",
+           "rule": "Ese conector da a elegir: acá explicás por qué comés solo queso."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Brot",
+        "Käse",
+        "Ei",
+        "haben"
+       ]
+      },
+      {
+       "id": "u6t1-4-tf-aber",
+       "type": "transform",
+       "tag": "a1.konnektor.position",
+       "source": "Die Sonne scheint. Es ist kalt.",
+       "instruction": "Verbinde die Sätze mit *aber*.",
+       "answers": [
+        "Die Sonne scheint, aber es ist kalt.",
+        "Es ist kalt, aber die Sonne scheint."
+       ],
+       "dims": {
+        "konn": "aber"
+       },
+       "errors": [
+        {
+         "answer": "Die Sonne scheint, aber ist es kalt.",
+         "rule": "El conector no ocupa lugar: falta algo en el primer puesto, antes del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Sonne"
+       ]
+      },
+      {
+       "id": "u6t1-4-tf-denn",
+       "type": "transform",
+       "tag": "a1.konnektor.position",
+       "source": "Paul ist müde. Er geht ins Zelt.",
+       "instruction": "Verbinde die Sätze mit *denn*. Beginne mit *Paul geht*.",
+       "answers": [
+        "Paul geht ins Zelt, denn er ist müde."
+       ],
+       "dims": {
+        "konn": "denn"
+       },
+       "errors": [
+        {
+         "answer": "Paul geht ins Zelt, denn er müde ist.",
+         "rule": "Con este conector el verbo no se va al final: queda segundo, como siempre."
+        },
+        {
+         "answer": "Paul geht ins Zelt, denn ist müde.",
+         "rule": "Con este conector el sujeto se repite siempre, aunque sea el mismo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Zelt"
+       ]
+      },
+      {
+       "id": "u6t1-4-gap-und",
+       "type": "gap",
+       "tag": "a1.konnektor",
+       "context": "Jana cuenta todo lo que ve por la ventana de la carpa; nada le molesta.",
+       "text": "Die Sonne scheint ___ der Himmel ist auch blau!",
+       "answers": [
+        "und"
+       ],
+       "dims": {
+        "konn": "und"
+       },
+       "errors": [
+        {
+         "answer": "aber",
+         "rule": "Ese conector contrasta, y acá las dos noticias son buenas."
+        },
+        {
+         "answer": "oder",
+         "rule": "Ese conector da a elegir, y acá Jana suma."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Sonne",
+        "Himmel"
+       ]
+      },
+      {
+       "id": "u6t1-4-sit-wasser",
+       "type": "situation",
+       "scene": {
+        "title": "Ins Wasser?",
+        "context": "11:30 · Tom ya está adentro y jura que no está fría; tiene los labios azules"
+       },
+       "prompt": "Completá con el conector que corresponde.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Komm rein, Leo! Das Wasser ist super!"
+        },
+        {
+         "who": "me",
+         "text": "Ich möchte schon, ___ es ist zu kalt für mich."
+        },
+        {
+         "who": "them",
+         "text": "Ach was! Warum zitterst du denn?"
+        },
+        {
+         "who": "me",
+         "text": "Ich zittere, ___ ich sehe dich im Wasser!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.konnektor",
+         "answers": [
+          "aber",
+          "doch"
+         ],
+         "dims": {
+          "konn": "aber"
+         },
+         "errors": [
+          {
+           "answer": "denn",
+           "rule": "Ese conector da un motivo: el frío va en contra de tus ganas."
+          },
+          {
+           "answer": "oder",
+           "rule": "Ese conector da a elegir: el frío va en contra de tus ganas."
+          }
+         ]
+        },
+        {
+         "tag": "a1.konnektor",
+         "answers": [
+          "denn"
+         ],
+         "dims": {
+          "konn": "denn"
+         },
+         "errors": [
+          {
+           "answer": "aber",
+           "rule": "Ese conector contrasta, y Tom preguntó por qué."
+          },
+          {
+           "answer": "weil",
+           "rule": "El sentido está bien, pero ese conector manda el verbo al final, y acá quedó segundo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Wasser"
+       ]
+      },
+      {
+       "id": "u6t1-4-tf-oder",
+       "type": "transform",
+       "tag": "a1.konnektor.position",
+       "source": "Schwimmst du? Liest du ein Buch?",
+       "instruction": "Verbinde die Fragen mit *oder*.",
+       "answers": [
+        "Schwimmst du oder liest du ein Buch?",
+        "Liest du ein Buch oder schwimmst du?"
+       ],
+       "dims": {
+        "konn": "oder"
+       },
+       "errors": [
+        {
+         "answer": "Schwimmst du oder du liest ein Buch?",
+         "rule": "La segunda parte también es una pregunta: el verbo va antes del sujeto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Buch"
+       ]
+      },
+      {
+       "id": "u6t1-4-gap-verb",
+       "type": "gap",
+       "tag": "a1.konnektor.position",
+       "context": "Mia no quiere entrar al agua. Completá con las dos palabras: el sujeto *sie* y el verbo *haben*.",
+       "text": "Mia bleibt am Strand, denn ___ Angst.",
+       "answers": [
+        "sie hat"
+       ],
+       "dims": {
+        "konn": "denn"
+       },
+       "errors": [
+        {
+         "answer": "hat sie",
+         "rule": "El conector no ocupa lugar: el primer puesto todavía está libre, y el verbo va segundo."
+        },
+        {
+         "answer": "hat",
+         "rule": "Con este conector el sujeto se repite siempre, aunque sea el mismo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "haben",
+        "Strand",
+        "Angst"
+       ]
+      },
+      {
+       "id": "u6t1-4-tf-morgen",
+       "type": "transform",
+       "tag": "a1.konnektor.position",
+       "source": "Heute scheint die Sonne. Morgen regnet es.",
+       "instruction": "Verbinde die Sätze mit *aber*.",
+       "answers": [
+        "Heute scheint die Sonne, aber morgen regnet es.",
+        "Morgen regnet es, aber heute scheint die Sonne."
+       ],
+       "dims": {
+        "konn": "aber"
+       },
+       "errors": [
+        {
+         "answer": "Heute scheint die Sonne, aber morgen es regnet.",
+         "rule": "Después del conector, *morgen* ya ocupa el primer lugar, y el verbo va segundo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Sonne"
+       ]
+      },
+      {
+       "id": "u6t1-4-sit-wald",
+       "type": "situation",
+       "scene": {
+        "title": "Der Weg zurück",
+        "context": "17:00 · Mia guía al grupo por el bosque; es la tercera vez que pasan por el mismo árbol"
+       },
+       "prompt": "Completá con el conector que corresponde (en el segundo hueco, un contraste).",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Gehen wir nach links ___ nach rechts?"
+        },
+        {
+         "who": "me",
+         "text": "Nach links. Den Baum kenne ich!"
+        },
+        {
+         "who": "them",
+         "text": "Ich auch. Bist du sicher?"
+        },
+        {
+         "who": "me",
+         "text": "Nein, ___ ich habe Hunger. Los!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.konnektor",
+         "answers": [
+          "oder"
+         ],
+         "dims": {
+          "konn": "oder"
+         },
+         "errors": [
+          {
+           "answer": "und",
+           "rule": "Ese conector suma, y no se puede ir para los dos lados."
+          },
+          {
+           "answer": "denn",
+           "rule": "Ese conector da un motivo, y Mia pregunta para elegir."
+          }
+         ]
+        },
+        {
+         "tag": "a1.konnektor",
+         "answers": [
+          "aber",
+          "doch"
+         ],
+         "dims": {
+          "konn": "aber"
+         },
+         "errors": [
+          {
+           "answer": "denn",
+           "rule": "Ese conector da un motivo: el hambre no es la causa de la duda, sino que pesa más."
+          },
+          {
+           "answer": "oder",
+           "rule": "Ese conector da a elegir: acá el hambre le gana a la duda."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "gehen",
+        "Baum"
+       ]
+      },
+      {
+       "id": "u6t1-4-tf-und",
+       "type": "transform",
+       "tag": "a1.konnektor",
+       "source": "Tom spielt Gitarre. Lea tanzt.",
+       "instruction": "Verbinde die Sätze mit *und*.",
+       "answers": [
+        "Tom spielt Gitarre und Lea tanzt.",
+        "Lea tanzt und Tom spielt Gitarre."
+       ],
+       "dims": {
+        "konn": "und"
+       },
+       "errors": [
+        {
+         "answer": "Tom spielt Gitarre und tanzt Lea.",
+         "rule": "El conector no ocupa lugar: falta algo en el primer puesto, antes del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Gitarre"
+       ]
+      },
+      {
+       "id": "u6t1-4-gap-aber",
+       "type": "gap",
+       "tag": "a1.konnektor",
+       "context": "Balance del fin de semana según Paul.",
+       "text": "Mein Zelt ist kaputt, ___ ich bin glücklich!",
+       "answers": [
+        "aber",
+        "doch"
+       ],
+       "dims": {
+        "konn": "aber"
+       },
+       "errors": [
+        {
+         "answer": "denn",
+         "rule": "Ese conector da un motivo, y acá una mala noticia choca con una buena."
+        },
+        {
+         "answer": "oder",
+         "rule": "Ese conector da a elegir, y acá las dos cosas son ciertas."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Zelt"
+       ]
+      },
+      {
+       "id": "u6t1-4-sit-abfahrt",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Abfahrt",
+        "context": "19:00 · seis personas, un auto y la carpa mojada de Paul"
+       },
+       "prompt": "Completá con el conector que corresponde.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Warum fährst du mit dem Zug?"
+        },
+        {
+         "who": "me",
+         "text": "Ich nehme den Zug, ___ das Auto ist voll."
+        },
+        {
+         "who": "them",
+         "text": "Stimmt. Und mein Zelt? Nimmst du es mit?"
+        },
+        {
+         "who": "me",
+         "text": "Ich helfe gern, ___ dein Zelt nehme ich nicht!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.konnektor",
+         "answers": [
+          "denn"
+         ],
+         "dims": {
+          "konn": "denn"
+         },
+         "errors": [
+          {
+           "answer": "aber",
+           "rule": "Ese conector contrasta, y te preguntaron por qué."
+          },
+          {
+           "answer": "weil",
+           "rule": "El sentido está bien, pero ese conector manda el verbo al final, y acá quedó segundo."
+          }
+         ]
+        },
+        {
+         "tag": "a1.konnektor",
+         "answers": [
+          "aber",
+          "doch"
+         ],
+         "dims": {
+          "konn": "aber"
+         },
+         "errors": [
+          {
+           "answer": "denn",
+           "rule": "Ese conector da un motivo: la negativa choca con el ofrecimiento."
+          },
+          {
+           "answer": "oder",
+           "rule": "Ese conector da a elegir: acá la negativa choca con el ofrecimiento."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Zug",
+        "Auto",
+        "Zelt"
+       ]
+      },
+      {
+       "id": "u6t1-4-tf-hunger",
+       "type": "transform",
+       "tag": "a1.konnektor.position",
+       "reserve": true,
+       "source": "Wir haben Hunger. Wir kochen Nudeln.",
+       "instruction": "Verbinde die Sätze mit *denn*. Beginne mit *Wir kochen*.",
+       "answers": [
+        "Wir kochen Nudeln, denn wir haben Hunger."
+       ],
+       "dims": {
+        "konn": "denn"
+       },
+       "errors": [
+        {
+         "answer": "Wir kochen Nudeln, denn haben wir Hunger.",
+         "rule": "El conector no ocupa lugar: falta algo en el primer puesto, antes del verbo."
+        },
+        {
+         "answer": "Wir kochen Nudeln, denn wir Hunger haben.",
+         "rule": "Con este conector el verbo no se va al final: queda segundo, como siempre."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "haben",
+        "kochen",
+        "Nudel"
+       ]
+      },
+      {
+       "id": "u6t1-4-gap-oder",
+       "type": "gap",
+       "tag": "a1.konnektor",
+       "reserve": true,
+       "context": "Queda un solo asiento adelante, y Jana pregunta quién lo quiere.",
+       "text": "Wer sitzt vorne, du ___ Mia?",
+       "answers": [
+        "oder"
+       ],
+       "dims": {
+        "konn": "oder"
+       },
+       "errors": [
+        {
+         "answer": "und",
+         "rule": "Ese conector suma, y hay un solo asiento."
+        },
+        {
+         "answer": "aber",
+         "rule": "Ese conector contrasta, y Jana pide elegir."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Freies Schreiben",
+     "scene": {
+      "title": "Dein Blog",
+      "context": "Lunes · 20:00 · Paul te presta su blog por un día; promete no corregir nada"
+     },
+     "exercises": [
+      {
+       "id": "u6t1-5-wg-plan",
+       "type": "writing-guided",
+       "topic": "a1.u6.t1",
+       "prompt": "Escribile a Mia: querés hacer algo el sábado, pero no sabés qué. Proponé y explicá.",
+       "constraints": [
+        "Usá los cuatro conectores: *und*, *aber*, *oder* y *denn*.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Para proponer dos cosas: *Gehen wir … oder …?*",
+        "Después de *denn* va siempre el sujeto o algo en el primer lugar, y después el verbo."
+       ],
+       "checklist": [
+        "Hay coma antes de *aber* y de *denn*.",
+        "Ningún verbo quedó pegado al conector (salvo en las preguntas o si omití el sujeto).",
+        "Mia sabe entre qué tiene que elegir."
+       ],
+       "model": "Hallo Mia! Am Samstag habe ich Zeit und Jana kommt auch. Gehen wir ins Kino oder fahren wir zum See? Ich möchte gern schwimmen, denn es ist warm. Der See ist schön, aber er ist weit weg. Was denkst du? Dein Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-5-wg-absage",
+       "type": "writing-guided",
+       "topic": "a1.u6.t1",
+       "prompt": "Tom y Lea te invitan a otro fin de semana de camping. No podés, o no querés: contestales con amabilidad.",
+       "constraints": [
+        "Al menos dos motivos con *denn*.",
+        "Al menos un *aber* que salve la amistad."
+       ],
+       "tips": [
+        "Para agradecer: *Vielen Dank für die Einladung!*",
+        "Para el no: *Ich kann nicht kommen, denn…*"
+       ],
+       "checklist": [
+        "Después de cada *denn*, el verbo está en el segundo lugar.",
+        "Repetí el sujeto después de *denn*.",
+        "Tom y Lea me van a volver a invitar."
+       ],
+       "model": "Hallo ihr zwei! Vielen Dank für die Einladung! Ich kann am Wochenende nicht kommen, denn ich muss arbeiten. Das ist schade, denn ich mag den See. Aber im August habe ich Zeit! Fahren wir dann oder habt ihr andere Pläne? Viel Spaß und viele Grüße von Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t1-5-wf-blog",
+       "type": "writing-free",
+       "topic": "a1.u6.t1",
+       "prompt": "Escribí una entrada de blog sobre un lugar que te encanta aunque tenga defectos: qué tiene, qué le falta, por qué volvés.",
+       "tips": [
+        "Alterná virtudes y defectos con *aber*, y explicá con *denn*.",
+        "Podés empezar la segunda parte por el momento: *…, aber im Winter ist es kalt.*"
+       ],
+       "checklist": [
+        "Usé al menos tres conectores distintos.",
+        "Revisé el lugar del verbo después de cada uno.",
+        "No todas las oraciones son cortas."
+       ],
+       "model": "Mein Lieblingsort ist ein Café am Hafen. Der Kaffee ist nicht gut und die Stühle sind alt, aber ich bin gern dort. Im Sommer ist es laut, denn viele Touristen kommen. Im Winter ist es ruhig und ich lese dort. Ich gehe jeden Sonntag ins Café, denn der Kellner kennt meinen Namen.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a1.u6.t2",
+   "tags": [
+    "a1.perfekt",
+    "a1.perfekt.aux"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Para contar lo que pasó, el alemán hablado usa dos piezas: *haben* o *sein* en el segundo lugar y el participio al final. *Ich habe Pizza gegessen.*",
+     "Participio regular: *ge- + raíz + -t* (*machen → gemacht*). Irregular: *ge- … -en*, a veces con otra vocal (*trinken → getrunken*).",
+     "Con *be-* y *ver-* no hay *ge-*: *besuchen → besucht*, *vergessen → vergessen*. Tampoco con *-ieren*: *probiert*.",
+     "Casi todo va con *haben*. Van con *sein* los verbos que te llevan de un lugar a otro (*gehen, fahren, kommen, fliegen*), y también *bleiben* y *sein*."
+    ],
+    "table": {
+     "head": [
+      "Infinitivo",
+      "Participio",
+      "Auxiliar"
+     ],
+     "rows": [
+      [
+       "machen, kaufen, spielen",
+       "*ge*mach*t*, *ge*kauf*t*, *ge*spiel*t*",
+       "haben"
+      ],
+      [
+       "essen, trinken, sehen",
+       "*ge*gess*en*, *ge*trunk*en*, *ge*seh*en*",
+       "haben"
+      ],
+      [
+       "besuchen, verkaufen",
+       "besuch*t*, verkauf*t*",
+       "haben"
+      ],
+      [
+       "gehen, fahren, fliegen",
+       "*ge*gang*en*, *ge*fahr*en*, *ge*flog*en*",
+       "*sein*"
+      ],
+      [
+       "bleiben, sein",
+       "*ge*blieb*en*, *ge*wes*en*",
+       "*sein*"
+      ]
+     ]
+    },
+    "more": [
+     "*Ich habe gegessen* es 'comí' y también 'he comido'. El alemán hablado no los distingue, así que para contar tu fin de semana alcanza con un solo tiempo.",
+     "El inglés engaña: *I have eaten yesterday* está mal; *Ich habe gestern gegessen* es perfecto.",
+     "Con raíz en *-t* o *-d* aparece una *e*, como en presente: *gearbeitet*.",
+     "Los irregulares se aprenden de a uno. Una ayuda es el inglés: *drink, drunk* – *trinken, getrunken*; *see, seen* – *sehen, gesehen*.",
+     "Moverse no alcanza para usar *sein*; hay que ir de un lugar a otro. *Tanzen* en la fiesta es *Ich habe getanzt*: te moviste mucho y seguís en el mismo living.",
+     "Todo lo que sobra va en el medio: *Ich habe gestern mit Paul im Garten Kaffee getrunken.* Los alemanes esperan hasta la última palabra para saber qué hiciste.",
+     "Con *sein* y *haben*, en la charla vas a oír mucho más *ich war* y *ich hatte* que *ich bin gewesen* y *ich habe gehabt*. Los dos son correctos."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Entdecken",
+     "scene": {
+      "title": "Mia ist wieder da",
+      "context": "Lunes · 19:00 · Mia volvió de España con arena en los zapatos y mil trescientas fotos"
+     },
+     "exercises": [
+      {
+       "id": "u6t2-1-det-klammer",
+       "type": "detective",
+       "tag": "a1.perfekt",
+       "sentences": [
+        {
+         "de": "Heute mache ich Fotos. Gestern habe ich auch Fotos gemacht.",
+         "highlight": "gemacht"
+        },
+        {
+         "de": "Heute koche ich Suppe. Gestern habe ich Nudeln gekocht.",
+         "highlight": "gekocht"
+        },
+        {
+         "de": "Heute spielen wir Karten. Gestern haben wir Fußball gespielt.",
+         "highlight": "gespielt"
+        },
+        {
+         "de": "Heute lerne ich Deutsch. Gestern habe ich Spanisch gelernt.",
+         "highlight": "gelernt"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Para el pasado: *haben* en el segundo lugar y, al final, *ge-* + raíz + *-t*.",
+         "correct": true
+        },
+        {
+         "text": "Para el pasado: *haben* al final y el verbo en el segundo lugar."
+        },
+        {
+         "text": "Para el pasado alcanza con agregar *gestern*: el verbo no cambia."
+        },
+        {
+         "text": "Para el pasado: *haben* y el infinitivo al final."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Gestern habe ich ein Buch ___. (kaufen)",
+         "answers": [
+          "gekauft"
+         ],
+         "dims": {
+          "verb": "kaufen"
+         }
+        },
+        {
+         "text": "Wir haben Musik ___. (hören)",
+         "answers": [
+          "gehört"
+         ],
+         "dims": {
+          "verb": "hören"
+         }
+        },
+        {
+         "text": "Mia hat viel ___. (tanzen)",
+         "answers": [
+          "getanzt"
+         ],
+         "dims": {
+          "verb": "tanzen"
+         }
+        }
+       ],
+       "curiosities": [
+        "El *ge-* también existió en inglés antiguo. Se fue gastando hasta desaparecer; en alemán sigue en pie."
+       ],
+       "reviewed": true,
+       "words": [
+        "Suppe",
+        "Karte",
+        "haben",
+        "kaufen",
+        "hören",
+        "Buch",
+        "Musik",
+        "spielen",
+        "tanzen",
+        "Foto",
+        "Nudel"
+       ]
+      },
+      {
+       "id": "u6t2-1-ch-ende",
+       "type": "choice",
+       "tag": "a1.perfekt",
+       "prompt": "Mia cuenta qué comió anoche: paella. ¿Cuál está bien ordenada?",
+       "options": [
+        {
+         "text": "Ich habe gestern Paella gegessen.",
+         "correct": true
+        },
+        {
+         "text": "Ich habe gegessen gestern Paella.",
+         "rule": "El participio cierra la oración: todo lo demás va antes."
+        },
+        {
+         "text": "Ich gestern Paella gegessen habe.",
+         "rule": "El auxiliar va en el segundo lugar, no al final."
+        }
+       ],
+       "dims": {
+        "verb": "essen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-1-det-sein",
+       "type": "detective",
+       "tag": "a1.perfekt.aux",
+       "sentences": [
+        {
+         "de": "Ich bin nach Spanien geflogen.",
+         "highlight": "bin"
+        },
+        {
+         "de": "Wir sind ans Meer gefahren.",
+         "highlight": "sind"
+        },
+        {
+         "de": "Paul ist nach Hause gegangen.",
+         "highlight": "ist"
+        },
+        {
+         "de": "Ich habe Paella gegessen.",
+         "highlight": "habe"
+        },
+        {
+         "de": "Wir haben Musik gehört.",
+         "highlight": "haben"
+        },
+        {
+         "de": "Paul hat ein Eis gekauft.",
+         "highlight": "hat"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los verbos que te llevan de un lugar a otro van con *sein*; los demás, casi siempre con *haben*.",
+         "correct": true
+        },
+        {
+         "text": "Con *ich* va *haben* y con los demás, *sein*."
+        },
+        {
+         "text": "Con *sein* va lo que pasó hace mucho; con *haben*, lo reciente."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Ich ___ zum Strand gelaufen.",
+         "answers": [
+          "bin"
+         ],
+         "dims": {
+          "verb": "laufen"
+         }
+        },
+        {
+         "text": "Ich ___ viel Wasser getrunken.",
+         "answers": [
+          "habe",
+          "hab"
+         ],
+         "dims": {
+          "verb": "trinken"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Wasser",
+        "Spanien",
+        "haben",
+        "Musik",
+        "Eis",
+        "Meer",
+        "Strand"
+       ]
+      },
+      {
+       "id": "u6t2-1-ch-bleiben",
+       "type": "choice",
+       "tag": "a1.perfekt.aux",
+       "prompt": "Un día llovió y Mia se quedó en el hotel.",
+       "options": [
+        {
+         "text": "Ich bin im Hotel geblieben.",
+         "correct": true
+        },
+        {
+         "text": "Ich habe im Hotel geblieben.",
+         "rule": "*bleiben* es una de las excepciones: no hay viaje, y sin embargo no va con *haben*."
+        },
+        {
+         "text": "Ich bin geblieben im Hotel.",
+         "rule": "El auxiliar está bien; el participio cierra la oración."
+        }
+       ],
+       "dims": {
+        "verb": "bleiben"
+       },
+       "reviewed": true,
+       "words": [
+        "Hotel"
+       ]
+      },
+      {
+       "id": "u6t2-1-ch-ge",
+       "type": "choice",
+       "tag": "a1.perfekt",
+       "prompt": "Mia pasó por lo de su tía en Valencia.",
+       "options": [
+        {
+         "text": "Ich habe meine Tante besucht.",
+         "correct": true
+        },
+        {
+         "text": "Ich habe meine Tante gebesucht.",
+         "rule": "Los verbos que empiezan con *be-* ya tienen un prefijo: no suman *ge-*."
+        },
+        {
+         "text": "Ich habe meine Tante besuchen.",
+         "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+        }
+       ],
+       "dims": {
+        "verb": "besuchen"
+       },
+       "reviewed": true,
+       "words": [
+        "besuchen",
+        "Tante"
+       ]
+      },
+      {
+       "id": "u6t2-1-det-en",
+       "type": "detective",
+       "tag": "a1.perfekt",
+       "reserve": true,
+       "sentences": [
+        {
+         "de": "Ich habe einen Film gesehen.",
+         "highlight": "gesehen"
+        },
+        {
+         "de": "Wir haben zwei Bücher gelesen.",
+         "highlight": "gelesen"
+        },
+        {
+         "de": "Paul hat zwölf Stunden geschlafen.",
+         "highlight": "geschlafen"
+        },
+        {
+         "de": "Jana hat Tee getrunken.",
+         "highlight": "getrunken"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los irregulares terminan en *-en*, y algunos cambian la vocal.",
+         "correct": true
+        },
+        {
+         "text": "Los irregulares no llevan *ge-*."
+        },
+        {
+         "text": "Los irregulares terminan en *-t*, como todos."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Ich habe den Film schon ___. (sehen)",
+         "answers": [
+          "gesehen"
+         ],
+         "dims": {
+          "verb": "sehen"
+         }
+        },
+        {
+         "text": "Mia hat im Zug ___. (schlafen)",
+         "answers": [
+          "geschlafen"
+         ],
+         "dims": {
+          "verb": "schlafen"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Tee",
+        "haben",
+        "sehen",
+        "schlafen",
+        "Film",
+        "Buch",
+        "Zug"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Erkennen",
+     "scene": {
+      "title": "1300 Fotos",
+      "context": "Martes · 20:30 · Mia muestra las fotos una por una; van por la cuarenta y Paul ya cierra los ojos"
+     },
+     "exercises": [
+      {
+       "id": "u6t2-2-ord-strand",
+       "type": "order",
+       "tag": "a1.perfekt",
+       "prompt": "Contá qué hizo Mia en la playa. Empezá por ella.",
+       "chunks": [
+        "ein Buch",
+        "Mia",
+        "gelesen",
+        "hat"
+       ],
+       "answers": [
+        [
+         "Mia",
+         "hat",
+         "ein Buch",
+         "gelesen"
+        ]
+       ],
+       "dims": {
+        "verb": "lesen"
+       },
+       "reviewed": true,
+       "words": [
+        "Buch"
+       ]
+      },
+      {
+       "id": "u6t2-2-se-geflogen",
+       "type": "spot-error",
+       "tag": "a1.perfekt.aux",
+       "prompt": "Mia cuenta el viaje. Tiene un error.",
+       "tokens": [
+        "Am",
+        "Montag",
+        "habe",
+        "ich",
+        "nach",
+        "Spanien",
+        "geflogen."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "bin"
+       ],
+       "rule": "Volar te lleva de un lugar a otro: esos verbos no van con *haben*.",
+       "dims": {
+        "verb": "fliegen"
+       },
+       "reviewed": true,
+       "words": [
+        "Spanien"
+       ]
+      },
+      {
+       "id": "u6t2-2-ord-gestern",
+       "type": "order",
+       "tag": "a1.perfekt",
+       "prompt": "Contá qué hicieron ustedes ayer. Empezá por *gestern*.",
+       "chunks": [
+        "wir",
+        "Pizza",
+        "gestern",
+        "gegessen",
+        "haben"
+       ],
+       "answers": [
+        [
+         "gestern",
+         "haben",
+         "wir",
+         "Pizza",
+         "gegessen"
+        ]
+       ],
+       "dims": {
+        "verb": "essen"
+       },
+       "reviewed": true,
+       "words": [
+        "haben"
+       ]
+      },
+      {
+       "id": "u6t2-2-ch-trinken",
+       "type": "choice",
+       "tag": "a1.perfekt",
+       "prompt": "Foto 41: Mia con un vaso enorme de jugo.",
+       "options": [
+        {
+         "text": "Ich habe Saft getrunken.",
+         "correct": true
+        },
+        {
+         "text": "Ich habe Saft getrinkt.",
+         "rule": "*trinken* es irregular: ni la terminación ni la vocal son las de un regular."
+        },
+        {
+         "text": "Ich habe Saft trinken.",
+         "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+        }
+       ],
+       "dims": {
+        "verb": "trinken"
+       },
+       "reviewed": true,
+       "words": [
+        "Saft",
+        "trinken"
+       ]
+      },
+      {
+       "id": "u6t2-2-se-kaufen",
+       "type": "spot-error",
+       "tag": "a1.perfekt",
+       "prompt": "Foto 57: el puesto de sombreros. Tiene un error.",
+       "tokens": [
+        "Hier",
+        "habe",
+        "ich",
+        "drei",
+        "Mützen",
+        "kaufen."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "gekauft"
+       ],
+       "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio.",
+       "dims": {
+        "verb": "kaufen"
+       },
+       "reviewed": true,
+       "words": [
+        "kaufen",
+        "Mütze"
+       ]
+      },
+      {
+       "id": "u6t2-2-ord-gefahren",
+       "type": "order",
+       "tag": "a1.perfekt.aux",
+       "prompt": "Contá adónde fueron. Empezá por *wir*.",
+       "chunks": [
+        "gefahren",
+        "ans Meer",
+        "sind",
+        "wir"
+       ],
+       "answers": [
+        [
+         "wir",
+         "sind",
+         "ans Meer",
+         "gefahren"
+        ]
+       ],
+       "dims": {
+        "verb": "fahren"
+       },
+       "reviewed": true,
+       "words": [
+        "Meer"
+       ]
+      },
+      {
+       "id": "u6t2-2-se-besucht",
+       "type": "spot-error",
+       "tag": "a1.perfekt",
+       "prompt": "Foto 80: una señora con un gato. Tiene un error.",
+       "tokens": [
+        "Am",
+        "Freitag",
+        "habe",
+        "ich",
+        "meine",
+        "Tante",
+        "gebesucht."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "besucht"
+       ],
+       "rule": "Los verbos que empiezan con *be-* ya tienen un prefijo: no suman *ge-*.",
+       "dims": {
+        "verb": "besuchen"
+       },
+       "reviewed": true,
+       "words": [
+        "Tante"
+       ]
+      },
+      {
+       "id": "u6t2-2-ord-frage",
+       "type": "order",
+       "tag": "a1.perfekt",
+       "prompt": "Paul abre un ojo. Preguntale si durmió bien.",
+       "chunks": [
+        "gut",
+        "du",
+        "geschlafen",
+        "hast"
+       ],
+       "answers": [
+        [
+         "hast",
+         "du",
+         "gut",
+         "geschlafen"
+        ]
+       ],
+       "dims": {
+        "verb": "schlafen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-2-ch-tanzen",
+       "type": "choice",
+       "tag": "a1.perfekt.aux",
+       "prompt": "Foto 112: Mia en una fiesta, borrosa.",
+       "options": [
+        {
+         "text": "Ich habe die ganze Nacht getanzt.",
+         "correct": true
+        },
+        {
+         "text": "Ich bin die ganze Nacht getanzt.",
+         "rule": "Bailar es moverse, pero sin ir de un lugar a otro: ese auxiliar no va."
+        },
+        {
+         "text": "Ich habe die ganze Nacht getanzen.",
+         "rule": "El auxiliar está bien; *tanzen* es regular, y esa terminación es de los irregulares."
+        }
+       ],
+       "dims": {
+        "verb": "tanzen"
+       },
+       "reviewed": true,
+       "words": [
+        "Nacht"
+       ]
+      },
+      {
+       "id": "u6t2-2-se-gemacht",
+       "type": "spot-error",
+       "tag": "a1.perfekt",
+       "prompt": "Paul pregunta por la foto 130. Tiene un error.",
+       "tokens": [
+        "Was",
+        "hast",
+        "du",
+        "am",
+        "Samstag",
+        "machst?"
+       ],
+       "wrong": 5,
+       "corrections": [
+        "gemacht"
+       ],
+       "rule": "Esa es la forma del presente con *du*: la persona ya está en el auxiliar, y al final va el participio.",
+       "dims": {
+        "verb": "machen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-2-ord-hause",
+       "type": "order",
+       "tag": "a1.perfekt.aux",
+       "prompt": "Foto 200: Jana ya no está. Contá que se fue a casa, empezando por ella.",
+       "chunks": [
+        "nach Hause",
+        "Jana",
+        "gegangen",
+        "ist"
+       ],
+       "answers": [
+        [
+         "Jana",
+         "ist",
+         "nach Hause",
+         "gegangen"
+        ]
+       ],
+       "dims": {
+        "verb": "gehen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-2-se-geblieben",
+       "type": "spot-error",
+       "tag": "a1.perfekt.aux",
+       "prompt": "Mia explica un día sin fotos. Tiene un error.",
+       "tokens": [
+        "Am",
+        "Mittwoch",
+        "haben",
+        "wir",
+        "im",
+        "Hotel",
+        "geblieben."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "sind"
+       ],
+       "rule": "*bleiben* es una de las excepciones: no hay viaje, y sin embargo no va con *haben*.",
+       "dims": {
+        "verb": "bleiben"
+       },
+       "reviewed": true,
+       "words": [
+        "haben",
+        "Hotel"
+       ]
+      },
+      {
+       "id": "u6t2-2-ord-arbeiten",
+       "type": "order",
+       "tag": "a1.perfekt",
+       "prompt": "Contá por qué Tom no vino: trabajó mucho. Empezá por él.",
+       "chunks": [
+        "gearbeitet",
+        "viel",
+        "Tom",
+        "hat"
+       ],
+       "answers": [
+        [
+         "Tom",
+         "hat",
+         "viel",
+         "gearbeitet"
+        ]
+       ],
+       "dims": {
+        "verb": "arbeiten"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-2-se-gesehen",
+       "type": "spot-error",
+       "tag": "a1.perfekt",
+       "prompt": "Mia, ya sin voz. Tiene un error.",
+       "tokens": [
+        "Jetzt",
+        "habt",
+        "ihr",
+        "alle",
+        "Fotos",
+        "geseht!"
+       ],
+       "wrong": 5,
+       "corrections": [
+        "gesehen"
+       ],
+       "rule": "*sehen* es irregular: esa terminación es de los regulares.",
+       "dims": {
+        "verb": "sehen"
+       },
+       "reviewed": true,
+       "words": [
+        "Foto"
+       ]
+      },
+      {
+       "id": "u6t2-2-ord-postkarte",
+       "type": "order",
+       "tag": "a1.perfekt",
+       "reserve": true,
+       "prompt": "Contá qué escribió Mia. Empezá por ella.",
+       "chunks": [
+        "geschrieben",
+        "Mia",
+        "zehn Postkarten",
+        "hat"
+       ],
+       "answers": [
+        [
+         "Mia",
+         "hat",
+         "zehn Postkarten",
+         "geschrieben"
+        ]
+       ],
+       "dims": {
+        "verb": "schreiben"
+       },
+       "reviewed": true,
+       "words": [
+        "Postkarte"
+       ]
+      },
+      {
+       "id": "u6t2-2-se-gekommen",
+       "type": "spot-error",
+       "tag": "a1.perfekt.aux",
+       "reserve": true,
+       "prompt": "Jana recuerda la vuelta de Mia. Tiene un error.",
+       "tokens": [
+        "Mia",
+        "hat",
+        "am",
+        "Montag",
+        "nach",
+        "Hause",
+        "gekommen."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "ist"
+       ],
+       "rule": "Venir te lleva de un lugar a otro: esos verbos no van con *haben*.",
+       "dims": {
+        "verb": "kommen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-2-ord-vergessen",
+       "type": "order",
+       "tag": "a1.perfekt",
+       "reserve": true,
+       "prompt": "Paul se dio cuenta tarde. Contá qué se olvidó, empezando por él.",
+       "chunks": [
+        "seinen Koffer",
+        "vergessen",
+        "hat",
+        "Paul"
+       ],
+       "answers": [
+        [
+         "Paul",
+         "hat",
+         "seinen Koffer",
+         "vergessen"
+        ]
+       ],
+       "dims": {
+        "verb": "vergessen"
+       },
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "vergessen"
+       ]
+      },
+      {
+       "id": "u6t2-2-se-gehoert",
+       "type": "spot-error",
+       "tag": "a1.perfekt",
+       "reserve": true,
+       "prompt": "Foto 240: un guitarrista en la plaza. Tiene un error.",
+       "tokens": [
+        "Dort",
+        "haben",
+        "wir",
+        "Musik",
+        "gehören."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "gehört"
+       ],
+       "rule": "*hören* es regular: esa terminación es de los irregulares.",
+       "dims": {
+        "verb": "hören"
+       },
+       "curiosities": [
+        "*gehören* existe, y es otro verbo: 'pertenecer'."
+       ],
+       "reviewed": true,
+       "words": [
+        "haben",
+        "Musik",
+        "gehören"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Im Kontext anwenden",
+     "scene": {
+      "title": "Pauls Urlaub",
+      "context": "Miércoles · 18:00 · Paul también viajó, y le escribe a Oma Hilde con lujo de desastres"
+     },
+     "exercises": [
+      {
+       "id": "u6t2-3-read-brief",
+       "type": "reading",
+       "title": "Liebe Oma Hilde",
+       "text": "Liebe Oma,\nich bin wieder zu Hause! Im Juli bin ich mit dem Zug nach Italien gefahren. Leider habe ich meinen Koffer im Zug vergessen. Ich habe dann am Bahnhof eine Hose und zwei Hemden gekauft. In Rom habe ich viel Eis gegessen und die Kirchen gesehen. Am Abend habe ich einen Kochkurs gemacht. Die Lehrerin hat viel gelacht. Am letzten Tag bin ich im Hotel geblieben, denn ich hatte Bauchschmerzen. Zu viel Eis!\nDein Paul\n",
+       "questions": [
+        {
+         "tag": "a1.perfekt.aux",
+         "prompt": "Wohin ist Paul gefahren?",
+         "answers": [
+          "Nach Italien",
+          "Er ist nach Italien gefahren",
+          "Paul ist nach Italien gefahren",
+          "Nach Rom",
+          "Er ist nach Rom gefahren",
+          "Er ist mit dem Zug nach Italien gefahren",
+          "Paul ist mit dem Zug nach Italien gefahren"
+         ],
+         "errors": [
+          {
+           "answer": "Er hat nach Italien gefahren",
+           "rule": "Viajar te lleva de un lugar a otro: esos verbos no van con *haben*."
+          }
+         ],
+         "dims": {
+          "verb": "fahren"
+         }
+        },
+        {
+         "tag": "a1.perfekt",
+         "prompt": "Was hat Paul im Zug vergessen?",
+         "answers": [
+          "Seinen Koffer",
+          "Den Koffer",
+          "Er hat seinen Koffer vergessen",
+          "Paul hat seinen Koffer vergessen",
+          "Er hat den Koffer vergessen",
+          "Er hat seinen Koffer im Zug vergessen",
+          "Er hat im Zug seinen Koffer vergessen"
+         ],
+         "errors": [
+          {
+           "answer": "Er hat seinen Koffer gevergessen",
+           "rule": "Los verbos que empiezan con *ver-* ya tienen un prefijo: no suman *ge-*."
+          }
+         ],
+         "dims": {
+          "verb": "vergessen"
+         }
+        },
+        {
+         "tag": "a1.perfekt",
+         "prompt": "Was hat Paul am Abend gemacht?",
+         "options": [
+          {
+           "text": "Er hat einen Kochkurs gemacht.",
+           "correct": true
+          },
+          {
+           "text": "Er hat gemacht einen Kochkurs.",
+           "rule": "El participio cierra la oración: todo lo demás va antes."
+          },
+          {
+           "text": "Er hat zwei Hemden gekauft.",
+           "rule": "La frase está bien, pero eso fue en la estación: releé la carta."
+          }
+         ],
+         "dims": {
+          "verb": "machen"
+         }
+        },
+        {
+         "tag": "a1.perfekt.aux",
+         "prompt": "Was ist am letzten Tag passiert?",
+         "options": [
+          {
+           "text": "Paul ist im Hotel geblieben.",
+           "correct": true
+          },
+          {
+           "text": "Paul hat im Hotel geblieben.",
+           "rule": "*bleiben* es una de las excepciones: no hay viaje, y sin embargo no va con *haben*."
+          },
+          {
+           "text": "Paul ist nach Rom gefahren.",
+           "rule": "La frase está bien, pero eso fue al principio: releé el final."
+          }
+         ],
+         "dims": {
+          "verb": "bleiben"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "Italien",
+        "Zug",
+        "Bahnhof",
+        "vergessen",
+        "Hose",
+        "Hemd",
+        "Oma",
+        "Kirche",
+        "Eis",
+        "Hotel"
+       ]
+      },
+      {
+       "id": "u6t2-3-tr-comi",
+       "type": "translate",
+       "tag": "a1.perfekt",
+       "from": "es",
+       "source": "Ayer comí pescado. (Perfekt)",
+       "answers": [
+        "Gestern habe ich Fisch gegessen.",
+        "Ich habe gestern Fisch gegessen."
+       ],
+       "dims": {
+        "verb": "essen"
+       },
+       "errors": [
+        {
+         "answer": "Gestern ich habe Fisch gegessen.",
+         "rule": "El momento ya ocupa el primer lugar, y el auxiliar va segundo."
+        },
+        {
+         "answer": "Gestern habe ich gegessen Fisch.",
+         "rule": "El participio cierra la oración: todo lo demás va antes."
+        },
+        {
+         "answer": "Gestern habe ich Fisch geesst.",
+         "rule": "*essen* es irregular: esa terminación es de los regulares."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Fisch"
+       ]
+      },
+      {
+       "id": "u6t2-3-se-oma",
+       "type": "spot-error",
+       "tag": "a1.perfekt.aux",
+       "prompt": "Oma Hilde contesta. Tiene un error.",
+       "tokens": [
+        "Lieber",
+        "Paul,",
+        "ich",
+        "bin",
+        "sehr",
+        "gelacht!"
+       ],
+       "wrong": 3,
+       "corrections": [
+        "habe",
+        "hab"
+       ],
+       "rule": "Reírse no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir, *bleiben* y *sein*.",
+       "dims": {
+        "verb": "lachen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-3-tr-film",
+       "type": "translate",
+       "tag": "a1.perfekt",
+       "from": "en",
+       "source": "We saw a film. (Perfekt)",
+       "answers": [
+        "Wir haben einen Film gesehen.",
+        "Wir haben einen Film geschaut.",
+        "Wir haben einen Film angesehen.",
+        "Wir haben einen Film geguckt.",
+        "Wir haben uns einen Film angesehen."
+       ],
+       "dims": {
+        "verb": "sehen"
+       },
+       "errors": [
+        {
+         "answer": "Wir haben gesehen einen Film.",
+         "rule": "El orden es el del inglés: en alemán el participio cierra la oración."
+        },
+        {
+         "answer": "Wir sind einen Film gesehen.",
+         "rule": "Ver no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir."
+        },
+        {
+         "answer": "Wir haben einen Film sehen.",
+         "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "haben",
+        "Film"
+       ]
+      },
+      {
+       "id": "u6t2-3-se-verkauft",
+       "type": "spot-error",
+       "tag": "a1.perfekt",
+       "prompt": "Oma Hilde también tiene novedades. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "habe",
+        "im",
+        "Juli",
+        "mein",
+        "Auto",
+        "geverkauft."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "verkauft"
+       ],
+       "rule": "Los verbos que empiezan con *ver-* ya tienen un prefijo: no suman *ge-*.",
+       "dims": {
+        "verb": "verkaufen"
+       },
+       "reviewed": true,
+       "words": [
+        "Auto"
+       ]
+      },
+      {
+       "id": "u6t2-3-tr-fuimos",
+       "type": "translate",
+       "tag": "a1.perfekt.aux",
+       "from": "es",
+       "source": "Fuimos a Berlín en tren. (Perfekt)",
+       "answers": [
+        "Wir sind mit dem Zug nach Berlin gefahren.",
+        "Mit dem Zug sind wir nach Berlin gefahren.",
+        "Wir sind nach Berlin mit dem Zug gefahren.",
+        "Nach Berlin sind wir mit dem Zug gefahren."
+       ],
+       "dims": {
+        "verb": "fahren"
+       },
+       "errors": [
+        {
+         "answer": "Wir haben mit dem Zug nach Berlin gefahren.",
+         "rule": "Viajar te lleva de un lugar a otro: esos verbos no van con *haben*."
+        },
+        {
+         "answer": "Wir sind gefahren mit dem Zug nach Berlin.",
+         "rule": "El participio cierra la oración: todo lo demás va antes."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Zug"
+       ]
+      },
+      {
+       "id": "u6t2-3-se-gegangen",
+       "type": "spot-error",
+       "tag": "a1.perfekt",
+       "prompt": "Oma Hilde sigue. Tiene un error.",
+       "tokens": [
+        "Gestern",
+        "bin",
+        "ich",
+        "zu",
+        "Fuß",
+        "zum",
+        "Markt",
+        "gegeht."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "gegangen"
+       ],
+       "rule": "*gehen* es irregular: ni la terminación ni la raíz son las de un regular.",
+       "dims": {
+        "verb": "gehen"
+       },
+       "reviewed": true,
+       "words": [
+        "Markt"
+       ]
+      },
+      {
+       "id": "u6t2-3-tr-work",
+       "type": "translate",
+       "tag": "a1.perfekt",
+       "from": "en",
+       "source": "Did you work yesterday? (to a friend) (Perfekt)",
+       "answers": [
+        "Hast du gestern gearbeitet?"
+       ],
+       "dims": {
+        "verb": "arbeiten"
+       },
+       "errors": [
+        {
+         "answer": "Hast du gestern gearbeit?",
+         "rule": "Esta raíz termina en *t*: antes de la terminación necesita una vocal."
+        },
+        {
+         "answer": "Hast du gearbeitet gestern?",
+         "rule": "El participio cierra la oración: el momento va antes."
+        },
+        {
+         "answer": "Bist du gestern gearbeitet?",
+         "rule": "Trabajar no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-3-se-ende",
+       "type": "spot-error",
+       "tag": "a1.perfekt.aux",
+       "prompt": "La despedida de Oma Hilde. Tiene un error.",
+       "tokens": [
+        "Warum",
+        "hast",
+        "du",
+        "nicht",
+        "zu",
+        "mir",
+        "gekommen?",
+        "Hier",
+        "gibt",
+        "es",
+        "auch",
+        "Eis!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "bist"
+       ],
+       "rule": "Venir te lleva de un lugar a otro: esos verbos no van con *haben*.",
+       "dims": {
+        "verb": "kommen"
+       },
+       "reviewed": true,
+       "words": [
+        "Eis"
+       ]
+      },
+      {
+       "id": "u6t2-3-se-gefunden",
+       "type": "spot-error",
+       "tag": "a1.perfekt",
+       "reserve": true,
+       "prompt": "Mail de la empresa de trenes. Tiene un error.",
+       "tokens": [
+        "Guten",
+        "Tag!",
+        "Wir",
+        "haben",
+        "Ihren",
+        "Koffer",
+        "gefindet."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "gefunden"
+       ],
+       "rule": "*finden* es irregular: ni la terminación ni la vocal son las de un regular.",
+       "dims": {
+        "verb": "finden"
+       },
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "haben"
+       ]
+      },
+      {
+       "id": "u6t2-3-tr-dormi",
+       "type": "translate",
+       "tag": "a1.perfekt",
+       "reserve": true,
+       "from": "es",
+       "source": "Dormí mal. (Perfekt)",
+       "answers": [
+        "Ich habe schlecht geschlafen.",
+        "Ich hab schlecht geschlafen."
+       ],
+       "dims": {
+        "verb": "schlafen"
+       },
+       "errors": [
+        {
+         "answer": "Ich habe geschlafen schlecht.",
+         "rule": "El participio cierra la oración: todo lo demás va antes."
+        },
+        {
+         "answer": "Ich habe schlecht geschlaft.",
+         "rule": "*schlafen* es irregular: esa terminación es de los regulares."
+        },
+        {
+         "answer": "Ich bin schlecht geschlafen.",
+         "rule": "Dormir no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-3-tr-home",
+       "type": "translate",
+       "tag": "a1.perfekt.aux",
+       "reserve": true,
+       "from": "en",
+       "source": "She went home. (Perfekt)",
+       "answers": [
+        "Sie ist nach Hause gegangen.",
+        "Sie ist nach Hause gefahren.",
+        "Sie ist heimgegangen."
+       ],
+       "dims": {
+        "verb": "gehen"
+       },
+       "errors": [
+        {
+         "answer": "Sie hat nach Hause gegangen.",
+         "rule": "Ir te lleva de un lugar a otro: esos verbos no van con *haben*."
+        },
+        {
+         "answer": "Sie ist zu Hause gegangen.",
+         "rule": "El Perfekt está bien; esa expresión fija contesta 'dónde', y acá hay un 'adónde'."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Angeleitet produzieren",
+     "scene": {
+      "title": "Wie war dein Wochenende?",
+      "context": "Lunes · 9:00 · clase de alemán: Frau Sommer pregunta, y Leo durmió tres horas"
+     },
+     "field": "urlaub",
+     "generated": 4,
+     "exercises": [
+      {
+       "id": "u6t2-4-sit-kurs",
+       "type": "situation",
+       "scene": {
+        "title": "Im Kurs",
+        "context": "9:05 · Frau Sommer sonríe; eso significa que te toca a vos"
+       },
+       "prompt": "Completá con el participio de *kochen* y de *trinken*.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Leo, was haben Sie am Samstag gemacht?"
+        },
+        {
+         "who": "me",
+         "text": "Ich habe mit Paul Suppe ___."
+        },
+        {
+         "who": "them",
+         "text": "Schön! War sie gut?"
+        },
+        {
+         "who": "me",
+         "text": "Nein. Wir haben dann nur Tee ___."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.perfekt",
+         "answers": [
+          "gekocht"
+         ],
+         "dims": {
+          "verb": "kochen"
+         },
+         "errors": [
+          {
+           "answer": "kochen",
+           "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+          },
+          {
+           "answer": "gekochen",
+           "rule": "*kochen* es regular: esa terminación es de los irregulares."
+          }
+         ]
+        },
+        {
+         "tag": "a1.perfekt",
+         "answers": [
+          "getrunken"
+         ],
+         "dims": {
+          "verb": "trinken"
+         },
+         "errors": [
+          {
+           "answer": "getrinkt",
+           "rule": "*trinken* es irregular: ni la terminación ni la vocal son las de un regular."
+          },
+          {
+           "answer": "getrinken",
+           "rule": "La terminación está bien, pero en el participio de *trinken* cambia la vocal."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Tee",
+        "Suppe",
+        "haben"
+       ]
+      },
+      {
+       "id": "u6t2-4-tf-kaufen",
+       "type": "transform",
+       "tag": "a1.perfekt",
+       "source": "Ich kaufe Brot.",
+       "instruction": "Setze den Satz ins Perfekt.",
+       "answers": [
+        "Ich habe Brot gekauft.",
+        "Ich hab Brot gekauft."
+       ],
+       "dims": {
+        "verb": "kaufen"
+       },
+       "errors": [
+        {
+         "answer": "Ich habe gekauft Brot.",
+         "rule": "El participio cierra la oración: todo lo demás va antes."
+        },
+        {
+         "answer": "Ich bin Brot gekauft.",
+         "rule": "Comprar no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Brot"
+       ]
+      },
+      {
+       "id": "u6t2-4-tf-fliegen",
+       "type": "transform",
+       "tag": "a1.perfekt.aux",
+       "source": "Mia fliegt nach Spanien.",
+       "instruction": "Setze den Satz ins Perfekt.",
+       "answers": [
+        "Mia ist nach Spanien geflogen."
+       ],
+       "dims": {
+        "verb": "fliegen"
+       },
+       "errors": [
+        {
+         "answer": "Mia hat nach Spanien geflogen.",
+         "rule": "Volar te lleva de un lugar a otro: esos verbos no van con *haben*."
+        },
+        {
+         "answer": "Mia ist nach Spanien gefliegt.",
+         "rule": "El auxiliar está bien; *fliegen* es irregular: ni la terminación ni la vocal son las de un regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Spanien"
+       ]
+      },
+      {
+       "id": "u6t2-4-sit-pause",
+       "type": "situation",
+       "scene": {
+        "title": "In der Pause",
+        "context": "10:30 · Nina llama desde Hamburgo; quiere detalles"
+       },
+       "prompt": "Completá con el auxiliar que corresponde.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Und am Sonntag? Erzähl!"
+        },
+        {
+         "who": "me",
+         "text": "Ich ___ mit dem Fahrrad zum See gefahren."
+        },
+        {
+         "who": "them",
+         "text": "Allein?"
+        },
+        {
+         "who": "me",
+         "text": "Mit Jana. Wir ___ dort Karten gespielt."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.perfekt.aux",
+         "answers": [
+          "bin"
+         ],
+         "dims": {
+          "verb": "fahren"
+         },
+         "errors": [
+          {
+           "answer": "habe",
+           "rule": "Ir en bici te lleva de un lugar a otro: esos verbos no van con *haben*."
+          },
+          {
+           "answer": "ist",
+           "rule": "El verbo auxiliar está bien elegido, pero esa forma es la de *er/sie/es*."
+          }
+         ]
+        },
+        {
+         "tag": "a1.perfekt.aux",
+         "answers": [
+          "haben"
+         ],
+         "dims": {
+          "verb": "spielen"
+         },
+         "errors": [
+          {
+           "answer": "sind",
+           "rule": "Jugar a las cartas no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir."
+          },
+          {
+           "answer": "habe",
+           "rule": "El verbo auxiliar está bien elegido, pero esa forma es la de *ich*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Karte",
+        "Fahrrad",
+        "haben",
+        "See"
+       ]
+      },
+      {
+       "id": "u6t2-4-gap-besuchen",
+       "type": "gap",
+       "tag": "a1.perfekt",
+       "context": "Jana cuenta su domingo a la noche. (Verb: *besuchen*)",
+       "text": "Danach habe ich meine Oma ___.",
+       "answers": [
+        "besucht"
+       ],
+       "dims": {
+        "verb": "besuchen"
+       },
+       "errors": [
+        {
+         "answer": "gebesucht",
+         "rule": "Los verbos que empiezan con *be-* ya tienen un prefijo: no suman *ge-*."
+        },
+        {
+         "answer": "besuchen",
+         "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "besuchen",
+        "Oma"
+       ]
+      },
+      {
+       "id": "u6t2-4-tf-frage",
+       "type": "transform",
+       "tag": "a1.perfekt",
+       "source": "Liest du das Buch?",
+       "instruction": "Setze die Frage ins Perfekt.",
+       "answers": [
+        "Hast du das Buch gelesen?"
+       ],
+       "dims": {
+        "verb": "lesen"
+       },
+       "errors": [
+        {
+         "answer": "Hast du das Buch geliest?",
+         "rule": "Esa es la raíz del presente con *du* y la terminación de los regulares: *lesen* es irregular."
+        },
+        {
+         "answer": "Hast du gelesen das Buch?",
+         "rule": "El participio cierra la oración: todo lo demás va antes."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Buch"
+       ]
+      },
+      {
+       "id": "u6t2-4-tf-bleiben",
+       "lt_ignore": "*zuhause* es correcto (Duden admite las dos grafías); LanguageTool solo recomienda *zu Hause*",
+       "type": "transform",
+       "tag": "a1.perfekt.aux",
+       "source": "Wir bleiben zu Hause.",
+       "instruction": "Setze den Satz ins Perfekt.",
+       "answers": [
+        "Wir sind zu Hause geblieben.",
+        "Wir sind zuhause geblieben."
+       ],
+       "dims": {
+        "verb": "bleiben"
+       },
+       "errors": [
+        {
+         "answer": "Wir haben zu Hause geblieben.",
+         "rule": "*bleiben* es una de las excepciones: no hay viaje, y sin embargo no va con *haben*."
+        },
+        {
+         "answer": "Wir sind zu Hause gebleibt.",
+         "rule": "El auxiliar está bien; *bleiben* es irregular: ni la terminación ni la vocal son las de un regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "bleiben"
+       ]
+      },
+      {
+       "id": "u6t2-4-tf-gestern",
+       "type": "transform",
+       "tag": "a1.perfekt",
+       "source": "Heute spiele ich Gitarre.",
+       "instruction": "Ersetze *heute* durch *gestern*. Schreib im Perfekt.",
+       "answers": [
+        "Gestern habe ich Gitarre gespielt.",
+        "Ich habe gestern Gitarre gespielt."
+       ],
+       "dims": {
+        "verb": "spielen"
+       },
+       "errors": [
+        {
+         "answer": "Gestern ich habe Gitarre gespielt.",
+         "rule": "El momento ya ocupa el primer lugar, y el auxiliar va segundo."
+        },
+        {
+         "answer": "Gestern spiele ich Gitarre.",
+         "rule": "Con *gestern* no alcanza: el verbo también tiene que pasar al Perfekt."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Gitarre",
+        "Spiel"
+       ]
+      },
+      {
+       "id": "u6t2-4-sit-koffer",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Der Koffer",
+        "context": "18:00 · Paul abre la puerta con una sonrisa y una valija muy viajada"
+       },
+       "prompt": "Completá con el participio de *finden* y de *sein*.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Leo! Sie haben meinen Koffer ___!"
+        },
+        {
+         "who": "me",
+         "text": "Super! Wo war er denn?"
+        },
+        {
+         "who": "them",
+         "text": "Er ist drei Wochen in Neapel ___."
+        },
+        {
+         "who": "me",
+         "text": "Dann hatte er mehr Urlaub als du!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.perfekt",
+         "answers": [
+          "gefunden"
+         ],
+         "dims": {
+          "verb": "finden"
+         },
+         "errors": [
+          {
+           "answer": "gefindet",
+           "rule": "*finden* es irregular: ni la terminación ni la vocal son las de un regular."
+          },
+          {
+           "answer": "finden",
+           "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+          }
+         ]
+        },
+        {
+         "tag": "a1.perfekt",
+         "answers": [
+          "gewesen"
+         ],
+         "dims": {
+          "verb": "sein"
+         },
+         "errors": [
+          {
+           "answer": "geseint",
+           "rule": "*sein* es el más irregular de todos: su participio no se parece al infinitivo."
+          },
+          {
+           "answer": "sein",
+           "rule": "Ese es el infinitivo: el pasado pide el participio."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "haben"
+       ]
+      },
+      {
+       "id": "u6t2-4-tf-gehen",
+       "type": "transform",
+       "tag": "a1.perfekt.aux",
+       "reserve": true,
+       "source": "Jana geht zum Markt.",
+       "instruction": "Setze den Satz ins Perfekt.",
+       "answers": [
+        "Jana ist zum Markt gegangen."
+       ],
+       "dims": {
+        "verb": "gehen"
+       },
+       "errors": [
+        {
+         "answer": "Jana hat zum Markt gegangen.",
+         "rule": "Ir te lleva de un lugar a otro: esos verbos no van con *haben*."
+        },
+        {
+         "answer": "Jana ist zum Markt gegeht.",
+         "rule": "El auxiliar está bien; *gehen* es irregular: ni la terminación ni la raíz son las de un regular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Markt"
+       ]
+      },
+      {
+       "id": "u6t2-4-gap-schreiben",
+       "type": "gap",
+       "tag": "a1.perfekt",
+       "reserve": true,
+       "context": "Mia volvió, pero sus postales todavía no llegaron. (Verb: *schreiben*)",
+       "text": "Ich habe euch wirklich eine Postkarte ___!",
+       "answers": [
+        "geschrieben"
+       ],
+       "dims": {
+        "verb": "schreiben"
+       },
+       "errors": [
+        {
+         "answer": "geschreibt",
+         "rule": "*schreiben* es irregular: ni la terminación ni la vocal son las de un regular."
+        },
+        {
+         "answer": "geschreiben",
+         "rule": "La terminación está bien, pero en el participio de *schreiben* cambia la vocal."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Postkarte",
+        "schreiben"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Freies Schreiben",
+     "scene": {
+      "title": "Erzähl mal!",
+      "context": "Viernes · 19:00 · todos volvieron, y en la cocina gana quien tenga la mejor historia"
+     },
+     "exercises": [
+      {
+       "id": "u6t2-5-wg-wochenende",
+       "type": "writing-guided",
+       "topic": "a1.u6.t2",
+       "prompt": "Nina te pregunta por tu fin de semana. Contale.",
+       "constraints": [
+        "Al menos 5 verbos en Perfekt.",
+        "Al menos 2 con *sein*."
+       ],
+       "tips": [
+        "Empezá por el momento: *Am Samstag habe ich…*, *Danach bin ich…*",
+        "Para decir cómo fue: *Es war toll / langweilig.*"
+       ],
+       "checklist": [
+        "Todos los participios están al final.",
+        "Los verbos de ir y venir van con *sein*.",
+        "Nina sabe qué pasó primero y qué después."
+       ],
+       "model": "Hallo Nina! Am Samstag habe ich lange geschlafen. Danach bin ich mit Jana zum Markt gegangen. Wir haben Obst gekauft und Kaffee getrunken. Am Sonntag bin ich zu Hause geblieben und habe Deutsch gelernt. Es war schön! Was hast du gemacht? Dein Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-5-wg-entschuldigung",
+       "type": "writing-guided",
+       "topic": "a1.u6.t2",
+       "prompt": "No hiciste la tarea. Escribile a Frau Sommer una excusa detallada (y, si podés, creíble).",
+       "constraints": [
+        "Al menos 4 cosas que pasaron, en Perfekt.",
+        "Al menos un *denn* y un *aber*."
+       ],
+       "tips": [
+        "Para empezar: *Liebe Frau Sommer, es tut mir leid!*",
+        "Podés usar *war* y *hatte*: *Ich war krank. Ich hatte Fieber.*"
+       ],
+       "checklist": [
+        "Cada auxiliar está en el segundo lugar.",
+        "Los verbos con *be-* y *ver-* no llevan *ge-*.",
+        "Yo me la creería."
+       ],
+       "model": "Liebe Frau Sommer, es tut mir leid! Ich habe gestern viel gelernt, aber dann ist meine Oma gekommen. Wir haben gekocht und lange gesprochen. Ich habe das Heft in der Küche vergessen und unser Hund hat es gefressen. Ich bin traurig, denn der Text war sehr gut. Viele Grüße von Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u6t2-5-wf-reise",
+       "type": "writing-free",
+       "topic": "a1.u6.t2",
+       "prompt": "Contá un viaje, real o inventado, en el que algo salió mal: adónde fuiste, qué pasó, cómo terminó.",
+       "tips": [
+        "Arrancá con el viaje: *Im Sommer bin ich nach … gefahren.*",
+        "Para ordenar: *zuerst, dann, danach, am Ende*. El auxiliar va justo después."
+       ],
+       "checklist": [
+        "Usé *haben* y *sein*, y revisé cada uno.",
+        "Hay al menos dos participios irregulares.",
+        "La historia tiene un final."
+       ],
+       "model": "Im Sommer bin ich mit Paul nach Hamburg gefahren. Zuerst haben wir den Hafen gesehen und Fisch gegessen. Dann sind wir mit dem Bus zum Hotel gefahren, aber es war der falsche Bus. Wir sind zwei Stunden gelaufen. Am Ende haben wir im Bahnhof geschlafen. Der Kaffee dort war sehr gut!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

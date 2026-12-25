@@ -168,3 +168,14 @@ test('withoutAudio: la situación de escucha se saltea (null), como el dictado',
   const seen = {id: 's', type: 'situation'};
   assert.equal(withoutAudio(seen, {lexicon}), seen);
 });
+
+test('pickCards nivel 3 de un verbo con `tag` en el léxico: cuenta para ese tag, y el separable lleva el prefijo al final', () => {
+  const srs = srsOf(['aufstehen'], {aufstehen: {rung: 3}});
+  const m = {'a1.pron.personal': 0.8, 'a1.praesens.regular': 0.8, 'a1.haben.praesens': 0.8, 'a1.sein.praesens': 0.8};
+  const [gap] = pickCards(srs, opts({mastery: mastery({...m, 'a1.satz.v2': 0.8, 'a1.trennbar': 0.5})}));
+  assert.equal(gap.tag, 'a1.trennbar');
+  assert.match(gap.answers[0], / auf$/);
+  // Con su tag todavía bloqueado sigue en nivel 2, no desaparece.
+  const [card] = pickCards(srs, opts({mastery: mastery(m)}));
+  assert.deepEqual([card.type, card.rung], ['card', 2]);
+});

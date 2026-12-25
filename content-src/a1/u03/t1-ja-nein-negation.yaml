@@ -1,0 +1,800 @@
+# Unidad 3, tema 1: pregunta sí/no, nicht y kein.
+# Personajes: Leo (vos), Jana (regatea como profesional), Paul (compra sombreros), Mia, Frau Lorenz (la vendedora del puesto
+# de ropa) y Herr Yilmaz (el del kiosco, los domingos vende discos).
+# Política de respuestas:
+# - a1.satz.ja-nein evalúa el verbo en primer lugar; a1.negation, cuál de las dos negaciones va y dónde va *nicht*.
+# - Un hueco de negación acepta *kein-* solo si el sustantivo no lleva artículo o llevaría *ein*; el resto pide *nicht*.
+#   Cuando *noch nicht*, *gar nicht* o *kein … mehr* también entran en una frase completa, están en la lista.
+# - La terminación de *kein* es del tema 3 de la unidad 1: acá se acepta solo la forma correcta, y su error se nombra aparte.
+# - Pregunta de sí/no: también vale la variante con *denn*/*auch* solo si el contexto no cambia; en `order` no hace falta.
+# - Las reglas de error nombran qué se está negando, nunca la palabra que va.
+topic: a1.u3.t1
+tags: [a1.satz.ja-nein, a1.negation]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Para preguntar algo que se contesta con sí o no, el verbo pasa al primer lugar y el sujeto va atrás: *Du kaufst die Jacke → Kaufst du die Jacke?* No hay auxiliar como el *do* inglés."
+    - "Hay dos 'no'. *kein* niega un sustantivo que iría sin artículo o con *ein*: *Ich habe Geld → Ich habe kein Geld*; *Das ist ein Hemd → Das ist kein Hemd*."
+    - "*nicht* niega todo lo demás: el verbo (*Ich komme nicht*), un adjetivo (*nicht teuer*), un lugar (*nicht hier*) o un sustantivo con *der/die/das* (*Ich kaufe die Jacke nicht*)."
+    - "¿Dónde va *nicht*? Si niega toda la frase, al final: *Ich kaufe die Jacke nicht.* Si hay un adjetivo o un lugar, justo antes: *Die Jacke ist nicht neu.*"
+    - "A una pregunta negativa no se contesta *ja* sino *doch*: *Hast du kein Geld? — Doch!* (sí que tengo)."
+  table:
+    head: ["¿Qué se niega?", "sin negar", "negado"]
+    rows:
+      - ["sustantivo sin artículo", "Ich habe Geld.", "Ich habe *kein* Geld."]
+      - ["sustantivo con *ein/eine*", "Das ist eine Hose.", "Das ist *keine* Hose."]
+      - ["sustantivo con *der/die/das*", "Ich kaufe den Mantel.", "Ich kaufe den Mantel *nicht*."]
+      - ["verbo", "Die Schuhe passen.", "Die Schuhe passen *nicht*."]
+      - ["adjetivo", "Das Hemd ist teuer.", "Das Hemd ist *nicht* teuer."]
+      - ["lugar", "Paul ist hier.", "Paul ist *nicht* hier."]
+  more:
+    - "La pregunta con el verbo adelante no es rara para vos: en español también decís *¿Viene Paul?* o *¿Trabaja Jana?* La diferencia es que en alemán es obligatorio, y con el sujeto siempre presente: *Kommst du?*"
+    - "En la calle vas a oír también *Du kommst?*, con el orden de la afirmación y la voz para arriba. Existe, pero suena a sorpresa ('¿¡venís!?'). Para preguntar de verdad, verbo adelante."
+    - "*kein* es *k* + *ein*. Donde podrías poner *ein*, le agregás la *k-* y listo. Por eso se declina igual: *Ich habe einen Mantel → Ich habe keinen Mantel*. Y tiene algo que *ein* no: plural, *keine Schuhe*."
+    - "El inglés tiene el mismo par: *I have no money* (kein) y *I don't buy it* (nicht). El español usa *no* para todo, y por eso *Ich habe nicht Geld* es el error clásico de un hispanohablante."
+    - "Idiomas, profesiones, hambre y tiempo van sin artículo, así que se niegan con *kein*: *Ich spreche kein Französisch*, *Ich habe keinen Hunger*, *Ich habe keine Zeit*."
+    - "*nicht* también sirve para corregir una sola parte: *Nicht Paul kauft den Hut, sondern Jana.* Va justo antes de lo que corregís. Es la excepción a la regla del final."
+    - "Con *gern*, *nicht* va antes: *Ich tanze nicht gern.*"
+    - "*doch* no tiene traducción de una palabra. Es el 'sí' que contradice un 'no', como el *si* francés. Un nene alemán pelea así: *Nein! — Doch! — Nein! — Doch!*"
+
+steps:
+  # ───────────────────────────── Escalón 1 ─────────────────────────────
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Auf dem Flohmarkt", context: "Domingo · 9:30 · hace frío, tu campera es de verano y Jana ya está regateando una lámpara"}
+    exercises:
+      - id: u3t1-1-det-frage
+        type: detective
+        tag: a1.satz.ja-nein
+        sentences:
+          - {de: "Die Jacke kostet zehn Euro.", highlight: "kostet"}
+          - {de: "Kostet die Jacke zehn Euro?", highlight: "Kostet"}
+          - {de: "Du suchst einen Mantel.", highlight: "suchst"}
+          - {de: "Suchst du einen Mantel?", highlight: "Suchst"}
+          - {de: "Ihr habt auch Schuhe.", highlight: "habt"}
+          - {de: "Habt ihr auch Schuhe?", highlight: "Habt"}
+        rules:
+          - {text: "En la pregunta de sí o no, el verbo pasa al primer lugar y el sujeto va justo después.", correct: true}
+          - {text: "En la pregunta el orden es el mismo: solo cambia el signo."}
+          - {text: "En la pregunta el verbo cambia de forma."}
+          - {text: "En la pregunta el sujeto pasa al final de la oración."}
+        apply:
+          - {text: "Convertí en pregunta: *Die Hose passt.*", answers: ["Passt die Hose?"], dims: {person: er}}
+          - {text: "Convertí en pregunta: *Ihr kauft die Lampe.*", answers: ["Kauft ihr die Lampe?"], dims: {person: ihr}}
+        reviewed: true
+
+      - id: u3t1-1-ch-frage
+        type: choice
+        tag: a1.satz.ja-nein
+        prompt: "En el puesto de Frau Lorenz ves un pulóver verde. Preguntale si es nuevo."
+        options:
+          - {text: "Ist der Pullover neu?", correct: true}
+          - {text: "Der Pullover neu ist?", rule: "En la pregunta de sí o no el verbo no va al final: abre la oración."}
+          - {text: "Tut der Pullover neu sein?", rule: "El alemán no usa un auxiliar como el *do* inglés: el verbo mismo abre la pregunta."}
+        dims: {person: er}
+        reviewed: true
+
+      - id: u3t1-1-det-negation
+        type: detective
+        tag: a1.negation
+        sentences:
+          - {de: "Ich habe kein Geld.", highlight: "kein"}
+          - {de: "Das ist keine Jacke, das ist ein Teppich!", highlight: "keine"}
+          - {de: "Paul braucht keine Schuhe.", highlight: "keine"}
+          - {de: "Der Mantel ist nicht teuer.", highlight: "nicht"}
+          - {de: "Die Schuhe passen nicht.", highlight: "nicht"}
+          - {de: "Jana kauft die Lampe nicht.", highlight: "nicht"}
+        rules:
+          - {text: "*kein* niega un sustantivo sin artículo o con *ein*; *nicht* niega lo demás.", correct: true}
+          - {text: "*kein* va con cosas y *nicht* va con personas."}
+          - {text: "*kein* va adelante del verbo y *nicht* va atrás."}
+          - {text: "Son sinónimos: se puede usar cualquiera de los dos."}
+        apply:
+          - {text: "Die Hose ist ___ neu, aber sie ist schön.", answers: ["nicht"], dims: {neg: nicht}}
+          - {text: "Frau Lorenz hat heute ___ Hemden.", answers: ["keine"], dims: {neg: kein}}
+          - {text: "Das ist ___ Kleid, das ist ein Hemd.", answers: ["kein"], dims: {neg: kein}}
+        reviewed: true
+
+      - id: u3t1-1-ch-geld
+        type: choice
+        tag: a1.negation
+        prompt: "Frau Lorenz te muestra un abrigo de 80 euros. Decile que no tenés plata."
+        options:
+          - {text: "Ich habe leider kein Geld.", correct: true}
+          - {text: "Ich habe leider nicht Geld.", rule: "*Geld* es un sustantivo sin artículo: se niega con la negación de los sustantivos, no con la del verbo."}
+          - {text: "Ich nicht habe leider Geld.", rule: "El verbo conjugado va en segundo lugar: la negación no puede meterse entre el sujeto y el verbo."}
+        dims: {neg: kein}
+        reviewed: true
+
+      - id: u3t1-1-ch-doch
+        type: choice
+        tag: a1.negation
+        prompt: "Jana te ve temblar: *Hast du keinen Mantel?* Sí que tenés (está en casa). ¿Qué contestás?"
+        options:
+          - {text: "Doch, aber er ist zu Hause.", correct: true}
+          - {text: "Ja, aber er ist zu Hause.", rule: "La pregunta es negativa: para contradecir un 'no', el alemán tiene una palabra especial, distinta del sí común."}
+          - {text: "Nein, aber er ist zu Hause.", rule: "Con *nein* le das la razón: estarías diciendo que no tenés abrigo."}
+        dims: {neg: doch}
+        curiosities: ["El francés tiene lo mismo: *oui* para un sí común y *si* para contradecir un no."]
+        reviewed: true
+
+      # Reserva
+      - id: u3t1-1-det-nicht-wo
+        type: detective
+        tag: a1.negation
+        reserve: true
+        sentences:
+          - {de: "Ich kaufe den Hut nicht.", highlight: "nicht"}
+          - {de: "Paul kommt heute nicht.", highlight: "nicht"}
+          - {de: "Die Brille gefällt mir nicht.", highlight: "nicht"}
+          - {de: "Der Schal ist nicht warm.", highlight: "nicht"}
+          - {de: "Mia ist nicht hier.", highlight: "nicht"}
+          - {de: "Das Hemd ist nicht von Paul.", highlight: "nicht"}
+        rules:
+          - {text: "*nicht* va al final, salvo que haya un adjetivo, un lugar o un origen: entonces va justo antes de eso.", correct: true}
+          - {text: "*nicht* va siempre justo después del verbo."}
+          - {text: "*nicht* va siempre al final, sin excepciones."}
+        apply:
+          - {text: "Negá la frase entera: *Der Mantel ist alt.*", answers: ["Der Mantel ist nicht alt."], dims: {neg: nicht}}
+          - {text: "Negá la frase entera: *Ich kaufe die Mütze.*", answers: ["Ich kaufe die Mütze nicht.", "Die Mütze kaufe ich nicht."], dims: {neg: nicht}}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 2 ─────────────────────────────
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Verhandeln mit Frau Lorenz", context: "Domingo · 10:15 · ella pide treinta, Jana ofrece cinco, y vos querés desaparecer"}
+    exercises:
+      - id: u3t1-2-ord-kosten
+        type: order
+        tag: a1.satz.ja-nein
+        prompt: "Preguntá si los zapatos cuestan mucho."
+        chunks: ["viel", "die Schuhe", "kosten"]
+        answers: [["kosten", "die Schuhe", "viel"]]
+        dims: {person: sie}
+        reviewed: true
+
+      - id: u3t1-2-se-zeit
+        type: spot-error
+        tag: a1.negation
+        prompt: "Paul se quiere ir. Tiene un error."
+        tokens: ["Jana,", "ich", "habe", "nicht", "Zeit", "mehr!"]
+        wrong: 3
+        corrections: ["keine"]
+        rule: "*Zeit* es un sustantivo sin artículo: se niega con la negación de los sustantivos."
+        dims: {neg: kein}
+        reviewed: true
+
+      - id: u3t1-2-ord-jacke
+        type: order
+        tag: a1.negation
+        prompt: "La campera es linda, pero no. Decí que no la comprás. Empezá por *ich*."
+        chunks: ["nicht", "ich", "die Jacke", "kaufe"]
+        answers: [["ich", "kaufe", "die Jacke", "nicht"]]
+        dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-2-ch-passen
+        type: choice
+        tag: a1.negation
+        prompt: "Te probás un pantalón que te llega a las rodillas. ¿Qué le decís a Frau Lorenz?"
+        options:
+          - {text: "Die Hose passt nicht.", correct: true}
+          - {text: "Die Hose passt keine.", rule: "Acá se niega el verbo (*passen*), no un sustantivo sin artículo."}
+          - {text: "Die Hose nicht passt.", rule: "El verbo conjugado va en segundo lugar: la negación va después."}
+        dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-2-se-teuer
+        type: spot-error
+        tag: a1.negation
+        prompt: "Frau Lorenz defiende el precio. Tiene un error."
+        tokens: ["Dreißig", "Euro", "sind", "kein", "teuer!"]
+        wrong: 3
+        corrections: ["nicht"]
+        rule: "*teuer* es un adjetivo, no un sustantivo: va la otra negación."
+        dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-2-ord-muetze
+        type: order
+        tag: a1.satz.ja-nein
+        prompt: "Preguntale a Mia si busca un gorro."
+        chunks: ["eine Mütze", "suchst", "du"]
+        answers: [["suchst", "du", "eine Mütze"]]
+        dims: {person: du}
+        reviewed: true
+
+      - id: u3t1-2-se-mantel
+        type: spot-error
+        tag: a1.negation
+        prompt: "Mia, de lejos. Tiene un error."
+        tokens: ["Leo,", "das", "ist", "nicht", "Mantel,", "das", "ist", "ein", "Bademantel!"]
+        wrong: 3
+        corrections: ["kein"]
+        rule: "Sin negar sería *ein Mantel*: un sustantivo con artículo indefinido lleva la otra negación."
+        dims: {neg: kein}
+        curiosities: ["*der Bademantel* es la bata de baño: *baden* (bañarse) + *der Mantel*. Abrigado es; elegante, según."]
+        reviewed: true
+
+      - id: u3t1-2-ord-schuhe
+        type: order
+        tag: a1.negation
+        prompt: "Paul no necesita zapatos (según Paul). Empezá por él."
+        chunks: ["braucht", "Schuhe", "Paul", "keine"]
+        answers: [["Paul", "braucht", "keine", "Schuhe"]]
+        dims: {neg: kein}
+        reviewed: true
+
+      - id: u3t1-2-ch-frage-haben
+        type: choice
+        tag: a1.satz.ja-nein
+        prompt: "Necesitás el pantalón en otro color. ¿Qué pregunta está bien armada?"
+        options:
+          - {text: "Haben Sie die Hose auch in Blau?", correct: true}
+          - {text: "Sie die Hose auch in Blau haben?", rule: "En la pregunta de sí o no el verbo no va al final: abre la oración."}
+          - {text: "Tun Sie die Hose auch in Blau haben?", rule: "El alemán no usa un auxiliar como el *do* inglés: el verbo mismo abre la pregunta."}
+        dims: {person: Sie}
+        reviewed: true
+
+      - id: u3t1-2-se-hemd
+        type: spot-error
+        tag: a1.negation
+        prompt: "Jana opina sobre tu elección. Tiene un error."
+        tokens: ["Das", "Hemd", "ist", "keins", "schön,", "Leo."]
+        wrong: 3
+        corrections: ["nicht"]
+        rule: "*schön* es un adjetivo: va la otra negación, la que no se declina."
+        dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-2-ord-arbeiten
+        type: order
+        tag: a1.satz.ja-nein
+        prompt: "Preguntá si Frau Lorenz trabaja acá todos los domingos."
+        chunks: ["Frau Lorenz", "jeden Sonntag", "arbeitet", "hier"]
+        answers:
+          - ["arbeitet", "Frau Lorenz", "jeden Sonntag", "hier"]
+          - ["arbeitet", "Frau Lorenz", "hier", "jeden Sonntag"]
+        dims: {person: er}
+        reviewed: true
+
+      - id: u3t1-2-se-brille
+        type: spot-error
+        tag: a1.negation
+        prompt: "Paul con anteojos de 1974. Tiene un error."
+        tokens: ["Ich", "sehe", "kein!", "Hilfe!"]
+        wrong: 2
+        corrections: ["nichts", "nicht"]
+        rule: "No hay ningún sustantivo para negar: *kein-* no puede quedar en el aire."
+        dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-2-ord-hier
+        type: order
+        tag: a1.negation
+        prompt: "Buscan a Mia. Decile a Jana que no está acá. Empezá por *Mia*."
+        chunks: ["ist", "hier", "Mia", "nicht"]
+        answers: [["Mia", "ist", "nicht", "hier"]]
+        dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-2-ch-kleid
+        type: choice
+        tag: a1.negation
+        prompt: "Herr Yilmaz pregunta si vendés ropa. No: no vendés vestidos ni nada."
+        options:
+          - {text: "Nein, ich verkaufe keine Kleider.", correct: true}
+          - {text: "Nein, ich verkaufe nicht Kleider.", rule: "*Kleider* va sin artículo: se niega con la negación de los sustantivos."}
+          - {text: "Nein, ich keine Kleider verkaufe.", rule: "En una afirmación el verbo conjugado ocupa el segundo lugar, no el último."}
+        dims: {neg: kein}
+        reviewed: true
+
+      # Reserva
+      - id: u3t1-2-ord-kommen
+        type: order
+        tag: a1.satz.ja-nein
+        reserve: true
+        prompt: "Preguntales a Paul y a Jana si vienen."
+        chunks: ["jetzt", "ihr", "kommt"]
+        answers: [["kommt", "ihr", "jetzt"]]
+        dims: {person: ihr}
+        reviewed: true
+
+      - id: u3t1-2-ord-neu
+        type: order
+        tag: a1.negation
+        reserve: true
+        prompt: "Frau Lorenz es honesta. Decí lo que dice ella: el vestido no es nuevo."
+        chunks: ["neu", "das Kleid", "ist", "nicht"]
+        answers: [["das Kleid", "ist", "nicht", "neu"], ["neu", "ist", "das Kleid", "nicht"]]
+        dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-2-se-hunger
+        type: spot-error
+        tag: a1.negation
+        reserve: true
+        prompt: "Jana, 11:00, frente al puesto de salchichas. Tiene un error."
+        tokens: ["Danke,", "ich", "habe", "nicht", "Hunger."]
+        wrong: 3
+        corrections: ["keinen"]
+        rule: "*Hunger* es un sustantivo sin artículo: se niega con la negación de los sustantivos."
+        dims: {neg: kein}
+        reviewed: true
+
+      - id: u3t1-2-se-kaufen
+        type: spot-error
+        tag: a1.negation
+        reserve: true
+        prompt: "Mia cambia de idea. Tiene un error."
+        tokens: ["Der", "Rock", "ist", "zu", "kurz.", "Ich", "kaufe", "den", "Rock", "kein."]
+        wrong: 9
+        corrections: ["nicht"]
+        rule: "*den Rock* lleva artículo definido, y lo que se niega es toda la frase: va la otra negación."
+        dims: {neg: nicht}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 3 ─────────────────────────────
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Eine Anzeige im Internet", context: "Domingo · 18:00 · en el mercado no hubo suerte; una tal Karin vende un abrigo por internet, con demasiada sinceridad"}
+    exercises:
+      - id: u3t1-3-read-anzeige
+        type: reading
+        title: "Wintermantel zu verkaufen!"
+        text: |
+          Ich verkaufe einen Mantel, Größe M, Farbe Grau. Er ist nicht neu, aber er ist sehr warm. Er hat keine Löcher und keine Flecken. Ein Knopf fehlt, das ist aber kein Problem. Der Mantel kostet 25 Euro. Das ist nicht viel für einen Mantel aus Wolle! Ich habe leider kein Auto und bringe den Mantel nicht nach Hause. Rauchen Sie? Mein Hund und ich mögen keinen Rauch. Haben Sie Fragen? Ich antworte schnell, aber nicht am Sonntag.
+          Karin
+        questions:
+          - tag: a1.negation
+            prompt: "Ist der Mantel neu?"
+            options:
+              - {text: "Nein, er ist nicht neu.", correct: true}
+              - {text: "Nein, er ist kein neu.", rule: "*neu* es un adjetivo: va la otra negación."}
+              - {text: "Ja, er ist neu.", rule: "Releé la segunda oración del aviso: dice cómo está el abrigo."}
+            dims: {neg: nicht}
+          - tag: a1.negation
+            prompt: "Hat Karin ein Auto?"
+            answers: ["Nein", "Nein, sie hat kein Auto", "Nein, Karin hat kein Auto", "Sie hat kein Auto", "Karin hat kein Auto", "Nein, leider nicht", "Nein, sie hat leider kein Auto", "Nein, hat sie nicht", "Nein sie hat kein Auto", "Nein, Karin hat leider kein Auto", "Sie hat leider kein Auto"]
+            errors:
+              - {answer: "Nein, sie hat nicht Auto", rule: "Sin negar sería *ein Auto*: un sustantivo con artículo indefinido lleva la otra negación."}
+              - {answer: "Nein, sie hat nicht ein Auto", rule: "Un sustantivo con *ein* no lleva esa negación: las dos palabras se funden en una sola."}
+            dims: {neg: kein}
+          - tag: a1.negation
+            prompt: "Was fehlt?"
+            answers: ["Ein Knopf", "Ein Knopf fehlt", "Knopf", "Der Knopf", "Es fehlt ein Knopf", "Einer der Knöpfe"]
+            dims: {neg: kein}
+          - tag: a1.negation
+            prompt: "Wann antwortet Karin nicht?"
+            options:
+              - {text: "Am Sonntag antwortet sie nicht.", correct: true}
+              - {text: "Am Sonntag sie nicht antwortet.", rule: "*Am Sonntag* ya ocupa el primer lugar: el verbo va segundo, y la negación después."}
+              - {text: "Am Samstag antwortet sie nicht.", rule: "La frase está bien armada, pero el aviso habla de otro día."}
+            dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-3-tr-zeit
+        type: translate
+        tag: a1.negation
+        from: es
+        source: "No tengo tiempo."
+        answers: ["Ich habe keine Zeit.", "Ich hab keine Zeit.", "Zeit habe ich keine.", "Keine Zeit habe ich."]
+        dims: {neg: kein}
+        errors:
+          - {answer: "Ich habe nicht Zeit.", rule: "*Zeit* es un sustantivo sin artículo: se niega con la negación de los sustantivos."}
+          - {answer: "Ich nicht habe Zeit.", rule: "El verbo conjugado va en segundo lugar, y *Zeit* lleva la negación de los sustantivos."}
+          - {answer: "Ich habe kein Zeit.", rule: "La negación es la correcta, pero se declina como *ein*: revisá el género de *Zeit*."}
+        reviewed: true
+
+      - id: u3t1-3-se-anfrage
+        type: spot-error
+        tag: a1.negation
+        prompt: "Tu primer mensaje a Karin, antes de mandarlo. Tiene un error."
+        tokens: ["Hallo", "Karin,", "ist", "der", "Mantel", "noch", "da?", "Ich", "rauche", "kein."]
+        wrong: 9
+        corrections: ["nicht"]
+        rule: "Lo que se niega es el verbo (*rauchen*), no un sustantivo."
+        dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-3-tr-sprechen
+        type: translate
+        tag: a1.satz.ja-nein
+        from: en
+        source: "Do you have a dog? (informal, one person)"
+        answers: ["Hast du einen Hund?"]
+        dims: {person: du}
+        errors:
+          - {answer: "Tust du einen Hund haben?", rule: "El alemán no usa un auxiliar como *do*: el verbo mismo abre la pregunta."}
+          - {answer: "Du hast einen Hund?", rule: "Así suena a sorpresa. En la pregunta normal de sí o no, el verbo va primero."}
+          - {answer: "Hast du ein Hund?", rule: "La pregunta está bien armada; el perro es el objeto directo y va en *Akkusativ*."}
+        reviewed: true
+
+      - id: u3t1-3-se-karin
+        type: spot-error
+        tag: a1.negation
+        prompt: "Respuesta de Karin, el lunes a las 0:01. Tiene un error."
+        tokens: ["Ja,", "der", "Mantel", "ist", "noch", "da.", "Ich", "habe", "aber", "nicht", "Schuhe", "oder", "Hosen."]
+        wrong: 9
+        corrections: ["keine"]
+        rule: "*Schuhe* y *Hosen* van sin artículo: se niegan con la negación de los sustantivos."
+        dims: {neg: kein}
+        reviewed: true
+
+      - id: u3t1-3-tr-teuer
+        type: translate
+        tag: a1.negation
+        from: es
+        source: "El abrigo no es caro."
+        answers: ["Der Mantel ist nicht teuer.", "Teuer ist der Mantel nicht."]
+        dims: {neg: nicht}
+        errors:
+          - {answer: "Der Mantel ist kein teuer.", rule: "*teuer* es un adjetivo, no un sustantivo: va la otra negación."}
+          - {answer: "Der Mantel nicht ist teuer.", rule: "El verbo conjugado va en segundo lugar: la negación no se mete antes."}
+          - {answer: "Der Mantel ist teuer nicht.", rule: "La negación va justo antes del adjetivo que niega."}
+        reviewed: true
+
+      - id: u3t1-3-se-paul
+        type: spot-error
+        tag: a1.negation
+        prompt: "Paul lee el aviso por arriba de tu hombro. Tiene un error."
+        tokens: ["Grau?", "Die", "Farbe", "gefällt", "mir", "keine."]
+        wrong: 5
+        corrections: ["nicht"]
+        rule: "*Die Farbe* ya tiene artículo definido: lo que se niega es el verbo."
+        dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-3-tr-kommen
+        type: translate
+        tag: a1.satz.ja-nein
+        from: es
+        source: "¿Vienen hoy? (a dos amigos)"
+        answers: ["Kommt ihr heute?"]
+        dims: {person: ihr}
+        errors:
+          - {answer: "Ihr kommt heute?", rule: "Así suena a sorpresa. En la pregunta normal de sí o no, el verbo va primero."}
+          - {answer: "Kommt heute?", rule: "En alemán el sujeto no se omite: va justo después del verbo."}
+          - {answer: "Kommen Sie heute?", rule: "Eso es el trato formal, y acá hablás con dos amigos."}
+        reviewed: true
+
+      - id: u3t1-3-se-jana
+        type: spot-error
+        tag: a1.negation
+        prompt: "Jana, sobre la compra. Tiene un error."
+        tokens: ["25", "Euro?", "Das", "ist", "nicht", "Problem,", "ich", "bezahle", "die", "Hälfte."]
+        wrong: 4
+        corrections: ["kein"]
+        rule: "Sin negar sería *ein Problem*: un sustantivo con artículo indefinido lleva la otra negación."
+        dims: {neg: kein}
+        reviewed: true
+
+      # Reserva
+      - id: u3t1-3-se-mia
+        type: spot-error
+        tag: a1.negation
+        reserve: true
+        prompt: "Mia pregunta por el perro de Karin. Tiene un error."
+        tokens: ["Mag", "der", "Hund", "keinen", "Leute", "aus", "Chile?"]
+        wrong: 3
+        corrections: ["keine"]
+        rule: "*Leute* es plural: la negación se declina, y *keinen* acompaña a un masculino."
+        dims: {neg: kein}
+        reviewed: true
+
+      - id: u3t1-3-se-gross
+        type: spot-error
+        tag: a1.negation
+        reserve: true
+        prompt: "Te probás el abrigo por fin. Tiene un error."
+        tokens: ["Er", "ist", "warm", "und", "er", "ist", "kein", "zu", "groß.", "Perfekt!"]
+        wrong: 6
+        corrections: ["nicht"]
+        rule: "*groß* es un adjetivo, no un sustantivo: va la otra negación."
+        dims: {neg: nicht}
+        reviewed: true
+
+      - id: u3t1-3-tr-wissen
+        type: translate
+        tag: a1.negation
+        reserve: true
+        from: es
+        source: "Paul no trabaja hoy."
+        answers: ["Paul arbeitet heute nicht.", "Heute arbeitet Paul nicht."]
+        dims: {neg: nicht}
+        errors:
+          - {answer: "Paul nicht arbeitet heute.", rule: "El verbo conjugado va en segundo lugar: la negación no se mete antes."}
+          - {answer: "Paul arbeitet nicht heute.", rule: "Ahí la negación corrige solo el día (no hoy, sino otro); para negar la frase entera va al final."}
+          - {answer: "Paul arbeitet heute kein.", rule: "Lo que se niega es el verbo, no un sustantivo."}
+        reviewed: true
+
+      - id: u3t1-3-tr-franzoesisch
+        type: translate
+        tag: a1.negation
+        reserve: true
+        from: en
+        source: "I don't speak French."
+        answers: ["Ich spreche kein Französisch.", "Ich kann kein Französisch.", "Französisch spreche ich nicht.", "Französisch kann ich nicht.", "Ich spreche nicht Französisch."]
+        dims: {neg: kein}
+        errors:
+          - {answer: "Ich nicht spreche Französisch.", rule: "El verbo conjugado va en segundo lugar: la negación no se mete antes."}
+          - {answer: "Ich tue nicht Französisch sprechen.", rule: "El alemán no usa un auxiliar como *do* para negar."}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 4 ─────────────────────────────
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Im Secondhandladen", context: "Martes · 17:30 · un probador, una cortina que no cierra y Paul que opina desde afuera"}
+    field: kleidung
+    exercises:
+      - id: u3t1-4-sit-pullover
+        type: situation
+        scene: {title: "In der Umkleidekabine", context: "17:35 · la vendedora habla del otro lado de la cortina"}
+        prompt: "Completá con la negación que corresponde."
+        bubbles:
+          - {who: them, text: "Und? Wie ist der Pullover?"}
+          - {who: me, text: "Leider ___ warm genug."}
+          - {who: them, text: "Und die Hose?"}
+          - {who: me, text: "Das ist ___ Hose, das ist ein Zelt!"}
+        gaps:
+          - tag: a1.negation
+            answers: ["nicht"]
+            dims: {neg: nicht}
+            errors:
+              - {answer: "kein", rule: "*warm* es un adjetivo, no un sustantivo: va la otra negación."}
+              - {answer: "keinen", rule: "*warm* es un adjetivo, no un sustantivo: va la otra negación."}
+          - tag: a1.negation
+            answers: ["keine"]
+            dims: {neg: kein}
+            errors:
+              - {answer: "nicht", rule: "Sin negar sería *eine Hose*: un sustantivo con artículo indefinido lleva la otra negación."}
+              - {answer: "nicht eine", rule: "Las dos palabras se funden en una sola: es la negación de los sustantivos."}
+              - {answer: "kein", rule: "La negación es la correcta, pero se declina como *ein*: revisá el género de *Hose*."}
+        reviewed: true
+
+      - id: u3t1-4-tf-frage
+        type: transform
+        tag: a1.satz.ja-nein
+        source: "Der Schal kostet fünf Euro."
+        instruction: "Mach eine Ja-Nein-Frage."
+        answers: ["Kostet der Schal fünf Euro?"]
+        dims: {person: er}
+        errors:
+          - {answer: "Der Schal kostet fünf Euro?", rule: "Así suena a sorpresa. En la pregunta normal de sí o no, el verbo va primero."}
+        reviewed: true
+
+      - id: u3t1-4-tf-brille
+        type: transform
+        tag: a1.negation
+        source: "Ich brauche eine Brille."
+        instruction: "Verneine den Satz."
+        answers: ["Ich brauche keine Brille.", "Eine Brille brauche ich nicht.", "Keine Brille brauche ich."]
+        dims: {neg: kein}
+        errors:
+          - {answer: "Ich brauche nicht eine Brille.", rule: "Un sustantivo con *ein/eine* lleva la otra negación: las dos palabras se funden en una sola."}
+          - {answer: "Ich brauche eine Brille nicht.", rule: "Un sustantivo con *ein/eine* lleva la otra negación: las dos palabras se funden en una sola."}
+          - {answer: "Ich brauche kein Brille.", rule: "La negación es la correcta, pero se declina como *ein*: revisá el género de *Brille*."}
+        reviewed: true
+
+      - id: u3t1-4-sit-paul
+        type: situation
+        scene: {title: "Vor der Kabine", context: "17:50 · Paul sale con un sombrero de cowboy, un poncho y cero dudas"}
+        prompt: "Completá con *haben* y con la negación que corresponde."
+        bubbles:
+          - {who: them, text: "Leo, ich nehme alles!"}
+          - {who: me, text: "Paul! ___ du überhaupt Geld?"}
+          - {who: them, text: "Nein. Du?"}
+          - {who: me, text: "Ich habe auch ___ Geld. Komm, wir gehen."}
+        gaps:
+          - tag: a1.satz.ja-nein
+            answers: ["Hast"]
+            dims: {person: du}
+            errors:
+              - {answer: "Hat", rule: "El verbo está en su lugar, pero esa forma es la de *er/sie/es*: le hablás a Paul de *du*."}
+              - {answer: "Haben", rule: "El verbo está en su lugar, pero quedó en infinitivo: le hablás a Paul de *du*."}
+          - tag: a1.negation
+            answers: ["kein"]
+            dims: {neg: kein}
+            errors:
+              - {answer: "nicht", rule: "*Geld* es un sustantivo sin artículo: se niega con la negación de los sustantivos."}
+              - {answer: "keine", rule: "La negación es la correcta, pero se declina como *ein*: revisá el género de *Geld*."}
+        reviewed: true
+
+      - id: u3t1-4-tf-schuhe
+        type: transform
+        tag: a1.negation
+        source: "Die Schuhe passen."
+        instruction: "Verneine den Satz."
+        answers: ["Die Schuhe passen nicht."]
+        dims: {neg: nicht}
+        errors:
+          - {answer: "Keine Schuhe passen.", rule: "Eso niega los zapatos ('ningún zapato'); acá se niega lo que hacen esos zapatos, que tienen artículo definido."}
+          - {answer: "Die Schuhe nicht passen.", rule: "El verbo conjugado va en segundo lugar: la negación va después."}
+        reviewed: true
+
+      - id: u3t1-4-gap-hier
+        type: gap
+        tag: a1.negation
+        context: "La vendedora busca a Paul para cobrarle. Vos lo viste salir corriendo."
+        text: "Paul ist ___ hier. Er ist schon draußen."
+        answers: ["nicht", "nicht mehr"]
+        dims: {neg: nicht}
+        errors:
+          - {answer: "kein", rule: "*hier* es un lugar, no un sustantivo: va la otra negación."}
+          - {answer: "nichts", rule: "Esa palabra quiere decir 'nada'; acá negás que Paul esté en un lugar."}
+        reviewed: true
+
+      - id: u3t1-4-sit-mantel
+        type: situation
+        scene: {title: "An der Kasse", context: "18:05 · encontraste el abrigo perfecto; falta un detalle"}
+        prompt: "Completá con *nehmen* y con la negación que corresponde."
+        bubbles:
+          - {who: me, text: "Ich möchte den Mantel, bitte. ___ Sie Karten?"}
+          - {who: them, text: "Nein, tut mir leid. Nur Bargeld."}
+          - {who: me, text: "Oh. Dann kaufe ich den Mantel heute ___."}
+          - {who: them, text: "Kein Problem, er wartet bis morgen."}
+        gaps:
+          - tag: a1.satz.ja-nein
+            answers: ["Nehmen"]
+            dims: {person: Sie}
+            errors:
+              - {answer: "Nimmt", rule: "El verbo está en su lugar, pero esa forma es la de una sola persona ella: con *Sie* de usted va la del plural."}
+          - tag: a1.negation
+            answers: ["nicht", "noch nicht", "doch nicht"]
+            dims: {neg: nicht}
+            errors:
+              - {answer: "kein", rule: "*den Mantel* lleva artículo definido, y lo que se niega es toda la frase: va la otra negación."}
+              - {answer: "keinen", rule: "*den Mantel* lleva artículo definido, y lo que se niega es toda la frase: va la otra negación."}
+        curiosities: ["En Alemania el efectivo sigue siendo rey: *Nur Bargeld* es un cartel que vas a ver más de lo que esperás."]
+        reviewed: true
+
+      - id: u3t1-4-tf-ihr
+        type: transform
+        tag: a1.satz.ja-nein
+        source: "Ihr sucht einen Mantel."
+        instruction: "Mach eine Ja-Nein-Frage."
+        answers: ["Sucht ihr einen Mantel?"]
+        dims: {person: ihr}
+        errors:
+          - {answer: "Ihr sucht einen Mantel?", rule: "Así suena a sorpresa. En la pregunta normal de sí o no, el verbo va primero."}
+        reviewed: true
+
+      - id: u3t1-4-gap-hut
+        type: gap
+        tag: a1.negation
+        context: "Jana mira la foto que le mandó Paul con todo puesto."
+        text: "Das ist ___ Rock, Paul. Das ist ein Kleid!"
+        answers: ["kein"]
+        dims: {neg: kein}
+        errors:
+          - {answer: "nicht", rule: "Sin negar sería *ein Rock*: un sustantivo con artículo indefinido lleva la otra negación."}
+          - {answer: "keinen", rule: "La negación es la correcta, pero con *sein* no hay objeto directo: queda en *Nominativ*."}
+        reviewed: true
+
+      - id: u3t1-4-tf-neu
+        type: transform
+        tag: a1.negation
+        source: "Das Hemd ist neu."
+        instruction: "Verneine den Satz."
+        answers: ["Das Hemd ist nicht neu.", "Neu ist das Hemd nicht."]
+        dims: {neg: nicht}
+        errors:
+          - {answer: "Das Hemd ist kein neu.", rule: "*neu* es un adjetivo, no un sustantivo: va la otra negación."}
+          - {answer: "Das Hemd ist neu nicht.", rule: "La negación va justo antes del adjetivo que niega."}
+        reviewed: true
+
+      - id: u3t1-4-gap-frage
+        type: gap
+        tag: a1.satz.ja-nein
+        context: "Preguntale a Jana por los zapatos nuevos. (Verb: *passen*)"
+        text: "___ die Schuhe?"
+        answers: ["Passen"]
+        dims: {person: sie}
+        errors:
+          - {answer: "Passt", rule: "El verbo está en su lugar, pero *die Schuhe* es plural."}
+        reviewed: true
+
+      # Reserva
+      - id: u3t1-4-sit-muetze
+        type: situation
+        reserve: true
+        scene: {title: "An der Kasse", context: "Miércoles · 17:40 · volviste con efectivo, y Mia vino a mirar"}
+        prompt: "Completá con *suchen* y con la negación que corresponde."
+        bubbles:
+          - {who: them, text: "Ah, der Mann ohne Bargeld!"}
+          - {who: me, text: "Heute habe ich Geld! Mia, ___ du auch etwas?"}
+          - {who: them, text: "Ja, sie hat schon eine Mütze in der Hand."}
+          - {who: me, text: "Mia, du brauchst ___ Mütze. Du hast sieben!"}
+        gaps:
+          - tag: a1.satz.ja-nein
+            answers: ["suchst"]
+            dims: {person: du}
+            errors:
+              - {answer: "sucht", rule: "El verbo está en su lugar, pero esa forma es la de *er/sie* o *ihr*: le hablás a Mia de *du*."}
+          - tag: a1.negation
+            answers: ["keine"]
+            dims: {neg: kein}
+            errors:
+              - {answer: "nicht", rule: "Sin negar sería *eine Mütze*: un sustantivo con artículo indefinido lleva la otra negación."}
+              - {answer: "kein", rule: "La negación es la correcta, pero se declina como *ein*: revisá el género de *Mütze*."}
+        reviewed: true
+
+      - id: u3t1-4-tf-jacke
+        type: transform
+        tag: a1.negation
+        reserve: true
+        source: "Mia kauft die Jacke."
+        instruction: "Verneine den Satz."
+        answers: ["Mia kauft die Jacke nicht.", "Die Jacke kauft Mia nicht."]
+        dims: {neg: nicht}
+        errors:
+          - {answer: "Mia kauft keine Jacke.", rule: "Eso es 'no compra ninguna campera'; acá se habla de una en particular, con artículo definido."}
+          - {answer: "Mia kauft nicht die Jacke.", rule: "Ahí la negación corrige solo la campera (no esa cosa, sino otra); para negar la frase entera va al final."}
+        reviewed: true
+
+      - id: u3t1-4-gap-zeit
+        type: gap
+        tag: a1.negation
+        reserve: true
+        context: "Paul te pide que lo acompañes a cambiar el poncho."
+        text: "Sorry, ich habe heute ___ Zeit."
+        answers: ["keine"]
+        dims: {neg: kein}
+        errors:
+          - {answer: "nicht", rule: "*Zeit* es un sustantivo sin artículo: se niega con la negación de los sustantivos."}
+          - {answer: "kein", rule: "La negación es la correcta, pero se declina como *ein*: revisá el género de *Zeit*."}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 5 ─────────────────────────────
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Kaufen und verkaufen", context: "Jueves · 20:30 · el ropero no cierra, y la solución es internet"}
+    exercises:
+      - id: u3t1-5-wg-fragen
+        type: writing-guided
+        topic: a1.u3.t1
+        prompt: "En internet hay una campera que te gusta, pero el aviso no dice casi nada. Escribile al vendedor con tus preguntas."
+        constraints:
+          - "Al menos 4 preguntas de sí o no."
+          - "Tratalo de *Sie*."
+        tips:
+          - "El verbo abre cada pregunta: *Ist…?*, *Hat…?*, *Kostet…?*, *Haben Sie…?*"
+          - "Podés preguntar por el estado, el precio, el talle, el color y si se puede ver hoy."
+        checklist:
+          - "Todas las preguntas se contestan con *ja* o *nein* y empiezan con el verbo."
+          - "Usé *Sie* con mayúscula en todo el mensaje."
+          - "Saludé y me despedí."
+        model: "Guten Tag! Ist die Jacke noch da? Ist sie neu? Hat sie eine Kapuze? Haben Sie die Jacke auch in Blau? Ich wohne in Leipzig. Wohnen Sie auch hier? Vielen Dank und viele Grüße, Leo"
+        reviewed: true
+
+      - id: u3t1-5-wg-anzeige
+        type: writing-guided
+        topic: a1.u3.t1
+        prompt: "Escribí un aviso sincero, como el de Karin, para vender algo tuyo que no usás."
+        constraints:
+          - "Al menos 2 oraciones con *nicht* y 2 con *kein*."
+          - "Que diga qué es, cómo está y cuánto cuesta."
+        tips:
+          - "*nicht* para adjetivos: *nicht neu*, *nicht groß*. *kein* para sustantivos: *keine Löcher*, *kein Problem*."
+          - "Decir lo que no tiene también vende: *Er hat keine Flecken.*"
+        checklist:
+          - "En cada 'no' me pregunté qué estoy negando: un sustantivo sin artículo (o con *ein*) o lo demás."
+          - "Revisé la terminación de cada *kein*."
+          - "Dan ganas de comprarlo (o al menos, de reírse)."
+        model: "Ich verkaufe ein Sofa. Es ist nicht neu, aber es ist bequem. Es hat keine Löcher und keine Flecken. Das Sofa ist nicht groß: Es passt in ein kleines Zimmer. Es kostet 40 Euro. Ich habe leider kein Auto. Haben Sie Fragen?"
+        reviewed: true
+
+      - id: u3t1-5-wf-minimalist
+        type: writing-free
+        topic: a1.u3.t1
+        prompt: "Jana decidió ser minimalista y quiere tirar todo. Escribile un mensaje: qué no necesitan, qué no hay que tirar de ninguna manera, y preguntale por dos cosas."
+        tips:
+          - "*Wir brauchen kein…* para lo que sobra; *Ich verkaufe … nicht* para lo que se queda."
+          - "Las preguntas, con el verbo adelante."
+        checklist:
+          - "Usé las dos negaciones y cada una niega lo que le toca."
+          - "Hay al menos dos preguntas de sí o no."
+          - "Se entiende qué se va y qué se queda."
+        model: "Hallo Jana! Du hast recht, wir brauchen keine drei Toaster. Wir brauchen auch keinen Fernseher. Aber die Kaffeemaschine verkaufe ich nicht! Brauchst du die alte Lampe noch? Und ist der Teppich von Paul? Er ist nicht schön, aber Paul liebt ihn."
+        reviewed: true

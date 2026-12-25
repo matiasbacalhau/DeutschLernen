@@ -1,9 +1,10 @@
 // Piezas compartidas por los checks: armado del Result y evaluación de respuestas escritas.
 import { matchAnswer, wrongWords } from '../normalize.js';
-import { classifyMiss } from '../classify.js';
+import { classifyMiss, vowelVerb } from '../classify.js';
 import { diagnose } from '../diagnose.js';
 
 export const tagInfo = (ctx, tag) => ctx.curriculum.tags[tag] ?? {};
+export const matchOpts = (ctx, info) => ({orthographic: !!info.orthographic, ...(info.umlaut && {strict: vowelVerb(ctx.lexicon ?? [])})});
 
 export function result(key, tag, ok, {rule = null, rule_de = null, notice = null, prereq = null, ...extra} = {}) {
   return {key, tag, ok, rule: ok ? null : rule, rule_de: ok ? null : rule_de, notice, prereq, review: false, ...extra};
@@ -51,7 +52,7 @@ export function feedbackFor(type, info, {reading = false} = {}) {
 // Cascada: 1) respuesta aceptada, 2) error anotado o diagnóstico, 3) clasificador local del tipo de error.
 export function checkWritten(key, item, answer, ctx, {reading = false} = {}) {
   const info = tagInfo(ctx, item.tag);
-  const opts = {orthographic: !!info.orthographic};
+  const opts = matchOpts(ctx, info);
   const m = matchAnswer(answer, item.answers, opts);
   if (m.ok) return result(key, item.tag, true, {notice: m.notice});
   if (item.generated) {
@@ -65,11 +66,12 @@ export function checkWritten(key, item, answer, ctx, {reading = false} = {}) {
     return result(key, item.tag, false, {rule: hit.rule, rule_de: hit.rule_de ?? info.rule_de, given: String(answer), ...(wrong.length ? {wrong} : {})});
   }
   const cls = classifyMiss(String(answer), item.answers, {tag: item.tag, reading, lexicon: ctx.lexicon ?? []});
+  const type = info.umlaut && cls.type === 'accent' ? 'grammar-tag' : cls.type;
   const wrong = cls.wrong.length ? cls.wrong : wrongWords(String(answer), item.answers, opts);
   // `given`: el texto tal como llegó, para el registro local (así se puede ver por qué una respuesta no se aceptó).
   return result(key, item.tag, false, {
-    ...feedbackFor(cls.type, info, {reading}),
-    errorType: cls.type,
+    ...feedbackFor(type, info, {reading}),
+    errorType: type,
     given: String(answer),
     ...(wrong.length ? {wrong} : {}),
   });

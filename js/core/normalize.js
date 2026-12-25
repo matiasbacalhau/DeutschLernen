@@ -26,7 +26,10 @@ function notice(answer, target) {
 
 const sameButFirstCase = (a, b) => a.slice(1) === b.slice(1) && lower(a[0]) === lower(b[0]);
 
-export function matchAnswer(answer, accepted, {orthographic}) {
+// `strict(palabra)`: palabras en las que la diéresis distingue formas (*fahrt* / *fährt*); ahí solo se tolera ae/oe/ue.
+const otherVowel = (x, y, strict) => !!strict?.(y) && fold(x, 0) !== fold(y, 0);
+
+export function matchAnswer(answer, accepted, {orthographic, strict}) {
   const a = clean(answer);
   const targets = accepted.map(clean);
   // En modo ortográfico, la mayúscula inicial solo se tolera en frases (inicio de oración).
@@ -34,17 +37,23 @@ export function matchAnswer(answer, accepted, {orthographic}) {
   if (targets.some((t) => t === a || (a && firstCaseOk(t) && sameButFirstCase(a, t)))) return {ok: true, notice: null};
   if (orthographic) return {ok: false, notice: null};
   for (const t of targets) {
-    if ([0, 1].some((i) => fold(a, i) === fold(t, i))) return {ok: true, notice: notice(a, t)};
+    if ([0, 1].some((i) => fold(a, i) === fold(t, i)) && !(strict && tokens(a).some((x, k) => otherVowel(x.w, tokens(t)[k].w, strict)))) return {ok: true, notice: notice(a, t)};
+  }
+  // Una coma de más o de menos no es el tema del ejercicio: se acepta con aviso.
+  const bare = (s) => s.replace(/\s*,\s*/g, ' ');
+  if (a.includes(',') || targets.some((t) => t.includes(','))) {
+    const m = matchAnswer(bare(a), targets.map(bare), {orthographic, strict});
+    if (m.ok) return {ok: true, notice: m.notice ?? 'ojo: coma'};
   }
   return {ok: false, notice: null};
 }
 
 const tokens = (s) => [...s.matchAll(/[\p{L}\p{M}\p{N}]+/gu)].map((m) => ({w: m[0], offset: m.index, length: m[0].length}));
 
-const same = (x, y, orthographic) => (x = x.normalize('NFC'), y = y.normalize('NFC'), lower(x) === lower(y)) || (!orthographic && [0, 1].some((i) => fold(x, i) === fold(y, i)));
+const same = (x, y, {orthographic, strict}) => (x = x.normalize('NFC'), y = y.normalize('NFC'), lower(x) === lower(y)) || (!orthographic && [0, 1].some((i) => fold(x, i) === fold(y, i)) && !otherVowel(x, y, strict));
 
 // Alinea una frase con la respuesta aceptada más parecida (por subsecuencia común más larga).
-function align(answer, accepted, {orthographic}) {
+function align(answer, accepted, opts) {
   const a = tokens(answer);
   let best = null;
   for (const target of accepted) {
@@ -53,7 +62,7 @@ function align(answer, accepted, {orthographic}) {
     const L = Array.from({length: a.length + 1}, () => new Array(t.length + 1).fill(0));
     for (let i = a.length - 1; i >= 0; i--) {
       for (let j = t.length - 1; j >= 0; j--) {
-        L[i][j] = same(a[i].w, t[j], orthographic) ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+        L[i][j] = same(a[i].w, t[j], opts) ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
       }
     }
     if (best && L[0][0] <= best.L[0][0]) continue;
@@ -66,12 +75,12 @@ export const closestAnswer = (answer, accepted, opts) => align(answer, accepted,
 
 // Las palabras de una frase que no están en la respuesta aceptada más parecida, como [{offset, length}] sobre `answer`.
 // Solo subraya: nunca dice cuál es la forma correcta (regla 3).
-export function wrongWords(answer, accepted, {orthographic}) {
-  const {a, best} = align(answer, accepted, {orthographic});
+export function wrongWords(answer, accepted, opts) {
+  const {a, best} = align(answer, accepted, opts);
   if (a.length < 2) return [];
   const wrong = [];
   for (let i = 0, j = 0; i < a.length;) {
-    if (j < best.t.length && same(a[i].w, best.t[j], orthographic)) { i++; j++; }
+    if (j < best.t.length && same(a[i].w, best.t[j], opts)) { i++; j++; }
     else if (j < best.t.length && best.L[i][j + 1] >= best.L[i + 1][j]) j++;
     else wrong.push({offset: a[i].offset, length: a[i].length}), i++;
   }

@@ -34,7 +34,11 @@ const SHELL = [
   'js/core/feedback.js',
   'js/core/extras.js',
   'js/core/generators/articulo-caso.js',
+  'js/core/generators/imperativ.js',
   'js/core/generators/index.js',
+  'js/core/generators/partizip.js',
+  'js/core/generators/praesens.js',
+  'js/core/generators/praeteritum.js',
   'js/core/generators/sein-praesens.js',
   'js/core/glossary.js',
   'js/core/inicio.js',
@@ -280,6 +284,13 @@ const SHELL = [
   'data/lt-map.json',
   'data/templates.json',
   'data/levels/a1/unit-01.json',
+  'data/levels/a1/unit-02.json',
+  'data/levels/a1/unit-03.json',
+  'data/levels/a1/unit-04.json',
+  'data/levels/a1/unit-05.json',
+  'data/levels/a1/unit-06.json',
+  'data/levels/a2/unit-01.json',
+  'data/levels/a2/unit-02.json',
 ];
 
 self.addEventListener('install', e => {

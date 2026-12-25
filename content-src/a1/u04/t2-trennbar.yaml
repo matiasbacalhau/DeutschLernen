@@ -1,0 +1,801 @@
+# Unidad 4, tema 2: verbos separables en presente.
+# Personajes: Leo (vos), Paul (cuatro alarmas y ninguna sirve), Jana (se levanta a las seis y silba), Mia, Akira (viene de visita
+# en tren) y Oma Hilde (llama por teléfono a horas imposibles).
+# Política de respuestas:
+# - Dos cosas se evalúan juntas: que el prefijo se separe y que vaya al final. Con un modal, el verbo queda entero.
+# - Cuando el hueco es solo el prefijo, la raíz ya está escrita; cuando es la raíz, el prefijo está escrito al final.
+# - El verbo se nombra en infinitivo: *aufmachen/zumachen*, *aufstehen/aufwachen* caben en la misma escena.
+# - Hora y lugar pueden ir adelante: se aceptan las dos posiciones. Un complemento detrás del prefijo no se acepta.
+# - Las reglas de error dicen qué pieza está fuera de lugar; nunca escriben la forma separada completa.
+topic: a1.u4.t2
+tags: [a1.trennbar]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Muchos verbos alemanes tienen un prefijo que se despega: *aufstehen* (levantarse), *anrufen* (llamar), *einkaufen* (hacer las compras)."
+    - "En presente se parten: la raíz se conjuga en el lugar del verbo y el prefijo se va al final de todo. *Ich **stehe** um sieben **auf**.*"
+    - "En la pregunta también: *Rufst du mich **an**?*"
+    - "Con un modal no se parten: el verbo entero va al final, en infinitivo. *Ich muss um sieben **aufstehen**.*"
+    - "¿Cómo reconocerlos? Por el oído: el acento cae en el prefijo, *ÁUFstehen*. En el diccionario, una rayita los marca: *auf|stehen*."
+  table:
+    head: ["Infinitivo", "", "raíz conjugada", "…", "prefijo"]
+    rows:
+      - ["*auf*stehen", "Ich", "stehe", "um sieben", "*auf*"]
+      - ["*an*rufen", "Jana", "ruft", "ihre Oma", "*an*"]
+      - ["*ein*kaufen", "Wir", "kaufen", "am Samstag", "*ein*"]
+      - ["*an*fangen", "Der Film", "fängt", "um acht", "*an*"]
+      - ["*fern*sehen", "Paul", "sieht", "den ganzen Tag", "*fern*"]
+      - ["con modal", "Ich", "muss", "um sieben", "*auf*stehen"]
+  more:
+    - "El inglés tiene lo mismo sin darse cuenta: *get up*, *call up*, *turn off*. Y también los separa: *turn the light off*. El alemán solo es más estricto: el prefijo va siempre al final."
+    - "Los prefijos suelen decir algo: *auf* es arriba o abierto, *zu* es cerrado, *mit* es 'con', *ab* es 'desde, fuera', *ein* es 'adentro'. *mitkommen* es 'venir con'; *aufmachen* y *zumachen*, 'hacer abierto' y 'hacer cerrado'."
+    - "Pero no siempre se suman tan prolijo: *anfangen* (empezar) es *an* + *fangen* (atrapar), y *aufhören* (parar) es *auf* + *hören* (oír). Conviene aprenderlos enteros."
+    - "El prefijo cambia el verbo por completo, y llega al final: *Ich höre…* puede terminar en 'escucho', en 'paro' (*auf*) o en 'presto atención' (*zu*). Por eso los alemanes esperan a que termines la oración."
+    - "Si el verbo cambia la vocal, la sigue cambiando: *anfangen → der Film fängt an*; *fernsehen → er sieht fern*. La raíz se conjuga como si el prefijo no existiera."
+    - "No todo prefijo se despega. *be-*, *ge-*, *er-*, *ver-*, *ent-* y *zer-* no se separan nunca: *ich besuche*, *ich verstehe*, *ich vergesse*. La pista es la misma: el acento no cae en ellos."
+    - "Es el mismo paréntesis de los modales: algo conjugado en el segundo lugar, algo que cierra al final, y todo lo demás adentro."
+    - "Que *aufstehen* no sea reflexivo es una buena noticia: 'me levanto' es *ich stehe auf*, sin 'me'."
+
+steps:
+  # ───────────────────────────── Escalón 1 ─────────────────────────────
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Sechs Uhr morgens", context: "Miércoles · 6:00 · suena la primera de las cuatro alarmas de Paul, y se despiertan todos menos Paul"}
+    exercises:
+      - id: u4t2-1-det-trennung
+        type: detective
+        tag: a1.trennbar
+        sentences:
+          - {de: "Aufstehen: Jana steht um sechs auf.", highlight: "auf."}
+          - {de: "Anrufen: Oma Hilde ruft um sieben an.", highlight: "an."}
+          - {de: "Einkaufen: Mia kauft auf dem Markt ein.", highlight: "ein."}
+          - {de: "Abholen: Ich hole Akira ab.", highlight: "ab."}
+          - {de: "Mitkommen: Kommst du heute mit?", highlight: "mit?"}
+        rules:
+          - {text: "El verbo se parte: la raíz se conjuga en su lugar y el prefijo va al final.", correct: true}
+          - {text: "El prefijo va siempre justo después de la raíz."}
+          - {text: "El prefijo desaparece cuando el verbo se conjuga."}
+          - {text: "El verbo se parte solo cuando la oración habla de una hora."}
+        apply:
+          - {text: "Paul ___ nie um sechs auf. (aufstehen)", answers: ["steht"], dims: {verb: aufstehen}}
+          - {text: "Ich rufe heute meine Mutter ___. (anrufen)", answers: ["an"], dims: {verb: anrufen}}
+          - {text: "Wir ___ am Samstag ein. (einkaufen)", answers: ["kaufen"], dims: {verb: einkaufen}}
+        curiosities: ["Mark Twain se burlaba de esto en 1880: decía que el alemán parte el verbo en dos, pone media parte al principio de un capítulo emocionante y la otra al final."]
+        reviewed: true
+
+      - id: u4t2-1-ch-aufstehen
+        type: choice
+        tag: a1.trennbar
+        prompt: "Mia pregunta a qué hora te levantás. A las siete."
+        options:
+          - {text: "Ich stehe um sieben auf.", correct: true}
+          - {text: "Ich aufstehe um sieben.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+          - {text: "Ich stehe auf um sieben.", rule: "El prefijo cierra la oración: la hora va antes."}
+        dims: {verb: aufstehen}
+        reviewed: true
+
+      - id: u4t2-1-ch-anrufen
+        type: choice
+        tag: a1.trennbar
+        prompt: "7:02, suena el teléfono. ¿Quién llama a Jana?"
+        options:
+          - {text: "Oma Hilde ruft Jana an.", correct: true}
+          - {text: "Oma Hilde ruft an Jana.", rule: "El prefijo cierra la oración: la persona a la que llaman va antes."}
+          - {text: "Oma Hilde anruft Jana.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+        dims: {verb: anrufen}
+        reviewed: true
+
+      - id: u4t2-1-det-modal
+        type: detective
+        tag: a1.trennbar
+        sentences:
+          - {de: "Ich räume mein Zimmer auf.", highlight: "auf."}
+          - {de: "Ich muss mein Zimmer aufräumen.", highlight: "aufräumen."}
+          - {de: "Akira kommt um zehn an.", highlight: "an."}
+          - {de: "Akira will um zehn ankommen.", highlight: "ankommen."}
+          - {de: "Holst du Akira ab?", highlight: "ab?"}
+          - {de: "Kannst du Akira abholen?", highlight: "abholen?"}
+        rules:
+          - {text: "Con un modal, el verbo queda entero y va al final, en infinitivo.", correct: true}
+          - {text: "Con un modal, el verbo también se parte."}
+          - {text: "Con un modal, el prefijo va al principio de la oración."}
+        apply:
+          - {text: "Paul muss jetzt ___. (aufstehen)", answers: ["aufstehen"], dims: {verb: aufstehen}}
+          - {text: "Willst du ___? (mitkommen)", answers: ["mitkommen"], dims: {verb: mitkommen}}
+        reviewed: true
+
+      - id: u4t2-1-ch-anfangen
+        type: choice
+        tag: a1.trennbar
+        prompt: "Hoy hay clase de alemán. Avisale a Akira que empieza a las nueve."
+        options:
+          - {text: "Der Kurs fängt um neun an.", correct: true}
+          - {text: "Der Kurs fangt um neun an.", rule: "El prefijo está en su lugar, pero la raíz es de las que cambian la vocal con *er/sie/es*."}
+          - {text: "Der Kurs anfängt um neun.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+        dims: {verb: anfangen}
+        reviewed: true
+
+      # Reserva
+      - id: u4t2-1-det-untrennbar
+        type: detective
+        tag: a1.trennbar
+        reserve: true
+        sentences:
+          - {de: "Ich rufe meine Oma an.", highlight: "an."}
+          - {de: "Ich besuche meine Oma.", highlight: "besuche"}
+          - {de: "Mia räumt die Küche auf.", highlight: "auf."}
+          - {de: "Paul vergisst die Küche.", highlight: "vergisst"}
+          - {de: "Verstehst du mich?", highlight: "Verstehst"}
+          - {de: "Hörst du mir zu?", highlight: "zu?"}
+        rules:
+          - {text: "Hay prefijos que se despegan (*an, auf, zu*) y otros que no se despegan nunca (*be-, ver-*).", correct: true}
+          - {text: "Todos los prefijos se despegan."}
+          - {text: "Se despegan solo con *ich*."}
+        apply:
+          - {text: "Decilo en presente, con *ich*: *die Tür zumachen*", answers: ["Ich mache die Tür zu.", "Die Tür mache ich zu."], dims: {verb: zumachen}}
+          - {text: "Decilo en presente, con *ich*: *Akira besuchen*", answers: ["Ich besuche Akira.", "Akira besuche ich."], dims: {verb: besuchen}}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 2 ─────────────────────────────
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Ein ganz normaler Mittwoch", context: "Miércoles · 8:30 · el baño está ocupado, la leche se terminó y Akira llega a las diez"}
+    exercises:
+      - id: u4t2-2-ord-paul
+        type: order
+        tag: a1.trennbar
+        prompt: "Tercera alarma. Contá a qué hora se levanta Paul, empezando por él."
+        chunks: ["auf", "um neun", "steht", "Paul"]
+        answers: [["Paul", "steht", "um neun", "auf"]]
+        dims: {verb: aufstehen}
+        reviewed: true
+
+      - id: u4t2-2-se-einkaufen
+        type: spot-error
+        tag: a1.trennbar
+        prompt: "Mia anota en la pizarra. Tiene un error."
+        tokens: ["Die", "Milch", "ist", "leer.", "Ich", "einkaufe", "heute", "ein."]
+        wrong: 5
+        corrections: ["kaufe"]
+        rule: "El prefijo ya está al final: no puede estar además pegado a la raíz."
+        dims: {verb: einkaufen}
+        reviewed: true
+
+      - id: u4t2-2-ord-tuer
+        type: order
+        tag: a1.trennbar
+        prompt: "Entra frío. Preguntale a Jana si cierra la puerta."
+        chunks: ["zu", "du", "die Tür", "machst"]
+        answers: [["machst", "du", "die Tür", "zu"]]
+        dims: {verb: zumachen}
+        reviewed: true
+
+      - id: u4t2-2-ch-abholen
+        type: choice
+        tag: a1.trennbar
+        prompt: "Akira llega en tren. Decí que lo pasás a buscar por la estación."
+        options:
+          - {text: "Ich hole Akira am Bahnhof ab.", correct: true}
+          - {text: "Ich hole ab Akira am Bahnhof.", rule: "El prefijo cierra la oración: todo lo demás va antes."}
+          - {text: "Ich abhole Akira am Bahnhof.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+        dims: {verb: abholen}
+        reviewed: true
+
+      - id: u4t2-2-se-modal
+        type: spot-error
+        tag: a1.trennbar
+        prompt: "Nota de Jana en la puerta de Paul. Tiene un error."
+        tokens: ["Paul,", "du", "musst", "heute", "dein", "Zimmer", "räumst auf!"]
+        wrong: 6
+        corrections: ["aufräumen"]
+        rule: "Con un modal el verbo no se parte ni se conjuga: va entero al final."
+        dims: {verb: aufräumen}
+        reviewed: true
+
+      - id: u4t2-2-ord-kurs
+        type: order
+        tag: a1.trennbar
+        prompt: "Decí a qué hora empieza la película de esta noche. Empezá por *der Film*."
+        chunks: ["fängt", "der Film", "an", "um acht"]
+        answers: [["der Film", "fängt", "um acht", "an"]]
+        dims: {verb: anfangen}
+        reviewed: true
+
+      - id: u4t2-2-se-prefix
+        type: spot-error
+        tag: a1.trennbar
+        prompt: "Akira escribe desde el tren. Tiene un error."
+        tokens: ["Hallo", "Leo!", "Ich", "komme", "um", "zehn", "Uhr", "auf."]
+        wrong: 7
+        corrections: ["an"]
+        rule: "La raíz y el orden están bien, pero ese prefijo es de otro verbo: él habla de *ankommen*."
+        dims: {verb: ankommen}
+        reviewed: true
+
+      - id: u4t2-2-ord-oma
+        type: order
+        tag: a1.trennbar
+        prompt: "Contá qué hace Oma Hilde todos los días. Empezá por *jeden Morgen*."
+        chunks: ["ruft", "an", "jeden Morgen", "Oma Hilde", "Jana"]
+        answers: [["jeden Morgen", "ruft", "Oma Hilde", "Jana", "an"]]
+        dims: {verb: anrufen}
+        reviewed: true
+
+      - id: u4t2-2-ch-fernsehen
+        type: choice
+        tag: a1.trennbar
+        prompt: "Paul por fin salió de la cama. ¿Y qué hace? Mira tele."
+        options:
+          - {text: "Er sieht schon wieder fern.", correct: true}
+          - {text: "Er seht schon wieder fern.", rule: "El prefijo está en su lugar, pero la raíz es de las que cambian la vocal con *er/sie/es*."}
+          - {text: "Er fernsieht schon wieder.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+        dims: {verb: fernsehen}
+        reviewed: true
+
+      - id: u4t2-2-se-stehen
+        type: spot-error
+        tag: a1.trennbar
+        prompt: "Jana responde una encuesta sobre el sueño. Tiene un error."
+        tokens: ["Um", "sechs", "steht", "ich", "immer", "auf."]
+        wrong: 2
+        corrections: ["stehe"]
+        rule: "El verbo está bien partido, pero esa terminación es la de *er/sie/es*."
+        dims: {verb: aufstehen}
+        reviewed: true
+
+      - id: u4t2-2-ord-mit
+        type: order
+        tag: a1.trennbar
+        prompt: "Vas a la estación. Preguntale a Mia si viene."
+        chunks: ["du", "mit", "kommst"]
+        answers: [["kommst", "du", "mit"]]
+        dims: {verb: mitkommen}
+        reviewed: true
+
+      - id: u4t2-2-se-ruft
+        type: spot-error
+        tag: a1.trennbar
+        prompt: "Mia escucha el teléfono. Tiene un error."
+        tokens: ["Jana,", "deine", "Oma", "ruft", "schon", "wieder", "ab!"]
+        wrong: 6
+        corrections: ["an"]
+        rule: "La raíz y el orden están bien, pero ese prefijo es de otro verbo: acá suena el teléfono."
+        dims: {verb: anrufen}
+        reviewed: true
+
+      - id: u4t2-2-ord-muessen
+        type: order
+        tag: a1.trennbar
+        prompt: "Decí que hoy tienen que hacer las compras. Empezá por *wir*."
+        chunks: ["einkaufen", "heute", "wir", "müssen"]
+        answers: [["wir", "müssen", "heute", "einkaufen"]]
+        dims: {verb: einkaufen}
+        reviewed: true
+
+      - id: u4t2-2-se-kueche
+        type: spot-error
+        tag: a1.trennbar
+        prompt: "Paul promete cosas. Tiene un error."
+        tokens: ["Ich", "räumen", "morgen", "die", "Küche", "auf.", "Vielleicht."]
+        wrong: 1
+        corrections: ["räume"]
+        rule: "El prefijo está bien, pero la raíz se conjuga con el sujeto, y ahí quedó en infinitivo."
+        dims: {verb: aufräumen}
+        reviewed: true
+
+      # Reserva
+      - id: u4t2-2-ord-akira
+        type: order
+        tag: a1.trennbar
+        reserve: true
+        prompt: "Contá cuándo llega Akira, empezando por la hora."
+        chunks: ["Akira", "um zehn", "an", "kommt"]
+        answers: [["um zehn", "kommt", "Akira", "an"]]
+        dims: {verb: ankommen}
+        reviewed: true
+
+      - id: u4t2-2-ord-fern
+        type: order
+        tag: a1.trennbar
+        reserve: true
+        prompt: "Preguntales a Paul y a Jana si miran tele esta noche."
+        chunks: ["fern", "heute Abend", "seht", "ihr"]
+        answers: [["seht", "ihr", "heute Abend", "fern"]]
+        dims: {verb: fernsehen}
+        reviewed: true
+
+      - id: u4t2-2-se-will
+        type: spot-error
+        tag: a1.trennbar
+        reserve: true
+        prompt: "Akira, por mensaje. Tiene un error."
+        tokens: ["Ich", "will", "heute", "Abend", "komme mit!"]
+        wrong: 4
+        corrections: ["mitkommen"]
+        rule: "Con un modal el verbo no se parte ni se conjuga: va entero al final."
+        dims: {verb: mitkommen}
+        reviewed: true
+
+      - id: u4t2-2-se-fenster
+        type: spot-error
+        tag: a1.trennbar
+        reserve: true
+        prompt: "Hace frío y Mia lo soluciona. Tiene un error."
+        tokens: ["Es", "ist", "kalt.", "Ich", "mache", "das", "Fenster", "mit."]
+        wrong: 7
+        corrections: ["zu"]
+        rule: "La raíz y el orden están bien, pero ese prefijo no dice 'cerrado'."
+        dims: {verb: zumachen}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 3 ─────────────────────────────
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Akira ist da", context: "Miércoles · 11:20 · mate, té verde y un cronograma que Jana imprimió a color"}
+    exercises:
+      - id: u4t2-3-read-tag
+        type: reading
+        title: "Mein Tag in der WG"
+        text: |
+          Liebe Mama,
+          ich bin in Leipzig! Hier ist der Tag sehr lang. Jana steht um sechs auf und räumt sofort die Küche auf. Um sieben ruft ihre Oma an. Paul steht erst um elf auf und sieht dann fern. Leo und Mia kaufen auf dem Markt ein, und ich komme immer mit. Abends kochen wir zusammen. Um acht fängt meistens ein Film an, aber Paul schläft nach zehn Minuten ein. Am Sonntag fahre ich zurück. Holst du mich am Flughafen ab?
+          Dein Akira
+        questions:
+          - tag: a1.trennbar
+            prompt: "Was macht Jana um sechs?"
+            options:
+              - {text: "Sie steht um sechs auf.", correct: true}
+              - {text: "Sie aufsteht um sechs.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+              - {text: "Sie ruft um sechs an.", rule: "La frase está bien armada, pero en la carta el teléfono suena más tarde, y no llama ella."}
+            dims: {verb: aufstehen}
+          - tag: a1.trennbar
+            prompt: "Wer ruft um sieben an?"
+            answers: ["Janas Oma", "Die Oma", "Die Oma von Jana", "Oma Hilde", "Ihre Oma", "Janas Oma ruft an", "Janas Oma ruft um sieben an", "Die Oma von Jana ruft an", "Die Oma von Jana ruft um sieben an", "Ihre Oma ruft an", "Ihre Oma ruft um sieben an", "Die Oma ruft an", "Die Oma ruft um sieben an", "Oma Hilde ruft an", "Oma Hilde ruft um sieben an"]
+            errors:
+              - {answer: "Janas Oma anruft um sieben", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+              - {answer: "Janas Oma ruft an um sieben", rule: "El prefijo cierra la oración: la hora va antes."}
+            dims: {verb: anrufen}
+          - tag: a1.trennbar
+            prompt: "Wann fängt der Film an?"
+            answers: ["Um acht", "Um acht Uhr", "Um 8", "Um 8 Uhr", "Um 20 Uhr", "Um zwanzig Uhr", "Er fängt um acht an", "Der Film fängt um acht an", "Er fängt um acht Uhr an", "Der Film fängt um acht Uhr an", "Um acht fängt der Film an", "Um acht fängt er an", "Meistens um acht"]
+            errors:
+              - {answer: "Er fangt um acht an", rule: "El prefijo está en su lugar, pero la raíz es de las que cambian la vocal con *er/sie/es*."}
+            dims: {verb: anfangen}
+          - tag: a1.trennbar
+            prompt: "Was macht Paul nach zehn Minuten?"
+            options:
+              - {text: "Er schläft ein.", correct: true}
+              - {text: "Er einschläft.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+              - {text: "Er kauft ein.", rule: "La frase está bien armada, pero en la carta eso lo hacen Leo y Mia: releé la parte de la película."}
+            dims: {verb: einschlafen}
+        reviewed: true
+
+      - id: u4t2-3-tr-levanto
+        type: translate
+        tag: a1.trennbar
+        from: es
+        source: "Me levanto a las ocho."
+        answers: ["Ich stehe um acht auf.", "Ich stehe um acht Uhr auf.", "Um acht stehe ich auf.", "Um acht Uhr stehe ich auf.", "Ich stehe um 8 Uhr auf.", "Um 8 Uhr stehe ich auf.", "Ich stehe um 8 auf."]
+        dims: {verb: aufstehen}
+        errors:
+          - {answer: "Ich aufstehe um acht.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+          - {answer: "Ich stehe auf um acht.", rule: "El prefijo cierra la oración: la hora va antes."}
+          - {answer: "Ich stehe mich um acht auf.", rule: "En alemán este verbo no es reflexivo: el 'me' no se traduce."}
+          - {answer: "Ich stehe um acht.", rule: "Sin el prefijo dice que estás de pie: falta la pieza que cierra la oración."}
+        reviewed: true
+
+      - id: u4t2-3-se-plan
+        type: spot-error
+        tag: a1.trennbar
+        prompt: "El cronograma de Jana. Tiene un error."
+        tokens: ["12", "Uhr:", "Leo", "und", "Akira", "kauft", "auf", "dem", "Markt", "ein."]
+        wrong: 5
+        corrections: ["kaufen"]
+        rule: "El prefijo está bien, pero el sujeto son dos: la raíz va en plural."
+        dims: {verb: einkaufen}
+        reviewed: true
+
+      - id: u4t2-3-tr-call
+        type: translate
+        tag: a1.trennbar
+        from: en
+        source: "I'm calling my mother."
+        answers: ["Ich rufe meine Mutter an.", "Ich rufe gerade meine Mutter an.", "Ich rufe meine Mama an.", "Meine Mutter rufe ich an."]
+        dims: {verb: anrufen}
+        errors:
+          - {answer: "Ich anrufe meine Mutter.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+          - {answer: "Ich rufe an meine Mutter.", rule: "El prefijo cierra la oración: la persona a la que llamás va antes."}
+          - {answer: "Ich rufe meine Mutter.", rule: "Sin el prefijo la estás llamando a los gritos: falta la pieza que cierra la oración."}
+          - {answer: "Ich bin anrufen meine Mutter.", rule: "El alemán no tiene *-ing* con *sein*: alcanza con el presente, y el verbo se parte."}
+        reviewed: true
+
+      - id: u4t2-3-se-akira
+        type: spot-error
+        tag: a1.trennbar
+        prompt: "Akira practica con Mia. Tiene un error."
+        tokens: ["Mia,", "wann", "anfängt", "der", "Film", "an?"]
+        wrong: 2
+        corrections: ["fängt"]
+        rule: "El prefijo ya está al final: no puede estar además pegado a la raíz."
+        dims: {verb: anfangen}
+        reviewed: true
+
+      - id: u4t2-3-tr-come
+        type: translate
+        tag: a1.trennbar
+        from: en
+        source: "Are you coming along? (informal, one person)"
+        answers: ["Kommst du mit?", "Kommst du auch mit?"]
+        dims: {verb: mitkommen}
+        errors:
+          - {answer: "Mitkommst du?", rule: "En presente estos verbos se parten: el que abre la pregunta es la raíz sola."}
+          - {answer: "Kommst mit du?", rule: "El prefijo cierra la oración: el sujeto va justo después de la raíz."}
+          - {answer: "Kommst du?", rule: "Eso pregunta si viene; falta la pieza final que dice 'con nosotros'."}
+        reviewed: true
+
+      - id: u4t2-3-se-muss
+        type: spot-error
+        tag: a1.trennbar
+        prompt: "Paul le explica la casa a Akira. Tiene un error."
+        tokens: ["Hier", "muss", "man", "am", "Samstag", "das", "Bad", "aufräumt."]
+        wrong: 7
+        corrections: ["aufräumen"]
+        rule: "Con un modal, el verbo del final va entero pero sin conjugar."
+        dims: {verb: aufräumen}
+        reviewed: true
+
+      - id: u4t2-3-tr-tele
+        type: translate
+        tag: a1.trennbar
+        from: es
+        source: "Paul mira tele."
+        answers: ["Paul sieht fern.", "Paul guckt fern.", "Paul schaut fern."]
+        dims: {verb: fernsehen}
+        errors:
+          - {answer: "Paul fernsieht.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+          - {answer: "Paul seht fern.", rule: "El prefijo está en su lugar, pero la raíz es de las que cambian la vocal con *er/sie/es*."}
+        reviewed: true
+
+      - id: u4t2-3-se-abholen
+        type: spot-error
+        tag: a1.trennbar
+        prompt: "La mamá de Akira contesta. Tiene un error."
+        tokens: ["Natürlich!", "Papa", "und", "ich", "holen", "dich", "am", "Flughafen", "an."]
+        wrong: 8
+        corrections: ["ab"]
+        rule: "La raíz y el orden están bien, pero ese prefijo es de otro verbo: acá pasan a buscar a alguien."
+        dims: {verb: abholen}
+        reviewed: true
+
+      # Reserva
+      - id: u4t2-3-se-markt
+        type: spot-error
+        tag: a1.trennbar
+        reserve: true
+        prompt: "Mia organiza. Tiene un error."
+        tokens: ["Wir", "gehen", "jetzt!", "Akira,", "kommst", "du", "zum", "Markt", "an?"]
+        wrong: 8
+        corrections: ["mit"]
+        rule: "La raíz y el orden están bien, pero ese prefijo es el de llegar: Mia pregunta si va con ella."
+        dims: {verb: mitkommen}
+        reviewed: true
+
+      - id: u4t2-3-se-sieht
+        type: spot-error
+        tag: a1.trennbar
+        reserve: true
+        prompt: "Jana, desde la cocina. Tiene un error."
+        tokens: ["Paul,", "du", "fernsiehst", "schon", "vier", "Stunden", "fern!"]
+        wrong: 2
+        corrections: ["siehst"]
+        rule: "El prefijo ya está al final: no puede estar además pegado a la raíz."
+        dims: {verb: fernsehen}
+        reviewed: true
+
+      - id: u4t2-3-tr-puerta
+        type: translate
+        tag: a1.trennbar
+        reserve: true
+        from: es
+        source: "Cierro la puerta."
+        answers: ["Ich mache die Tür zu.", "Die Tür mache ich zu.", "Ich schließe die Tür."]
+        dims: {verb: zumachen}
+        errors:
+          - {answer: "Ich zumache die Tür.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+          - {answer: "Ich mache zu die Tür.", rule: "El prefijo cierra la oración: la puerta va antes."}
+        reviewed: true
+
+      - id: u4t2-3-tr-arrive
+        type: translate
+        tag: a1.trennbar
+        reserve: true
+        from: en
+        source: "The train arrives at nine."
+        answers: ["Der Zug kommt um neun an.", "Der Zug kommt um neun Uhr an.", "Um neun kommt der Zug an.", "Um neun Uhr kommt der Zug an.", "Der Zug kommt um 9 Uhr an.", "Um 9 Uhr kommt der Zug an."]
+        dims: {verb: ankommen}
+        errors:
+          - {answer: "Der Zug ankommt um neun.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+          - {answer: "Der Zug kommt an um neun.", rule: "El prefijo cierra la oración: la hora va antes."}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 4 ─────────────────────────────
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Der perfekte Samstag", context: "Viernes · 19:00 · Jana reparte tareas, Akira toma nota y Paul finge que duerme"}
+    field: tagesablauf
+    exercises:
+      - id: u4t2-4-sit-samstag
+        type: situation
+        scene: {title: "Der Plan", context: "19:05 · Jana tiene una planilla y dos colores de resaltador"}
+        prompt: "Completá con *einkaufen* y con *aufräumen*: la pieza que falta en cada caso."
+        bubbles:
+          - {who: them, text: "Leo, was machst du am Samstag?"}
+          - {who: me, text: "Ich kaufe mit Akira auf dem Markt ___."}
+          - {who: them, text: "Gut. Und das Wohnzimmer?"}
+          - {who: me, text: "Paul und Mia ___ das Wohnzimmer auf. Paul weiß es noch nicht."}
+        gaps:
+          - tag: a1.trennbar
+            answers: ["ein"]
+            dims: {verb: einkaufen}
+            errors:
+              - {answer: "einkaufen", rule: "La raíz ya está escrita más adelante: al final va solo el prefijo."}
+              - {answer: "auf", rule: "Ese prefijo es de otro verbo: la consigna pide *einkaufen*."}
+          - tag: a1.trennbar
+            answers: ["räumen"]
+            dims: {verb: aufräumen}
+            errors:
+              - {answer: "aufräumen", rule: "El prefijo ya está más adelante: en este lugar va solo la raíz."}
+              - {answer: "räumt", rule: "El verbo está bien partido, pero el sujeto son dos: la raíz va en plural."}
+        reviewed: true
+
+      - id: u4t2-4-tf-aufstehen
+        type: transform
+        tag: a1.trennbar
+        source: "Ich muss um sieben aufstehen."
+        instruction: "Schreib den Satz ohne *müssen*."
+        answers: ["Ich stehe um sieben auf.", "Um sieben stehe ich auf."]
+        dims: {verb: aufstehen}
+        errors:
+          - {answer: "Ich aufstehe um sieben.", rule: "Sin el modal, el verbo se parte: el prefijo no se queda adelante de la raíz."}
+          - {answer: "Ich um sieben aufstehe.", rule: "Sin el modal, la raíz conjugada pasa al segundo lugar y el verbo se parte."}
+          - {answer: "Ich stehe auf um sieben.", rule: "El prefijo cierra la oración: la hora va antes."}
+        reviewed: true
+
+      - id: u4t2-4-tf-anrufen
+        type: transform
+        tag: a1.trennbar
+        source: "Jana ruft ihre Oma an."
+        instruction: "Benutze *wollen*."
+        answers: ["Jana will ihre Oma anrufen.", "Ihre Oma will Jana anrufen."]
+        dims: {verb: anrufen}
+        errors:
+          - {answer: "Jana will ihre Oma ruft an.", rule: "Con un modal el verbo no se parte ni se conjuga: va entero al final."}
+          - {answer: "Jana will ihre Oma an rufen.", rule: "Con un modal el verbo no se parte: se escribe en una sola palabra."}
+          - {answer: "Jana will anrufen ihre Oma.", rule: "El infinitivo cierra la oración: la abuela va antes."}
+        reviewed: true
+
+      - id: u4t2-4-sit-bahnhof
+        type: situation
+        scene: {title: "Am Telefon mit Nina", context: "19:30 · Nina viene el sábado y no conoce Leipzig"}
+        prompt: "Completá con *ankommen* y con *abholen*: la pieza que falta en cada caso."
+        bubbles:
+          - {who: them, text: "Leo, ich habe das Ticket!"}
+          - {who: me, text: "Super! Wann ___ dein Zug an?"}
+          - {who: them, text: "Um zwölf. Ist der Weg kompliziert?"}
+          - {who: me, text: "Kein Problem, ich hole dich ___."}
+        gaps:
+          - tag: a1.trennbar
+            answers: ["kommt"]
+            dims: {verb: ankommen}
+            errors:
+              - {answer: "ankommt", rule: "El prefijo ya está al final: en este lugar va solo la raíz."}
+              - {answer: "kommst", rule: "El verbo está bien partido, pero el sujeto es *dein Zug*, no *du*."}
+          - tag: a1.trennbar
+            answers: ["ab"]
+            dims: {verb: abholen}
+            errors:
+              - {answer: "an", rule: "Ese prefijo es de otro verbo: la consigna pide *abholen*."}
+              - {answer: "abholen", rule: "La raíz ya está escrita más adelante: al final va solo el prefijo."}
+        reviewed: true
+
+      - id: u4t2-4-tf-frage
+        type: transform
+        tag: a1.trennbar
+        source: "Du machst das Fenster zu."
+        instruction: "Mach eine Ja-Nein-Frage."
+        answers: ["Machst du das Fenster zu?"]
+        dims: {verb: zumachen}
+        errors:
+          - {answer: "Zumachst du das Fenster?", rule: "El que abre la pregunta es la raíz sola: el prefijo se queda al final."}
+          - {answer: "Machst du zu das Fenster?", rule: "El prefijo cierra también la pregunta: la ventana va antes."}
+        reviewed: true
+
+      - id: u4t2-4-gap-fern
+        type: gap
+        tag: a1.trennbar
+        context: "Paul te cuenta sus planes para el sábado. (Verb: *fernsehen*)"
+        text: "Am Samstag sehe ich den ganzen Tag ___."
+        answers: ["fern"]
+        dims: {verb: fernsehen}
+        errors:
+          - {answer: "fernsehen", rule: "La raíz ya está escrita más adelante: al final va solo el prefijo."}
+        reviewed: true
+
+      - id: u4t2-4-tf-anfangen
+        type: transform
+        tag: a1.trennbar
+        source: "Die Filme fangen um acht an."
+        instruction: "Jetzt im Singular: *der Film*."
+        answers: ["Der Film fängt um acht an.", "Um acht fängt der Film an."]
+        dims: {verb: anfangen}
+        errors:
+          - {answer: "Der Film fangt um acht an.", rule: "El prefijo está en su lugar, pero la raíz es de las que cambian la vocal con *er/sie/es*."}
+          - {answer: "Der Film anfängt um acht.", rule: "En presente estos verbos se parten: el prefijo no se queda adelante de la raíz."}
+        reviewed: true
+
+      - id: u4t2-4-sit-party
+        type: situation
+        scene: {title: "Samstagabend", context: "Sábado · 21:00 · música en lo de los vecinos, y Akira ya tiene los zapatos puestos"}
+        prompt: "Completá con *mitkommen* y con *aufstehen*."
+        bubbles:
+          - {who: them, text: "Leo, unten ist eine Party!"}
+          - {who: me, text: "Jetzt? Na gut. Ich komme ___."}
+          - {who: them, text: "Und Jana?"}
+          - {who: me, text: "Jana schläft schon. Sie muss morgen um fünf ___."}
+        gaps:
+          - tag: a1.trennbar
+            answers: ["mit"]
+            dims: {verb: mitkommen}
+            errors:
+              - {answer: "an", rule: "Ese prefijo es el de llegar: la consigna pide *mitkommen*."}
+              - {answer: "mitkommen", rule: "La raíz ya está escrita más adelante: al final va solo el prefijo."}
+          - tag: a1.trennbar
+            answers: ["aufstehen"]
+            dims: {verb: aufstehen}
+            errors:
+              - {answer: "auf", rule: "Con un modal el verbo no se parte: va entero."}
+              - {answer: "aufsteht", rule: "Va entero, pero sin conjugar: el que se conjuga es el modal."}
+        reviewed: true
+
+      - id: u4t2-4-tf-kueche
+        type: transform
+        tag: a1.trennbar
+        source: "Kannst du die Küche aufräumen?"
+        instruction: "Schreib die Frage ohne *können*."
+        answers: ["Räumst du die Küche auf?"]
+        dims: {verb: aufräumen}
+        errors:
+          - {answer: "Aufräumst du die Küche?", rule: "El que abre la pregunta es la raíz sola: el prefijo se queda al final."}
+          - {answer: "Räumst du auf die Küche?", rule: "El prefijo cierra también la pregunta: la cocina va antes."}
+        reviewed: true
+
+      - id: u4t2-4-gap-ruft
+        type: gap
+        tag: a1.trennbar
+        context: "Domingo, 7:00. Suena el teléfono y nadie se sorprende. (Verb: *anrufen*)"
+        text: "Oma Hilde ___ wieder an."
+        answers: ["ruft"]
+        dims: {verb: anrufen}
+        errors:
+          - {answer: "anruft", rule: "El prefijo ya está al final: en este lugar va solo la raíz."}
+          - {answer: "rufe", rule: "El verbo está bien partido, pero esa terminación es la de *ich*."}
+        reviewed: true
+
+      - id: u4t2-4-tf-heute
+        type: transform
+        tag: a1.trennbar
+        source: "Wir kaufen heute ein."
+        instruction: "Beginne mit *Heute*."
+        answers: ["Heute kaufen wir ein."]
+        dims: {verb: einkaufen}
+        errors:
+          - {answer: "Heute wir kaufen ein.", rule: "*Heute* ya ocupa el primer lugar: la raíz conjugada va segunda y el sujeto después."}
+          - {answer: "Heute einkaufen wir.", rule: "Aunque empiece otra cosa, el verbo se parte igual: el prefijo se queda al final."}
+        reviewed: true
+
+      # Reserva
+      - id: u4t2-4-sit-akira
+        type: situation
+        reserve: true
+        scene: {title: "Am Flughafen", context: "Domingo · 14:10 · Akira vuelve a casa con tres salamines en la valija"}
+        prompt: "Completá con *anrufen* y con *zumachen*: la pieza que falta en cada caso."
+        bubbles:
+          - {who: them, text: "Danke für alles, Leo!"}
+          - {who: me, text: "Gute Reise! ___ du mich morgen an?"}
+          - {who: them, text: "Klar! Oh, mein Koffer ist offen."}
+          - {who: me, text: "Warte, ich mache den Koffer ___."}
+        gaps:
+          - tag: a1.trennbar
+            answers: ["Rufst"]
+            dims: {verb: anrufen}
+            errors:
+              - {answer: "Anrufst", rule: "El prefijo ya está al final: en este lugar va solo la raíz."}
+              - {answer: "Ruft", rule: "El verbo está bien partido, pero esa terminación es la de *er* o *ihr*: le hablás de *du*."}
+          - tag: a1.trennbar
+            answers: ["zu"]
+            dims: {verb: zumachen}
+            errors:
+              - {answer: "auf", rule: "Ese prefijo hace lo contrario: la valija ya está abierta."}
+              - {answer: "zumachen", rule: "La raíz ya está escrita más adelante: al final va solo el prefijo."}
+        reviewed: true
+
+      - id: u4t2-4-tf-mitkommen
+        type: transform
+        tag: a1.trennbar
+        reserve: true
+        source: "Mia kommt heute mit."
+        instruction: "Benutze *können*."
+        answers: ["Mia kann heute mitkommen.", "Heute kann Mia mitkommen."]
+        dims: {verb: mitkommen}
+        errors:
+          - {answer: "Mia kann heute kommt mit.", rule: "Con un modal el verbo no se parte ni se conjuga: va entero al final."}
+          - {answer: "Mia kann heute mit kommen.", rule: "Con un modal el verbo no se parte: se escribe en una sola palabra."}
+        reviewed: true
+
+      - id: u4t2-4-gap-auf
+        type: gap
+        tag: a1.trennbar
+        reserve: true
+        context: "Tom pregunta por el horario de la casa. (Verb: *aufstehen*)"
+        text: "Am Sonntag stehen wir erst um elf ___."
+        answers: ["auf"]
+        dims: {verb: aufstehen}
+        errors:
+          - {answer: "aufstehen", rule: "La raíz ya está escrita más adelante: al final va solo el prefijo."}
+          - {answer: "an", rule: "Ese prefijo es de otro verbo: el contexto pide *aufstehen*."}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 5 ─────────────────────────────
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Mein Tag", context: "Domingo · 20:30 · la casa en silencio, por primera vez en cinco días"}
+    exercises:
+      - id: u4t2-5-wg-tag
+        type: writing-guided
+        topic: a1.u4.t2
+        prompt: "Frau Sommer pidió un texto: *Mein Tag*. Contá un día tuyo de principio a fin."
+        constraints:
+          - "Al menos 4 verbos separables distintos."
+          - "Al menos 3 horas."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Sirven *aufstehen*, *anfangen*, *einkaufen*, *anrufen*, *aufräumen*, *fernsehen*."
+          - "Si empezás por la hora, la raíz va segunda y vos después: *Um acht fängt … an.*"
+        checklist:
+          - "En cada separable busqué el prefijo: está al final de la oración."
+          - "Con un modal dejé el verbo entero."
+          - "Las oraciones no empiezan todas con *ich*."
+        model: "Ich stehe um sieben auf und trinke Kaffee. Um neun fängt die Arbeit an. Mittags rufe ich meine Mutter an. Um fünf kaufe ich ein, und dann koche ich. Am Abend räume ich die Küche auf. Um zehn sehe ich ein bisschen fern. Dann schlafe ich."
+        reviewed: true
+
+      - id: u4t2-5-wg-einladung
+        type: writing-guided
+        topic: a1.u4.t2
+        prompt: "Nina viene el sábado. Mandale el plan del día por mensaje."
+        constraints:
+          - "Usá *abholen*, *mitkommen* y *anfangen*."
+          - "Al menos una pregunta."
+        tips:
+          - "Avisá dónde y cuándo: *Ich hole dich um zwölf am Bahnhof ab.*"
+          - "Para invitar: *Kommst du … mit?*"
+        checklist:
+          - "Los tres verbos están partidos o, con un modal, enteros al final."
+          - "*anfangen* cambia la vocal con *er/sie/es*."
+          - "Nina sabe a qué hora pasa cada cosa."
+        model: "Hallo Nina! Ich hole dich um zwölf am Bahnhof ab. Dann essen wir bei uns. Um vier gehen wir in den Park. Kommst du mit? Um acht fängt ein Konzert an, und Mia hat Karten. Rufst du mich am Samstag an?"
+        reviewed: true
+
+      - id: u4t2-5-wf-beschwerde
+        type: writing-free
+        topic: a1.u4.t2
+        prompt: "Paul se fue de viaje y te pide noticias de la casa. Contale cómo es la vida sin él: quién se levanta cuándo, quién ordena, quién llama, quién mira tele."
+        tips:
+          - "Los separables hacen casi todo el trabajo: *aufstehen*, *aufräumen*, *anrufen*, *fernsehen*, *einkaufen*."
+          - "Podés usar un modal: *Jana muss nicht mehr…*"
+        checklist:
+          - "Hay al menos cuatro separables, con el prefijo en su lugar."
+          - "Hablé de más de una persona y cada raíz concuerda con su sujeto."
+          - "Paul va a querer volver (o no)."
+        model: "Hallo Paul! Hier ist es sehr ruhig. Jana steht um sechs auf, und kein Wecker klingelt. Mia räumt das Bad auf, und es bleibt sauber! Oma Hilde ruft jeden Tag an und fragt: Wo ist Paul? Ich sehe allein fern, und das ist langweilig. Wann kommst du an? Wir holen dich ab!"
+        reviewed: true

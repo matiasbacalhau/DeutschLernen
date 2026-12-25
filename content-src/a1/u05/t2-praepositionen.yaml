@@ -1,0 +1,726 @@
+# Unidad 5, tema 2: preposiciones de tiempo (am, um, im, von…bis) y de lugar (in, nach, zu, aus, bei, mit).
+# Personajes: Leo (vos), Nina (de visita, con un plano de papel), Paul (llega tarde y al lugar equivocado), Jana y Herr Yilmaz.
+# Política de respuestas:
+# - El Dativ va en chunks (*zum Bahnhof*, *mit dem Bus*): se evalúa la preposición, y ningún error habla del caso.
+# - Las contracciones cuentan como preposición (*am, im, zum, zur, beim*).
+# - Donde caben varias (*zur Post* / *auf die Post*, *ins* / *zum Restaurant*), se aceptan todas.
+# - *nach Hause* (adónde) y *zu Hause* (dónde) son fijas.
+# - Las reglas de error dicen para qué sirve la preposición escrita o qué se pregunta; nunca la que va.
+topic: a1.u5.t2
+tags: [a1.praep, a1.praep.ort]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Tiempo: *um* para la hora exacta (*um acht Uhr*), *am* para los días y las partes del día (*am Montag, am Abend*), *im* para los meses y las estaciones (*im Mai, im Sommer*)."
+    - "De una hora a otra: *von* neun *bis* fünf."
+    - "¿Adónde? *nach* con ciudades y países (*nach Berlin*); *zu* con edificios y personas (*zum Bahnhof, zur Schule, zu Oma*)."
+    - "¿Dónde? *in* con ciudades y adentro de algo (*in Berlin, im Kino*); *bei* con personas (*bei Oma*)."
+    - "¿De dónde? *aus*: *aus Chile*. ¿En qué viajás? *mit*: *mit dem Bus*."
+  table:
+    head: ["", "¿adónde?", "¿dónde?", "¿de dónde?"]
+    rows:
+      - ["ciudad, país", "*nach* Berlin", "*in* Berlin", "*aus* Berlin"]
+      - ["edificio (der, das)", "*zum* Bahnhof", "*im* Bahnhof", "*aus* dem Bahnhof"]
+      - ["edificio (die)", "*zur* Schule", "*in der* Schule", "*aus* der Schule"]
+      - ["persona", "*zu* Oma", "*bei* Oma", "*von* Oma"]
+      - ["casa", "*nach* Hause", "*zu* Hause", "*von* zu Hause"]
+  more:
+    - "*am, im, zum, zur* son contracciones, como nuestro *al* y *del*: *an + dem, in + dem, zu + dem, zu + der*. Por ahora aprendelas enteras; el porqué llega en A2."
+    - "La excepción de *am*: la noche. Se dice *am Morgen, am Abend*, pero *in der Nacht*."
+    - "El inglés ordena el tiempo casi igual: *on Monday* (am), *in May* (im). La que engaña es la hora: *at eight* es *um acht*."
+    - "*um* no es 'alrededor de'. *Um acht* es a las ocho en punto. Para 'más o menos a las ocho' está *gegen acht*."
+    - "*nach Hause* y *zu Hause* son dos fósiles que conviene memorizar juntos: voy *nach Hause*, estoy *zu Hause*."
+    - "Los países con artículo no usan *nach*: *Ich fahre in die Schweiz*, *in die USA*."
+    - "*in* con movimiento es entrar: *Ich gehe ins Kino* (a ver una película). *zum Kino* es llegar hasta la puerta. Con muchos lugares valen los dos."
+    - "A pie no lleva *mit*: es *zu Fuß*. En bici sí: *mit dem Fahrrad*."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Ninas Plan", context: "Jueves · 20:00 · Nina viene cuatro días y mandó una planilla con horarios, colores y pausas para el baño"}
+    exercises:
+      - id: u5t2-1-det-zeit
+        type: detective
+        tag: a1.praep
+        sentences:
+          - {de: "Der Zug kommt um neun Uhr an.", highlight: "um"}
+          - {de: "Um zwölf Uhr essen wir.", highlight: "Um"}
+          - {de: "Am Freitag besuchen wir das Museum.", highlight: "Am"}
+          - {de: "Am Abend gehen wir tanzen.", highlight: "Am"}
+          - {de: "Im Mai ist Leipzig sehr schön.", highlight: "Im"}
+          - {de: "Im Winter fahre ich nie Fahrrad.", highlight: "Im"}
+        rules:
+          - {text: "*um* va con la hora, *am* con días y partes del día, *im* con meses y estaciones.", correct: true}
+          - {text: "*um* va con el futuro, *am* con el presente, *im* con el pasado."}
+          - {text: "Son intercambiables: depende de la región."}
+          - {text: "*am* va con momentos cortos e *im* con momentos felices."}
+        apply:
+          - {text: "Das Konzert beginnt ___ acht Uhr.", answers: ["um"], dims: {praep: um}}
+          - {text: "Nina kommt ___ Donnerstag.", answers: ["am"], dims: {praep: am}}
+          - {text: "Ich habe ___ Juli Geburtstag.", answers: ["im"], dims: {praep: im}}
+        curiosities: ["*Pünktlich um acht* no es una forma de decir: en Alemania, llegar 8:05 pide una disculpa."]
+        reviewed: true
+      - id: u5t2-1-ch-nacht
+        type: choice
+        tag: a1.praep
+        prompt: "Nina quiere saber cuándo hay ruido en la casa. Paul canta de noche."
+        options:
+          - {text: "Paul singt in der Nacht.", correct: true}
+          - {text: "Paul singt am Nacht.", rule: "La noche es la excepción entre las partes del día: no va con la misma preposición que *Abend*."}
+          - {text: "Paul singt um Nacht.", rule: "Esa preposición es para la hora exacta."}
+        dims: {praep: in der}
+        reviewed: true
+      - id: u5t2-1-det-ort
+        type: detective
+        tag: a1.praep.ort
+        sentences:
+          - {de: "Nina fährt nach Leipzig.", highlight: "nach"}
+          - {de: "Im Sommer fliegt sie nach Spanien.", highlight: "nach"}
+          - {de: "Wir gehen zum Markt.", highlight: "zum"}
+          - {de: "Dann gehen wir zur Post.", highlight: "zur"}
+          - {de: "Am Sonntag gehen wir zu Herrn Yilmaz.", highlight: "zu"}
+        rules:
+          - {text: "¿Adónde? *nach* con ciudades y países; *zu* con edificios y personas.", correct: true}
+          - {text: "*nach* es para viajes largos y *zu* para viajes cortos."}
+          - {text: "*nach* va con el auto y *zu* va a pie."}
+        apply:
+          - {text: "Im August fliege ich ___ Argentinien.", answers: ["nach"], dims: {praep: nach}}
+          - {text: "Ich habe Fieber und gehe ___ Arzt.", answers: ["zum"], dims: {praep: zu}}
+        reviewed: true
+      - id: u5t2-1-ch-wo
+        type: choice
+        tag: a1.praep.ort
+        prompt: "La mamá de Nina llama: ¿dónde está? Está en Leipzig."
+        options:
+          - {text: "Sie ist in Leipzig.", correct: true}
+          - {text: "Sie ist nach Leipzig.", rule: "Esa preposición contesta 'adónde': acá Nina ya llegó."}
+          - {text: "Sie ist aus Leipzig.", rule: "Esa preposición contesta 'de dónde': diría que nació ahí."}
+        dims: {praep: in}
+        reviewed: true
+      - id: u5t2-1-ch-hause
+        type: choice
+        tag: a1.praep.ort
+        prompt: "Medianoche. Nina no da más y se quiere ir a casa."
+        options:
+          - {text: "Ich gehe nach Hause.", correct: true}
+          - {text: "Ich gehe zu Hause.", rule: "Esa expresión fija contesta 'dónde': es estar en casa, no ir."}
+          - {text: "Ich gehe in Hause.", rule: "Con *Hause* hay solo dos expresiones fijas, y esta no es ninguna."}
+        dims: {praep: nach}
+        reviewed: true
+      - id: u5t2-1-det-wo
+        type: detective
+        tag: a1.praep.ort
+        reserve: true
+        sentences:
+          - {de: "Jana ist im Museum.", highlight: "im"}
+          - {de: "Mia wohnt in Leipzig.", highlight: "in"}
+          - {de: "Paul ist bei Oma Hilde.", highlight: "bei"}
+          - {de: "Tom ist beim Arzt.", highlight: "beim"}
+        rules:
+          - {text: "¿Dónde? *in* con lugares; *bei* con personas.", correct: true}
+          - {text: "*in* es para el día y *bei* para la noche."}
+          - {text: "*bei* es para lugares cerrados e *in* para lugares abiertos."}
+        apply:
+          - {text: "Im Sommer wohne ich ___ Tante Silke. Ihr Haus ist groß!", answers: ["bei"], dims: {praep: bei}}
+          - {text: "Meine Eltern wohnen ___ Chile.", answers: ["in"], dims: {praep: in}}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Mit Nina durch die Stadt", context: "Viernes · 10:00 · el plano está al revés, pero Nina insiste en que la que está al revés es la ciudad"}
+    exercises:
+      - id: u5t2-2-ord-uhr
+        type: order
+        tag: a1.praep
+        prompt: "Decí a qué hora abre el museo. Empezá por *das Museum*."
+        chunks: ["um", "das Museum", "zehn Uhr", "öffnet"]
+        answers: [["das Museum", "öffnet", "um", "zehn Uhr"]]
+        dims: {praep: um}
+        reviewed: true
+      - id: u5t2-2-se-montag
+        type: spot-error
+        tag: a1.praep
+        prompt: "Paul informa. Tiene un error."
+        tokens: ["Das", "Museum", "ist", "im", "Montag", "geschlossen."]
+        wrong: 3
+        corrections: ["am"]
+        rule: "Esa preposición es para meses y estaciones: *Montag* es un día."
+        dims: {praep: am}
+        reviewed: true
+      - id: u5t2-2-ord-bahnhof
+        type: order
+        tag: a1.praep.ort
+        prompt: "Preguntá cómo llegás a la estación."
+        chunks: ["zum", "wie", "Bahnhof", "ich", "komme"]
+        answers: [["wie", "komme", "ich", "zum", "Bahnhof"]]
+        dims: {praep: zu}
+        reviewed: true
+      - id: u5t2-2-ch-bus
+        type: choice
+        tag: a1.praep.ort
+        prompt: "Está lejos. Decile a Nina en qué van."
+        options:
+          - {text: "Wir fahren mit dem Bus.", correct: true}
+          - {text: "Wir fahren in dem Bus.", rule: "Para el medio de transporte no se dice dónde vas sentado sino con qué viajás."}
+          - {text: "Wir fahren bei dem Bus.", rule: "Esa preposición es para estar en lo de alguien, no para un medio de transporte."}
+        dims: {praep: mit}
+        reviewed: true
+      - id: u5t2-2-se-nach
+        type: spot-error
+        tag: a1.praep.ort
+        prompt: "Nina lee su plan. Tiene un error."
+        tokens: ["Um", "elf", "Uhr", "gehen", "wir", "nach", "Oma", "Hilde."]
+        wrong: 5
+        corrections: ["zu"]
+        rule: "Esa preposición es para ciudades y países: Oma Hilde es una persona."
+        dims: {praep: zu}
+        reviewed: true
+      - id: u5t2-2-ord-sommer
+        type: order
+        tag: a1.praep
+        prompt: "Contale a Nina cuándo es lindo el lago. Empezá por el momento."
+        chunks: ["Sommer", "der See", "im", "schön", "ist"]
+        answers: [["im", "Sommer", "ist", "der See", "schön"]]
+        dims: {praep: im}
+        reviewed: true
+      - id: u5t2-2-se-uhr
+        type: spot-error
+        tag: a1.praep
+        prompt: "Mensaje de Jana. Tiene un error."
+        tokens: ["Wir", "essen", "heute", "am", "sieben", "Uhr."]
+        wrong: 3
+        corrections: ["um", "gegen"]
+        rule: "Esa preposición es para días y partes del día: acá hay una hora exacta."
+        dims: {praep: um}
+        reviewed: true
+      - id: u5t2-2-ord-aus
+        type: order
+        tag: a1.praep.ort
+        prompt: "Presentá a Nina: es de Hamburgo."
+        chunks: ["Hamburg", "kommt", "aus", "Nina"]
+        answers: [["Nina", "kommt", "aus", "Hamburg"], ["aus", "Hamburg", "kommt", "Nina"]]
+        dims: {praep: aus}
+        reviewed: true
+      - id: u5t2-2-ch-von
+        type: choice
+        tag: a1.praep
+        prompt: "El kiosco de Herr Yilmaz abre de 8 a 20. ¿Cómo lo dice él?"
+        options:
+          - {text: "Wir haben von acht bis zwanzig Uhr geöffnet.", correct: true}
+          - {text: "Wir haben um acht um zwanzig Uhr geöffnet.", rule: "Esa preposición marca una hora puntual: acá hay un principio y un final."}
+          - {text: "Wir haben am acht bis zwanzig Uhr geöffnet.", rule: "Esa preposición es para días y partes del día: acá empieza un horario."}
+        dims: {praep: von}
+        reviewed: true
+      - id: u5t2-2-se-zuhause
+        type: spot-error
+        tag: a1.praep.ort
+        prompt: "Paul no fue al paseo. Tiene un error."
+        tokens: ["Ich", "bin", "krank", "und", "bleibe", "nach", "Hause."]
+        wrong: 5
+        corrections: ["zu"]
+        rule: "Esa expresión fija contesta 'adónde': Paul se queda, no va."
+        dims: {praep: zu Hause}
+        reviewed: true
+      - id: u5t2-2-ord-abend
+        type: order
+        tag: a1.praep
+        prompt: "Preguntale a Nina qué hace a la noche, antes de dormir."
+        chunks: ["du", "am", "machst", "Abend", "was"]
+        answers: [["was", "machst", "du", "am", "Abend"]]
+        dims: {praep: am}
+        reviewed: true
+      - id: u5t2-2-se-zug
+        type: spot-error
+        tag: a1.praep.ort
+        prompt: "Nina cuenta su viaje. Tiene un error."
+        tokens: ["Ich", "fahre", "gern", "bei", "dem", "Zug."]
+        wrong: 3
+        corrections: ["mit"]
+        rule: "Esa preposición es para estar en lo de alguien: el tren es el medio de transporte."
+        dims: {praep: mit}
+        reviewed: true
+      - id: u5t2-2-ord-berlin
+        type: order
+        tag: a1.praep.ort
+        prompt: "Contá adónde viaja Nina después. Empezá por *am Montag*."
+        chunks: ["Berlin", "fährt", "nach", "am Montag", "Nina"]
+        answers: [["am Montag", "fährt", "Nina", "nach", "Berlin"]]
+        dims: {praep: nach}
+        reviewed: true
+      - id: u5t2-2-se-mai
+        type: spot-error
+        tag: a1.praep
+        prompt: "Mia recomienda. Tiene un error."
+        tokens: ["Komm", "am", "Mai", "wieder!", "Dann", "ist", "es", "warm."]
+        wrong: 1
+        corrections: ["im"]
+        rule: "Esa preposición es para días: *Mai* es un mes."
+        dims: {praep: im}
+        reviewed: true
+      # Reserva
+      - id: u5t2-2-ord-schule
+        type: order
+        tag: a1.praep.ort
+        reserve: true
+        prompt: "Contá adónde va Mia. Empezá por ella."
+        chunks: ["zur", "Mia", "Schule", "geht"]
+        answers: [["Mia", "geht", "zur", "Schule"]]
+        dims: {praep: zu}
+        reviewed: true
+      - id: u5t2-2-ord-arbeit
+        type: order
+        tag: a1.praep
+        reserve: true
+        prompt: "Contá el horario de Tom, empezando por él."
+        chunks: ["neun", "arbeitet", "bis", "Tom", "fünf", "von"]
+        answers: [["Tom", "arbeitet", "von", "neun", "bis", "fünf"]]
+        dims: {praep: von}
+        reviewed: true
+      - id: u5t2-2-se-kino
+        type: spot-error
+        tag: a1.praep.ort
+        reserve: true
+        prompt: "Jana contesta el teléfono en voz baja. Tiene un error."
+        tokens: ["Ich", "kann", "nicht", "sprechen,", "ich", "sitze", "nach", "Kino!"]
+        wrong: 6
+        corrections: ["im"]
+        rule: "Esa preposición contesta 'adónde' y va con ciudades: Jana ya está adentro."
+        dims: {praep: in}
+        reviewed: true
+      - id: u5t2-2-se-abend
+        type: spot-error
+        tag: a1.praep
+        reserve: true
+        prompt: "Nina propone. Tiene un error."
+        tokens: ["Gehen", "wir", "um", "Abend", "tanzen?"]
+        wrong: 2
+        corrections: ["am"]
+        rule: "Esa preposición es para la hora exacta: *Abend* es una parte del día."
+        dims: {praep: am}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Eine Mail von Nina", context: "Jueves · 23:00 · Nina le escribe a su papá; exagera un poco, pero no en los horarios"}
+    exercises:
+      - id: u5t2-3-read-mail
+        type: reading
+        title: "Grüße aus Leipzig"
+        text: |
+          Lieber Papa,
+          ich bin jetzt in Leipzig und wohne bei Leo. Am Freitag um zehn gehen wir ins Museum. Danach fahren wir mit dem Bus zum Markt. Am Abend kocht hier immer Paul, das ist gefährlich! Am Sonntag gehen wir zu Herrn Yilmaz. Er kommt aus der Türkei und hat einen Kiosk. Am Montag fahre ich mit dem Zug nach Berlin. Der Zug fährt um acht Uhr. Im August komme ich nach Hause!
+          Deine Nina
+        questions:
+          - tag: a1.praep.ort
+            prompt: "Bei wem wohnt Nina?"
+            answers: ["Bei Leo", "Sie wohnt bei Leo", "Nina wohnt bei Leo"]
+            errors:
+              - {answer: "Mit Leo", rule: "Esa preposición es para la compañía o el transporte: la pregunta es en lo de quién para."}
+              - {answer: "In Leo", rule: "Esa preposición es para lugares: Leo es una persona."}
+            dims: {praep: bei}
+          - tag: a1.praep
+            prompt: "Wann gehen sie ins Museum?"
+            options:
+              - {text: "Am Freitag um zehn.", correct: true}
+              - {text: "Um Freitag am zehn.", rule: "Las dos preposiciones están cruzadas: una es para el día y otra para la hora."}
+              - {text: "Am Montag um acht.", rule: "La frase está bien, pero a esa hora sale el tren: releé el principio."}
+            dims: {praep: am}
+          - tag: a1.praep.ort
+            prompt: "Wohin fährt Nina am Montag?"
+            answers: ["Nach Berlin", "Sie fährt nach Berlin", "Nina fährt nach Berlin", "Am Montag fährt sie nach Berlin", "Sie fährt am Montag nach Berlin", "Sie fährt mit dem Zug nach Berlin"]
+            errors:
+              - {answer: "In Berlin", rule: "Esa preposición contesta 'dónde', y la pregunta es *Wohin?*"}
+              - {answer: "Zu Berlin", rule: "Esa preposición es para edificios y personas: Berlín es una ciudad."}
+            dims: {praep: nach}
+          - tag: a1.praep
+            prompt: "Wann kommt Nina nach Hause?"
+            options:
+              - {text: "Im August.", correct: true}
+              - {text: "Am August.", rule: "Esa preposición es para días: *August* es un mes."}
+              - {text: "Am Sonntag.", rule: "La frase está bien, pero el domingo hay otra visita: releé el final."}
+            dims: {praep: im}
+        reviewed: true
+      - id: u5t2-3-tr-lunes
+        type: translate
+        tag: a1.praep
+        from: es
+        source: "Trabajo el lunes a las nueve."
+        answers: ["Ich arbeite am Montag um neun.", "Ich arbeite am Montag um neun Uhr.", "Am Montag um neun arbeite ich.", "Am Montag arbeite ich um neun.", "Am Montag um neun Uhr arbeite ich.", "Am Montag arbeite ich um neun Uhr.", "Ich arbeite am Montag um 9 Uhr.", "Am Montag arbeite ich um 9 Uhr."]
+        dims: {praep: am}
+        errors:
+          - {answer: "Ich arbeite im Montag um neun.", rule: "Esa preposición es para meses y estaciones: *Montag* es un día."}
+          - {answer: "Ich arbeite am Montag am neun.", rule: "El día está bien; la hora exacta lleva otra preposición."}
+          - {answer: "Ich arbeite der Montag um neun.", rule: "En español alcanza con *el lunes*; en alemán el día lleva preposición."}
+        reviewed: true
+      - id: u5t2-3-se-papa
+        type: spot-error
+        tag: a1.praep.ort
+        prompt: "El papá de Nina contesta. Tiene un error."
+        tokens: ["Liebe", "Nina,", "Mama", "ist", "heute", "zu", "Tante", "Rosi", "und", "bleibt", "dort."]
+        wrong: 5
+        corrections: ["bei"]
+        rule: "Esa preposición contesta 'adónde': la mamá ya está ahí."
+        dims: {praep: bei}
+        reviewed: true
+      - id: u5t2-3-tr-train
+        type: translate
+        tag: a1.praep.ort
+        from: en
+        source: "We are going to Hamburg by train."
+        answers: ["Wir fahren mit dem Zug nach Hamburg.", "Mit dem Zug fahren wir nach Hamburg.", "Nach Hamburg fahren wir mit dem Zug.", "Wir fahren nach Hamburg mit dem Zug.", "Wir fahren mit der Bahn nach Hamburg."]
+        dims: {praep: nach}
+        errors:
+          - {answer: "Wir fahren mit dem Zug zu Hamburg.", rule: "Esa preposición es para edificios y personas: Hamburgo es una ciudad."}
+          - {answer: "Wir fahren mit dem Zug in Hamburg.", rule: "Esa preposición contesta 'dónde': acá se pregunta 'adónde'."}
+          - {answer: "Wir gehen mit dem Zug nach Hamburg.", rule: "Las preposiciones están bien; *gehen* es ir a pie, y el tren tiene ruedas."}
+        reviewed: true
+      - id: u5t2-3-se-winter
+        type: spot-error
+        tag: a1.praep
+        prompt: "Nina planea la próxima visita. Tiene un error."
+        tokens: ["Ich", "komme", "um", "Winter", "wieder,", "Leo!"]
+        wrong: 2
+        corrections: ["im"]
+        rule: "Esa preposición es para la hora exacta: *Winter* es una estación."
+        dims: {praep: im}
+        reviewed: true
+      - id: u5t2-3-tr-casa
+        lt_ignore: "*zuhause* es correcto (Duden admite las dos grafías); LanguageTool solo recomienda *zu Hause*"
+        type: translate
+        tag: a1.praep.ort
+        from: es
+        source: "Jana está en casa."
+        answers: ["Jana ist zu Hause.", "Jana ist zuhause.", "Jana ist daheim."]
+        dims: {praep: zu Hause}
+        errors:
+          - {answer: "Jana ist nach Hause.", rule: "Esa expresión fija contesta 'adónde': Jana ya está ahí."}
+          - {answer: "Jana ist in Hause.", rule: "Con *Hause* hay solo dos expresiones fijas, y esta no es ninguna."}
+        reviewed: true
+      - id: u5t2-3-se-yilmaz
+        type: spot-error
+        tag: a1.praep.ort
+        prompt: "Paul se perdió el dato. Tiene un error."
+        tokens: ["Kommt", "Herr", "Yilmaz", "nach", "Spanien", "oder", "aus", "der", "Türkei?"]
+        wrong: 3
+        corrections: ["aus"]
+        rule: "Paul pregunta por el origen, y esa preposición habla del destino."
+        dims: {praep: aus}
+        reviewed: true
+      - id: u5t2-3-tr-evening
+        type: translate
+        tag: a1.praep
+        from: en
+        source: "In the evening I read."
+        answers: ["Am Abend lese ich.", "Ich lese am Abend.", "Abends lese ich.", "Ich lese abends."]
+        dims: {praep: am}
+        errors:
+          - {answer: "Im Abend lese ich.", rule: "El *in the* del inglés engaña: esa preposición es para meses y estaciones."}
+          - {answer: "Am Abend ich lese.", rule: "La preposición está bien; el momento ya ocupa el primer lugar, y el verbo va segundo."}
+        reviewed: true
+      - id: u5t2-3-se-oeffnung
+        type: spot-error
+        tag: a1.praep
+        prompt: "Cartel del kiosco, escrito por Paul como favor. Tiene un error."
+        tokens: ["Wir", "haben", "von", "acht", "um", "zwanzig", "Uhr", "geöffnet."]
+        wrong: 4
+        corrections: ["bis"]
+        rule: "El principio está bien; para el final del horario esa preposición no sirve: marca una hora puntual."
+        dims: {praep: von}
+        reviewed: true
+      # Reserva
+      - id: u5t2-3-se-arzt
+        type: spot-error
+        tag: a1.praep.ort
+        reserve: true
+        prompt: "Mia, por mensaje. Tiene un error."
+        tokens: ["Ich", "habe", "Fieber", "und", "gehe", "jetzt", "nach", "Arzt."]
+        wrong: 6
+        corrections: ["zum"]
+        rule: "Esa preposición es para ciudades y países: un médico es una persona."
+        dims: {praep: zu}
+        reviewed: true
+      - id: u5t2-3-tr-chile
+        type: translate
+        tag: a1.praep.ort
+        reserve: true
+        from: es
+        source: "Mi amigo es de Chile."
+        answers: ["Mein Freund kommt aus Chile.", "Mein Freund ist aus Chile.", "Aus Chile kommt mein Freund."]
+        dims: {praep: aus}
+        errors:
+          - {answer: "Mein Freund ist von Chile.", rule: "El *de* del español engaña: el origen lleva otra preposición."}
+          - {answer: "Mein Freund kommt nach Chile.", rule: "Esa preposición habla del destino, y acá se habla del origen."}
+        reviewed: true
+      - id: u5t2-3-tr-july
+        type: translate
+        tag: a1.praep
+        reserve: true
+        from: en
+        source: "Nina is coming in July."
+        answers: ["Nina kommt im Juli.", "Im Juli kommt Nina."]
+        dims: {praep: im}
+        errors:
+          - {answer: "Nina kommt in Juli.", rule: "Con los meses, la preposición va fundida con el artículo."}
+          - {answer: "Nina kommt am Juli.", rule: "Esa preposición es para días: *Juli* es un mes."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Der letzte Tag", context: "Domingo · 9:00 · queda un día, y Nina todavía tiene once cosas en la lista"}
+    field: stadt
+    exercises:
+      - id: u5t2-4-sit-treffen
+        type: situation
+        scene: {title: "Am Telefon", context: "9:05 · Nina ya está en la calle; vos, no"}
+        prompt: "Completá con la preposición que corresponde."
+        bubbles:
+          - {who: them, text: "Leo! Wo bist du denn?"}
+          - {who: me, text: "Ich bin noch ___ Hause."}
+          - {who: them, text: "Was? Der Markt beginnt gleich!"}
+          - {who: me, text: "Wir treffen uns ___ zehn Uhr dort, okay?"}
+        gaps:
+          - tag: a1.praep.ort
+            answers: ["zu"]
+            dims: {praep: zu Hause}
+            errors:
+              - {answer: "nach", rule: "Esa expresión fija contesta 'adónde': vos todavía no saliste."}
+              - {answer: "in", rule: "Con *Hause* hay solo dos expresiones fijas, y esta no es ninguna."}
+          - tag: a1.praep
+            answers: ["um", "gegen"]
+            dims: {praep: um}
+            errors:
+              - {answer: "am", rule: "Esa preposición es para días y partes del día: acá hay una hora."}
+              - {answer: "im", rule: "Esa preposición es para meses y estaciones: acá hay una hora."}
+        reviewed: true
+      - id: u5t2-4-gap-schule
+        type: gap
+        tag: a1.praep.ort
+        context: "Mia sale con la mochila puesta: va a clase."
+        text: "Mia geht ___ Schule."
+        answers: ["zur", "in die"]
+        dims: {praep: zu}
+        errors:
+          - {answer: "nach", rule: "Esa preposición es para ciudades y países: una escuela es un edificio."}
+          - {answer: "zum", rule: "La preposición está bien, pero la contracción mira el género: revisá el de *Schule*."}
+        reviewed: true
+      - id: u5t2-4-tf-montag
+        type: transform
+        tag: a1.praep
+        source: "Wir treffen Nina im Mai."
+        instruction: "Ersetze *Mai* durch *Samstag*."
+        answers: ["Wir treffen Nina am Samstag.", "Am Samstag treffen wir Nina."]
+        dims: {praep: am}
+        errors:
+          - {answer: "Wir treffen Nina im Samstag.", rule: "Cambió la unidad de tiempo: ahora es un día, y esa preposición es para meses."}
+        reviewed: true
+      - id: u5t2-4-sit-weg
+        type: situation
+        scene: {title: "Auf der Straße", context: "11:30 · un turista te frena; Nina ofrece el plano, vos lo guardás"}
+        prompt: "Completá con la preposición que corresponde."
+        bubbles:
+          - {who: them, text: "Entschuldigung, das Krankenhaus ist weit weg, oder?"}
+          - {who: me, text: "Ja. Fahren Sie ___ dem Bus, Linie 4."}
+          - {who: them, text: "Danke! Sind Sie Tourist?"}
+          - {who: me, text: "Nein, ich wohne hier. Aber ich komme ___ Argentinien."}
+        gaps:
+          - tag: a1.praep.ort
+            answers: ["mit"]
+            dims: {praep: mit}
+            errors:
+              - {answer: "in", rule: "Para el medio de transporte no se dice dónde vas sentado sino con qué viajás."}
+              - {answer: "bei", rule: "Esa preposición es para estar en lo de alguien, no para un medio de transporte."}
+          - tag: a1.praep.ort
+            answers: ["aus"]
+            dims: {praep: aus}
+            errors:
+              - {answer: "von", rule: "El *de* del español engaña: el origen lleva otra preposición."}
+              - {answer: "nach", rule: "Esa preposición habla del destino, y vos contás tu origen."}
+        reviewed: true
+      - id: u5t2-4-tf-land
+        type: transform
+        tag: a1.praep.ort
+        source: "Wir fahren zum Bahnhof."
+        instruction: "Ersetze *Bahnhof* durch *Köln*."
+        answers: ["Wir fahren nach Köln.", "Nach Köln fahren wir."]
+        dims: {praep: nach}
+        errors:
+          - {answer: "Wir fahren zum Köln.", rule: "Cambió el destino: ahora es una ciudad, y esa preposición es para edificios y personas."}
+          - {answer: "Wir fahren zu Köln.", rule: "Cambió el destino: ahora es una ciudad, y esa preposición es para edificios y personas."}
+        reviewed: true
+      - id: u5t2-4-gap-fruehling
+        type: gap
+        tag: a1.praep
+        context: "Nina pregunta cuándo hay flores en el parque."
+        text: "Der Park ist ___ April besonders schön."
+        answers: ["im"]
+        dims: {praep: im}
+        errors:
+          - {answer: "am", rule: "Esa preposición es para días: *April* es un mes."}
+          - {answer: "in", rule: "Con los meses, la preposición va fundida con el artículo."}
+          - {answer: "um", rule: "Esa preposición es para la hora exacta: *April* es un mes."}
+        reviewed: true
+      - id: u5t2-4-sit-oma
+        type: situation
+        scene: {title: "Kaffee und Kuchen", context: "15:00 · mensaje de Jana, que perdió la cuenta de dónde anda cada uno"}
+        prompt: "Completá con la preposición que corresponde."
+        bubbles:
+          - {who: them, text: "Wo seid ihr?"}
+          - {who: me, text: "Wir sind ___ Oma Hilde. Es gibt Kuchen!"}
+          - {who: them, text: "Oh! Und wann kommt ihr zurück?"}
+          - {who: me, text: "Wir sind ___ Abend wieder da."}
+        gaps:
+          - tag: a1.praep.ort
+            answers: ["bei"]
+            dims: {praep: bei}
+            errors:
+              - {answer: "zu", rule: "Esa preposición contesta 'adónde': ustedes ya están ahí."}
+              - {answer: "in", rule: "Esa preposición es para lugares: Oma Hilde es una persona."}
+          - tag: a1.praep
+            answers: ["am"]
+            dims: {praep: am}
+            errors:
+              - {answer: "um", rule: "Esa preposición es para la hora exacta: *Abend* es una parte del día."}
+              - {answer: "im", rule: "Esa preposición es para meses y estaciones: *Abend* es una parte del día."}
+        reviewed: true
+      - id: u5t2-4-tf-wo
+        type: transform
+        tag: a1.praep.ort
+        source: "Nina fährt nach Berlin."
+        instruction: "Ersetze *fährt* durch *wohnt*."
+        answers: ["Nina wohnt in Berlin.", "In Berlin wohnt Nina."]
+        dims: {praep: in}
+        errors:
+          - {answer: "Nina wohnt nach Berlin.", rule: "Con *wohnen* ya no hay viaje: la pregunta pasó de 'adónde' a 'dónde'."}
+        reviewed: true
+      - id: u5t2-4-gap-bis
+        type: gap
+        tag: a1.praep
+        context: "Horario del curso de alemán: 9:00–12:00."
+        text: "Der Kurs geht von neun ___ zwölf Uhr."
+        answers: ["bis"]
+        dims: {praep: von}
+        errors:
+          - {answer: "um", rule: "Esa preposición marca una hora puntual: acá falta el final del horario."}
+          - {answer: "zu", rule: "El *to* del inglés engaña: esa preposición es para lugares y personas."}
+          - {answer: "nach", rule: "Esa preposición, con una hora, es 'después de': acá falta el final del horario."}
+        reviewed: true
+      - id: u5t2-4-tf-uhr
+        type: transform
+        tag: a1.praep
+        source: "Das Konzert beginnt am Abend."
+        instruction: "Ersetze *Abend* durch *neun Uhr*."
+        answers: ["Das Konzert beginnt um neun Uhr.", "Um neun Uhr beginnt das Konzert."]
+        dims: {praep: um}
+        errors:
+          - {answer: "Das Konzert beginnt am neun Uhr.", rule: "Cambió la unidad de tiempo: ahora es una hora exacta, y esa preposición es para días y partes del día."}
+        reviewed: true
+      - id: u5t2-4-gap-zug
+        type: gap
+        tag: a1.praep.ort
+        context: "A Nina no le gustan los aviones, y lo explica en la estación."
+        text: "Ich fahre immer ___ dem Zug."
+        answers: ["mit"]
+        dims: {praep: mit}
+        errors:
+          - {answer: "in", rule: "Para el medio de transporte no se dice dónde vas sentado sino con qué viajás."}
+          - {answer: "bei", rule: "Esa preposición es para estar en lo de alguien, no para un medio de transporte."}
+        reviewed: true
+      # Reserva
+      - id: u5t2-4-sit-bahnhof
+        type: situation
+        reserve: true
+        scene: {title: "Am Bahnhof", context: "Lunes · 7:50 · abrazo, valija, y Nina ya planea la próxima planilla"}
+        prompt: "Completá con la preposición que corresponde."
+        bubbles:
+          - {who: them, text: "Danke für alles! Kommst du auch mal nach Hamburg?"}
+          - {who: me, text: "Gern! Vielleicht ___ Oktober."}
+          - {who: them, text: "Super! Und jetzt? Musst du arbeiten?"}
+          - {who: me, text: "Nein, ich gehe wieder ___ Hause. Ich bin müde!"}
+        gaps:
+          - tag: a1.praep
+            answers: ["im"]
+            dims: {praep: im}
+            errors:
+              - {answer: "am", rule: "Esa preposición es para días: *Oktober* es un mes."}
+              - {answer: "in", rule: "Con los meses, la preposición va fundida con el artículo."}
+          - tag: a1.praep.ort
+            answers: ["nach"]
+            dims: {praep: nach}
+            errors:
+              - {answer: "zu", rule: "Esa expresión fija contesta 'dónde': vos todavía estás en la estación."}
+        reviewed: true
+      - id: u5t2-4-tf-person
+        type: transform
+        tag: a1.praep.ort
+        reserve: true
+        source: "Paul geht zu Tante Silke."
+        instruction: "Ersetze *geht* durch *ist*."
+        answers: ["Paul ist bei Tante Silke."]
+        dims: {praep: bei}
+        errors:
+          - {answer: "Paul ist zu Tante Silke.", rule: "Con *sein* ya no hay movimiento: la pregunta pasó de 'adónde' a 'dónde'."}
+          - {answer: "Paul ist in Tante Silke.", rule: "Esa preposición es para lugares: Tante Silke es una persona."}
+        reviewed: true
+      - id: u5t2-4-gap-sonntag
+        type: gap
+        tag: a1.praep
+        reserve: true
+        context: "El negocio de abajo cierra un día por semana."
+        text: "Der Laden ist ___ Sonntag geschlossen."
+        answers: ["am"]
+        dims: {praep: am}
+        errors:
+          - {answer: "im", rule: "Esa preposición es para meses y estaciones: *Sonntag* es un día."}
+          - {answer: "um", rule: "Esa preposición es para la hora exacta: *Sonntag* es un día."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Komm nach Leipzig!", context: "Lunes · 19:00 · sin Nina hay silencio, y el plano quedó pegado en la heladera"}
+    exercises:
+      - id: u5t2-5-wg-programm
+        type: writing-guided
+        topic: a1.u5.t2
+        prompt: "Tu papá viene a visitarte un fin de semana. Mandale el programa."
+        constraints:
+          - "Al menos 2 días y 3 horas."
+          - "Al menos 3 lugares, y en qué van a uno de ellos."
+        tips:
+          - "*am* + día, *um* + hora: *Am Samstag um zehn…*"
+          - "Si empezás por el momento, el verbo va segundo: *Am Samstag gehen wir…*"
+        checklist:
+          - "Cada hora lleva *um* y cada día, *am*."
+          - "Usé *zu* para edificios y personas, *nach* para ciudades."
+          - "Papá sabe dónde estar y cuándo."
+        model: "Lieber Papa! Am Freitag um sechs hole ich dich ab. Am Samstag um zehn gehen wir zum Markt. Danach fahren wir mit dem Bus zum See. Am Abend essen wir bei Jana. Am Sonntag um elf gehen wir ins Museum. Bis Freitag! Dein Leo"
+        reviewed: true
+      - id: u5t2-5-wg-woche
+        type: writing-guided
+        topic: a1.u5.t2
+        prompt: "Frau Sommer pregunta cómo es tu semana. Contale tus horarios y adónde vas."
+        constraints:
+          - "Usá al menos una vez *von … bis*, *am*, *um* y *mit*."
+          - "Entre 5 y 7 oraciones."
+        tips:
+          - "Para el transporte: *mit dem Bus, mit dem Fahrrad, mit der U-Bahn*. A pie es *zu Fuß*."
+          - "*nach Hause* si volvés, *zu Hause* si estás."
+        checklist:
+          - "Revisé si cada lugar contesta 'dónde' o 'adónde'."
+          - "No todas las oraciones empiezan con *ich*."
+          - "Frau Sommer sabe cuándo encontrarme en casa."
+        model: "Von Montag bis Freitag habe ich Kurs. Der Kurs beginnt um neun. Ich fahre mit dem Fahrrad zur Schule. Am Nachmittag arbeite ich von zwei bis sechs im Café. Dann gehe ich nach Hause. Am Mittwoch koche ich mit Paul. Am Sonntag bin ich immer zu Hause."
+        reviewed: true
+      - id: u5t2-5-wf-postkarte
+        type: writing-free
+        topic: a1.u5.t2
+        prompt: "Escribí una postal desde un lugar donde te gustaría estar: dónde estás, cómo llegaste ahí, qué hacés cada día y cuándo volvés."
+        tips:
+          - "Empezá por el lugar: *Ich bin in…*, *Ich wohne bei…*"
+          - "Para volver: *Im August / Am Sonntag komme ich nach Hause.*"
+        checklist:
+          - "Hay preposiciones de tiempo y de lugar."
+          - "Distinguí 'dónde' de 'adónde'."
+          - "Entra en una postal."
+        model: "Liebe Mia, ich bin in Lissabon! Ich wohne bei einem Freund. Am Morgen fahre ich mit der U-Bahn zum Strand. Um eins esse ich Fisch. Am Abend gehe ich in die Stadt und höre Musik. Im September komme ich nach Hause. Leider! Dein Leo"
+        reviewed: true

@@ -248,3 +248,19 @@ test('activeTagsFor: incluye tags hasta el tema actual y temas ya intentados', (
   const tagsT1WithAttemptT2 = activeTagsFor([unit], prog({'a1.u1.t2/1': [attempt(false)]}), 'a1.u1.t1');
   assert.deepEqual([...tagsT1WithAttemptT2], ['a1.pron.personal', 'a1.genus']);
 });
+
+const unit2 = {id: 'a1.u02', topics: [{topic: 'a1.u2.t1', tags: ['a1.satz.v2'], steps: [step(1, ['s1a']), step(2, ['s2a'])]}]};
+const passedAll = u => Object.fromEntries(u.topics.flatMap(t => t.steps.map(s => [`${t.topic}/${s.n}`, {attempts: [attempt(true)], seen: {}, passedAt: 1}])));
+
+test('suggestNext con los temas de todas las unidades: superada la 1, sigue la 2', () => {
+  const s = suggestNext({topics: [...unit.topics, ...unit2.topics]}, {steps: passedAll(unit)}, NOW, noMastery);
+  assert.equal(s.topic, 'a1.u2.t1');
+  assert.equal(s.step, 1);
+});
+
+test('activeTagsFor: las unidades posteriores al tema actual no cuentan como vistas', () => {
+  const tags = [...activeTagsFor([unit, unit2], empty, 'a1.u1.t1')];
+  assert.ok(tags.includes('a1.pron.personal'));
+  assert.ok(!tags.includes('a1.satz.v2'));
+  assert.ok([...activeTagsFor([unit, unit2], empty, 'a1.u2.t1')].includes('a1.genus'));
+});

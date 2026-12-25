@@ -57,13 +57,17 @@ def validar_curriculum(cur, errs):
         errs.append('curriculum: ciclo en los requires')
 
 
-def validar_lexico(lex, errs):
+def validar_lexico(lex, errs, tags=()):
     for i, w in enumerate(lex):
         nombre = w.get('lemma', f'#{i}')
         campos = LEXICO_CAMPOS + (['article', 'plural'] if w.get('pos') == 'noun' else [])
         for c in campos:
             if c not in w:
                 errs.append(f'lexicon: {nombre} no tiene {c}')
+        if w.get('tag') and w['tag'] not in tags:
+            errs.append(f'lexicon: {nombre} usa un tag inexistente: {w["tag"]}')
+        if w.get('prefix') and not w['lemma'].startswith(w['prefix']):
+            errs.append(f'lexicon: {nombre} no empieza con su prefix {w["prefix"]}')
 
 
 def validar_imagenes(lex, images, credits, errs):
@@ -154,7 +158,7 @@ def validate(data):
     cur = data.get('curriculum', {})
     tags = cur.get('tags', {})
     validar_curriculum(cur, errs)
-    validar_lexico(data.get('lexicon', []), errs)
+    validar_lexico(data.get('lexicon', []), errs, tags)
     if 'images' in data:
         validar_imagenes(data.get('lexicon', []), data['images'], data.get('credits', []), errs)
     validar_ltmap(data.get('ltMap', {}), tags, errs)

@@ -1,0 +1,683 @@
+# A2, unidad 1, tema 2: Präteritum de sein, haben y los modales.
+# Personajes: Leo (vos), Oma Hilde (abrió una caja de fotos), Paul, Jana, Mia, Tom y Frau Sommer.
+# Política de respuestas:
+# - Donde el Perfekt también sería correcto, la consigna dice "(Präteritum)".
+# - *möchten* no tiene Präteritum propio: en pasado se usa *wollen*.
+# - La diéresis distingue *konnte* de *könnte*: acá se exige (tag con `umlaut`).
+# - Las reglas de error nombran la persona o el tiempo de lo que se escribió; nunca la forma que va.
+topic: a2.u1.t2
+tags: [a2.praet, a2.praet.modal]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Para contar el pasado se usa el Perfekt, menos con *sein*, *haben* y los modales: ahí va el Präteritum, en una sola palabra. *Ich war müde. Ich hatte Hunger.*"
+    - "*ich* y *er/sie/es* comparten la forma, sin terminación propia: *ich war, er war*."
+    - "Los modales pierden la diéresis: *können → konnte*, *müssen → musste*, *dürfen → durfte*."
+    - "La frase con modal no cambia de forma: el modal segundo, el infinitivo al final. *Ich konnte nicht schlafen.*"
+  table:
+    head: ["", "sein", "haben", "können", "müssen"]
+    rows:
+      - ["ich", "war", "hatte", "konnte", "musste"]
+      - ["du", "war*st*", "hatte*st*", "konnte*st*", "musste*st*"]
+      - ["er, sie, es", "war", "hatte", "konnte", "musste"]
+      - ["wir", "war*en*", "hatte*n*", "konnte*n*", "musste*n*"]
+      - ["ihr", "war*t*", "hatte*t*", "konnte*t*", "musste*t*"]
+      - ["sie, Sie", "war*en*", "hatte*n*", "konnte*n*", "musste*n*"]
+  more:
+    - "*wollen → wollte* y *sollen → sollte* no pierden nada: nunca tuvieron diéresis."
+    - "*konnte* no es *könnte*. Sin puntitos es pasado (*podía*); con puntitos es hipótesis (*podría*). Dos puntos, otro tiempo."
+    - "*möchten* no tiene pasado. *Quería un café* es *Ich wollte einen Kaffee*."
+    - "El español elige entre *fui*, *era* y *estuve*; el alemán dice *ich war* para todo."
+    - "*durfte nicht* es 'no me dejaban'; *musste nicht* es 'no hacía falta'. Confundirlos cambia la infancia de cualquiera."
+    - "Se puede mezclar en la misma frase: *Ich war müde und bin früh nach Hause gegangen.*"
+    - "*Ich bin gewesen* existe y es correcto; se oye sobre todo en el sur, en Austria y en Suiza."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Omas Fotos", context: "Sábado · 16:00 · Oma Hilde abre una caja de zapatos; adentro está todo 1965 y un botón"}
+    exercises:
+      - id: a2u1t2-1-det-war
+        type: detective
+        tag: a2.praet
+        sentences:
+          - {de: "Ich war sechs Jahre alt.", highlight: "war"}
+          - {de: "Mein Bruder war schon groß.", highlight: "war"}
+          - {de: "Wir waren immer im Garten.", highlight: "waren"}
+          - {de: "Ich hatte eine Puppe.", highlight: "hatte"}
+          - {de: "Mein Bruder hatte ein Fahrrad.", highlight: "hatte"}
+          - {de: "Wir hatten auch einen Hund.", highlight: "hatten"}
+        rules:
+          - {text: "En Präteritum, *ich* y *er/sie/es* tienen exactamente la misma forma.", correct: true}
+          - {text: "En Präteritum, *er/sie/es* termina en *-t*, como en presente."}
+          - {text: "En Präteritum hay una sola forma para todas las personas."}
+          - {text: "En Präteritum, *ich* termina siempre en *-e*."}
+        apply:
+          - {text: "Mein Vater ___ Lehrer. (sein)", answers: ["war"], dims: {person: er, verb: sein}}
+          - {text: "Ich ___ lange Haare. (haben)", answers: ["hatte"], dims: {person: ich, verb: haben}}
+          - {text: "Wir ___ oft am See. (sein)", answers: ["waren"], dims: {person: wir, verb: sein}}
+        curiosities: ["Los cuentos alemanes empiezan con esta forma: *Es war einmal…* Literalmente, 'era una vez'."]
+        reviewed: true
+      - id: a2u1t2-1-ch-du
+        type: choice
+        tag: a2.praet
+        prompt: "Paul señala la foto de un bebé enojado. ¿Qué le pregunta a Oma?"
+        options:
+          - {text: "Oma, warst du das?", correct: true}
+          - {text: "Oma, war du das?", rule: "Esa forma es la de *ich* y *er/sie/es*: con *du* falta la terminación de siempre."}
+          - {text: "Oma, bist du das gewesen war?", rule: "Son dos pasados a la vez: alcanza con uno."}
+        dims: {person: du, verb: sein}
+        reviewed: true
+      - id: a2u1t2-1-det-modal
+        type: detective
+        tag: a2.praet.modal
+        sentences:
+          - {de: "Heute können Kinder lange spielen. Wir konnten nur am Sonntag spielen.", highlight: "konnten"}
+          - {de: "Heute müssen Kinder viel lernen. Ich musste auch viel lernen.", highlight: "musste"}
+          - {de: "Heute dürfen Kinder fernsehen. Ich durfte nie fernsehen.", highlight: "durfte"}
+          - {de: "Heute will Paul Koch werden. Früher wollte er Pilot werden.", highlight: "wollte"}
+        rules:
+          - {text: "Los modales en pasado pierden la diéresis y suman *-te*.", correct: true}
+          - {text: "Los modales en pasado conservan la diéresis y suman *-t*."}
+          - {text: "Los modales en pasado van al final de la oración."}
+        apply:
+          - {text: "Mein Bruder ___ gut singen. (können)", answers: ["konnte"], dims: {person: er, verb: können}}
+          - {text: "Ich ___ immer Suppe essen. (müssen)", answers: ["musste"], dims: {person: ich, verb: müssen}}
+        reviewed: true
+      - id: a2u1t2-1-ch-durfte
+        type: choice
+        tag: a2.praet.modal
+        prompt: "A Oma no la dejaban mirar tele. ¿Cómo lo cuenta?"
+        options:
+          - {text: "Ich durfte nicht fernsehen.", correct: true}
+          - {text: "Ich dürfte nicht fernsehen.", rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."}
+          - {text: "Ich musste nicht fernsehen.", rule: "Eso dice que no hacía falta, no que estaba prohibido."}
+        dims: {person: ich, verb: dürfen}
+        reviewed: true
+      - id: a2u1t2-1-ch-ordnung
+        type: choice
+        tag: a2.praet.modal
+        prompt: "Oma ayudaba en la cocina, y no por gusto."
+        options:
+          - {text: "Ich musste jeden Tag kochen.", correct: true}
+          - {text: "Ich musste kochen jeden Tag.", rule: "La forma está bien; el infinitivo cierra la oración, igual que en presente."}
+          - {text: "Ich musste jeden Tag gekocht.", rule: "Con un modal, el otro verbo no va en participio."}
+        dims: {person: ich, verb: müssen}
+        reviewed: true
+      - id: a2u1t2-1-det-zeit
+        type: detective
+        tag: a2.praet
+        reserve: true
+        sentences:
+          - {de: "Ich war müde und bin nach Hause gegangen.", highlight: "war"}
+          - {de: "Wir hatten Hunger und haben Suppe gekocht.", highlight: "hatten"}
+          - {de: "Oma war in Hamburg und hat Fisch gegessen.", highlight: "war"}
+        rules:
+          - {text: "En la charla, *sein* y *haben* van en Präteritum y los demás verbos en Perfekt.", correct: true}
+          - {text: "El primer verbo va en Präteritum y el segundo en Perfekt, sean los que sean."}
+          - {text: "El Präteritum es para lo lejano y el Perfekt para lo reciente."}
+        apply:
+          - {text: "Tom ___ krank und hat viel geschlafen. (sein)", answers: ["war"], dims: {person: er, verb: sein}}
+          - {text: "Wir ___ Durst und haben Wasser getrunken. (haben)", answers: ["hatten"], dims: {person: wir, verb: haben}}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Schule, damals", context: "Sábado · 17:00 · aparece un boletín de Oma: diez en gimnasia, y algo tachado al lado de *Betragen*"}
+    exercises:
+      - id: a2u1t2-2-ord-klasse
+        type: order
+        tag: a2.praet
+        prompt: "Contá cuántos eran en la clase de Oma. Empezá por *wir*."
+        chunks: ["vierzig Kinder", "wir", "in der Klasse", "waren"]
+        answers: [["wir", "waren", "vierzig Kinder", "in der Klasse"], ["wir", "waren", "in der Klasse", "vierzig Kinder"]]
+        dims: {person: wir, verb: sein}
+        reviewed: true
+      - id: a2u1t2-2-se-hattet
+        type: spot-error
+        tag: a2.praet
+        prompt: "Mia les pregunta a Oma y a su hermano. Tiene un error."
+        tokens: ["Hatten", "ihr", "auch", "Hausaufgaben?"]
+        wrong: 0
+        corrections: ["Hattet"]
+        rule: "Esa forma es la de *wir*, *sie* (ellos) y *Sie*: Mia les habla a dos personas de confianza."
+        dims: {person: ihr, verb: haben}
+        reviewed: true
+      - id: a2u1t2-2-ord-konnte
+        type: order
+        tag: a2.praet.modal
+        prompt: "Contá que Oma sabía nadar muy bien. Empezá por ella."
+        chunks: ["schwimmen", "sehr gut", "Oma", "konnte"]
+        answers: [["Oma", "konnte", "sehr gut", "schwimmen"]]
+        dims: {person: er, verb: können}
+        reviewed: true
+      - id: a2u1t2-2-ch-wollte
+        type: choice
+        tag: a2.praet.modal
+        prompt: "En esta foto, Oma de cinco años lleva un casco: quería ser piloto."
+        options:
+          - {text: "Sie wollte Pilotin werden.", correct: true}
+          - {text: "Sie wolltet Pilotin werden.", rule: "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."}
+          - {text: "Sie will Pilotin werden.", rule: "Eso está en presente: a los ochenta sería otra noticia."}
+        dims: {person: er, verb: wollen}
+        reviewed: true
+      - id: a2u1t2-2-se-war
+        type: spot-error
+        tag: a2.praet
+        prompt: "Oma habla de su maestro. Tiene un error."
+        tokens: ["Mein", "Lehrer", "wart", "sehr", "streng."]
+        wrong: 2
+        corrections: ["war"]
+        rule: "Esa terminación es la de *ihr*: en Präteritum, *er/sie/es* no lleva *-t*."
+        dims: {person: er, verb: sein}
+        reviewed: true
+      - id: a2u1t2-2-ord-musstest
+        type: order
+        tag: a2.praet.modal
+        prompt: "Preguntale a Oma cuándo tenía que levantarse. Empezá por *wann*."
+        chunks: ["du", "wann", "aufstehen", "musstest"]
+        answers: [["wann", "musstest", "du", "aufstehen"]]
+        dims: {person: du, verb: müssen}
+        reviewed: true
+      - id: a2u1t2-2-se-durften
+        type: spot-error
+        tag: a2.praet.modal
+        prompt: "Oma recuerda las reglas del recreo. Tiene un error."
+        tokens: ["In", "der", "Pause", "durfte", "wir", "nicht", "laufen."]
+        wrong: 3
+        corrections: ["durften"]
+        rule: "Esa forma es la de *ich* y *er/sie/es*: el sujeto son varios."
+        dims: {person: wir, verb: dürfen}
+        reviewed: true
+      - id: a2u1t2-2-ord-hattest
+        type: order
+        tag: a2.praet
+        prompt: "Preguntale a Oma si tenía miedo."
+        chunks: ["Angst", "du", "hattest"]
+        answers: [["hattest", "du", "Angst"]]
+        dims: {person: du, verb: haben}
+        reviewed: true
+      - id: a2u1t2-2-ch-sein
+        type: choice
+        tag: a2.praet
+        prompt: "Mia pregunta por el recreo. ¿Qué contesta Oma?"
+        options:
+          - {text: "Die Pausen waren zu kurz.", correct: true}
+          - {text: "Die Pausen war zu kurz.", rule: "Esa forma es para uno solo: *Pausen* es plural."}
+          - {text: "Die Pausen wart zu kurz.", rule: "Esa forma es la de *ihr*, y acá el sujeto es una cosa en plural."}
+        dims: {person: sie, verb: sein}
+        reviewed: true
+      - id: a2u1t2-2-se-konnte
+        type: spot-error
+        tag: a2.praet.modal
+        prompt: "Paul admite algo sobre su propio boletín. Tiene un error."
+        tokens: ["Als", "Kind", "könnte", "ich", "nicht", "rechnen."]
+        wrong: 2
+        corrections: ["konnte"]
+        rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+        dims: {person: ich, verb: können}
+        reviewed: true
+      - id: a2u1t2-2-ord-sollte
+        type: order
+        tag: a2.praet.modal
+        prompt: "Contá qué le encargaban a Oma: cuidar a su hermano. Empezá por *Oma*."
+        chunks: ["ihrem Bruder", "sollte", "Oma", "helfen"]
+        answers: [["Oma", "sollte", "ihrem Bruder", "helfen"]]
+        dims: {person: er, verb: sollen}
+        reviewed: true
+      - id: a2u1t2-2-se-infinitiv
+        type: spot-error
+        tag: a2.praet.modal
+        prompt: "Tom compara. Tiene un error."
+        tokens: ["Ich", "musste", "nie", "in", "der", "Küche", "geholfen."]
+        wrong: 6
+        corrections: ["helfen"]
+        rule: "El pasado ya está en el modal: el otro verbo no va en participio."
+        dims: {person: ich, verb: müssen}
+        reviewed: true
+      - id: a2u1t2-2-ord-gestern
+        type: order
+        tag: a2.praet
+        prompt: "Contá que ayer ustedes no tenían tiempo. Empezá por *gestern*."
+        chunks: ["keine Zeit", "gestern", "wir", "hatten"]
+        answers: [["gestern", "hatten", "wir", "keine Zeit"]]
+        dims: {person: wir, verb: haben}
+        reviewed: true
+      - id: a2u1t2-2-se-warst
+        type: spot-error
+        tag: a2.praet
+        prompt: "Oma pregunta por la adolescencia de Paul. Tiene un error."
+        tokens: ["Paul,", "war", "du", "ein", "guter", "Schüler?"]
+        wrong: 1
+        corrections: ["warst"]
+        rule: "Esa forma es la de *ich* y *er/sie/es*: Oma le habla a Paul directamente."
+        dims: {person: du, verb: sein}
+        reviewed: true
+      # Reserva
+      - id: a2u1t2-2-ord-durfte
+        type: order
+        tag: a2.praet.modal
+        reserve: true
+        prompt: "Contá qué no le permitían a Jana: comer chocolate. Empezá por ella."
+        chunks: ["essen", "Jana", "keine Schokolade", "durfte"]
+        answers: [["Jana", "durfte", "keine Schokolade", "essen"]]
+        dims: {person: er, verb: dürfen}
+        reviewed: true
+      - id: a2u1t2-2-se-wolltet
+        type: spot-error
+        tag: a2.praet.modal
+        reserve: true
+        prompt: "Oma les pregunta a Mia y a Tom. Tiene un error."
+        tokens: ["Was", "wolltest", "ihr", "früher", "werden?"]
+        wrong: 1
+        corrections: ["wolltet"]
+        rule: "Esa terminación es la de *du*: Oma les habla a dos."
+        dims: {person: ihr, verb: wollen}
+        reviewed: true
+      - id: a2u1t2-2-ord-wetter
+        type: order
+        tag: a2.praet
+        reserve: true
+        prompt: "Preguntá cómo estaba el tiempo en Hamburgo."
+        chunks: ["das Wetter", "wie", "in Hamburg", "war"]
+        answers: [["wie", "war", "das Wetter", "in Hamburg"]]
+        dims: {person: er, verb: sein}
+        reviewed: true
+      - id: a2u1t2-2-se-hatte
+        type: spot-error
+        tag: a2.praet
+        reserve: true
+        prompt: "Oma sobre su hermano. Tiene un error."
+        tokens: ["Er", "hattet", "immer", "gute", "Noten."]
+        wrong: 1
+        corrections: ["hatte"]
+        rule: "Esa terminación es la de *ihr*: en Präteritum, *er/sie/es* no lleva *-t*."
+        dims: {person: er, verb: haben}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Omas Tagebuch", context: "Sábado · 21:00 · debajo de las fotos hay un cuaderno; Oma da permiso de leer una sola página"}
+    exercises:
+      - id: a2u1t2-3-read-oma
+        type: reading
+        title: "Sommer 1965"
+        text: |
+          Liebes Tagebuch,
+          heute war ein guter Tag. Am Morgen musste ich in der Küche helfen, denn Mama hatte viel Arbeit. Danach durfte ich endlich zum See. Karl und Inge waren auch da. Karl wollte mir das Schwimmen zeigen, aber er konnte es selbst nicht! Das Wasser war kalt und wir hatten keine Handtücher. Um sieben sollte ich zu Hause sein. Ich war erst um acht da. Papa hat nichts gesagt. Er hatte Kuchen im Mund.
+          Hilde
+        questions:
+          - tag: a2.praet.modal
+            prompt: "Was musste Hilde am Morgen machen?"
+            answers: ["In der Küche helfen", "Sie musste in der Küche helfen", "Hilde musste in der Küche helfen", "Am Morgen musste sie in der Küche helfen", "Helfen", "Sie musste helfen", "Ihrer Mutter helfen", "Sie musste ihrer Mutter helfen", "Ihrer Mutter in der Küche helfen", "Sie musste ihrer Mutter in der Küche helfen"]
+            errors:
+              - {answer: "Sie musstet in der Küche helfen", rule: "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."}
+              - {answer: "Sie müsste in der Küche helfen", rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."}
+            dims: {person: er, verb: müssen}
+          - tag: a2.praet.modal
+            prompt: "Was war das Problem mit Karl?"
+            options:
+              - {text: "Er konnte nicht schwimmen.", correct: true}
+              - {text: "Er konntet nicht schwimmen.", rule: "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."}
+              - {text: "Er durfte nicht schwimmen.", rule: "La forma está bien, pero nadie se lo prohibió: releé qué pasó en el lago."}
+            dims: {person: er, verb: können}
+          - tag: a2.praet
+            prompt: "Wie war das Wasser?"
+            answers: ["Kalt", "Es war kalt", "Das Wasser war kalt", "Sehr kalt"]
+            errors:
+              - {answer: "Es ist kalt", rule: "El dato es correcto, pero está en presente: la página cuenta un día de 1965."}
+            dims: {person: er, verb: sein}
+          - tag: a2.praet
+            prompt: "Warum hat Papa nichts gesagt?"
+            options:
+              - {text: "Er hatte Kuchen im Mund.", correct: true}
+              - {text: "Er hattet Kuchen im Mund.", rule: "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."}
+              - {text: "Er war nicht zu Hause.", rule: "La forma está bien, pero el papá sí estaba: releé el final."}
+            dims: {person: er, verb: haben}
+        reviewed: true
+      - id: a2u1t2-3-tr-cansado
+        type: translate
+        tag: a2.praet
+        from: es
+        source: "Estábamos cansados. (Präteritum)"
+        answers: ["Wir waren müde.", "Wir waren sehr müde."]
+        dims: {person: wir, verb: sein}
+        errors:
+          - {answer: "Wir war müde.", rule: "Esa forma es la de *ich* y *er/sie/es*: el sujeto son varios."}
+          - {answer: "Wir hatten müde.", rule: "El español usa *estar*, y el alemán también usa un solo verbo para estados: no es *haben*."}
+          - {answer: "Wir sind müde.", rule: "Eso está en presente: el cansancio ya pasó."}
+        reviewed: true
+      - id: a2u1t2-3-se-inge
+        type: spot-error
+        tag: a2.praet
+        prompt: "En el margen hay una nota de Inge. Tiene un error."
+        tokens: ["Hilde,", "wir", "hattet", "heute", "so", "viel", "Spaß!"]
+        wrong: 2
+        corrections: ["hatten"]
+        rule: "Esa forma es la de *ihr*: Inge se incluye en el grupo."
+        dims: {person: wir, verb: haben}
+        reviewed: true
+      - id: a2u1t2-3-tr-couldnt
+        type: translate
+        tag: a2.praet.modal
+        from: en
+        source: "I couldn't come. (Präteritum)"
+        answers: ["Ich konnte nicht kommen."]
+        dims: {person: ich, verb: können}
+        errors:
+          - {answer: "Ich könnte nicht kommen.", rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."}
+          - {answer: "Ich konnte nicht gekommen.", rule: "El pasado ya está en el modal: el otro verbo no va en participio."}
+          - {answer: "Ich konnte kommen nicht.", rule: "El infinitivo cierra la oración, y la negación va antes."}
+        reviewed: true
+      - id: a2u1t2-3-se-papa
+        type: spot-error
+        tag: a2.praet.modal
+        prompt: "Oma cita a su papá. Tiene un error."
+        tokens: ["Du", "sollte", "um", "sieben", "zu", "Hause", "sein!"]
+        wrong: 1
+        corrections: ["solltest"]
+        rule: "Esa forma es la de *ich* y *er/sie/es*: el papá le habla a ella directamente."
+        dims: {person: du, verb: sollen}
+        reviewed: true
+      - id: a2u1t2-3-tr-dejaban
+        type: translate
+        tag: a2.praet.modal
+        from: es
+        source: "No nos dejaban fumar. (*dürfen*, Präteritum)"
+        answers: ["Wir durften nicht rauchen."]
+        dims: {person: wir, verb: dürfen}
+        errors:
+          - {answer: "Wir durfte nicht rauchen.", rule: "Esa forma es la de *ich* y *er/sie/es*: el sujeto son varios."}
+          - {answer: "Wir dürften nicht rauchen.", rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."}
+          - {answer: "Wir mussten nicht rauchen.", rule: "Eso dice que no hacía falta, no que estaba prohibido."}
+        reviewed: true
+      - id: a2u1t2-3-se-karl
+        type: spot-error
+        tag: a2.praet
+        prompt: "Karl también firmó la página. Tiene un error."
+        tokens: ["Das", "Wasser", "ist", "gestern", "nur", "zehn", "Grad", "warm."]
+        wrong: 2
+        corrections: ["war"]
+        rule: "Eso está en presente, y *gestern* dice que ya pasó."
+        dims: {person: er, verb: sein}
+        reviewed: true
+      - id: a2u1t2-3-tr-were
+        type: translate
+        tag: a2.praet
+        from: en
+        source: "Where were you yesterday? (to a friend, Präteritum)"
+        answers: ["Wo warst du gestern?", "Wo warst du denn gestern?"]
+        dims: {person: du, verb: sein}
+        errors:
+          - {answer: "Wo war du gestern?", rule: "Esa forma es la de *ich* y *er/sie/es*: con *du* falta la terminación de siempre."}
+          - {answer: "Wo wart du gestern?", rule: "Esa forma es la de *ihr*, y le hablás a una sola persona."}
+          - {answer: "Wo du warst gestern?", rule: "La forma está bien; en la pregunta, el verbo va antes del sujeto."}
+        reviewed: true
+      - id: a2u1t2-3-se-hilde
+        type: spot-error
+        tag: a2.praet.modal
+        prompt: "La última línea de la página. Tiene un error."
+        tokens: ["Morgen", "darf", "ich", "wieder", "zum", "See.", "Gestern", "darf", "ich", "nicht!"]
+        wrong: 7
+        corrections: ["durfte"]
+        rule: "Eso está en presente, y *gestern* dice que ya pasó."
+        dims: {person: ich, verb: dürfen}
+        reviewed: true
+      # Reserva
+      - id: a2u1t2-3-se-ferien
+        type: spot-error
+        tag: a2.praet
+        reserve: true
+        prompt: "Oma les pregunta a Leo y a Jana. Tiene un error."
+        tokens: ["Und", "ihr?", "Waren", "ihr", "schon", "mal", "am", "Meer?"]
+        wrong: 2
+        corrections: ["Wart"]
+        rule: "Esa forma es la de *wir*, *sie* (ellos) y *Sie*: Oma les habla a dos personas de confianza."
+        dims: {person: ihr, verb: sein}
+        reviewed: true
+      - id: a2u1t2-3-tr-tenia
+        type: translate
+        tag: a2.praet
+        reserve: true
+        from: es
+        source: "Mia tenía fiebre. (Präteritum)"
+        answers: ["Mia hatte Fieber."]
+        dims: {person: er, verb: haben}
+        errors:
+          - {answer: "Mia hattet Fieber.", rule: "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."}
+          - {answer: "Mia war Fieber.", rule: "La fiebre se tiene, igual que en español: el verbo es otro."}
+          - {answer: "Mia hat Fieber.", rule: "Eso está en presente: la fiebre ya pasó."}
+        reviewed: true
+      - id: a2u1t2-3-tr-had
+        type: translate
+        tag: a2.praet.modal
+        reserve: true
+        from: en
+        source: "Tom had to wait. (Präteritum)"
+        answers: ["Tom musste warten."]
+        dims: {person: er, verb: müssen}
+        errors:
+          - {answer: "Tom hatte warten.", rule: "El *had to* del inglés engaña: acá la obligación la da un modal."}
+          - {answer: "Tom müsste warten.", rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Ausreden", context: "Lunes · 9:00 · faltó medio curso el viernes, y Frau Sommer colecciona excusas"}
+    field: kindheit
+    generated: 4
+    exercises:
+      - id: a2u1t2-4-sit-freitag
+        type: situation
+        scene: {title: "Wo waren Sie?", context: "9:03 · Frau Sommer abre el cuaderno donde anota las mejores"}
+        prompt: "Completá con *sein* y con *müssen*, en Präteritum."
+        bubbles:
+          - {who: them, text: "Leo, wo waren Sie am Freitag?"}
+          - {who: me, text: "Ich ___ beim Zahnarzt."}
+          - {who: them, text: "Den ganzen Tag?"}
+          - {who: me, text: "Ja. Ich ___ sehr lange warten."}
+        gaps:
+          - tag: a2.praet
+            answers: ["war"]
+            dims: {person: ich, verb: sein}
+            errors:
+              - {answer: "bin", rule: "Eso está en presente, y Frau Sommer pregunta por el viernes."}
+              - {answer: "warst", rule: "Esa terminación es la de *du*; *ich* no suma ninguna."}
+          - tag: a2.praet.modal
+            answers: ["musste"]
+            dims: {person: ich, verb: müssen}
+            errors:
+              - {answer: "müsste", rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."}
+              - {answer: "muss", rule: "Eso está en presente, y la espera ya terminó."}
+        reviewed: true
+      - id: a2u1t2-4-tf-krank
+        type: transform
+        tag: a2.praet
+        source: "Mia ist krank."
+        instruction: "Setze den Satz ins Präteritum."
+        answers: ["Mia war krank."]
+        dims: {person: er, verb: sein}
+        errors:
+          - {answer: "Mia wart krank.", rule: "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."}
+          - {answer: "Mia ist krank gewesen.", rule: "Es correcto, pero es Perfekt: la consigna pide la forma de una sola palabra."}
+        reviewed: true
+      - id: a2u1t2-4-tf-modal
+        type: transform
+        tag: a2.praet.modal
+        source: "Wir können nicht kommen."
+        instruction: "Setze den Satz ins Präteritum."
+        answers: ["Wir konnten nicht kommen."]
+        dims: {person: wir, verb: können}
+        errors:
+          - {answer: "Wir könnten nicht kommen.", rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."}
+          - {answer: "Wir konnte nicht kommen.", rule: "Esa forma es la de *ich* y *er/sie/es*: el sujeto son varios."}
+        reviewed: true
+      - id: a2u1t2-4-sit-paul
+        type: situation
+        scene: {title: "Pauls Ausrede", context: "9:10 · Paul también está en el curso hoy, 'de visita', y opina"}
+        prompt: "Completá con *haben* y con *wollen*, en Präteritum. Le hablás a Paul."
+        bubbles:
+          - {who: them, text: "Ich war am Freitag auch nicht da!"}
+          - {who: me, text: "Paul, du ___ gar keinen Kurs!"}
+          - {who: them, text: "Stimmt. Aber ich habe an euch gedacht."}
+          - {who: me, text: "Ach so. Und was ___ du uns sagen?"}
+        gaps:
+          - tag: a2.praet
+            answers: ["hattest"]
+            dims: {person: du, verb: haben}
+            errors:
+              - {answer: "hatte", rule: "Esa forma es la de *ich* y *er/sie/es*: con *du* falta la terminación de siempre."}
+              - {answer: "hast", rule: "Eso está en presente, y hablás del viernes."}
+          - tag: a2.praet.modal
+            answers: ["wolltest"]
+            dims: {person: du, verb: wollen}
+            errors:
+              - {answer: "wollte", rule: "Esa forma es la de *ich* y *er/sie/es*: con *du* falta la terminación de siempre."}
+              - {answer: "wolltet", rule: "Esa terminación es la de *ihr*, y Paul es uno solo."}
+        reviewed: true
+      - id: a2u1t2-4-tf-frage
+        type: transform
+        tag: a2.praet
+        source: "Habt ihr Zeit?"
+        instruction: "Setze die Frage ins Präteritum."
+        answers: ["Hattet ihr Zeit?"]
+        dims: {person: ihr, verb: haben}
+        errors:
+          - {answer: "Hatten ihr Zeit?", rule: "Esa forma es la de *wir*, *sie* (ellos) y *Sie*."}
+          - {answer: "Hattest ihr Zeit?", rule: "Esa terminación es la de *du*, y acá son varios."}
+        reviewed: true
+      - id: a2u1t2-4-tf-duerfen
+        type: transform
+        tag: a2.praet.modal
+        source: "Tom darf keinen Kaffee trinken."
+        instruction: "Setze den Satz ins Präteritum."
+        answers: ["Tom durfte keinen Kaffee trinken."]
+        dims: {person: er, verb: dürfen}
+        errors:
+          - {answer: "Tom dürfte keinen Kaffee trinken.", rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."}
+          - {answer: "Tom durfte keinen Kaffee getrunken.", rule: "El pasado ya está en el modal: el otro verbo no va en participio."}
+        reviewed: true
+      - id: a2u1t2-4-gap-moechten
+        type: gap
+        tag: a2.praet.modal
+        context: "En el bar, el mozo trajo té. Aclarás qué querías; *möchten* no tiene pasado. (Verb: *wollen*)"
+        text: "Entschuldigung, ich ___ einen Kaffee!"
+        answers: ["wollte"]
+        dims: {person: ich, verb: wollen}
+        errors:
+          - {answer: "möchte", rule: "Eso está en presente; y *möchten* no tiene pasado propio, por eso va el otro verbo."}
+          - {answer: "will", rule: "Eso está en presente: tu pedido fue hace diez minutos."}
+          - {answer: "wolltest", rule: "Esa terminación es la de *du*; *ich* no suma ninguna."}
+        reviewed: true
+      - id: a2u1t2-4-tf-ich
+        type: transform
+        tag: a2.praet.modal
+        source: "Wir sollten mehr lesen."
+        instruction: "Ersetze *wir* durch *du*."
+        answers: ["Du solltest mehr lesen."]
+        dims: {person: du, verb: sollen}
+        errors:
+          - {answer: "Du sollte mehr lesen.", rule: "Esa forma es la de *ich* y *er/sie/es*: con *du* falta la terminación de siempre."}
+          - {answer: "Du sollst mehr lesen.", rule: "Eso está en presente: la oración original no lo está."}
+        reviewed: true
+      # Reserva
+      - id: a2u1t2-4-sit-frau
+        type: situation
+        reserve: true
+        scene: {title: "Und Sie?", context: "10:30 · en el recreo, Jana le devuelve la pregunta a Frau Sommer"}
+        prompt: "Completá con *sein* y con *können*, en Präteritum."
+        bubbles:
+          - {who: me, text: "Frau Sommer, ___ Sie als Kind gut in der Schule?"}
+          - {who: them, text: "Ich? In Mathematik hatte ich immer Angst."}
+          - {who: me, text: "Wirklich? Und Sprachen?"}
+          - {who: them, text: "Sprachen? Da ___ ich alles!"}
+        gaps:
+          - tag: a2.praet
+            answers: ["waren"]
+            dims: {person: sie, verb: sein}
+            errors:
+              - {answer: "war", rule: "Esa forma es la de *ich* y *er/sie/es*: con *Sie* va la del plural."}
+              - {answer: "wart", rule: "Esa forma es la de *ihr*: a Frau Sommer la tratás de usted."}
+          - tag: a2.praet.modal
+            answers: ["konnte"]
+            dims: {person: ich, verb: können}
+            errors:
+              - {answer: "könnte", rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."}
+              - {answer: "kann", rule: "Eso está en presente, y Frau Sommer habla de su infancia."}
+        reviewed: true
+      - id: a2u1t2-4-tf-haben
+        type: transform
+        tag: a2.praet
+        reserve: true
+        source: "Ich habe Hunger."
+        instruction: "Setze den Satz ins Präteritum."
+        answers: ["Ich hatte Hunger."]
+        dims: {person: ich, verb: haben}
+        errors:
+          - {answer: "Ich hattet Hunger.", rule: "Esa terminación es la de *ihr*; *ich* no suma ninguna."}
+          - {answer: "Ich habe Hunger gehabt.", rule: "Es correcto, pero es Perfekt: la consigna pide la forma de una sola palabra."}
+        reviewed: true
+      - id: a2u1t2-4-gap-muessen
+        type: gap
+        tag: a2.praet.modal
+        reserve: true
+        context: "Tom y Lea explican por qué llegaron tarde a la cena. (Verb: *müssen*)"
+        text: "Wir ___ noch einkaufen."
+        answers: ["mussten"]
+        dims: {person: wir, verb: müssen}
+        errors:
+          - {answer: "musste", rule: "Esa forma es la de *ich* y *er/sie/es*: el sujeto son varios."}
+          - {answer: "müssten", rule: "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."}
+          - {answer: "müssen", rule: "Eso está en presente, y las compras ya están hechas."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Als Kind", context: "Domingo · 20:00 · Oma Hilde te regala un cuaderno vacío: 'Ahora vos'"}
+    exercises:
+      - id: a2u1t2-5-wg-kind
+        type: writing-guided
+        topic: a2.u1.t2
+        prompt: "Contale a Oma Hilde cómo eras de chico o de chica."
+        constraints:
+          - "Usá *war* y *hatte* al menos dos veces cada uno."
+          - "Al menos tres modales distintos en pasado."
+        tips:
+          - "Para situar: *Als Kind war ich … / Mit zehn Jahren hatte ich …*"
+          - "Para las reglas de tu casa: *Ich durfte nicht … / Ich musste immer …*"
+        checklist:
+          - "Ningún modal en pasado lleva diéresis."
+          - "Con *ich* y *er/sie* no puse *-t*."
+          - "Los infinitivos están al final."
+        model: "Liebe Oma Hilde, als Kind war ich sehr klein und immer schmutzig. Ich hatte zwei Hunde und viele Ideen. Meine Eltern waren streng: Ich durfte nicht fernsehen und musste jeden Tag Gemüse essen. Mein Bruder hatte mehr Glück. Ich wollte Tierarzt werden, aber ich konnte kein Blut sehen. Dein Leo"
+        reviewed: true
+      - id: a2u1t2-5-wg-absage
+        type: writing-guided
+        topic: a2.u1.t2
+        prompt: "Faltaste a la cena de Jana sin avisar. Explicale por qué (la verdad es opcional)."
+        constraints:
+          - "Entre 40 y 60 palabras."
+          - "Al menos dos modales en pasado y al menos dos verbos en Perfekt."
+        tips:
+          - "Estados y modales en Präteritum; acciones en Perfekt: *Ich war müde und bin eingeschlafen.*"
+          - "Para compensar: *Ich möchte dich gern einladen.*"
+        checklist:
+          - "*sein*, *haben* y los modales están en Präteritum."
+          - "Los demás verbos están en Perfekt."
+          - "Jana me perdona."
+        model: "Liebe Jana, es tut mir leid! Gestern konnte ich nicht kommen. Ich musste lange arbeiten und hatte dann Kopfschmerzen. Ich wollte dich anrufen, aber mein Handy war kaputt. Zu Hause bin ich sofort eingeschlafen. War das Essen gut? Am Samstag habe ich Zeit und koche für dich. Dein Leo"
+        reviewed: true
+      - id: a2u1t2-5-wf-frueher
+        type: writing-free
+        topic: a2.u1.t2
+        prompt: "Antes y ahora: compará cómo era tu ciudad, tu casa o la vida de tus abuelos con lo de hoy."
+        tips:
+          - "Contrastá con *früher* y *heute*, los dos al principio: *Früher war … Heute ist …*"
+          - "Unilo con *aber* y *denn*."
+        checklist:
+          - "*früher* va con pasado y *heute* con presente."
+          - "Usé al menos un modal en pasado."
+          - "Se entiende si lo de antes me gusta más o menos."
+        model: "Früher war meine Straße sehr ruhig. Dort waren nur zwei Autos und wir konnten dort Fußball spielen. Meine Großeltern hatten einen kleinen Laden, denn der Supermarkt war weit weg. Mein Opa musste um vier aufstehen. Heute gibt es viele Restaurants, aber keine Kinder auf der Straße. Der Laden ist jetzt ein Café. Der Kaffee ist gut."
+        reviewed: true

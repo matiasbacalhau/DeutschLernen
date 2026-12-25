@@ -1,0 +1,3769 @@
+{
+ "id": "a2.u01",
+ "level": "A2",
+ "title": "Was ist passiert?",
+ "topics": [
+  {
+   "topic": "a2.u1.t1",
+   "tags": [
+    "a2.perfekt",
+    "a2.perfekt.ohne-ge",
+    "a2.perfekt.sein"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Los separables meten *ge* en el medio: *aufräumen → aufgeräumt*, *anrufen → angerufen*. Todo junto, una sola palabra.",
+     "Los inseparables (*be-, ge-, er-, ver-, ent-, zer-*) no llevan *ge-*: *bezahlen → bezahlt*, *verlieren → verloren*.",
+     "Los que terminan en *-ieren* tampoco, y siempre cierran en *-t*: *probieren → probiert*.",
+     "Con *sein* van los que te llevan a otro lado y también los que te cambian de estado: *einschlafen, aufstehen, werden*. Y *passieren*."
+    ],
+    "table": {
+     "head": [
+      "Clase",
+      "Infinitivo",
+      "Participio",
+      "Auxiliar"
+     ],
+     "rows": [
+      [
+       "separable",
+       "aufräumen",
+       "auf*ge*räumt",
+       "haben"
+      ],
+      [
+       "separable, irregular",
+       "anfangen",
+       "an*ge*fangen",
+       "haben"
+      ],
+      [
+       "inseparable",
+       "bekommen",
+       "bekommen",
+       "haben"
+      ],
+      [
+       "-ieren",
+       "probieren",
+       "probiert",
+       "haben"
+      ],
+      [
+       "cambio de estado",
+       "einschlafen",
+       "ein*ge*schlafen",
+       "*sein*"
+      ],
+      [
+       "",
+       "passieren",
+       "passiert",
+       "*sein*"
+      ],
+      [
+       "",
+       "werden",
+       "geworden",
+       "*sein*"
+      ]
+     ]
+    },
+    "more": [
+     "¿Separable o no? Escuchá el acento. Si cae en el prefijo, se separa: *ÁNrufen*. Si cae después, no: *beZÁHlen*.",
+     "Un separable irregular combina las dos cosas: el *ge* en el medio y la raíz irregular. *stehen → gestanden*, entonces *aufstehen → aufgestanden*.",
+     "*schlafen* y *einschlafen* no comparten auxiliar: *Ich habe geschlafen* (un estado que dura), *Ich bin eingeschlafen* (pasás de despierto a dormido).",
+     "*bekommen* no es *become*: es 'recibir'. *Ich habe einen Hund bekommen* da alegría; en el otro sentido, preocupa.",
+     "*passieren* tiene como sujeto la cosa, no la persona: *Was ist passiert?*",
+     "Algunos participios quedan iguales al infinitivo: *bekommen, vergessen*. El auxiliar te avisa que es pasado.",
+     "Dos cosas seguidas con el mismo auxiliar no lo repiten: *Ich habe eingekauft und gekocht.*"
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Entdecken",
+     "scene": {
+      "title": "Der Morgen danach",
+      "context": "Domingo · 11:00 · anoche Paul cumplió 30; hay un globo en la heladera y nadie sabe por qué"
+     },
+     "exercises": [
+      {
+       "id": "a2u1t1-1-det-ge",
+       "type": "detective",
+       "tag": "a2.perfekt",
+       "sentences": [
+        {
+         "de": "Ich räume die Küche auf. Ich habe die Küche aufgeräumt.",
+         "highlight": "aufgeräumt"
+        },
+        {
+         "de": "Tom bringt Kuchen mit. Tom hat Kuchen mitgebracht.",
+         "highlight": "mitgebracht"
+        },
+        {
+         "de": "Jana ruft an. Jana hat angerufen.",
+         "highlight": "angerufen"
+        },
+        {
+         "de": "Wir kaufen ein. Wir haben eingekauft.",
+         "highlight": "eingekauft"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En los separables, *ge* va entre el prefijo y la raíz, y todo se escribe junto.",
+         "correct": true
+        },
+        {
+         "text": "En los separables, *ge* va al principio de todo."
+        },
+        {
+         "text": "Los separables no llevan *ge*."
+        },
+        {
+         "text": "En los separables, el prefijo queda suelto al final."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Mia hat Oma ___. (abholen)",
+         "answers": [
+          "abgeholt"
+         ],
+         "dims": {
+          "verb": "abholen"
+         }
+        },
+        {
+         "text": "Paul hat alle Nachbarn ___. (einladen)",
+         "answers": [
+          "eingeladen"
+         ],
+         "dims": {
+          "verb": "einladen"
+         }
+        },
+        {
+         "text": "Hast du schon ___? (einkaufen)",
+         "answers": [
+          "eingekauft"
+         ],
+         "dims": {
+          "verb": "einkaufen"
+         }
+        }
+       ],
+       "curiosities": [
+        "El *ge* en el medio parece un capricho, pero es lógico: el prefijo era una palabra aparte, y *ge-* siempre se pegó a la raíz."
+       ],
+       "reviewed": true,
+       "words": [
+        "Küche",
+        "Kuchen",
+        "Nachbar",
+        "haben",
+        "kaufen",
+        "Oma",
+        "einkaufen",
+        "abholen",
+        "einladen"
+       ]
+      },
+      {
+       "id": "a2u1t1-1-ch-bezahlt",
+       "type": "choice",
+       "tag": "a2.perfekt.ohne-ge",
+       "prompt": "Hay una caja de pizza vacía. Jana la pagó.",
+       "options": [
+        {
+         "text": "Jana hat die Pizza bezahlt.",
+         "correct": true
+        },
+        {
+         "text": "Jana hat die Pizza gebezahlt.",
+         "rule": "*be-* es un prefijo inseparable: ocupa el lugar del *ge-*."
+        },
+        {
+         "text": "Jana hat die Pizza begezahlt.",
+         "rule": "*be-* no se separa, así que nada se mete en el medio."
+        }
+       ],
+       "dims": {
+        "verb": "bezahlen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-1-det-ohne",
+       "type": "detective",
+       "tag": "a2.perfekt.ohne-ge",
+       "sentences": [
+        {
+         "de": "Paul hat ein Fahrrad bekommen.",
+         "highlight": "bekommen"
+        },
+        {
+         "de": "Oma hat eine Geschichte erzählt.",
+         "highlight": "erzählt"
+        },
+        {
+         "de": "Tom hat seine Brille verloren.",
+         "highlight": "verloren"
+        },
+        {
+         "de": "Wir haben den Kuchen probiert.",
+         "highlight": "probiert"
+        },
+        {
+         "de": "Mia hat alles fotografiert.",
+         "highlight": "fotografiert"
+        }
+       ],
+       "rules": [
+        {
+         "text": "No llevan *ge-* los que empiezan con *be-, er-, ver-* ni los que terminan en *-ieren*.",
+         "correct": true
+        },
+        {
+         "text": "No llevan *ge-* los verbos largos."
+        },
+        {
+         "text": "No llevan *ge-* los verbos que hablan de regalos y fiestas."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Ich habe die Kerzen ___. (vergessen)",
+         "answers": [
+          "vergessen"
+         ],
+         "dims": {
+          "verb": "vergessen"
+         }
+        },
+        {
+         "text": "Tom hat die Lampe ___. (reparieren)",
+         "answers": [
+          "repariert"
+         ],
+         "dims": {
+          "verb": "reparieren"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Lampe",
+        "Kuchen",
+        "Fahrrad",
+        "haben",
+        "vergessen",
+        "Brille",
+        "Oma",
+        "bekommen",
+        "Kerze",
+        "reparieren"
+       ]
+      },
+      {
+       "id": "a2u1t1-1-ch-eingeschlafen",
+       "type": "choice",
+       "tag": "a2.perfekt.sein",
+       "prompt": "Paul se durmió en la bañera, con el gorro puesto.",
+       "options": [
+        {
+         "text": "Paul ist im Bad eingeschlafen.",
+         "correct": true
+        },
+        {
+         "text": "Paul hat im Bad eingeschlafen.",
+         "rule": "Dormirse es pasar de un estado a otro: esos verbos no van con *haben*."
+        },
+        {
+         "text": "Paul ist im Bad geeinschlafen.",
+         "rule": "El auxiliar está bien, pero en los separables *ge* no va al principio."
+        }
+       ],
+       "dims": {
+        "verb": "einschlafen"
+       },
+       "reviewed": true,
+       "words": [
+        "Bad"
+       ]
+      },
+      {
+       "id": "a2u1t1-1-ch-passiert",
+       "type": "choice",
+       "tag": "a2.perfekt.sein",
+       "prompt": "Jana ve el globo en la heladera. ¿Qué pregunta?",
+       "options": [
+        {
+         "text": "Was ist hier passiert?",
+         "correct": true
+        },
+        {
+         "text": "Was hat hier passiert?",
+         "rule": "*passieren* no va con *haben*: es de la familia de los cambios de estado."
+        },
+        {
+         "text": "Was ist hier gepassiert?",
+         "rule": "El auxiliar está bien, pero los verbos en *-ieren* no aceptan *ge-*."
+        }
+       ],
+       "dims": {
+        "verb": "passieren"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-1-det-sein",
+       "type": "detective",
+       "tag": "a2.perfekt.sein",
+       "reserve": true,
+       "sentences": [
+        {
+         "de": "Ich bin um elf aufgestanden.",
+         "highlight": "bin"
+        },
+        {
+         "de": "Oma ist im Sessel eingeschlafen.",
+         "highlight": "ist"
+        },
+        {
+         "de": "Paul ist gestern dreißig geworden.",
+         "highlight": "ist"
+        },
+        {
+         "de": "Ich habe zehn Stunden geschlafen.",
+         "highlight": "habe"
+        },
+        {
+         "de": "Wir haben bis drei gefeiert.",
+         "highlight": "haben"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Van con *sein* los verbos que cambian de estado, no los que cuentan un estado que dura.",
+         "correct": true
+        },
+        {
+         "text": "Van con *sein* todos los verbos de la mañana."
+        },
+        {
+         "text": "Van con *sein* los verbos separables."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Wann ___ du aufgestanden?",
+         "answers": [
+          "bist"
+         ],
+         "dims": {
+          "verb": "aufstehen"
+         }
+        },
+        {
+         "text": "Wir ___ sehr müde geworden.",
+         "answers": [
+          "sind"
+         ],
+         "dims": {
+          "verb": "werden"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "haben",
+        "Oma"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Erkennen",
+     "scene": {
+      "title": "Wer war das?",
+      "context": "Domingo · 13:00 · Frau Keller pegó un cartel en la escalera, con tres signos de pregunta y uno de exclamación"
+     },
+     "exercises": [
+      {
+       "id": "a2u1t1-2-ord-aufraeumen",
+       "type": "order",
+       "tag": "a2.perfekt",
+       "prompt": "Contá qué hizo Mia. Empezá por ella.",
+       "chunks": [
+        "die Küche",
+        "hat",
+        "aufgeräumt",
+        "Mia"
+       ],
+       "answers": [
+        [
+         "Mia",
+         "hat",
+         "die Küche",
+         "aufgeräumt"
+        ]
+       ],
+       "dims": {
+        "verb": "aufräumen"
+       },
+       "reviewed": true,
+       "words": [
+        "Küche"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-se-angerufen",
+       "type": "spot-error",
+       "tag": "a2.perfekt",
+       "prompt": "Lea recuerda la noche. Tiene un error.",
+       "tokens": [
+        "Um",
+        "zwei",
+        "Uhr",
+        "hat",
+        "Frau",
+        "Keller",
+        "geanruft."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "angerufen"
+       ],
+       "rule": "En los separables, *ge* no va al principio; y *rufen* es irregular, así que tampoco termina en *-t*.",
+       "dims": {
+        "verb": "anrufen"
+       },
+       "reviewed": true,
+       "words": [
+        "Uhr",
+        "Frau",
+        "Keller"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-ord-geschenk",
+       "type": "order",
+       "tag": "a2.perfekt.ohne-ge",
+       "prompt": "Contá qué recibió Paul. Empezá por *Paul*.",
+       "chunks": [
+        "einen Ballon",
+        "bekommen",
+        "Paul",
+        "von Tom",
+        "hat"
+       ],
+       "answers": [
+        [
+         "Paul",
+         "hat",
+         "von Tom",
+         "einen Ballon",
+         "bekommen"
+        ],
+        [
+         "Paul",
+         "hat",
+         "einen Ballon",
+         "von Tom",
+         "bekommen"
+        ]
+       ],
+       "dims": {
+        "verb": "bekommen"
+       },
+       "reviewed": true,
+       "words": [
+        "bekommen"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-ch-verloren",
+       "type": "choice",
+       "tag": "a2.perfekt.ohne-ge",
+       "prompt": "Tom busca su llave debajo de la torta.",
+       "options": [
+        {
+         "text": "Tom hat seinen Schlüssel verloren.",
+         "correct": true
+        },
+        {
+         "text": "Tom hat seinen Schlüssel geverloren.",
+         "rule": "*ver-* es un prefijo inseparable: ocupa el lugar del *ge-*."
+        },
+        {
+         "text": "Tom hat seinen Schlüssel verliert.",
+         "rule": "Esa es la forma de *er* en presente: al final va el participio, y este verbo es irregular."
+        }
+       ],
+       "dims": {
+        "verb": "verlieren"
+       },
+       "reviewed": true,
+       "words": [
+        "Schlüssel"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-se-aufgestanden",
+       "type": "spot-error",
+       "tag": "a2.perfekt.sein",
+       "prompt": "Paul da señales de vida. Tiene un error.",
+       "tokens": [
+        "Guten",
+        "Morgen!",
+        "Ich",
+        "habe",
+        "gerade",
+        "aufgestanden."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "bin"
+       ],
+       "rule": "Levantarse es cambiar de estado: esos verbos no van con *haben*.",
+       "dims": {
+        "verb": "aufstehen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-2-ord-passiert",
+       "type": "order",
+       "tag": "a2.perfekt.sein",
+       "prompt": "Preguntá qué pasó anoche.",
+       "chunks": [
+        "passiert",
+        "gestern",
+        "was",
+        "ist"
+       ],
+       "answers": [
+        [
+         "was",
+         "ist",
+         "gestern",
+         "passiert"
+        ]
+       ],
+       "dims": {
+        "verb": "passieren"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-2-se-probiert",
+       "type": "spot-error",
+       "tag": "a2.perfekt.ohne-ge",
+       "prompt": "Oma Hilde opina de la torta. Tiene un error.",
+       "tokens": [
+        "Sehr",
+        "trocken!",
+        "Ich",
+        "habe",
+        "den",
+        "Kuchen",
+        "geprobiert."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "probiert"
+       ],
+       "rule": "Los verbos en *-ieren* no aceptan *ge-*.",
+       "dims": {
+        "verb": "probieren"
+       },
+       "reviewed": true,
+       "words": [
+        "Kuchen"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-ord-eingeladen",
+       "type": "order",
+       "tag": "a2.perfekt",
+       "prompt": "Preguntale a Paul si invitó a Frau Keller.",
+       "chunks": [
+        "Frau Keller",
+        "du",
+        "eingeladen",
+        "hast"
+       ],
+       "answers": [
+        [
+         "hast",
+         "du",
+         "Frau Keller",
+         "eingeladen"
+        ]
+       ],
+       "dims": {
+        "verb": "einladen"
+       },
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Keller"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-ch-angefangen",
+       "type": "choice",
+       "tag": "a2.perfekt",
+       "prompt": "La música empezó a las nueve; Frau Keller lo anotó.",
+       "options": [
+        {
+         "text": "Die Musik hat um neun angefangen.",
+         "correct": true
+        },
+        {
+         "text": "Die Musik hat um neun angefangt.",
+         "rule": "El *ge* está en su lugar, pero *fangen* es irregular: esa terminación es de los regulares."
+        },
+        {
+         "text": "Die Musik hat um neun fangen an.",
+         "rule": "Eso es el infinitivo partido: el participio va entero, con el *ge* adentro."
+        }
+       ],
+       "dims": {
+        "verb": "anfangen"
+       },
+       "reviewed": true,
+       "words": [
+        "Musik"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-se-geworden",
+       "type": "spot-error",
+       "tag": "a2.perfekt.sein",
+       "prompt": "Jana le escribe a su mamá. Tiene un error.",
+       "tokens": [
+        "Paul",
+        "hat",
+        "gestern",
+        "dreißig",
+        "geworden."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "ist"
+       ],
+       "rule": "Cumplir años es cambiar de estado, aunque no se note: esos verbos no van con *haben*.",
+       "dims": {
+        "verb": "werden"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-2-ord-erzaehlt",
+       "type": "order",
+       "tag": "a2.perfekt.ohne-ge",
+       "prompt": "Contá qué hizo Opa. Empezá por *Opa*.",
+       "chunks": [
+        "erzählt",
+        "einen Witz",
+        "Opa",
+        "hat"
+       ],
+       "answers": [
+        [
+         "Opa",
+         "hat",
+         "einen Witz",
+         "erzählt"
+        ]
+       ],
+       "dims": {
+        "verb": "erzählen"
+       },
+       "reviewed": true,
+       "words": [
+        "Opa"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-se-mitgebracht",
+       "type": "spot-error",
+       "tag": "a2.perfekt",
+       "prompt": "Tom aclara lo del globo. Tiene un error.",
+       "tokens": [
+        "Den",
+        "Ballon",
+        "habe",
+        "ich",
+        "mitbringen."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "mitgebracht"
+       ],
+       "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio.",
+       "dims": {
+        "verb": "mitbringen"
+       },
+       "reviewed": true,
+       "words": [
+        "mitbringen"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-ord-eingeschlafen",
+       "type": "order",
+       "tag": "a2.perfekt.sein",
+       "prompt": "Contá dónde se durmió Oma. Empezá por *Oma*.",
+       "chunks": [
+        "auf dem Sofa",
+        "Oma",
+        "eingeschlafen",
+        "ist"
+       ],
+       "answers": [
+        [
+         "Oma",
+         "ist",
+         "auf dem Sofa",
+         "eingeschlafen"
+        ]
+       ],
+       "dims": {
+        "verb": "einschlafen"
+       },
+       "reviewed": true,
+       "words": [
+        "Sofa",
+        "Oma"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-se-verstanden",
+       "type": "spot-error",
+       "tag": "a2.perfekt.ohne-ge",
+       "prompt": "Paul lee el cartel de Frau Keller. Tiene un error.",
+       "tokens": [
+        "Das",
+        "habe",
+        "ich",
+        "leider",
+        "nicht",
+        "geversteht."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "verstanden"
+       ],
+       "rule": "*ver-* ocupa el lugar del *ge-*; además *stehen* es irregular, y su raíz cambia.",
+       "dims": {
+        "verb": "verstehen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-2-ord-einkaufen",
+       "type": "order",
+       "tag": "a2.perfekt",
+       "reserve": true,
+       "prompt": "Contá qué hicieron ustedes ayer. Empezá por *gestern*.",
+       "chunks": [
+        "wir",
+        "eingekauft",
+        "gestern",
+        "haben"
+       ],
+       "answers": [
+        [
+         "gestern",
+         "haben",
+         "wir",
+         "eingekauft"
+        ]
+       ],
+       "dims": {
+        "verb": "einkaufen"
+       },
+       "reviewed": true,
+       "words": [
+        "haben"
+       ]
+      },
+      {
+       "id": "a2u1t1-2-se-ferngesehen",
+       "type": "spot-error",
+       "tag": "a2.perfekt",
+       "reserve": true,
+       "prompt": "Oma, ya despierta. Tiene un error.",
+       "tokens": [
+        "Danach",
+        "habe",
+        "ich",
+        "bis",
+        "vier",
+        "gefernsehen."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "ferngesehen"
+       ],
+       "rule": "En los separables, *ge* no va al principio de todo.",
+       "dims": {
+        "verb": "fernsehen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-2-ord-bezahlt",
+       "type": "order",
+       "tag": "a2.perfekt.ohne-ge",
+       "reserve": true,
+       "prompt": "Preguntá quién pagó la pizza.",
+       "chunks": [
+        "die Pizza",
+        "bezahlt",
+        "wer",
+        "hat"
+       ],
+       "answers": [
+        [
+         "wer",
+         "hat",
+         "die Pizza",
+         "bezahlt"
+        ]
+       ],
+       "dims": {
+        "verb": "bezahlen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-2-se-angekommen",
+       "type": "spot-error",
+       "tag": "a2.perfekt.sein",
+       "reserve": true,
+       "prompt": "Mia reconstruye los hechos. Tiene un error.",
+       "tokens": [
+        "Oma",
+        "hat",
+        "um",
+        "acht",
+        "angekommen."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "ist"
+       ],
+       "rule": "Llegar te lleva de un lugar a otro: esos verbos no van con *haben*.",
+       "dims": {
+        "verb": "ankommen"
+       },
+       "reviewed": true,
+       "words": [
+        "Oma"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Im Kontext anwenden",
+     "scene": {
+      "title": "Liebe Nachbarn",
+      "context": "Domingo · 18:00 · Paul escribe una disculpa; es el tercer borrador y el primero sin chistes"
+     },
+     "exercises": [
+      {
+       "id": "a2u1t1-3-read-brief",
+       "type": "reading",
+       "title": "Entschuldigung!",
+       "text": "Liebe Frau Keller,\ngestern bin ich dreißig geworden und wir haben gefeiert. Ich habe das ganze Haus eingeladen, aber Ihre Einladung habe ich vergessen. Das tut mir leid! Um neun haben wir mit der Musik angefangen. Um zwei haben Sie angerufen, aber ich habe das Telefon nicht gehört. Dann ist auch noch die Lampe im Flur kaputtgegangen. Tom hat sie heute repariert, und ich habe die Treppe geputzt. Ich habe Ihnen ein Stück Kuchen mitgebracht. Er ist etwas trocken.\nIhr Paul Adler\n",
+       "questions": [
+        {
+         "tag": "a2.perfekt.ohne-ge",
+         "prompt": "Was hat Paul vergessen?",
+         "answers": [
+          "Die Einladung",
+          "Ihre Einladung",
+          "Die Einladung für Frau Keller",
+          "Er hat die Einladung vergessen",
+          "Paul hat die Einladung vergessen",
+          "Die Einladung von Frau Keller",
+          "Er hat die Einladung für Frau Keller vergessen",
+          "Er hat ihre Einladung vergessen"
+         ],
+         "errors": [
+          {
+           "answer": "Er hat die Einladung gevergessen",
+           "rule": "*ver-* es un prefijo inseparable: ocupa el lugar del *ge-*."
+          }
+         ],
+         "dims": {
+          "verb": "vergessen"
+         }
+        },
+        {
+         "tag": "a2.perfekt",
+         "prompt": "Was ist um zwei Uhr passiert?",
+         "options": [
+          {
+           "text": "Frau Keller hat angerufen.",
+           "correct": true
+          },
+          {
+           "text": "Frau Keller hat geanrufen.",
+           "rule": "En los separables, *ge* no va al principio de todo."
+          },
+          {
+           "text": "Die Musik hat angefangen.",
+           "rule": "La frase está bien, pero eso fue cinco horas antes: releé la carta."
+          }
+         ],
+         "dims": {
+          "verb": "anrufen"
+         }
+        },
+        {
+         "tag": "a2.perfekt.ohne-ge",
+         "prompt": "Wer hat die Lampe repariert?",
+         "answers": [
+          "Tom",
+          "Tom hat die Lampe repariert",
+          "Tom hat sie repariert",
+          "Das war Tom",
+          "Tom hat das gemacht"
+         ],
+         "errors": [
+          {
+           "answer": "Tom hat sie gerepariert",
+           "rule": "Los verbos en *-ieren* no aceptan *ge-*."
+          }
+         ],
+         "dims": {
+          "verb": "reparieren"
+         }
+        },
+        {
+         "tag": "a2.perfekt.sein",
+         "prompt": "Warum hat Paul gefeiert?",
+         "options": [
+          {
+           "text": "Er ist dreißig geworden.",
+           "correct": true
+          },
+          {
+           "text": "Er hat dreißig geworden.",
+           "rule": "Cumplir años es cambiar de estado: esos verbos no van con *haben*."
+          },
+          {
+           "text": "Er hat eine Lampe bekommen.",
+           "rule": "La frase está bien, pero la carta no habla de ese regalo."
+          }
+         ],
+         "dims": {
+          "verb": "werden"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Lampe",
+        "Treppe",
+        "Kuchen",
+        "Frau",
+        "Keller",
+        "Flur",
+        "haben",
+        "Musik",
+        "vergessen",
+        "bekommen",
+        "Einladung"
+       ]
+      },
+      {
+       "id": "a2u1t1-3-tr-llamaste",
+       "type": "translate",
+       "tag": "a2.perfekt",
+       "from": "es",
+       "source": "¿Llamaste a tu mamá? (Perfekt)",
+       "answers": [
+        "Hast du deine Mutter angerufen?",
+        "Hast du deine Mama angerufen?",
+        "Hast du mit deiner Mutter telefoniert?"
+       ],
+       "dims": {
+        "verb": "anrufen"
+       },
+       "errors": [
+        {
+         "answer": "Hast du deine Mutter geanrufen?",
+         "rule": "En los separables, *ge* no va al principio de todo."
+        },
+        {
+         "answer": "Hast du deine Mutter an gerufen?",
+         "rule": "El orden de las piezas está bien, pero el participio se escribe en una sola palabra."
+        },
+        {
+         "answer": "Hast du angerufen deine Mutter?",
+         "rule": "El participio cierra la oración: todo lo demás va antes."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Mutter"
+       ]
+      },
+      {
+       "id": "a2u1t1-3-se-keller",
+       "type": "spot-error",
+       "tag": "a2.perfekt.ohne-ge",
+       "prompt": "Frau Keller contesta. Tiene un error.",
+       "tokens": [
+        "Lieber",
+        "Herr",
+        "Adler,",
+        "ich",
+        "habe",
+        "Ihren",
+        "Brief",
+        "gebekommen."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "bekommen"
+       ],
+       "rule": "*be-* es un prefijo inseparable: ocupa el lugar del *ge-*.",
+       "dims": {
+        "verb": "bekommen"
+       },
+       "reviewed": true,
+       "words": [
+        "bekommen"
+       ]
+      },
+      {
+       "id": "a2u1t1-3-tr-asleep",
+       "type": "translate",
+       "tag": "a2.perfekt.sein",
+       "from": "en",
+       "source": "I fell asleep at eleven. (Perfekt)",
+       "answers": [
+        "Ich bin um elf eingeschlafen.",
+        "Um elf bin ich eingeschlafen.",
+        "Ich bin um elf Uhr eingeschlafen.",
+        "Um elf Uhr bin ich eingeschlafen."
+       ],
+       "dims": {
+        "verb": "einschlafen"
+       },
+       "errors": [
+        {
+         "answer": "Ich habe um elf eingeschlafen.",
+         "rule": "Dormirse es pasar de un estado a otro: esos verbos no van con *haben*."
+        },
+        {
+         "answer": "Ich habe um elf geschlafen.",
+         "rule": "Eso dice que a las once estabas durmiendo; acá importa el momento en que te dormiste, y es otro verbo."
+        },
+        {
+         "answer": "Ich bin um elf eingeschlaft.",
+         "rule": "El *ge* está en su lugar, pero *schlafen* es irregular: esa terminación es de los regulares."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Uhr"
+       ]
+      },
+      {
+       "id": "a2u1t1-3-se-kuchen",
+       "type": "spot-error",
+       "tag": "a2.perfekt",
+       "prompt": "Sigue Frau Keller. Tiene un error.",
+       "tokens": [
+        "Meine",
+        "Katze",
+        "hat",
+        "den",
+        "Kuchen",
+        "gegessen",
+        "und",
+        "dann",
+        "das",
+        "Sofa",
+        "geaufräumt!"
+       ],
+       "wrong": 10,
+       "corrections": [
+        "aufgeräumt"
+       ],
+       "rule": "En los separables, *ge* no va al principio de todo.",
+       "dims": {
+        "verb": "aufräumen"
+       },
+       "curiosities": [
+        "Los alemanes distinguen *essen* (personas) de *fressen* (animales). Frau Keller usa *gegessen* para la gata, y eso lo dice todo."
+       ],
+       "reviewed": true,
+       "words": [
+        "Sofa",
+        "Kuchen",
+        "Katze"
+       ]
+      },
+      {
+       "id": "a2u1t1-3-tr-perdi",
+       "type": "translate",
+       "tag": "a2.perfekt.ohne-ge",
+       "from": "es",
+       "source": "Perdí mi llave. (Perfekt)",
+       "answers": [
+        "Ich habe meinen Schlüssel verloren.",
+        "Ich hab meinen Schlüssel verloren.",
+        "Meinen Schlüssel habe ich verloren."
+       ],
+       "dims": {
+        "verb": "verlieren"
+       },
+       "errors": [
+        {
+         "answer": "Ich habe meinen Schlüssel geverloren.",
+         "rule": "*ver-* es un prefijo inseparable: ocupa el lugar del *ge-*."
+        },
+        {
+         "answer": "Ich habe meinen Schlüssel verliert.",
+         "rule": "El *ge-* no hace falta, pero este verbo es irregular: esa terminación es de los regulares."
+        },
+        {
+         "answer": "Ich bin meinen Schlüssel verloren.",
+         "rule": "Perder algo no te lleva a ningún lado ni te cambia de estado: ese auxiliar no va."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Schlüssel"
+       ]
+      },
+      {
+       "id": "a2u1t1-3-se-passiert",
+       "type": "spot-error",
+       "tag": "a2.perfekt.sein",
+       "prompt": "La mamá de Paul se enteró. Tiene un error.",
+       "tokens": [
+        "Paul,",
+        "was",
+        "hat",
+        "denn",
+        "bei",
+        "euch",
+        "passiert?"
+       ],
+       "wrong": 2,
+       "corrections": [
+        "ist"
+       ],
+       "rule": "*passieren* no va con *haben*: es de la familia de los cambios de estado.",
+       "dims": {
+        "verb": "passieren"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-3-tr-brought",
+       "type": "translate",
+       "tag": "a2.perfekt",
+       "from": "en",
+       "source": "Tom brought a cake. (Perfekt)",
+       "answers": [
+        "Tom hat einen Kuchen mitgebracht.",
+        "Tom hat Kuchen mitgebracht.",
+        "Tom hat eine Torte mitgebracht.",
+        "Tom hat einen Kuchen gebracht."
+       ],
+       "dims": {
+        "verb": "mitbringen"
+       },
+       "errors": [
+        {
+         "answer": "Tom hat einen Kuchen mitgebringt.",
+         "rule": "El *ge* está en su lugar; *bringen* es mixto: termina como un regular, pero la raíz cambia."
+        },
+        {
+         "answer": "Tom hat einen Kuchen gemitbracht.",
+         "rule": "En los separables, *ge* no va al principio de todo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kuchen"
+       ]
+      },
+      {
+       "id": "a2u1t1-3-se-mama",
+       "type": "spot-error",
+       "tag": "a2.perfekt",
+       "prompt": "La mamá de Paul no afloja. Tiene un error.",
+       "tokens": [
+        "Hast",
+        "du",
+        "wenigstens",
+        "die",
+        "Fenster",
+        "zumachen?"
+       ],
+       "wrong": 5,
+       "corrections": [
+        "zugemacht"
+       ],
+       "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio.",
+       "dims": {
+        "verb": "zumachen"
+       },
+       "reviewed": true,
+       "words": [
+        "Fenster",
+        "zumachen"
+       ]
+      },
+      {
+       "id": "a2u1t1-3-se-foto",
+       "type": "spot-error",
+       "tag": "a2.perfekt.ohne-ge",
+       "reserve": true,
+       "prompt": "Mia confiesa. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "habe",
+        "dich",
+        "im",
+        "Bad",
+        "gefotografiert."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "fotografiert"
+       ],
+       "rule": "Los verbos en *-ieren* no aceptan *ge-*.",
+       "dims": {
+        "verb": "fotografieren"
+       },
+       "reviewed": true,
+       "words": [
+        "Bad"
+       ]
+      },
+      {
+       "id": "a2u1t1-3-tr-levante",
+       "type": "translate",
+       "tag": "a2.perfekt.sein",
+       "reserve": true,
+       "from": "es",
+       "source": "Me levanté a las siete. (Perfekt)",
+       "answers": [
+        "Ich bin um sieben aufgestanden.",
+        "Um sieben bin ich aufgestanden.",
+        "Ich bin um sieben Uhr aufgestanden.",
+        "Um sieben Uhr bin ich aufgestanden."
+       ],
+       "dims": {
+        "verb": "aufstehen"
+       },
+       "errors": [
+        {
+         "answer": "Ich habe um sieben aufgestanden.",
+         "rule": "Levantarse es cambiar de estado: esos verbos no van con *haben*."
+        },
+        {
+         "answer": "Ich bin um sieben aufgesteht.",
+         "rule": "El *ge* está en su lugar, pero *stehen* es irregular: su raíz cambia."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Uhr"
+       ]
+      },
+      {
+       "id": "a2u1t1-3-tr-paid",
+       "type": "translate",
+       "tag": "a2.perfekt.ohne-ge",
+       "reserve": true,
+       "from": "en",
+       "source": "We paid the bill. (Perfekt)",
+       "answers": [
+        "Wir haben die Rechnung bezahlt.",
+        "Wir haben die Rechnung gezahlt."
+       ],
+       "dims": {
+        "verb": "bezahlen"
+       },
+       "errors": [
+        {
+         "answer": "Wir haben die Rechnung gebezahlt.",
+         "rule": "*be-* es un prefijo inseparable: ocupa el lugar del *ge-*."
+        },
+        {
+         "answer": "Wir haben bezahlt die Rechnung.",
+         "rule": "El participio cierra la oración: todo lo demás va antes."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Rechnung",
+        "haben"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Angeleitet produzieren",
+     "scene": {
+      "title": "Hausversammlung",
+      "context": "Lunes · 19:00 · reunión de consorcio en la escalera; Frau Keller trajo una lista"
+     },
+     "field": "fest",
+     "generated": 4,
+     "exercises": [
+      {
+       "id": "a2u1t1-4-sit-liste",
+       "type": "situation",
+       "scene": {
+        "title": "Punkt eins",
+        "context": "19:02 · Frau Keller se pone los anteojos"
+       },
+       "prompt": "Completá con el participio de *einladen* y de *aufräumen*.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Herr Adler, warum waren hier vierzig Leute?"
+        },
+        {
+         "who": "me",
+         "text": "Paul hat zu viele Freunde ___."
+        },
+        {
+         "who": "them",
+         "text": "Und die Flaschen auf der Treppe?"
+        },
+        {
+         "who": "me",
+         "text": "Die Treppe haben wir gestern schon ___."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.perfekt",
+         "answers": [
+          "eingeladen"
+         ],
+         "dims": {
+          "verb": "einladen"
+         },
+         "errors": [
+          {
+           "answer": "geeinladen",
+           "rule": "En los separables, *ge* no va al principio de todo."
+          },
+          {
+           "answer": "eingeladet",
+           "rule": "El *ge* está en su lugar, pero *laden* es irregular: esa terminación es de los regulares."
+          }
+         ]
+        },
+        {
+         "tag": "a2.perfekt",
+         "answers": [
+          "aufgeräumt"
+         ],
+         "dims": {
+          "verb": "aufräumen"
+         },
+         "errors": [
+          {
+           "answer": "geaufräumt",
+           "rule": "En los separables, *ge* no va al principio de todo."
+          },
+          {
+           "answer": "aufgeräumen",
+           "rule": "El *ge* está en su lugar, pero *räumen* es regular: esa terminación es de los irregulares."
+          },
+          {
+           "answer": "aufräumen",
+           "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Treppe",
+        "Flasche",
+        "Freund",
+        "haben"
+       ]
+      },
+      {
+       "id": "a2u1t1-4-tf-abholen",
+       "type": "transform",
+       "tag": "a2.perfekt",
+       "source": "Jana holt Oma ab.",
+       "instruction": "Setze den Satz ins Perfekt.",
+       "answers": [
+        "Jana hat Oma abgeholt."
+       ],
+       "dims": {
+        "verb": "abholen"
+       },
+       "errors": [
+        {
+         "answer": "Jana hat Oma geabholt.",
+         "rule": "En los separables, *ge* no va al principio de todo."
+        },
+        {
+         "answer": "Jana hat Oma geholt ab.",
+         "rule": "En el participio el prefijo no queda suelto: todo es una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Oma"
+       ]
+      },
+      {
+       "id": "a2u1t1-4-tf-beginnen",
+       "type": "transform",
+       "tag": "a2.perfekt.ohne-ge",
+       "source": "Die Party beginnt um acht.",
+       "instruction": "Setze den Satz ins Perfekt.",
+       "answers": [
+        "Die Party hat um acht begonnen.",
+        "Um acht hat die Party begonnen."
+       ],
+       "dims": {
+        "verb": "beginnen"
+       },
+       "errors": [
+        {
+         "answer": "Die Party hat um acht gebeginnt.",
+         "rule": "*be-* ocupa el lugar del *ge-*; además este verbo es irregular, y su vocal cambia."
+        },
+        {
+         "answer": "Die Party hat um acht beginnt.",
+         "rule": "Esa es la forma del presente: al final va el participio, y este verbo es irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Party"
+       ]
+      },
+      {
+       "id": "a2u1t1-4-sit-tom",
+       "type": "situation",
+       "scene": {
+        "title": "Punkt sieben",
+        "context": "19:40 · le toca declarar a Tom, que se durmió parado"
+       },
+       "prompt": "Completá con el auxiliar que corresponde.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Und Sie, junger Mann? Was haben Sie um drei gemacht?"
+        },
+        {
+         "who": "me",
+         "text": "Tom ___ um zwei auf der Treppe eingeschlafen."
+        },
+        {
+         "who": "them",
+         "text": "Auf der Treppe?"
+        },
+        {
+         "who": "me",
+         "text": "Ja. Er ___ dort sehr gut geschlafen."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.perfekt.sein",
+         "answers": [
+          "ist"
+         ],
+         "dims": {
+          "verb": "einschlafen"
+         },
+         "errors": [
+          {
+           "answer": "hat",
+           "rule": "Dormirse es pasar de un estado a otro: esos verbos no van con *haben*."
+          }
+         ]
+        },
+        {
+         "tag": "a2.perfekt.sein",
+         "answers": [
+          "hat"
+         ],
+         "dims": {
+          "verb": "schlafen"
+         },
+         "errors": [
+          {
+           "answer": "ist",
+           "rule": "Acá Tom ya está dormido y no cambia nada: es un estado que dura."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Treppe",
+        "Mann",
+        "haben"
+       ]
+      },
+      {
+       "id": "a2u1t1-4-tf-werden",
+       "type": "transform",
+       "tag": "a2.perfekt.sein",
+       "source": "Das Wetter wird schlecht.",
+       "instruction": "Setze den Satz ins Perfekt.",
+       "answers": [
+        "Das Wetter ist schlecht geworden."
+       ],
+       "dims": {
+        "verb": "werden"
+       },
+       "errors": [
+        {
+         "answer": "Das Wetter hat schlecht geworden.",
+         "rule": "*werden* es el cambio de estado por excelencia: no va con *haben*."
+        },
+        {
+         "answer": "Das Wetter ist schlecht gewerdet.",
+         "rule": "El auxiliar está bien; *werden* es irregular: ni la terminación ni la vocal son las de un regular."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-4-tf-frage",
+       "type": "transform",
+       "tag": "a2.perfekt.ohne-ge",
+       "source": "Verstehst du die Regel?",
+       "instruction": "Setze die Frage ins Perfekt.",
+       "answers": [
+        "Hast du die Regel verstanden?"
+       ],
+       "dims": {
+        "verb": "verstehen"
+       },
+       "errors": [
+        {
+         "answer": "Hast du die Regel geverstanden?",
+         "rule": "La raíz está bien, pero *ver-* ocupa el lugar del *ge-*."
+        },
+        {
+         "answer": "Hast du die Regel versteht?",
+         "rule": "Esa es la forma del presente: al final va el participio, y *stehen* es irregular."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-4-gap-erzaehlen",
+       "type": "gap",
+       "tag": "a2.perfekt.ohne-ge",
+       "context": "Frau Keller quiere saber cómo se enteró el portero. (Verb: *erzählen*)",
+       "text": "Wer hat diese Geschichte ___?",
+       "answers": [
+        "erzählt"
+       ],
+       "dims": {
+        "verb": "erzählen"
+       },
+       "errors": [
+        {
+         "answer": "geerzählt",
+         "rule": "*er-* es un prefijo inseparable: ocupa el lugar del *ge-*."
+        },
+        {
+         "answer": "ergezählt",
+         "rule": "*er-* no se separa, así que nada se mete en el medio."
+        },
+        {
+         "answer": "erzählen",
+         "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Keller",
+        "erzählen"
+       ]
+      },
+      {
+       "id": "a2u1t1-4-tf-aufstehen",
+       "type": "transform",
+       "tag": "a2.perfekt.sein",
+       "source": "Wann stehst du auf?",
+       "instruction": "Setze die Frage ins Perfekt.",
+       "answers": [
+        "Wann bist du aufgestanden?"
+       ],
+       "dims": {
+        "verb": "aufstehen"
+       },
+       "errors": [
+        {
+         "answer": "Wann hast du aufgestanden?",
+         "rule": "Levantarse es cambiar de estado: esos verbos no van con *haben*."
+        },
+        {
+         "answer": "Wann bist du geaufstanden?",
+         "rule": "El auxiliar está bien, pero en los separables *ge* no va al principio."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-4-sit-keller",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Nach der Versammlung",
+        "context": "20:15 · Frau Keller baja la voz: hay algo que no estaba en la lista"
+       },
+       "prompt": "Completá con el participio de *probieren* y de *mitbringen*.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Sagen Sie Herrn Adler: Ich habe seinen Kuchen ___."
+        },
+        {
+         "who": "me",
+         "text": "Und? War er zu trocken?"
+        },
+        {
+         "who": "them",
+         "text": "Mit Kaffee geht es. Wo ist denn Ihre Tasse?"
+        },
+        {
+         "who": "me",
+         "text": "Moment! Ich habe zwei Tassen ___."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.perfekt.ohne-ge",
+         "answers": [
+          "probiert"
+         ],
+         "dims": {
+          "verb": "probieren"
+         },
+         "errors": [
+          {
+           "answer": "geprobiert",
+           "rule": "Los verbos en *-ieren* no aceptan *ge-*."
+          },
+          {
+           "answer": "probieren",
+           "rule": "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+          }
+         ]
+        },
+        {
+         "tag": "a2.perfekt",
+         "answers": [
+          "mitgebracht"
+         ],
+         "dims": {
+          "verb": "mitbringen"
+         },
+         "errors": [
+          {
+           "answer": "mitgebringt",
+           "rule": "El *ge* está en su lugar; *bringen* es mixto: termina como un regular, pero la raíz cambia."
+          },
+          {
+           "answer": "gemitbracht",
+           "rule": "En los separables, *ge* no va al principio de todo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Tasse",
+        "Kaffee",
+        "Kuchen",
+        "sagen"
+       ]
+      },
+      {
+       "id": "a2u1t1-4-tf-anrufen",
+       "type": "transform",
+       "tag": "a2.perfekt",
+       "reserve": true,
+       "source": "Ich rufe den Techniker an.",
+       "instruction": "Setze den Satz ins Perfekt.",
+       "answers": [
+        "Ich habe den Techniker angerufen.",
+        "Ich hab den Techniker angerufen."
+       ],
+       "dims": {
+        "verb": "anrufen"
+       },
+       "errors": [
+        {
+         "answer": "Ich habe den Techniker angeruft.",
+         "rule": "El *ge* está en su lugar, pero *rufen* es irregular: esa terminación es de los regulares."
+        },
+        {
+         "answer": "Ich habe an den Techniker gerufen.",
+         "rule": "En el participio el prefijo no queda suelto: todo es una sola palabra, al final."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Techniker"
+       ]
+      },
+      {
+       "id": "a2u1t1-4-gap-ankommen",
+       "type": "gap",
+       "tag": "a2.perfekt.sein",
+       "reserve": true,
+       "context": "Paul mandó a Oma Hilde en tren y espera noticias. Falta el auxiliar.",
+       "text": "Oma, ___ du gut angekommen?",
+       "answers": [
+        "bist"
+       ],
+       "dims": {
+        "verb": "ankommen"
+       },
+       "errors": [
+        {
+         "answer": "hast",
+         "rule": "Llegar te lleva de un lugar a otro: esos verbos no van con *haben*."
+        },
+        {
+         "answer": "ist",
+         "rule": "El verbo auxiliar está bien elegido, pero le hablás a Oma directamente."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Oma"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Freies Schreiben",
+     "scene": {
+      "title": "Die ganze Geschichte",
+      "context": "Martes · 21:00 · todos preguntan por la fiesta, y tu versión todavía no la contaste"
+     },
+     "exercises": [
+      {
+       "id": "a2u1t1-5-wg-party",
+       "type": "writing-guided",
+       "topic": "a2.u1.t1",
+       "prompt": "Nina no pudo venir a la fiesta. Contale qué se perdió, en orden.",
+       "constraints": [
+        "Al menos 6 verbos en Perfekt; 2 separables y 2 sin *ge-*.",
+        "Al menos un cambio de estado con *sein*."
+       ],
+       "tips": [
+        "Para ordenar: *zuerst, dann, danach, am Ende*. El auxiliar va justo después.",
+        "Verbos útiles: *einladen, mitbringen, anfangen, bekommen, erzählen, einschlafen*."
+       ],
+       "checklist": [
+        "Los separables tienen el *ge* en el medio.",
+        "Ningún verbo con *be-, er-, ver-* ni en *-ieren* lleva *ge-*.",
+        "Nina lamenta no haber venido."
+       ],
+       "model": "Liebe Nina, du hast viel verpasst! Paul hat vierzig Leute eingeladen. Zuerst hat er Geschenke bekommen: einen Ballon und ein altes Fahrrad. Dann hat die Musik angefangen und wir haben bis drei getanzt. Oma Hilde hat Witze erzählt. Am Ende ist Paul im Bad eingeschlafen. Wann kommst du wieder? Dein Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-5-wg-entschuldigung",
+       "type": "writing-guided",
+       "topic": "a2.u1.t1",
+       "prompt": "Rompiste algo de un vecino. Escribile: qué pasó, qué hiciste para arreglarlo y cómo lo vas a compensar.",
+       "constraints": [
+        "Entre 50 y 70 palabras, de *Sie*.",
+        "Usá *passieren* y al menos dos verbos en *-ieren* o con *be-, er-, ver-*."
+       ],
+       "tips": [
+        "Para disculparte: *Es tut mir sehr leid. / Entschuldigen Sie bitte.*",
+        "Para compensar: *Ich möchte gern …* + infinitivo al final."
+       ],
+       "checklist": [
+        "Cada verbo tiene su auxiliar correcto.",
+        "El vecino entiende qué pasó sin preguntar.",
+        "Hay un saludo y una firma."
+       ],
+       "model": "Lieber Herr Wolf, es tut mir sehr leid! Gestern ist mir etwas Dummes passiert. Ich habe im Hof Fußball gespielt und Ihre Lampe getroffen. Ich habe sie sofort repariert, aber sie ist nicht mehr schön. Heute habe ich eine neue Lampe bestellt und schon bezahlt. Ich möchte Sie auch gern zum Kaffee einladen. Viele Grüße von Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t1-5-wf-tag",
+       "type": "writing-free",
+       "topic": "a2.u1.t1",
+       "prompt": "Contá el día más raro que te acuerdes, desde que te levantaste hasta que te dormiste.",
+       "tips": [
+        "Empezá con *Ich bin um … aufgestanden* y terminá con *… eingeschlafen*.",
+        "Para lo inesperado: *Plötzlich ist … passiert. / Dann habe ich … gefunden.*"
+       ],
+       "checklist": [
+        "Usé *haben* y *sein*, y revisé cada uno.",
+        "Hay al menos un separable y uno sin *ge-*.",
+        "Se entiende por qué fue raro."
+       ],
+       "model": "Letztes Jahr bin ich an einem Montag um fünf aufgestanden. Vor meiner Tür habe ich einen Hund gefunden. Er hat mich bis zur Haltestelle begleitet und ist mit mir in den Bus gekommen. Der Fahrer hat nichts gesagt. Im Büro hat der Hund mein Brot gegessen. Am Abend hat seine Familie angerufen. Ich bin traurig eingeschlafen.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a2.u1.t2",
+   "tags": [
+    "a2.praet",
+    "a2.praet.modal"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Para contar el pasado se usa el Perfekt, menos con *sein*, *haben* y los modales: ahí va el Präteritum, en una sola palabra. *Ich war müde. Ich hatte Hunger.*",
+     "*ich* y *er/sie/es* comparten la forma, sin terminación propia: *ich war, er war*.",
+     "Los modales pierden la diéresis: *können → konnte*, *müssen → musste*, *dürfen → durfte*.",
+     "La frase con modal no cambia de forma: el modal segundo, el infinitivo al final. *Ich konnte nicht schlafen.*"
+    ],
+    "table": {
+     "head": [
+      "",
+      "sein",
+      "haben",
+      "können",
+      "müssen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "war",
+       "hatte",
+       "konnte",
+       "musste"
+      ],
+      [
+       "du",
+       "war*st*",
+       "hatte*st*",
+       "konnte*st*",
+       "musste*st*"
+      ],
+      [
+       "er, sie, es",
+       "war",
+       "hatte",
+       "konnte",
+       "musste"
+      ],
+      [
+       "wir",
+       "war*en*",
+       "hatte*n*",
+       "konnte*n*",
+       "musste*n*"
+      ],
+      [
+       "ihr",
+       "war*t*",
+       "hatte*t*",
+       "konnte*t*",
+       "musste*t*"
+      ],
+      [
+       "sie, Sie",
+       "war*en*",
+       "hatte*n*",
+       "konnte*n*",
+       "musste*n*"
+      ]
+     ]
+    },
+    "more": [
+     "*wollen → wollte* y *sollen → sollte* no pierden nada: nunca tuvieron diéresis.",
+     "*konnte* no es *könnte*. Sin puntitos es pasado (*podía*); con puntitos es hipótesis (*podría*). Dos puntos, otro tiempo.",
+     "*möchten* no tiene pasado. *Quería un café* es *Ich wollte einen Kaffee*.",
+     "El español elige entre *fui*, *era* y *estuve*; el alemán dice *ich war* para todo.",
+     "*durfte nicht* es 'no me dejaban'; *musste nicht* es 'no hacía falta'. Confundirlos cambia la infancia de cualquiera.",
+     "Se puede mezclar en la misma frase: *Ich war müde und bin früh nach Hause gegangen.*",
+     "*Ich bin gewesen* existe y es correcto; se oye sobre todo en el sur, en Austria y en Suiza."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Entdecken",
+     "scene": {
+      "title": "Omas Fotos",
+      "context": "Sábado · 16:00 · Oma Hilde abre una caja de zapatos; adentro está todo 1965 y un botón"
+     },
+     "exercises": [
+      {
+       "id": "a2u1t2-1-det-war",
+       "type": "detective",
+       "tag": "a2.praet",
+       "sentences": [
+        {
+         "de": "Ich war sechs Jahre alt.",
+         "highlight": "war"
+        },
+        {
+         "de": "Mein Bruder war schon groß.",
+         "highlight": "war"
+        },
+        {
+         "de": "Wir waren immer im Garten.",
+         "highlight": "waren"
+        },
+        {
+         "de": "Ich hatte eine Puppe.",
+         "highlight": "hatte"
+        },
+        {
+         "de": "Mein Bruder hatte ein Fahrrad.",
+         "highlight": "hatte"
+        },
+        {
+         "de": "Wir hatten auch einen Hund.",
+         "highlight": "hatten"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En Präteritum, *ich* y *er/sie/es* tienen exactamente la misma forma.",
+         "correct": true
+        },
+        {
+         "text": "En Präteritum, *er/sie/es* termina en *-t*, como en presente."
+        },
+        {
+         "text": "En Präteritum hay una sola forma para todas las personas."
+        },
+        {
+         "text": "En Präteritum, *ich* termina siempre en *-e*."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Mein Vater ___ Lehrer. (sein)",
+         "answers": [
+          "war"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "sein"
+         }
+        },
+        {
+         "text": "Ich ___ lange Haare. (haben)",
+         "answers": [
+          "hatte"
+         ],
+         "dims": {
+          "person": "ich",
+          "verb": "haben"
+         }
+        },
+        {
+         "text": "Wir ___ oft am See. (sein)",
+         "answers": [
+          "waren"
+         ],
+         "dims": {
+          "person": "wir",
+          "verb": "sein"
+         }
+        }
+       ],
+       "curiosities": [
+        "Los cuentos alemanes empiezan con esta forma: *Es war einmal…* Literalmente, 'era una vez'."
+       ],
+       "reviewed": true,
+       "words": [
+        "Garten",
+        "Lehrer",
+        "Bruder",
+        "Fahrrad",
+        "sein",
+        "haben",
+        "Vater",
+        "Hund",
+        "See",
+        "Puppe"
+       ]
+      },
+      {
+       "id": "a2u1t2-1-ch-du",
+       "type": "choice",
+       "tag": "a2.praet",
+       "prompt": "Paul señala la foto de un bebé enojado. ¿Qué le pregunta a Oma?",
+       "options": [
+        {
+         "text": "Oma, warst du das?",
+         "correct": true
+        },
+        {
+         "text": "Oma, war du das?",
+         "rule": "Esa forma es la de *ich* y *er/sie/es*: con *du* falta la terminación de siempre."
+        },
+        {
+         "text": "Oma, bist du das gewesen war?",
+         "rule": "Son dos pasados a la vez: alcanza con uno."
+        }
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "sein"
+       },
+       "reviewed": true,
+       "words": [
+        "Oma"
+       ]
+      },
+      {
+       "id": "a2u1t2-1-det-modal",
+       "type": "detective",
+       "tag": "a2.praet.modal",
+       "sentences": [
+        {
+         "de": "Heute können Kinder lange spielen. Wir konnten nur am Sonntag spielen.",
+         "highlight": "konnten"
+        },
+        {
+         "de": "Heute müssen Kinder viel lernen. Ich musste auch viel lernen.",
+         "highlight": "musste"
+        },
+        {
+         "de": "Heute dürfen Kinder fernsehen. Ich durfte nie fernsehen.",
+         "highlight": "durfte"
+        },
+        {
+         "de": "Heute will Paul Koch werden. Früher wollte er Pilot werden.",
+         "highlight": "wollte"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Los modales en pasado pierden la diéresis y suman *-te*.",
+         "correct": true
+        },
+        {
+         "text": "Los modales en pasado conservan la diéresis y suman *-t*."
+        },
+        {
+         "text": "Los modales en pasado van al final de la oración."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Mein Bruder ___ gut singen. (können)",
+         "answers": [
+          "konnte"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "können"
+         }
+        },
+        {
+         "text": "Ich ___ immer Suppe essen. (müssen)",
+         "answers": [
+          "musste"
+         ],
+         "dims": {
+          "person": "ich",
+          "verb": "müssen"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Suppe",
+        "Kind",
+        "Bruder",
+        "lernen",
+        "essen",
+        "spielen",
+        "können",
+        "müssen",
+        "dürfen",
+        "fernsehen",
+        "werden"
+       ]
+      },
+      {
+       "id": "a2u1t2-1-ch-durfte",
+       "type": "choice",
+       "tag": "a2.praet.modal",
+       "prompt": "A Oma no la dejaban mirar tele. ¿Cómo lo cuenta?",
+       "options": [
+        {
+         "text": "Ich durfte nicht fernsehen.",
+         "correct": true
+        },
+        {
+         "text": "Ich dürfte nicht fernsehen.",
+         "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+        },
+        {
+         "text": "Ich musste nicht fernsehen.",
+         "rule": "Eso dice que no hacía falta, no que estaba prohibido."
+        }
+       ],
+       "dims": {
+        "person": "ich",
+        "verb": "dürfen"
+       },
+       "reviewed": true,
+       "words": [
+        "fernsehen"
+       ]
+      },
+      {
+       "id": "a2u1t2-1-ch-ordnung",
+       "type": "choice",
+       "tag": "a2.praet.modal",
+       "prompt": "Oma ayudaba en la cocina, y no por gusto.",
+       "options": [
+        {
+         "text": "Ich musste jeden Tag kochen.",
+         "correct": true
+        },
+        {
+         "text": "Ich musste kochen jeden Tag.",
+         "rule": "La forma está bien; el infinitivo cierra la oración, igual que en presente."
+        },
+        {
+         "text": "Ich musste jeden Tag gekocht.",
+         "rule": "Con un modal, el otro verbo no va en participio."
+        }
+       ],
+       "dims": {
+        "person": "ich",
+        "verb": "müssen"
+       },
+       "reviewed": true,
+       "words": [
+        "kochen"
+       ]
+      },
+      {
+       "id": "a2u1t2-1-det-zeit",
+       "type": "detective",
+       "tag": "a2.praet",
+       "reserve": true,
+       "sentences": [
+        {
+         "de": "Ich war müde und bin nach Hause gegangen.",
+         "highlight": "war"
+        },
+        {
+         "de": "Wir hatten Hunger und haben Suppe gekocht.",
+         "highlight": "hatten"
+        },
+        {
+         "de": "Oma war in Hamburg und hat Fisch gegessen.",
+         "highlight": "war"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En la charla, *sein* y *haben* van en Präteritum y los demás verbos en Perfekt.",
+         "correct": true
+        },
+        {
+         "text": "El primer verbo va en Präteritum y el segundo en Perfekt, sean los que sean."
+        },
+        {
+         "text": "El Präteritum es para lo lejano y el Perfekt para lo reciente."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Tom ___ krank und hat viel geschlafen. (sein)",
+         "answers": [
+          "war"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "sein"
+         }
+        },
+        {
+         "text": "Wir ___ Durst und haben Wasser getrunken. (haben)",
+         "answers": [
+          "hatten"
+         ],
+         "dims": {
+          "person": "wir",
+          "verb": "haben"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Wasser",
+        "Fisch",
+        "Suppe",
+        "sein",
+        "haben",
+        "Oma"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Erkennen",
+     "scene": {
+      "title": "Schule, damals",
+      "context": "Sábado · 17:00 · aparece un boletín de Oma: diez en gimnasia, y algo tachado al lado de *Betragen*"
+     },
+     "exercises": [
+      {
+       "id": "a2u1t2-2-ord-klasse",
+       "type": "order",
+       "tag": "a2.praet",
+       "prompt": "Contá cuántos eran en la clase de Oma. Empezá por *wir*.",
+       "chunks": [
+        "vierzig Kinder",
+        "wir",
+        "in der Klasse",
+        "waren"
+       ],
+       "answers": [
+        [
+         "wir",
+         "waren",
+         "vierzig Kinder",
+         "in der Klasse"
+        ],
+        [
+         "wir",
+         "waren",
+         "in der Klasse",
+         "vierzig Kinder"
+        ]
+       ],
+       "dims": {
+        "person": "wir",
+        "verb": "sein"
+       },
+       "reviewed": true,
+       "words": [
+        "Kind",
+        "Klasse"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-se-hattet",
+       "type": "spot-error",
+       "tag": "a2.praet",
+       "prompt": "Mia les pregunta a Oma y a su hermano. Tiene un error.",
+       "tokens": [
+        "Hatten",
+        "ihr",
+        "auch",
+        "Hausaufgaben?"
+       ],
+       "wrong": 0,
+       "corrections": [
+        "Hattet"
+       ],
+       "rule": "Esa forma es la de *wir*, *sie* (ellos) y *Sie*: Mia les habla a dos personas de confianza.",
+       "dims": {
+        "person": "ihr",
+        "verb": "haben"
+       },
+       "reviewed": true,
+       "words": [
+        "Hausaufgabe"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-ord-konnte",
+       "type": "order",
+       "tag": "a2.praet.modal",
+       "prompt": "Contá que Oma sabía nadar muy bien. Empezá por ella.",
+       "chunks": [
+        "schwimmen",
+        "sehr gut",
+        "Oma",
+        "konnte"
+       ],
+       "answers": [
+        [
+         "Oma",
+         "konnte",
+         "sehr gut",
+         "schwimmen"
+        ]
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "können"
+       },
+       "reviewed": true,
+       "words": [
+        "schwimmen",
+        "Oma"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-ch-wollte",
+       "type": "choice",
+       "tag": "a2.praet.modal",
+       "prompt": "En esta foto, Oma de cinco años lleva un casco: quería ser piloto.",
+       "options": [
+        {
+         "text": "Sie wollte Pilotin werden.",
+         "correct": true
+        },
+        {
+         "text": "Sie wolltet Pilotin werden.",
+         "rule": "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."
+        },
+        {
+         "text": "Sie will Pilotin werden.",
+         "rule": "Eso está en presente: a los ochenta sería otra noticia."
+        }
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "wollen"
+       },
+       "reviewed": true,
+       "words": [
+        "werden"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-se-war",
+       "type": "spot-error",
+       "tag": "a2.praet",
+       "prompt": "Oma habla de su maestro. Tiene un error.",
+       "tokens": [
+        "Mein",
+        "Lehrer",
+        "wart",
+        "sehr",
+        "streng."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "war"
+       ],
+       "rule": "Esa terminación es la de *ihr*: en Präteritum, *er/sie/es* no lleva *-t*.",
+       "dims": {
+        "person": "er",
+        "verb": "sein"
+       },
+       "reviewed": true,
+       "words": [
+        "Lehrer"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-ord-musstest",
+       "type": "order",
+       "tag": "a2.praet.modal",
+       "prompt": "Preguntale a Oma cuándo tenía que levantarse. Empezá por *wann*.",
+       "chunks": [
+        "du",
+        "wann",
+        "aufstehen",
+        "musstest"
+       ],
+       "answers": [
+        [
+         "wann",
+         "musstest",
+         "du",
+         "aufstehen"
+        ]
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "müssen"
+       },
+       "reviewed": true,
+       "words": [
+        "aufstehen"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-se-durften",
+       "type": "spot-error",
+       "tag": "a2.praet.modal",
+       "prompt": "Oma recuerda las reglas del recreo. Tiene un error.",
+       "tokens": [
+        "In",
+        "der",
+        "Pause",
+        "durfte",
+        "wir",
+        "nicht",
+        "laufen."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "durften"
+       ],
+       "rule": "Esa forma es la de *ich* y *er/sie/es*: el sujeto son varios.",
+       "dims": {
+        "person": "wir",
+        "verb": "dürfen"
+       },
+       "reviewed": true,
+       "words": [
+        "laufen",
+        "Pause"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-ord-hattest",
+       "type": "order",
+       "tag": "a2.praet",
+       "prompt": "Preguntale a Oma si tenía miedo.",
+       "chunks": [
+        "Angst",
+        "du",
+        "hattest"
+       ],
+       "answers": [
+        [
+         "hattest",
+         "du",
+         "Angst"
+        ]
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "haben"
+       },
+       "reviewed": true,
+       "words": [
+        "Angst"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-ch-sein",
+       "type": "choice",
+       "tag": "a2.praet",
+       "prompt": "Mia pregunta por el recreo. ¿Qué contesta Oma?",
+       "options": [
+        {
+         "text": "Die Pausen waren zu kurz.",
+         "correct": true
+        },
+        {
+         "text": "Die Pausen war zu kurz.",
+         "rule": "Esa forma es para uno solo: *Pausen* es plural."
+        },
+        {
+         "text": "Die Pausen wart zu kurz.",
+         "rule": "Esa forma es la de *ihr*, y acá el sujeto es una cosa en plural."
+        }
+       ],
+       "dims": {
+        "person": "sie",
+        "verb": "sein"
+       },
+       "reviewed": true,
+       "words": [
+        "Pause"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-se-konnte",
+       "type": "spot-error",
+       "tag": "a2.praet.modal",
+       "prompt": "Paul admite algo sobre su propio boletín. Tiene un error.",
+       "tokens": [
+        "Als",
+        "Kind",
+        "könnte",
+        "ich",
+        "nicht",
+        "rechnen."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "konnte"
+       ],
+       "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis.",
+       "dims": {
+        "person": "ich",
+        "verb": "können"
+       },
+       "reviewed": true,
+       "words": [
+        "Kind"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-ord-sollte",
+       "type": "order",
+       "tag": "a2.praet.modal",
+       "prompt": "Contá qué le encargaban a Oma: cuidar a su hermano. Empezá por *Oma*.",
+       "chunks": [
+        "ihrem Bruder",
+        "sollte",
+        "Oma",
+        "helfen"
+       ],
+       "answers": [
+        [
+         "Oma",
+         "sollte",
+         "ihrem Bruder",
+         "helfen"
+        ]
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "sollen"
+       },
+       "reviewed": true,
+       "words": [
+        "Bruder",
+        "helfen",
+        "Oma"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-se-infinitiv",
+       "type": "spot-error",
+       "tag": "a2.praet.modal",
+       "prompt": "Tom compara. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "musste",
+        "nie",
+        "in",
+        "der",
+        "Küche",
+        "geholfen."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "helfen"
+       ],
+       "rule": "El pasado ya está en el modal: el otro verbo no va en participio.",
+       "dims": {
+        "person": "ich",
+        "verb": "müssen"
+       },
+       "reviewed": true,
+       "words": [
+        "Küche",
+        "helfen"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-ord-gestern",
+       "type": "order",
+       "tag": "a2.praet",
+       "prompt": "Contá que ayer ustedes no tenían tiempo. Empezá por *gestern*.",
+       "chunks": [
+        "keine Zeit",
+        "gestern",
+        "wir",
+        "hatten"
+       ],
+       "answers": [
+        [
+         "gestern",
+         "hatten",
+         "wir",
+         "keine Zeit"
+        ]
+       ],
+       "dims": {
+        "person": "wir",
+        "verb": "haben"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-2-se-warst",
+       "type": "spot-error",
+       "tag": "a2.praet",
+       "prompt": "Oma pregunta por la adolescencia de Paul. Tiene un error.",
+       "tokens": [
+        "Paul,",
+        "war",
+        "du",
+        "ein",
+        "guter",
+        "Schüler?"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "warst"
+       ],
+       "rule": "Esa forma es la de *ich* y *er/sie/es*: Oma le habla a Paul directamente.",
+       "dims": {
+        "person": "du",
+        "verb": "sein"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-2-ord-durfte",
+       "type": "order",
+       "tag": "a2.praet.modal",
+       "reserve": true,
+       "prompt": "Contá qué no le permitían a Jana: comer chocolate. Empezá por ella.",
+       "chunks": [
+        "essen",
+        "Jana",
+        "keine Schokolade",
+        "durfte"
+       ],
+       "answers": [
+        [
+         "Jana",
+         "durfte",
+         "keine Schokolade",
+         "essen"
+        ]
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "dürfen"
+       },
+       "reviewed": true,
+       "words": [
+        "Schokolade",
+        "essen"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-se-wolltet",
+       "type": "spot-error",
+       "tag": "a2.praet.modal",
+       "reserve": true,
+       "prompt": "Oma les pregunta a Mia y a Tom. Tiene un error.",
+       "tokens": [
+        "Was",
+        "wolltest",
+        "ihr",
+        "früher",
+        "werden?"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "wolltet"
+       ],
+       "rule": "Esa terminación es la de *du*: Oma les habla a dos.",
+       "dims": {
+        "person": "ihr",
+        "verb": "wollen"
+       },
+       "reviewed": true,
+       "words": [
+        "werden"
+       ]
+      },
+      {
+       "id": "a2u1t2-2-ord-wetter",
+       "type": "order",
+       "tag": "a2.praet",
+       "reserve": true,
+       "prompt": "Preguntá cómo estaba el tiempo en Hamburgo.",
+       "chunks": [
+        "das Wetter",
+        "wie",
+        "in Hamburg",
+        "war"
+       ],
+       "answers": [
+        [
+         "wie",
+         "war",
+         "das Wetter",
+         "in Hamburg"
+        ]
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "sein"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-2-se-hatte",
+       "type": "spot-error",
+       "tag": "a2.praet",
+       "reserve": true,
+       "prompt": "Oma sobre su hermano. Tiene un error.",
+       "tokens": [
+        "Er",
+        "hattet",
+        "immer",
+        "gute",
+        "Noten."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "hatte"
+       ],
+       "rule": "Esa terminación es la de *ihr*: en Präteritum, *er/sie/es* no lleva *-t*.",
+       "dims": {
+        "person": "er",
+        "verb": "haben"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Im Kontext anwenden",
+     "scene": {
+      "title": "Omas Tagebuch",
+      "context": "Sábado · 21:00 · debajo de las fotos hay un cuaderno; Oma da permiso de leer una sola página"
+     },
+     "exercises": [
+      {
+       "id": "a2u1t2-3-read-oma",
+       "type": "reading",
+       "title": "Sommer 1965",
+       "text": "Liebes Tagebuch,\nheute war ein guter Tag. Am Morgen musste ich in der Küche helfen, denn Mama hatte viel Arbeit. Danach durfte ich endlich zum See. Karl und Inge waren auch da. Karl wollte mir das Schwimmen zeigen, aber er konnte es selbst nicht! Das Wasser war kalt und wir hatten keine Handtücher. Um sieben sollte ich zu Hause sein. Ich war erst um acht da. Papa hat nichts gesagt. Er hatte Kuchen im Mund.\nHilde\n",
+       "questions": [
+        {
+         "tag": "a2.praet.modal",
+         "prompt": "Was musste Hilde am Morgen machen?",
+         "answers": [
+          "In der Küche helfen",
+          "Sie musste in der Küche helfen",
+          "Hilde musste in der Küche helfen",
+          "Am Morgen musste sie in der Küche helfen",
+          "Helfen",
+          "Sie musste helfen",
+          "Ihrer Mutter helfen",
+          "Sie musste ihrer Mutter helfen",
+          "Ihrer Mutter in der Küche helfen",
+          "Sie musste ihrer Mutter in der Küche helfen"
+         ],
+         "errors": [
+          {
+           "answer": "Sie musstet in der Küche helfen",
+           "rule": "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."
+          },
+          {
+           "answer": "Sie müsste in der Küche helfen",
+           "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+          }
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "müssen"
+         }
+        },
+        {
+         "tag": "a2.praet.modal",
+         "prompt": "Was war das Problem mit Karl?",
+         "options": [
+          {
+           "text": "Er konnte nicht schwimmen.",
+           "correct": true
+          },
+          {
+           "text": "Er konntet nicht schwimmen.",
+           "rule": "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."
+          },
+          {
+           "text": "Er durfte nicht schwimmen.",
+           "rule": "La forma está bien, pero nadie se lo prohibió: releé qué pasó en el lago."
+          }
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "können"
+         }
+        },
+        {
+         "tag": "a2.praet",
+         "prompt": "Wie war das Wasser?",
+         "answers": [
+          "Kalt",
+          "Es war kalt",
+          "Das Wasser war kalt",
+          "Sehr kalt"
+         ],
+         "errors": [
+          {
+           "answer": "Es ist kalt",
+           "rule": "El dato es correcto, pero está en presente: la página cuenta un día de 1965."
+          }
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "sein"
+         }
+        },
+        {
+         "tag": "a2.praet",
+         "prompt": "Warum hat Papa nichts gesagt?",
+         "options": [
+          {
+           "text": "Er hatte Kuchen im Mund.",
+           "correct": true
+          },
+          {
+           "text": "Er hattet Kuchen im Mund.",
+           "rule": "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."
+          },
+          {
+           "text": "Er war nicht zu Hause.",
+           "rule": "La forma está bien, pero el papá sí estaba: releé el final."
+          }
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "haben"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Handtuch",
+        "Küche",
+        "Wasser",
+        "Kuchen",
+        "sein",
+        "schwimmen",
+        "helfen",
+        "Mutter",
+        "See",
+        "zeigen"
+       ]
+      },
+      {
+       "id": "a2u1t2-3-tr-cansado",
+       "type": "translate",
+       "tag": "a2.praet",
+       "from": "es",
+       "source": "Estábamos cansados. (Präteritum)",
+       "answers": [
+        "Wir waren müde.",
+        "Wir waren sehr müde."
+       ],
+       "dims": {
+        "person": "wir",
+        "verb": "sein"
+       },
+       "errors": [
+        {
+         "answer": "Wir war müde.",
+         "rule": "Esa forma es la de *ich* y *er/sie/es*: el sujeto son varios."
+        },
+        {
+         "answer": "Wir hatten müde.",
+         "rule": "El español usa *estar*, y el alemán también usa un solo verbo para estados: no es *haben*."
+        },
+        {
+         "answer": "Wir sind müde.",
+         "rule": "Eso está en presente: el cansancio ya pasó."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-3-se-inge",
+       "type": "spot-error",
+       "tag": "a2.praet",
+       "prompt": "En el margen hay una nota de Inge. Tiene un error.",
+       "tokens": [
+        "Hilde,",
+        "wir",
+        "hattet",
+        "heute",
+        "so",
+        "viel",
+        "Spaß!"
+       ],
+       "wrong": 2,
+       "corrections": [
+        "hatten"
+       ],
+       "rule": "Esa forma es la de *ihr*: Inge se incluye en el grupo.",
+       "dims": {
+        "person": "wir",
+        "verb": "haben"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-3-tr-couldnt",
+       "type": "translate",
+       "tag": "a2.praet.modal",
+       "from": "en",
+       "source": "I couldn't come. (Präteritum)",
+       "answers": [
+        "Ich konnte nicht kommen."
+       ],
+       "dims": {
+        "person": "ich",
+        "verb": "können"
+       },
+       "errors": [
+        {
+         "answer": "Ich könnte nicht kommen.",
+         "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+        },
+        {
+         "answer": "Ich konnte nicht gekommen.",
+         "rule": "El pasado ya está en el modal: el otro verbo no va en participio."
+        },
+        {
+         "answer": "Ich konnte kommen nicht.",
+         "rule": "El infinitivo cierra la oración, y la negación va antes."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "kommen"
+       ]
+      },
+      {
+       "id": "a2u1t2-3-se-papa",
+       "type": "spot-error",
+       "tag": "a2.praet.modal",
+       "prompt": "Oma cita a su papá. Tiene un error.",
+       "tokens": [
+        "Du",
+        "sollte",
+        "um",
+        "sieben",
+        "zu",
+        "Hause",
+        "sein!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "solltest"
+       ],
+       "rule": "Esa forma es la de *ich* y *er/sie/es*: el papá le habla a ella directamente.",
+       "dims": {
+        "person": "du",
+        "verb": "sollen"
+       },
+       "reviewed": true,
+       "words": [
+        "sein"
+       ]
+      },
+      {
+       "id": "a2u1t2-3-tr-dejaban",
+       "type": "translate",
+       "tag": "a2.praet.modal",
+       "from": "es",
+       "source": "No nos dejaban fumar. (*dürfen*, Präteritum)",
+       "answers": [
+        "Wir durften nicht rauchen."
+       ],
+       "dims": {
+        "person": "wir",
+        "verb": "dürfen"
+       },
+       "errors": [
+        {
+         "answer": "Wir durfte nicht rauchen.",
+         "rule": "Esa forma es la de *ich* y *er/sie/es*: el sujeto son varios."
+        },
+        {
+         "answer": "Wir dürften nicht rauchen.",
+         "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+        },
+        {
+         "answer": "Wir mussten nicht rauchen.",
+         "rule": "Eso dice que no hacía falta, no que estaba prohibido."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "rauchen"
+       ]
+      },
+      {
+       "id": "a2u1t2-3-se-karl",
+       "type": "spot-error",
+       "tag": "a2.praet",
+       "prompt": "Karl también firmó la página. Tiene un error.",
+       "tokens": [
+        "Das",
+        "Wasser",
+        "ist",
+        "gestern",
+        "nur",
+        "zehn",
+        "Grad",
+        "warm."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "war"
+       ],
+       "rule": "Eso está en presente, y *gestern* dice que ya pasó.",
+       "dims": {
+        "person": "er",
+        "verb": "sein"
+       },
+       "reviewed": true,
+       "words": [
+        "Wasser"
+       ]
+      },
+      {
+       "id": "a2u1t2-3-tr-were",
+       "type": "translate",
+       "tag": "a2.praet",
+       "from": "en",
+       "source": "Where were you yesterday? (to a friend, Präteritum)",
+       "answers": [
+        "Wo warst du gestern?",
+        "Wo warst du denn gestern?"
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "sein"
+       },
+       "errors": [
+        {
+         "answer": "Wo war du gestern?",
+         "rule": "Esa forma es la de *ich* y *er/sie/es*: con *du* falta la terminación de siempre."
+        },
+        {
+         "answer": "Wo wart du gestern?",
+         "rule": "Esa forma es la de *ihr*, y le hablás a una sola persona."
+        },
+        {
+         "answer": "Wo du warst gestern?",
+         "rule": "La forma está bien; en la pregunta, el verbo va antes del sujeto."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-3-se-hilde",
+       "type": "spot-error",
+       "tag": "a2.praet.modal",
+       "prompt": "La última línea de la página. Tiene un error.",
+       "tokens": [
+        "Morgen",
+        "darf",
+        "ich",
+        "wieder",
+        "zum",
+        "See.",
+        "Gestern",
+        "darf",
+        "ich",
+        "nicht!"
+       ],
+       "wrong": 7,
+       "corrections": [
+        "durfte"
+       ],
+       "rule": "Eso está en presente, y *gestern* dice que ya pasó.",
+       "dims": {
+        "person": "ich",
+        "verb": "dürfen"
+       },
+       "reviewed": true,
+       "words": [
+        "See"
+       ]
+      },
+      {
+       "id": "a2u1t2-3-se-ferien",
+       "type": "spot-error",
+       "tag": "a2.praet",
+       "reserve": true,
+       "prompt": "Oma les pregunta a Leo y a Jana. Tiene un error.",
+       "tokens": [
+        "Und",
+        "ihr?",
+        "Waren",
+        "ihr",
+        "schon",
+        "mal",
+        "am",
+        "Meer?"
+       ],
+       "wrong": 2,
+       "corrections": [
+        "Wart"
+       ],
+       "rule": "Esa forma es la de *wir*, *sie* (ellos) y *Sie*: Oma les habla a dos personas de confianza.",
+       "dims": {
+        "person": "ihr",
+        "verb": "sein"
+       },
+       "reviewed": true,
+       "words": [
+        "Meer"
+       ]
+      },
+      {
+       "id": "a2u1t2-3-tr-tenia",
+       "type": "translate",
+       "tag": "a2.praet",
+       "reserve": true,
+       "from": "es",
+       "source": "Mia tenía fiebre. (Präteritum)",
+       "answers": [
+        "Mia hatte Fieber."
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "haben"
+       },
+       "errors": [
+        {
+         "answer": "Mia hattet Fieber.",
+         "rule": "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."
+        },
+        {
+         "answer": "Mia war Fieber.",
+         "rule": "La fiebre se tiene, igual que en español: el verbo es otro."
+        },
+        {
+         "answer": "Mia hat Fieber.",
+         "rule": "Eso está en presente: la fiebre ya pasó."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-3-tr-had",
+       "type": "translate",
+       "tag": "a2.praet.modal",
+       "reserve": true,
+       "from": "en",
+       "source": "Tom had to wait. (Präteritum)",
+       "answers": [
+        "Tom musste warten."
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "müssen"
+       },
+       "errors": [
+        {
+         "answer": "Tom hatte warten.",
+         "rule": "El *had to* del inglés engaña: acá la obligación la da un modal."
+        },
+        {
+         "answer": "Tom müsste warten.",
+         "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "warten"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Angeleitet produzieren",
+     "scene": {
+      "title": "Ausreden",
+      "context": "Lunes · 9:00 · faltó medio curso el viernes, y Frau Sommer colecciona excusas"
+     },
+     "field": "kindheit",
+     "generated": 4,
+     "exercises": [
+      {
+       "id": "a2u1t2-4-sit-freitag",
+       "type": "situation",
+       "scene": {
+        "title": "Wo waren Sie?",
+        "context": "9:03 · Frau Sommer abre el cuaderno donde anota las mejores"
+       },
+       "prompt": "Completá con *sein* y con *müssen*, en Präteritum.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Leo, wo waren Sie am Freitag?"
+        },
+        {
+         "who": "me",
+         "text": "Ich ___ beim Zahnarzt."
+        },
+        {
+         "who": "them",
+         "text": "Den ganzen Tag?"
+        },
+        {
+         "who": "me",
+         "text": "Ja. Ich ___ sehr lange warten."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.praet",
+         "answers": [
+          "war"
+         ],
+         "dims": {
+          "person": "ich",
+          "verb": "sein"
+         },
+         "errors": [
+          {
+           "answer": "bin",
+           "rule": "Eso está en presente, y Frau Sommer pregunta por el viernes."
+          },
+          {
+           "answer": "warst",
+           "rule": "Esa terminación es la de *du*; *ich* no suma ninguna."
+          }
+         ]
+        },
+        {
+         "tag": "a2.praet.modal",
+         "answers": [
+          "musste"
+         ],
+         "dims": {
+          "person": "ich",
+          "verb": "müssen"
+         },
+         "errors": [
+          {
+           "answer": "müsste",
+           "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+          },
+          {
+           "answer": "muss",
+           "rule": "Eso está en presente, y la espera ya terminó."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "warten"
+       ]
+      },
+      {
+       "id": "a2u1t2-4-tf-krank",
+       "type": "transform",
+       "tag": "a2.praet",
+       "source": "Mia ist krank.",
+       "instruction": "Setze den Satz ins Präteritum.",
+       "answers": [
+        "Mia war krank."
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "sein"
+       },
+       "errors": [
+        {
+         "answer": "Mia wart krank.",
+         "rule": "Esa terminación es la de *ihr*; *er/sie/es* no suma ninguna."
+        },
+        {
+         "answer": "Mia ist krank gewesen.",
+         "rule": "Es correcto, pero es Perfekt: la consigna pide la forma de una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-4-tf-modal",
+       "type": "transform",
+       "tag": "a2.praet.modal",
+       "source": "Wir können nicht kommen.",
+       "instruction": "Setze den Satz ins Präteritum.",
+       "answers": [
+        "Wir konnten nicht kommen."
+       ],
+       "dims": {
+        "person": "wir",
+        "verb": "können"
+       },
+       "errors": [
+        {
+         "answer": "Wir könnten nicht kommen.",
+         "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+        },
+        {
+         "answer": "Wir konnte nicht kommen.",
+         "rule": "Esa forma es la de *ich* y *er/sie/es*: el sujeto son varios."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "kommen",
+        "können"
+       ]
+      },
+      {
+       "id": "a2u1t2-4-sit-paul",
+       "type": "situation",
+       "scene": {
+        "title": "Pauls Ausrede",
+        "context": "9:10 · Paul también está en el curso hoy, 'de visita', y opina"
+       },
+       "prompt": "Completá con *haben* y con *wollen*, en Präteritum. Le hablás a Paul.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Ich war am Freitag auch nicht da!"
+        },
+        {
+         "who": "me",
+         "text": "Paul, du ___ gar keinen Kurs!"
+        },
+        {
+         "who": "them",
+         "text": "Stimmt. Aber ich habe an euch gedacht."
+        },
+        {
+         "who": "me",
+         "text": "Ach so. Und was ___ du uns sagen?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.praet",
+         "answers": [
+          "hattest"
+         ],
+         "dims": {
+          "person": "du",
+          "verb": "haben"
+         },
+         "errors": [
+          {
+           "answer": "hatte",
+           "rule": "Esa forma es la de *ich* y *er/sie/es*: con *du* falta la terminación de siempre."
+          },
+          {
+           "answer": "hast",
+           "rule": "Eso está en presente, y hablás del viernes."
+          }
+         ]
+        },
+        {
+         "tag": "a2.praet.modal",
+         "answers": [
+          "wolltest"
+         ],
+         "dims": {
+          "person": "du",
+          "verb": "wollen"
+         },
+         "errors": [
+          {
+           "answer": "wollte",
+           "rule": "Esa forma es la de *ich* y *er/sie/es*: con *du* falta la terminación de siempre."
+          },
+          {
+           "answer": "wolltet",
+           "rule": "Esa terminación es la de *ihr*, y Paul es uno solo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sagen",
+        "Kurs"
+       ]
+      },
+      {
+       "id": "a2u1t2-4-tf-frage",
+       "type": "transform",
+       "tag": "a2.praet",
+       "source": "Habt ihr Zeit?",
+       "instruction": "Setze die Frage ins Präteritum.",
+       "answers": [
+        "Hattet ihr Zeit?"
+       ],
+       "dims": {
+        "person": "ihr",
+        "verb": "haben"
+       },
+       "errors": [
+        {
+         "answer": "Hatten ihr Zeit?",
+         "rule": "Esa forma es la de *wir*, *sie* (ellos) y *Sie*."
+        },
+        {
+         "answer": "Hattest ihr Zeit?",
+         "rule": "Esa terminación es la de *du*, y acá son varios."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-4-tf-duerfen",
+       "type": "transform",
+       "tag": "a2.praet.modal",
+       "source": "Tom darf keinen Kaffee trinken.",
+       "instruction": "Setze den Satz ins Präteritum.",
+       "answers": [
+        "Tom durfte keinen Kaffee trinken."
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "dürfen"
+       },
+       "errors": [
+        {
+         "answer": "Tom dürfte keinen Kaffee trinken.",
+         "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+        },
+        {
+         "answer": "Tom durfte keinen Kaffee getrunken.",
+         "rule": "El pasado ya está en el modal: el otro verbo no va en participio."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "trinken"
+       ]
+      },
+      {
+       "id": "a2u1t2-4-gap-moechten",
+       "type": "gap",
+       "tag": "a2.praet.modal",
+       "context": "En el bar, el mozo trajo té. Aclarás qué querías; *möchten* no tiene pasado. (Verb: *wollen*)",
+       "text": "Entschuldigung, ich ___ einen Kaffee!",
+       "answers": [
+        "wollte"
+       ],
+       "dims": {
+        "person": "ich",
+        "verb": "wollen"
+       },
+       "errors": [
+        {
+         "answer": "möchte",
+         "rule": "Eso está en presente; y *möchten* no tiene pasado propio, por eso va el otro verbo."
+        },
+        {
+         "answer": "will",
+         "rule": "Eso está en presente: tu pedido fue hace diez minutos."
+        },
+        {
+         "answer": "wolltest",
+         "rule": "Esa terminación es la de *du*; *ich* no suma ninguna."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "möchten",
+        "wollen"
+       ]
+      },
+      {
+       "id": "a2u1t2-4-tf-ich",
+       "type": "transform",
+       "tag": "a2.praet.modal",
+       "source": "Wir sollten mehr lesen.",
+       "instruction": "Ersetze *wir* durch *du*.",
+       "answers": [
+        "Du solltest mehr lesen."
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "sollen"
+       },
+       "errors": [
+        {
+         "answer": "Du sollte mehr lesen.",
+         "rule": "Esa forma es la de *ich* y *er/sie/es*: con *du* falta la terminación de siempre."
+        },
+        {
+         "answer": "Du sollst mehr lesen.",
+         "rule": "Eso está en presente: la oración original no lo está."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "lesen"
+       ]
+      },
+      {
+       "id": "a2u1t2-4-sit-frau",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Und Sie?",
+        "context": "10:30 · en el recreo, Jana le devuelve la pregunta a Frau Sommer"
+       },
+       "prompt": "Completá con *sein* y con *können*, en Präteritum.",
+       "bubbles": [
+        {
+         "who": "me",
+         "text": "Frau Sommer, ___ Sie als Kind gut in der Schule?"
+        },
+        {
+         "who": "them",
+         "text": "Ich? In Mathematik hatte ich immer Angst."
+        },
+        {
+         "who": "me",
+         "text": "Wirklich? Und Sprachen?"
+        },
+        {
+         "who": "them",
+         "text": "Sprachen? Da ___ ich alles!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.praet",
+         "answers": [
+          "waren"
+         ],
+         "dims": {
+          "person": "sie",
+          "verb": "sein"
+         },
+         "errors": [
+          {
+           "answer": "war",
+           "rule": "Esa forma es la de *ich* y *er/sie/es*: con *Sie* va la del plural."
+          },
+          {
+           "answer": "wart",
+           "rule": "Esa forma es la de *ihr*: a Frau Sommer la tratás de usted."
+          }
+         ]
+        },
+        {
+         "tag": "a2.praet.modal",
+         "answers": [
+          "konnte"
+         ],
+         "dims": {
+          "person": "ich",
+          "verb": "können"
+         },
+         "errors": [
+          {
+           "answer": "könnte",
+           "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+          },
+          {
+           "answer": "kann",
+           "rule": "Eso está en presente, y Frau Sommer habla de su infancia."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Kind",
+        "Sprache",
+        "Schule",
+        "Angst"
+       ]
+      },
+      {
+       "id": "a2u1t2-4-tf-haben",
+       "type": "transform",
+       "tag": "a2.praet",
+       "reserve": true,
+       "source": "Ich habe Hunger.",
+       "instruction": "Setze den Satz ins Präteritum.",
+       "answers": [
+        "Ich hatte Hunger."
+       ],
+       "dims": {
+        "person": "ich",
+        "verb": "haben"
+       },
+       "errors": [
+        {
+         "answer": "Ich hattet Hunger.",
+         "rule": "Esa terminación es la de *ihr*; *ich* no suma ninguna."
+        },
+        {
+         "answer": "Ich habe Hunger gehabt.",
+         "rule": "Es correcto, pero es Perfekt: la consigna pide la forma de una sola palabra."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-4-gap-muessen",
+       "type": "gap",
+       "tag": "a2.praet.modal",
+       "reserve": true,
+       "context": "Tom y Lea explican por qué llegaron tarde a la cena. (Verb: *müssen*)",
+       "text": "Wir ___ noch einkaufen.",
+       "answers": [
+        "mussten"
+       ],
+       "dims": {
+        "person": "wir",
+        "verb": "müssen"
+       },
+       "errors": [
+        {
+         "answer": "musste",
+         "rule": "Esa forma es la de *ich* y *er/sie/es*: el sujeto son varios."
+        },
+        {
+         "answer": "müssten",
+         "rule": "Con esos puntitos es una hipótesis: en pasado los modales pierden la diéresis."
+        },
+        {
+         "answer": "müssen",
+         "rule": "Eso está en presente, y las compras ya están hechas."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "müssen",
+        "einkaufen"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Freies Schreiben",
+     "scene": {
+      "title": "Als Kind",
+      "context": "Domingo · 20:00 · Oma Hilde te regala un cuaderno vacío: 'Ahora vos'"
+     },
+     "exercises": [
+      {
+       "id": "a2u1t2-5-wg-kind",
+       "type": "writing-guided",
+       "topic": "a2.u1.t2",
+       "prompt": "Contale a Oma Hilde cómo eras de chico o de chica.",
+       "constraints": [
+        "Usá *war* y *hatte* al menos dos veces cada uno.",
+        "Al menos tres modales distintos en pasado."
+       ],
+       "tips": [
+        "Para situar: *Als Kind war ich … / Mit zehn Jahren hatte ich …*",
+        "Para las reglas de tu casa: *Ich durfte nicht … / Ich musste immer …*"
+       ],
+       "checklist": [
+        "Ningún modal en pasado lleva diéresis.",
+        "Con *ich* y *er/sie* no puse *-t*.",
+        "Los infinitivos están al final."
+       ],
+       "model": "Liebe Oma Hilde, als Kind war ich sehr klein und immer schmutzig. Ich hatte zwei Hunde und viele Ideen. Meine Eltern waren streng: Ich durfte nicht fernsehen und musste jeden Tag Gemüse essen. Mein Bruder hatte mehr Glück. Ich wollte Tierarzt werden, aber ich konnte kein Blut sehen. Dein Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-5-wg-absage",
+       "type": "writing-guided",
+       "topic": "a2.u1.t2",
+       "prompt": "Faltaste a la cena de Jana sin avisar. Explicale por qué (la verdad es opcional).",
+       "constraints": [
+        "Entre 40 y 60 palabras.",
+        "Al menos dos modales en pasado y al menos dos verbos en Perfekt."
+       ],
+       "tips": [
+        "Estados y modales en Präteritum; acciones en Perfekt: *Ich war müde und bin eingeschlafen.*",
+        "Para compensar: *Ich möchte dich gern einladen.*"
+       ],
+       "checklist": [
+        "*sein*, *haben* y los modales están en Präteritum.",
+        "Los demás verbos están en Perfekt.",
+        "Jana me perdona."
+       ],
+       "model": "Liebe Jana, es tut mir leid! Gestern konnte ich nicht kommen. Ich musste lange arbeiten und hatte dann Kopfschmerzen. Ich wollte dich anrufen, aber mein Handy war kaputt. Zu Hause bin ich sofort eingeschlafen. War das Essen gut? Am Samstag habe ich Zeit und koche für dich. Dein Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u1t2-5-wf-frueher",
+       "type": "writing-free",
+       "topic": "a2.u1.t2",
+       "prompt": "Antes y ahora: compará cómo era tu ciudad, tu casa o la vida de tus abuelos con lo de hoy.",
+       "tips": [
+        "Contrastá con *früher* y *heute*, los dos al principio: *Früher war … Heute ist …*",
+        "Unilo con *aber* y *denn*."
+       ],
+       "checklist": [
+        "*früher* va con pasado y *heute* con presente.",
+        "Usé al menos un modal en pasado.",
+        "Se entiende si lo de antes me gusta más o menos."
+       ],
+       "model": "Früher war meine Straße sehr ruhig. Dort waren nur zwei Autos und wir konnten dort Fußball spielen. Meine Großeltern hatten einen kleinen Laden, denn der Supermarkt war weit weg. Mein Opa musste um vier aufstehen. Heute gibt es viele Restaurants, aber keine Kinder auf der Straße. Der Laden ist jetzt ein Café. Der Kaffee ist gut.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -58,3 +58,11 @@ test('wrongWords: con umlauts descompuestos no subraya de más y los offsets cae
 
 test('closestAnswer: la respuesta aceptada más parecida', () =>
   assert.equal(closestAnswer('Sie ist in das Zimmer 12.', ['Im Zimmer 12 sind Sie.', 'Sie sind in Zimmer 12.'], {orthographic: false}), 'Sie sind in Zimmer 12.'));
+
+test('una coma de más o de menos se acepta con aviso; otra palabra mal, no', () => {
+  const target = ['Es regnet, aber wir gehen.'];
+  assert.deepEqual(matchAnswer('Es regnet, aber wir gehen', target, {}), {ok: true, notice: null});
+  assert.deepEqual(matchAnswer('Es regnet aber wir gehen', target, {}), {ok: true, notice: 'ojo: coma'});
+  assert.deepEqual(matchAnswer('Paul kocht, und Mia liest', ['Paul kocht und Mia liest.'], {}), {ok: true, notice: 'ojo: coma'});
+  assert.equal(matchAnswer('Es regnet aber gehen wir', target, {}).ok, false);
+});

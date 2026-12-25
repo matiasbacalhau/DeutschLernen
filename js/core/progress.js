@@ -99,8 +99,8 @@ const itemScore = r => r.score ?? (r.ok ? 1 : 0);
 export function activeTagsFor(units, progress, topicId) {
   const tags = new Set();
   const unitList = Array.isArray(units) ? units : Object.values(units ?? {});
+  let reachedCurrent = false;
   for (const u of unitList) {
-    let reachedCurrent = false;
     for (const t of u.topics ?? []) {
       const attempted = (t.steps ?? []).some(s => (progress?.steps?.[stepKey(t.topic, s.n)]?.attempts?.length ?? 0) > 0);
       if (t.topic === topicId || !reachedCurrent || attempted) {
@@ -177,7 +177,8 @@ export function resolveInGroup(group, key, {ok, marks, penalties}) {
   return {...group, results};
 }
 
-// mastery: se usa solo cuando todo está superado (el tema con menor mastery mínimo). Devuelve null si la unidad no tiene contenido.
+// unit: {topics} con los temas de una unidad o de todas, en orden.
+// mastery: se usa solo cuando todo está superado (el tema con menor mastery mínimo). Devuelve null si no hay contenido.
 export function suggestNext(unit, progress, now, mastery) {
   const topics = unit.topics.filter(hasContent);
   if (!topics.length) return null;

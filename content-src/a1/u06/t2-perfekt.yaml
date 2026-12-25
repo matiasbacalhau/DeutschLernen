@@ -1,0 +1,682 @@
+# Unidad 6, tema 2: Perfekt de verbos frecuentes (introducción): participio al final, haben o sein.
+# Personajes: Leo (vos), Mia (volvió de vacaciones), Paul (también, sin valija), Jana, Frau Sommer, Nina y Oma Hilde.
+# Política de respuestas:
+# - En las respuestas entran solo participios del léxico (campo `partizip`); los separables (*aufgestanden*) quedan para A2.
+# - Donde se nombra el verbo entre paréntesis, vale solo ese verbo.
+# - El español *comí* y *he comido* se traducen igual; la consigna dice "(Perfekt)" porque el Präteritum
+#   (*ging*, *aß*) también sería correcto y es tema de A2.
+# - Las reglas de error nombran el auxiliar escrito, la clase del verbo o el orden; nunca el participio que va.
+topic: a1.u6.t2
+tags: [a1.perfekt, a1.perfekt.aux]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Para contar lo que pasó, el alemán hablado usa dos piezas: *haben* o *sein* en el segundo lugar y el participio al final. *Ich habe Pizza gegessen.*"
+    - "Participio regular: *ge- + raíz + -t* (*machen → gemacht*). Irregular: *ge- … -en*, a veces con otra vocal (*trinken → getrunken*)."
+    - "Con *be-* y *ver-* no hay *ge-*: *besuchen → besucht*, *vergessen → vergessen*. Tampoco con *-ieren*: *probiert*."
+    - "Casi todo va con *haben*. Van con *sein* los verbos que te llevan de un lugar a otro (*gehen, fahren, kommen, fliegen*), y también *bleiben* y *sein*."
+  table:
+    head: ["Infinitivo", "Participio", "Auxiliar"]
+    rows:
+      - ["machen, kaufen, spielen", "*ge*mach*t*, *ge*kauf*t*, *ge*spiel*t*", "haben"]
+      - ["essen, trinken, sehen", "*ge*gess*en*, *ge*trunk*en*, *ge*seh*en*", "haben"]
+      - ["besuchen, verkaufen", "besuch*t*, verkauf*t*", "haben"]
+      - ["gehen, fahren, fliegen", "*ge*gang*en*, *ge*fahr*en*, *ge*flog*en*", "*sein*"]
+      - ["bleiben, sein", "*ge*blieb*en*, *ge*wes*en*", "*sein*"]
+  more:
+    - "*Ich habe gegessen* es 'comí' y también 'he comido'. El alemán hablado no los distingue, así que para contar tu fin de semana alcanza con un solo tiempo."
+    - "El inglés engaña: *I have eaten yesterday* está mal; *Ich habe gestern gegessen* es perfecto."
+    - "Con raíz en *-t* o *-d* aparece una *e*, como en presente: *gearbeitet*."
+    - "Los irregulares se aprenden de a uno. Una ayuda es el inglés: *drink, drunk* – *trinken, getrunken*; *see, seen* – *sehen, gesehen*."
+    - "Moverse no alcanza para usar *sein*; hay que ir de un lugar a otro. *Tanzen* en la fiesta es *Ich habe getanzt*: te moviste mucho y seguís en el mismo living."
+    - "Todo lo que sobra va en el medio: *Ich habe gestern mit Paul im Garten Kaffee getrunken.* Los alemanes esperan hasta la última palabra para saber qué hiciste."
+    - "Con *sein* y *haben*, en la charla vas a oír mucho más *ich war* y *ich hatte* que *ich bin gewesen* y *ich habe gehabt*. Los dos son correctos."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Mia ist wieder da", context: "Lunes · 19:00 · Mia volvió de España con arena en los zapatos y mil trescientas fotos"}
+    exercises:
+      - id: u6t2-1-det-klammer
+        type: detective
+        tag: a1.perfekt
+        sentences:
+          - {de: "Heute mache ich Fotos. Gestern habe ich auch Fotos gemacht.", highlight: "gemacht"}
+          - {de: "Heute koche ich Suppe. Gestern habe ich Nudeln gekocht.", highlight: "gekocht"}
+          - {de: "Heute spielen wir Karten. Gestern haben wir Fußball gespielt.", highlight: "gespielt"}
+          - {de: "Heute lerne ich Deutsch. Gestern habe ich Spanisch gelernt.", highlight: "gelernt"}
+        rules:
+          - {text: "Para el pasado: *haben* en el segundo lugar y, al final, *ge-* + raíz + *-t*.", correct: true}
+          - {text: "Para el pasado: *haben* al final y el verbo en el segundo lugar."}
+          - {text: "Para el pasado alcanza con agregar *gestern*: el verbo no cambia."}
+          - {text: "Para el pasado: *haben* y el infinitivo al final."}
+        apply:
+          - {text: "Gestern habe ich ein Buch ___. (kaufen)", answers: ["gekauft"], dims: {verb: kaufen}}
+          - {text: "Wir haben Musik ___. (hören)", answers: ["gehört"], dims: {verb: hören}}
+          - {text: "Mia hat viel ___. (tanzen)", answers: ["getanzt"], dims: {verb: tanzen}}
+        curiosities: ["El *ge-* también existió en inglés antiguo. Se fue gastando hasta desaparecer; en alemán sigue en pie."]
+        reviewed: true
+      - id: u6t2-1-ch-ende
+        type: choice
+        tag: a1.perfekt
+        prompt: "Mia cuenta qué comió anoche: paella. ¿Cuál está bien ordenada?"
+        options:
+          - {text: "Ich habe gestern Paella gegessen.", correct: true}
+          - {text: "Ich habe gegessen gestern Paella.", rule: "El participio cierra la oración: todo lo demás va antes."}
+          - {text: "Ich gestern Paella gegessen habe.", rule: "El auxiliar va en el segundo lugar, no al final."}
+        dims: {verb: essen}
+        reviewed: true
+      - id: u6t2-1-det-sein
+        type: detective
+        tag: a1.perfekt.aux
+        sentences:
+          - {de: "Ich bin nach Spanien geflogen.", highlight: "bin"}
+          - {de: "Wir sind ans Meer gefahren.", highlight: "sind"}
+          - {de: "Paul ist nach Hause gegangen.", highlight: "ist"}
+          - {de: "Ich habe Paella gegessen.", highlight: "habe"}
+          - {de: "Wir haben Musik gehört.", highlight: "haben"}
+          - {de: "Paul hat ein Eis gekauft.", highlight: "hat"}
+        rules:
+          - {text: "Los verbos que te llevan de un lugar a otro van con *sein*; los demás, casi siempre con *haben*.", correct: true}
+          - {text: "Con *ich* va *haben* y con los demás, *sein*."}
+          - {text: "Con *sein* va lo que pasó hace mucho; con *haben*, lo reciente."}
+        apply:
+          - {text: "Ich ___ zum Strand gelaufen.", answers: ["bin"], dims: {verb: laufen}}
+          - {text: "Ich ___ viel Wasser getrunken.", answers: ["habe", "hab"], dims: {verb: trinken}}
+        reviewed: true
+      - id: u6t2-1-ch-bleiben
+        type: choice
+        tag: a1.perfekt.aux
+        prompt: "Un día llovió y Mia se quedó en el hotel."
+        options:
+          - {text: "Ich bin im Hotel geblieben.", correct: true}
+          - {text: "Ich habe im Hotel geblieben.", rule: "*bleiben* es una de las excepciones: no hay viaje, y sin embargo no va con *haben*."}
+          - {text: "Ich bin geblieben im Hotel.", rule: "El auxiliar está bien; el participio cierra la oración."}
+        dims: {verb: bleiben}
+        reviewed: true
+      - id: u6t2-1-ch-ge
+        type: choice
+        tag: a1.perfekt
+        prompt: "Mia pasó por lo de su tía en Valencia."
+        options:
+          - {text: "Ich habe meine Tante besucht.", correct: true}
+          - {text: "Ich habe meine Tante gebesucht.", rule: "Los verbos que empiezan con *be-* ya tienen un prefijo: no suman *ge-*."}
+          - {text: "Ich habe meine Tante besuchen.", rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."}
+        dims: {verb: besuchen}
+        reviewed: true
+      - id: u6t2-1-det-en
+        type: detective
+        tag: a1.perfekt
+        reserve: true
+        sentences:
+          - {de: "Ich habe einen Film gesehen.", highlight: "gesehen"}
+          - {de: "Wir haben zwei Bücher gelesen.", highlight: "gelesen"}
+          - {de: "Paul hat zwölf Stunden geschlafen.", highlight: "geschlafen"}
+          - {de: "Jana hat Tee getrunken.", highlight: "getrunken"}
+        rules:
+          - {text: "Los irregulares terminan en *-en*, y algunos cambian la vocal.", correct: true}
+          - {text: "Los irregulares no llevan *ge-*."}
+          - {text: "Los irregulares terminan en *-t*, como todos."}
+        apply:
+          - {text: "Ich habe den Film schon ___. (sehen)", answers: ["gesehen"], dims: {verb: sehen}}
+          - {text: "Mia hat im Zug ___. (schlafen)", answers: ["geschlafen"], dims: {verb: schlafen}}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "1300 Fotos", context: "Martes · 20:30 · Mia muestra las fotos una por una; van por la cuarenta y Paul ya cierra los ojos"}
+    exercises:
+      - id: u6t2-2-ord-strand
+        type: order
+        tag: a1.perfekt
+        prompt: "Contá qué hizo Mia en la playa. Empezá por ella."
+        chunks: ["ein Buch", "Mia", "gelesen", "hat"]
+        answers: [["Mia", "hat", "ein Buch", "gelesen"]]
+        dims: {verb: lesen}
+        reviewed: true
+      - id: u6t2-2-se-geflogen
+        type: spot-error
+        tag: a1.perfekt.aux
+        prompt: "Mia cuenta el viaje. Tiene un error."
+        tokens: ["Am", "Montag", "habe", "ich", "nach", "Spanien", "geflogen."]
+        wrong: 2
+        corrections: ["bin"]
+        rule: "Volar te lleva de un lugar a otro: esos verbos no van con *haben*."
+        dims: {verb: fliegen}
+        reviewed: true
+      - id: u6t2-2-ord-gestern
+        type: order
+        tag: a1.perfekt
+        prompt: "Contá qué hicieron ustedes ayer. Empezá por *gestern*."
+        chunks: ["wir", "Pizza", "gestern", "gegessen", "haben"]
+        answers: [["gestern", "haben", "wir", "Pizza", "gegessen"]]
+        dims: {verb: essen}
+        reviewed: true
+      - id: u6t2-2-ch-trinken
+        type: choice
+        tag: a1.perfekt
+        prompt: "Foto 41: Mia con un vaso enorme de jugo."
+        options:
+          - {text: "Ich habe Saft getrunken.", correct: true}
+          - {text: "Ich habe Saft getrinkt.", rule: "*trinken* es irregular: ni la terminación ni la vocal son las de un regular."}
+          - {text: "Ich habe Saft trinken.", rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."}
+        dims: {verb: trinken}
+        reviewed: true
+      - id: u6t2-2-se-kaufen
+        type: spot-error
+        tag: a1.perfekt
+        prompt: "Foto 57: el puesto de sombreros. Tiene un error."
+        tokens: ["Hier", "habe", "ich", "drei", "Mützen", "kaufen."]
+        wrong: 5
+        corrections: ["gekauft"]
+        rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+        dims: {verb: kaufen}
+        reviewed: true
+      - id: u6t2-2-ord-gefahren
+        type: order
+        tag: a1.perfekt.aux
+        prompt: "Contá adónde fueron. Empezá por *wir*."
+        chunks: ["gefahren", "ans Meer", "sind", "wir"]
+        answers: [["wir", "sind", "ans Meer", "gefahren"]]
+        dims: {verb: fahren}
+        reviewed: true
+      - id: u6t2-2-se-besucht
+        type: spot-error
+        tag: a1.perfekt
+        prompt: "Foto 80: una señora con un gato. Tiene un error."
+        tokens: ["Am", "Freitag", "habe", "ich", "meine", "Tante", "gebesucht."]
+        wrong: 6
+        corrections: ["besucht"]
+        rule: "Los verbos que empiezan con *be-* ya tienen un prefijo: no suman *ge-*."
+        dims: {verb: besuchen}
+        reviewed: true
+      - id: u6t2-2-ord-frage
+        type: order
+        tag: a1.perfekt
+        prompt: "Paul abre un ojo. Preguntale si durmió bien."
+        chunks: ["gut", "du", "geschlafen", "hast"]
+        answers: [["hast", "du", "gut", "geschlafen"]]
+        dims: {verb: schlafen}
+        reviewed: true
+      - id: u6t2-2-ch-tanzen
+        type: choice
+        tag: a1.perfekt.aux
+        prompt: "Foto 112: Mia en una fiesta, borrosa."
+        options:
+          - {text: "Ich habe die ganze Nacht getanzt.", correct: true}
+          - {text: "Ich bin die ganze Nacht getanzt.", rule: "Bailar es moverse, pero sin ir de un lugar a otro: ese auxiliar no va."}
+          - {text: "Ich habe die ganze Nacht getanzen.", rule: "El auxiliar está bien; *tanzen* es regular, y esa terminación es de los irregulares."}
+        dims: {verb: tanzen}
+        reviewed: true
+      - id: u6t2-2-se-gemacht
+        type: spot-error
+        tag: a1.perfekt
+        prompt: "Paul pregunta por la foto 130. Tiene un error."
+        tokens: ["Was", "hast", "du", "am", "Samstag", "machst?"]
+        wrong: 5
+        corrections: ["gemacht"]
+        rule: "Esa es la forma del presente con *du*: la persona ya está en el auxiliar, y al final va el participio."
+        dims: {verb: machen}
+        reviewed: true
+      - id: u6t2-2-ord-hause
+        type: order
+        tag: a1.perfekt.aux
+        prompt: "Foto 200: Jana ya no está. Contá que se fue a casa, empezando por ella."
+        chunks: ["nach Hause", "Jana", "gegangen", "ist"]
+        answers: [["Jana", "ist", "nach Hause", "gegangen"]]
+        dims: {verb: gehen}
+        reviewed: true
+      - id: u6t2-2-se-geblieben
+        type: spot-error
+        tag: a1.perfekt.aux
+        prompt: "Mia explica un día sin fotos. Tiene un error."
+        tokens: ["Am", "Mittwoch", "haben", "wir", "im", "Hotel", "geblieben."]
+        wrong: 2
+        corrections: ["sind"]
+        rule: "*bleiben* es una de las excepciones: no hay viaje, y sin embargo no va con *haben*."
+        dims: {verb: bleiben}
+        reviewed: true
+      - id: u6t2-2-ord-arbeiten
+        type: order
+        tag: a1.perfekt
+        prompt: "Contá por qué Tom no vino: trabajó mucho. Empezá por él."
+        chunks: ["gearbeitet", "viel", "Tom", "hat"]
+        answers: [["Tom", "hat", "viel", "gearbeitet"]]
+        dims: {verb: arbeiten}
+        reviewed: true
+      - id: u6t2-2-se-gesehen
+        type: spot-error
+        tag: a1.perfekt
+        prompt: "Mia, ya sin voz. Tiene un error."
+        tokens: ["Jetzt", "habt", "ihr", "alle", "Fotos", "geseht!"]
+        wrong: 5
+        corrections: ["gesehen"]
+        rule: "*sehen* es irregular: esa terminación es de los regulares."
+        dims: {verb: sehen}
+        reviewed: true
+      # Reserva
+      - id: u6t2-2-ord-postkarte
+        type: order
+        tag: a1.perfekt
+        reserve: true
+        prompt: "Contá qué escribió Mia. Empezá por ella."
+        chunks: ["geschrieben", "Mia", "zehn Postkarten", "hat"]
+        answers: [["Mia", "hat", "zehn Postkarten", "geschrieben"]]
+        dims: {verb: schreiben}
+        reviewed: true
+      - id: u6t2-2-se-gekommen
+        type: spot-error
+        tag: a1.perfekt.aux
+        reserve: true
+        prompt: "Jana recuerda la vuelta de Mia. Tiene un error."
+        tokens: ["Mia", "hat", "am", "Montag", "nach", "Hause", "gekommen."]
+        wrong: 1
+        corrections: ["ist"]
+        rule: "Venir te lleva de un lugar a otro: esos verbos no van con *haben*."
+        dims: {verb: kommen}
+        reviewed: true
+      - id: u6t2-2-ord-vergessen
+        type: order
+        tag: a1.perfekt
+        reserve: true
+        prompt: "Paul se dio cuenta tarde. Contá qué se olvidó, empezando por él."
+        chunks: ["seinen Koffer", "vergessen", "hat", "Paul"]
+        answers: [["Paul", "hat", "seinen Koffer", "vergessen"]]
+        dims: {verb: vergessen}
+        reviewed: true
+      - id: u6t2-2-se-gehoert
+        type: spot-error
+        tag: a1.perfekt
+        reserve: true
+        prompt: "Foto 240: un guitarrista en la plaza. Tiene un error."
+        tokens: ["Dort", "haben", "wir", "Musik", "gehören."]
+        wrong: 4
+        corrections: ["gehört"]
+        rule: "*hören* es regular: esa terminación es de los irregulares."
+        dims: {verb: hören}
+        curiosities: ["*gehören* existe, y es otro verbo: 'pertenecer'."]
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Pauls Urlaub", context: "Miércoles · 18:00 · Paul también viajó, y le escribe a Oma Hilde con lujo de desastres"}
+    exercises:
+      - id: u6t2-3-read-brief
+        type: reading
+        title: "Liebe Oma Hilde"
+        text: |
+          Liebe Oma,
+          ich bin wieder zu Hause! Im Juli bin ich mit dem Zug nach Italien gefahren. Leider habe ich meinen Koffer im Zug vergessen. Ich habe dann am Bahnhof eine Hose und zwei Hemden gekauft. In Rom habe ich viel Eis gegessen und die Kirchen gesehen. Am Abend habe ich einen Kochkurs gemacht. Die Lehrerin hat viel gelacht. Am letzten Tag bin ich im Hotel geblieben, denn ich hatte Bauchschmerzen. Zu viel Eis!
+          Dein Paul
+        questions:
+          - tag: a1.perfekt.aux
+            prompt: "Wohin ist Paul gefahren?"
+            answers: ["Nach Italien", "Er ist nach Italien gefahren", "Paul ist nach Italien gefahren", "Nach Rom", "Er ist nach Rom gefahren", "Er ist mit dem Zug nach Italien gefahren", "Paul ist mit dem Zug nach Italien gefahren"]
+            errors:
+              - {answer: "Er hat nach Italien gefahren", rule: "Viajar te lleva de un lugar a otro: esos verbos no van con *haben*."}
+            dims: {verb: fahren}
+          - tag: a1.perfekt
+            prompt: "Was hat Paul im Zug vergessen?"
+            answers: ["Seinen Koffer", "Den Koffer", "Er hat seinen Koffer vergessen", "Paul hat seinen Koffer vergessen", "Er hat den Koffer vergessen", "Er hat seinen Koffer im Zug vergessen", "Er hat im Zug seinen Koffer vergessen"]
+            errors:
+              - {answer: "Er hat seinen Koffer gevergessen", rule: "Los verbos que empiezan con *ver-* ya tienen un prefijo: no suman *ge-*."}
+            dims: {verb: vergessen}
+          - tag: a1.perfekt
+            prompt: "Was hat Paul am Abend gemacht?"
+            options:
+              - {text: "Er hat einen Kochkurs gemacht.", correct: true}
+              - {text: "Er hat gemacht einen Kochkurs.", rule: "El participio cierra la oración: todo lo demás va antes."}
+              - {text: "Er hat zwei Hemden gekauft.", rule: "La frase está bien, pero eso fue en la estación: releé la carta."}
+            dims: {verb: machen}
+          - tag: a1.perfekt.aux
+            prompt: "Was ist am letzten Tag passiert?"
+            options:
+              - {text: "Paul ist im Hotel geblieben.", correct: true}
+              - {text: "Paul hat im Hotel geblieben.", rule: "*bleiben* es una de las excepciones: no hay viaje, y sin embargo no va con *haben*."}
+              - {text: "Paul ist nach Rom gefahren.", rule: "La frase está bien, pero eso fue al principio: releé el final."}
+            dims: {verb: bleiben}
+        reviewed: true
+      - id: u6t2-3-tr-comi
+        type: translate
+        tag: a1.perfekt
+        from: es
+        source: "Ayer comí pescado. (Perfekt)"
+        answers: ["Gestern habe ich Fisch gegessen.", "Ich habe gestern Fisch gegessen."]
+        dims: {verb: essen}
+        errors:
+          - {answer: "Gestern ich habe Fisch gegessen.", rule: "El momento ya ocupa el primer lugar, y el auxiliar va segundo."}
+          - {answer: "Gestern habe ich gegessen Fisch.", rule: "El participio cierra la oración: todo lo demás va antes."}
+          - {answer: "Gestern habe ich Fisch geesst.", rule: "*essen* es irregular: esa terminación es de los regulares."}
+        reviewed: true
+      - id: u6t2-3-se-oma
+        type: spot-error
+        tag: a1.perfekt.aux
+        prompt: "Oma Hilde contesta. Tiene un error."
+        tokens: ["Lieber", "Paul,", "ich", "bin", "sehr", "gelacht!"]
+        wrong: 3
+        corrections: ["habe", "hab"]
+        rule: "Reírse no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir, *bleiben* y *sein*."
+        dims: {verb: lachen}
+        reviewed: true
+      - id: u6t2-3-tr-film
+        type: translate
+        tag: a1.perfekt
+        from: en
+        source: "We saw a film. (Perfekt)"
+        answers: ["Wir haben einen Film gesehen.", "Wir haben einen Film geschaut.", "Wir haben einen Film angesehen.", "Wir haben einen Film geguckt.", "Wir haben uns einen Film angesehen."]
+        dims: {verb: sehen}
+        errors:
+          - {answer: "Wir haben gesehen einen Film.", rule: "El orden es el del inglés: en alemán el participio cierra la oración."}
+          - {answer: "Wir sind einen Film gesehen.", rule: "Ver no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir."}
+          - {answer: "Wir haben einen Film sehen.", rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."}
+        reviewed: true
+      - id: u6t2-3-se-verkauft
+        type: spot-error
+        tag: a1.perfekt
+        prompt: "Oma Hilde también tiene novedades. Tiene un error."
+        tokens: ["Ich", "habe", "im", "Juli", "mein", "Auto", "geverkauft."]
+        wrong: 6
+        corrections: ["verkauft"]
+        rule: "Los verbos que empiezan con *ver-* ya tienen un prefijo: no suman *ge-*."
+        dims: {verb: verkaufen}
+        reviewed: true
+      - id: u6t2-3-tr-fuimos
+        type: translate
+        tag: a1.perfekt.aux
+        from: es
+        source: "Fuimos a Berlín en tren. (Perfekt)"
+        answers: ["Wir sind mit dem Zug nach Berlin gefahren.", "Mit dem Zug sind wir nach Berlin gefahren.", "Wir sind nach Berlin mit dem Zug gefahren.", "Nach Berlin sind wir mit dem Zug gefahren."]
+        dims: {verb: fahren}
+        errors:
+          - {answer: "Wir haben mit dem Zug nach Berlin gefahren.", rule: "Viajar te lleva de un lugar a otro: esos verbos no van con *haben*."}
+          - {answer: "Wir sind gefahren mit dem Zug nach Berlin.", rule: "El participio cierra la oración: todo lo demás va antes."}
+        reviewed: true
+      - id: u6t2-3-se-gegangen
+        type: spot-error
+        tag: a1.perfekt
+        prompt: "Oma Hilde sigue. Tiene un error."
+        tokens: ["Gestern", "bin", "ich", "zu", "Fuß", "zum", "Markt", "gegeht."]
+        wrong: 7
+        corrections: ["gegangen"]
+        rule: "*gehen* es irregular: ni la terminación ni la raíz son las de un regular."
+        dims: {verb: gehen}
+        reviewed: true
+      - id: u6t2-3-tr-work
+        type: translate
+        tag: a1.perfekt
+        from: en
+        source: "Did you work yesterday? (to a friend) (Perfekt)"
+        answers: ["Hast du gestern gearbeitet?"]
+        dims: {verb: arbeiten}
+        errors:
+          - {answer: "Hast du gestern gearbeit?", rule: "Esta raíz termina en *t*: antes de la terminación necesita una vocal."}
+          - {answer: "Hast du gearbeitet gestern?", rule: "El participio cierra la oración: el momento va antes."}
+          - {answer: "Bist du gestern gearbeitet?", rule: "Trabajar no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir."}
+        reviewed: true
+      - id: u6t2-3-se-ende
+        type: spot-error
+        tag: a1.perfekt.aux
+        prompt: "La despedida de Oma Hilde. Tiene un error."
+        tokens: ["Warum", "hast", "du", "nicht", "zu", "mir", "gekommen?", "Hier", "gibt", "es", "auch", "Eis!"]
+        wrong: 1
+        corrections: ["bist"]
+        rule: "Venir te lleva de un lugar a otro: esos verbos no van con *haben*."
+        dims: {verb: kommen}
+        reviewed: true
+      # Reserva
+      - id: u6t2-3-se-gefunden
+        type: spot-error
+        tag: a1.perfekt
+        reserve: true
+        prompt: "Mail de la empresa de trenes. Tiene un error."
+        tokens: ["Guten", "Tag!", "Wir", "haben", "Ihren", "Koffer", "gefindet."]
+        wrong: 6
+        corrections: ["gefunden"]
+        rule: "*finden* es irregular: ni la terminación ni la vocal son las de un regular."
+        dims: {verb: finden}
+        reviewed: true
+      - id: u6t2-3-tr-dormi
+        type: translate
+        tag: a1.perfekt
+        reserve: true
+        from: es
+        source: "Dormí mal. (Perfekt)"
+        answers: ["Ich habe schlecht geschlafen.", "Ich hab schlecht geschlafen."]
+        dims: {verb: schlafen}
+        errors:
+          - {answer: "Ich habe geschlafen schlecht.", rule: "El participio cierra la oración: todo lo demás va antes."}
+          - {answer: "Ich habe schlecht geschlaft.", rule: "*schlafen* es irregular: esa terminación es de los regulares."}
+          - {answer: "Ich bin schlecht geschlafen.", rule: "Dormir no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir."}
+        reviewed: true
+      - id: u6t2-3-tr-home
+        type: translate
+        tag: a1.perfekt.aux
+        reserve: true
+        from: en
+        source: "She went home. (Perfekt)"
+        answers: ["Sie ist nach Hause gegangen.", "Sie ist nach Hause gefahren.", "Sie ist heimgegangen."]
+        dims: {verb: gehen}
+        errors:
+          - {answer: "Sie hat nach Hause gegangen.", rule: "Ir te lleva de un lugar a otro: esos verbos no van con *haben*."}
+          - {answer: "Sie ist zu Hause gegangen.", rule: "El Perfekt está bien; esa expresión fija contesta 'dónde', y acá hay un 'adónde'."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Wie war dein Wochenende?", context: "Lunes · 9:00 · clase de alemán: Frau Sommer pregunta, y Leo durmió tres horas"}
+    field: urlaub
+    generated: 4
+    exercises:
+      - id: u6t2-4-sit-kurs
+        type: situation
+        scene: {title: "Im Kurs", context: "9:05 · Frau Sommer sonríe; eso significa que te toca a vos"}
+        prompt: "Completá con el participio de *kochen* y de *trinken*."
+        bubbles:
+          - {who: them, text: "Leo, was haben Sie am Samstag gemacht?"}
+          - {who: me, text: "Ich habe mit Paul Suppe ___."}
+          - {who: them, text: "Schön! War sie gut?"}
+          - {who: me, text: "Nein. Wir haben dann nur Tee ___."}
+        gaps:
+          - tag: a1.perfekt
+            answers: ["gekocht"]
+            dims: {verb: kochen}
+            errors:
+              - {answer: "kochen", rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."}
+              - {answer: "gekochen", rule: "*kochen* es regular: esa terminación es de los irregulares."}
+          - tag: a1.perfekt
+            answers: ["getrunken"]
+            dims: {verb: trinken}
+            errors:
+              - {answer: "getrinkt", rule: "*trinken* es irregular: ni la terminación ni la vocal son las de un regular."}
+              - {answer: "getrinken", rule: "La terminación está bien, pero en el participio de *trinken* cambia la vocal."}
+        reviewed: true
+      - id: u6t2-4-tf-kaufen
+        type: transform
+        tag: a1.perfekt
+        source: "Ich kaufe Brot."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Ich habe Brot gekauft.", "Ich hab Brot gekauft."]
+        dims: {verb: kaufen}
+        errors:
+          - {answer: "Ich habe gekauft Brot.", rule: "El participio cierra la oración: todo lo demás va antes."}
+          - {answer: "Ich bin Brot gekauft.", rule: "Comprar no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir."}
+        reviewed: true
+      - id: u6t2-4-tf-fliegen
+        type: transform
+        tag: a1.perfekt.aux
+        source: "Mia fliegt nach Spanien."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Mia ist nach Spanien geflogen."]
+        dims: {verb: fliegen}
+        errors:
+          - {answer: "Mia hat nach Spanien geflogen.", rule: "Volar te lleva de un lugar a otro: esos verbos no van con *haben*."}
+          - {answer: "Mia ist nach Spanien gefliegt.", rule: "El auxiliar está bien; *fliegen* es irregular: ni la terminación ni la vocal son las de un regular."}
+        reviewed: true
+      - id: u6t2-4-sit-pause
+        type: situation
+        scene: {title: "In der Pause", context: "10:30 · Nina llama desde Hamburgo; quiere detalles"}
+        prompt: "Completá con el auxiliar que corresponde."
+        bubbles:
+          - {who: them, text: "Und am Sonntag? Erzähl!"}
+          - {who: me, text: "Ich ___ mit dem Fahrrad zum See gefahren."}
+          - {who: them, text: "Allein?"}
+          - {who: me, text: "Mit Jana. Wir ___ dort Karten gespielt."}
+        gaps:
+          - tag: a1.perfekt.aux
+            answers: ["bin"]
+            dims: {verb: fahren}
+            errors:
+              - {answer: "habe", rule: "Ir en bici te lleva de un lugar a otro: esos verbos no van con *haben*."}
+              - {answer: "ist", rule: "El verbo auxiliar está bien elegido, pero esa forma es la de *er/sie/es*."}
+          - tag: a1.perfekt.aux
+            answers: ["haben"]
+            dims: {verb: spielen}
+            errors:
+              - {answer: "sind", rule: "Jugar a las cartas no te lleva a ningún lado: ese auxiliar es para los verbos de ir y venir."}
+              - {answer: "habe", rule: "El verbo auxiliar está bien elegido, pero esa forma es la de *ich*."}
+        reviewed: true
+      - id: u6t2-4-gap-besuchen
+        type: gap
+        tag: a1.perfekt
+        context: "Jana cuenta su domingo a la noche. (Verb: *besuchen*)"
+        text: "Danach habe ich meine Oma ___."
+        answers: ["besucht"]
+        dims: {verb: besuchen}
+        errors:
+          - {answer: "gebesucht", rule: "Los verbos que empiezan con *be-* ya tienen un prefijo: no suman *ge-*."}
+          - {answer: "besuchen", rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."}
+        reviewed: true
+      - id: u6t2-4-tf-frage
+        type: transform
+        tag: a1.perfekt
+        source: "Liest du das Buch?"
+        instruction: "Setze die Frage ins Perfekt."
+        answers: ["Hast du das Buch gelesen?"]
+        dims: {verb: lesen}
+        errors:
+          - {answer: "Hast du das Buch geliest?", rule: "Esa es la raíz del presente con *du* y la terminación de los regulares: *lesen* es irregular."}
+          - {answer: "Hast du gelesen das Buch?", rule: "El participio cierra la oración: todo lo demás va antes."}
+        reviewed: true
+      - id: u6t2-4-tf-bleiben
+        lt_ignore: "*zuhause* es correcto (Duden admite las dos grafías); LanguageTool solo recomienda *zu Hause*"
+        type: transform
+        tag: a1.perfekt.aux
+        source: "Wir bleiben zu Hause."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Wir sind zu Hause geblieben.", "Wir sind zuhause geblieben."]
+        dims: {verb: bleiben}
+        errors:
+          - {answer: "Wir haben zu Hause geblieben.", rule: "*bleiben* es una de las excepciones: no hay viaje, y sin embargo no va con *haben*."}
+          - {answer: "Wir sind zu Hause gebleibt.", rule: "El auxiliar está bien; *bleiben* es irregular: ni la terminación ni la vocal son las de un regular."}
+        reviewed: true
+      - id: u6t2-4-tf-gestern
+        type: transform
+        tag: a1.perfekt
+        source: "Heute spiele ich Gitarre."
+        instruction: "Ersetze *heute* durch *gestern*. Schreib im Perfekt."
+        answers: ["Gestern habe ich Gitarre gespielt.", "Ich habe gestern Gitarre gespielt."]
+        dims: {verb: spielen}
+        errors:
+          - {answer: "Gestern ich habe Gitarre gespielt.", rule: "El momento ya ocupa el primer lugar, y el auxiliar va segundo."}
+          - {answer: "Gestern spiele ich Gitarre.", rule: "Con *gestern* no alcanza: el verbo también tiene que pasar al Perfekt."}
+        reviewed: true
+      # Reserva
+      - id: u6t2-4-sit-koffer
+        type: situation
+        reserve: true
+        scene: {title: "Der Koffer", context: "18:00 · Paul abre la puerta con una sonrisa y una valija muy viajada"}
+        prompt: "Completá con el participio de *finden* y de *sein*."
+        bubbles:
+          - {who: them, text: "Leo! Sie haben meinen Koffer ___!"}
+          - {who: me, text: "Super! Wo war er denn?"}
+          - {who: them, text: "Er ist drei Wochen in Neapel ___."}
+          - {who: me, text: "Dann hatte er mehr Urlaub als du!"}
+        gaps:
+          - tag: a1.perfekt
+            answers: ["gefunden"]
+            dims: {verb: finden}
+            errors:
+              - {answer: "gefindet", rule: "*finden* es irregular: ni la terminación ni la vocal son las de un regular."}
+              - {answer: "finden", rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."}
+          - tag: a1.perfekt
+            answers: ["gewesen"]
+            dims: {verb: sein}
+            errors:
+              - {answer: "geseint", rule: "*sein* es el más irregular de todos: su participio no se parece al infinitivo."}
+              - {answer: "sein", rule: "Ese es el infinitivo: el pasado pide el participio."}
+        reviewed: true
+      - id: u6t2-4-tf-gehen
+        type: transform
+        tag: a1.perfekt.aux
+        reserve: true
+        source: "Jana geht zum Markt."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Jana ist zum Markt gegangen."]
+        dims: {verb: gehen}
+        errors:
+          - {answer: "Jana hat zum Markt gegangen.", rule: "Ir te lleva de un lugar a otro: esos verbos no van con *haben*."}
+          - {answer: "Jana ist zum Markt gegeht.", rule: "El auxiliar está bien; *gehen* es irregular: ni la terminación ni la raíz son las de un regular."}
+        reviewed: true
+      - id: u6t2-4-gap-schreiben
+        type: gap
+        tag: a1.perfekt
+        reserve: true
+        context: "Mia volvió, pero sus postales todavía no llegaron. (Verb: *schreiben*)"
+        text: "Ich habe euch wirklich eine Postkarte ___!"
+        answers: ["geschrieben"]
+        dims: {verb: schreiben}
+        errors:
+          - {answer: "geschreibt", rule: "*schreiben* es irregular: ni la terminación ni la vocal son las de un regular."}
+          - {answer: "geschreiben", rule: "La terminación está bien, pero en el participio de *schreiben* cambia la vocal."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Erzähl mal!", context: "Viernes · 19:00 · todos volvieron, y en la cocina gana quien tenga la mejor historia"}
+    exercises:
+      - id: u6t2-5-wg-wochenende
+        type: writing-guided
+        topic: a1.u6.t2
+        prompt: "Nina te pregunta por tu fin de semana. Contale."
+        constraints:
+          - "Al menos 5 verbos en Perfekt."
+          - "Al menos 2 con *sein*."
+        tips:
+          - "Empezá por el momento: *Am Samstag habe ich…*, *Danach bin ich…*"
+          - "Para decir cómo fue: *Es war toll / langweilig.*"
+        checklist:
+          - "Todos los participios están al final."
+          - "Los verbos de ir y venir van con *sein*."
+          - "Nina sabe qué pasó primero y qué después."
+        model: "Hallo Nina! Am Samstag habe ich lange geschlafen. Danach bin ich mit Jana zum Markt gegangen. Wir haben Obst gekauft und Kaffee getrunken. Am Sonntag bin ich zu Hause geblieben und habe Deutsch gelernt. Es war schön! Was hast du gemacht? Dein Leo"
+        reviewed: true
+      - id: u6t2-5-wg-entschuldigung
+        type: writing-guided
+        topic: a1.u6.t2
+        prompt: "No hiciste la tarea. Escribile a Frau Sommer una excusa detallada (y, si podés, creíble)."
+        constraints:
+          - "Al menos 4 cosas que pasaron, en Perfekt."
+          - "Al menos un *denn* y un *aber*."
+        tips:
+          - "Para empezar: *Liebe Frau Sommer, es tut mir leid!*"
+          - "Podés usar *war* y *hatte*: *Ich war krank. Ich hatte Fieber.*"
+        checklist:
+          - "Cada auxiliar está en el segundo lugar."
+          - "Los verbos con *be-* y *ver-* no llevan *ge-*."
+          - "Yo me la creería."
+        model: "Liebe Frau Sommer, es tut mir leid! Ich habe gestern viel gelernt, aber dann ist meine Oma gekommen. Wir haben gekocht und lange gesprochen. Ich habe das Heft in der Küche vergessen und unser Hund hat es gefressen. Ich bin traurig, denn der Text war sehr gut. Viele Grüße von Leo"
+        reviewed: true
+      - id: u6t2-5-wf-reise
+        type: writing-free
+        topic: a1.u6.t2
+        prompt: "Contá un viaje, real o inventado, en el que algo salió mal: adónde fuiste, qué pasó, cómo terminó."
+        tips:
+          - "Arrancá con el viaje: *Im Sommer bin ich nach … gefahren.*"
+          - "Para ordenar: *zuerst, dann, danach, am Ende*. El auxiliar va justo después."
+        checklist:
+          - "Usé *haben* y *sein*, y revisé cada uno."
+          - "Hay al menos dos participios irregulares."
+          - "La historia tiene un final."
+        model: "Im Sommer bin ich mit Paul nach Hamburg gefahren. Zuerst haben wir den Hafen gesehen und Fisch gegessen. Dann sind wir mit dem Bus zum Hotel gefahren, aber es war der falsche Bus. Wir sind zwei Stunden gelaufen. Am Ende haben wir im Bahnhof geschlafen. Der Kaffee dort war sehr gut!"
+        reviewed: true

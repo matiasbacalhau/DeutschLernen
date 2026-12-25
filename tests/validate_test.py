@@ -132,6 +132,17 @@ class ValidateTest(unittest.TestCase):
         del d['lexicon'][0]['field']
         self.assertError(d, 'field')
 
+    def test_lexico_tag_y_prefix(self):
+        d = minimo()
+        verbo = {'lemma': 'aufstehen', 'pos': 'verb', 'es': 'levantarse', 'field': 'x', 'freq': 1, 'level': 'A1',
+                 'prefix': 'auf', 'tag': 'a1.nom.mask'}
+        d['lexicon'].append(verbo)
+        self.assertEqual(validate(d), [])
+        verbo.update(tag='a1.nada', prefix='an')
+        errs = '\n'.join(validate(d))
+        self.assertIn('tag inexistente: a1.nada', errs)
+        self.assertIn('no empieza con su prefix an', errs)
+
     def test_lexico_sustantivo_sin_articulo(self):
         d = minimo()
         del d['lexicon'][0]['article']

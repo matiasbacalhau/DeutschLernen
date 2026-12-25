@@ -1,0 +1,3984 @@
+{
+ "id": "a1.u02",
+ "level": "A1",
+ "title": "Alltag und Freizeit",
+ "topics": [
+  {
+   "topic": "a1.u2.t1",
+   "tags": [
+    "a1.praesens.regular",
+    "a1.satz.v2"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "El presente regular es una resta y una suma: al infinitivo le sacás *-en* y le ponés la terminación de la persona. *lernen → lern- → ich lerne, du lernst, er lernt.*",
+     "*wir* y *sie/Sie* no te piden nada: la forma es igual al infinitivo (*wir lernen*, *sie lernen*).",
+     "Si la raíz termina en *-t* o *-d*, se mete una *-e-* para poder pronunciarla: *du arbeitest*, *er arbeitet*. Si termina en *-s*, *-ß* o *-z*, *du* suma solo *-t*: *du heißt*, *du tanzt*.",
+     "La regla de oro: en una afirmación, el verbo conjugado va siempre en el segundo lugar. *Ich lerne heute Deutsch* o *Heute lerne ich Deutsch*: si algo ocupa el primer lugar, el sujeto salta atrás del verbo.",
+     "'Segundo lugar' no es 'segunda palabra': *Am Montag um neun* es un solo bloque. *Am Montag um neun arbeitet Jana.*"
+    ],
+    "table": {
+     "head": [
+      "Persona",
+      "lernen",
+      "arbeiten",
+      "tanzen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "lern*e*",
+       "arbeit*e*",
+       "tanz*e*"
+      ],
+      [
+       "du",
+       "lern*st*",
+       "arbeit*est*",
+       "tanz*t*"
+      ],
+      [
+       "er · sie · es",
+       "lern*t*",
+       "arbeit*et*",
+       "tanz*t*"
+      ],
+      [
+       "wir",
+       "lern*en*",
+       "arbeit*en*",
+       "tanz*en*"
+      ],
+      [
+       "ihr",
+       "lern*t*",
+       "arbeit*et*",
+       "tanz*t*"
+      ],
+      [
+       "sie · Sie",
+       "lern*en*",
+       "arbeit*en*",
+       "tanz*en*"
+      ]
+     ]
+    },
+    "more": [
+     "Un presente para todo. *Ich koche* es 'cocino' y también 'estoy cocinando': el alemán no tiene un equivalente obligatorio de *I am cooking*. Con una palabra de tiempo sirve además para el futuro: *Morgen koche ich* (mañana cocino).",
+     "Las terminaciones son un fósil compartido. El inglés antiguo decía *thou makest, he maketh*, casi igual que *du machst, er macht*. El inglés moderno se quedó solo con la *-s* de *he makes*; el alemán guardó el juego completo.",
+     "Por qué la *-e-* de *arbeitet*. Probá decir *arbeit-t*: no se oye la terminación. La *-e-* es un separador. Lo mismo pasa con *finden* (*du findest*) y con *öffnen* (*er öffnet*).",
+     "Por qué el verbo va segundo. La oración alemana tiene una silla de honor adelante, y ahí se sienta lo que querés destacar: *Heute*, *In Leipzig*, *Kaffee*. Pero hay una sola silla. El verbo es el respaldo: no se mueve de atrás de ella, y el que perdió la silla pasa al otro lado.",
+     "El español y el portugués permiten *Hoy yo cocino*, con dos cosas adelante del verbo. En alemán *Heute ich koche* suena tan mal como 'hoy cocino yo no' en español: es el error que más delata a un hispanohablante.",
+     "*und*, *aber*, *oder* y *denn* no ocupan el lugar: son bisagras entre dos oraciones y se cuentan como cero. *Paul kocht, und ich koche nicht*: *und* (0), *ich* (1), *koche* (2).",
+     "Un *ja* o un *nein* con coma tampoco cuentan: *Ja, ich komme.*",
+     "*gern* convierte cualquier verbo en 'me gusta': *Ich tanze gern* (me gusta bailar). Va después del verbo, y ahorra la construcción rara de *me gusta*."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Entdecken",
+     "scene": {
+      "title": "Der erste Kurstag",
+      "context": "Lunes · 8:55 · aula 4, sillas de escuela primaria y un café de máquina que sabe a sopa"
+     },
+     "exercises": [
+      {
+       "id": "u2t1-1-det-endung",
+       "type": "detective",
+       "tag": "a1.praesens.regular",
+       "sentences": [
+        {
+         "de": "Ich wohne in Leipzig.",
+         "highlight": "wohne"
+        },
+        {
+         "de": "Du wohnst auch hier, oder?",
+         "highlight": "wohnst"
+        },
+        {
+         "de": "Akira wohnt neben der Schule.",
+         "highlight": "wohnt"
+        },
+        {
+         "de": "Wir lernen zusammen Deutsch.",
+         "highlight": "lernen"
+        },
+        {
+         "de": "Ihr lernt aber schnell!",
+         "highlight": "lernt"
+        },
+        {
+         "de": "Akira und Mia lernen jeden Tag.",
+         "highlight": "lernen"
+        }
+       ],
+       "rules": [
+        {
+         "text": "La raíz queda igual y la terminación cambia según quién es el sujeto.",
+         "correct": true
+        },
+        {
+         "text": "La terminación cambia según si se habla de hoy o de siempre."
+        },
+        {
+         "text": "La terminación cambia según la palabra que viene después del verbo."
+        },
+        {
+         "text": "Cambia la raíz del verbo, y la terminación queda igual."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Frau Sommer ___ in Halle. (wohnen)",
+         "answers": [
+          "wohnt"
+         ],
+         "dims": {
+          "person": "er"
+         }
+        },
+        {
+         "text": "Ich ___ jeden Morgen zehn Wörter. (lernen)",
+         "answers": [
+          "lerne"
+         ],
+         "dims": {
+          "person": "ich"
+         }
+        },
+        {
+         "text": "Du ___ sehr gut Deutsch! (lernen)",
+         "answers": [
+          "lernst"
+         ],
+         "dims": {
+          "person": "du"
+         }
+        }
+       ],
+       "curiosities": [
+        "*lernen* es 'aprender' y también 'estudiar para algo'. *studieren* es solo estudiar en la universidad."
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "wohnen",
+        "lernen",
+        "Schule"
+       ]
+      },
+      {
+       "id": "u2t1-1-ch-arbeiten",
+       "type": "choice",
+       "tag": "a1.praesens.regular",
+       "prompt": "Ronda de presentación. Akira trabaja en un hotel y querés contárselo a Mia.",
+       "options": [
+        {
+         "text": "Akira arbeitet in einem Hotel.",
+         "correct": true
+        },
+        {
+         "text": "Akira arbeiten in einem Hotel.",
+         "rule": "Esa forma es la del infinitivo, la misma de *wir*; acá el sujeto es una sola persona."
+        },
+        {
+         "text": "Akira arbeite in einem Hotel.",
+         "rule": "Esa terminación es la de *ich*; acá el sujeto es Akira."
+        },
+        {
+         "text": "Akira arbeitest in einem Hotel.",
+         "rule": "Esa terminación es la de *du*; acá hablás de Akira, no con Akira."
+        }
+       ],
+       "dims": {
+        "person": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "arbeiten",
+        "Hotel"
+       ]
+      },
+      {
+       "id": "u2t1-1-det-v2",
+       "type": "detective",
+       "tag": "a1.satz.v2",
+       "sentences": [
+        {
+         "de": "Ich trinke heute Tee.",
+         "highlight": "trinke"
+        },
+        {
+         "de": "Heute trinke ich Tee.",
+         "highlight": "trinke"
+        },
+        {
+         "de": "Akira kommt immer pünktlich.",
+         "highlight": "kommt"
+        },
+        {
+         "de": "Am Montag kommt Akira um acht.",
+         "highlight": "kommt"
+        },
+        {
+         "de": "In der Pause lernt Mia Wörter.",
+         "highlight": "lernt"
+        },
+        {
+         "de": "Kaffee kauft hier niemand.",
+         "highlight": "kauft"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El verbo va siempre en el segundo lugar, y adelante puede ir cualquier bloque.",
+         "correct": true
+        },
+        {
+         "text": "El verbo va siempre justo después del sujeto."
+        },
+        {
+         "text": "El verbo es siempre la segunda palabra."
+        },
+        {
+         "text": "El orden es libre, como en español."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Armá la frase empezando por *heute*: ich · heute · koche",
+         "answers": [
+          "Heute koche ich."
+         ],
+         "dims": {
+          "first": "zeit"
+         }
+        },
+        {
+         "text": "Armá la frase empezando por *in Leipzig*: wohnt · Jana · in Leipzig",
+         "answers": [
+          "In Leipzig wohnt Jana."
+         ],
+         "dims": {
+          "first": "ort"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "Tee",
+        "Pause"
+       ]
+      },
+      {
+       "id": "u2t1-1-ch-v2",
+       "type": "choice",
+       "tag": "a1.satz.v2",
+       "prompt": "Frau Sommer pregunta qué hacés hoy después del curso. ¿Qué respuesta está bien armada?",
+       "options": [
+        {
+         "text": "Heute lerne ich mit Mia.",
+         "correct": true
+        },
+        {
+         "text": "Heute ich lerne mit Mia.",
+         "rule": "Adelante del verbo entra un solo bloque: *heute* ya ocupa ese lugar, y el sujeto tiene que pasar atrás del verbo."
+        },
+        {
+         "text": "Heute ich mit Mia lerne.",
+         "rule": "En una afirmación, el verbo conjugado no va al final: ocupa el segundo lugar."
+        }
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-1-ch-ihr",
+       "type": "choice",
+       "tag": "a1.praesens.regular",
+       "prompt": "Pausa. Dos compañeras escuchan música con un solo auricular. Preguntales qué escuchan.",
+       "options": [
+        {
+         "text": "Was hört ihr?",
+         "correct": true
+        },
+        {
+         "text": "Was hören ihr?",
+         "rule": "Esa forma es la de *wir* y *sie*; con *ihr* (ustedes, en confianza) la terminación es otra."
+        },
+        {
+         "text": "Was hörst ihr?",
+         "rule": "Esa terminación es la de *du*, para una sola persona."
+        }
+       ],
+       "dims": {
+        "person": "ihr"
+       },
+       "reviewed": true,
+       "words": [
+        "hören"
+       ]
+      },
+      {
+       "id": "u2t1-1-det-endung-b",
+       "type": "detective",
+       "tag": "a1.praesens.regular",
+       "reserve": true,
+       "sentences": [
+        {
+         "de": "Ich arbeite in einem Café.",
+         "highlight": "arbeite"
+        },
+        {
+         "de": "Du arbeitest zu viel.",
+         "highlight": "arbeitest"
+        },
+        {
+         "de": "Mia arbeitet am Wochenende.",
+         "highlight": "arbeitet"
+        },
+        {
+         "de": "Ich tanze gern.",
+         "highlight": "tanze"
+        },
+        {
+         "de": "Du tanzt wie ein Roboter.",
+         "highlight": "tanzt"
+        },
+        {
+         "de": "Akira tanzt überhaupt nicht.",
+         "highlight": "tanzt"
+        }
+       ],
+       "rules": [
+        {
+         "text": "La terminación es la de siempre, pero se acomoda al sonido final de la raíz para que se pueda pronunciar.",
+         "correct": true
+        },
+        {
+         "text": "Son verbos irregulares: cada uno tiene formas propias."
+        },
+        {
+         "text": "La terminación depende de si la acción te gusta o no."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Jana ___ heute im Büro. (arbeiten)",
+         "answers": [
+          "arbeitet"
+         ],
+         "dims": {
+          "person": "er"
+         }
+        },
+        {
+         "text": "Du ___ wirklich super! (tanzen)",
+         "answers": [
+          "tanzt"
+         ],
+         "dims": {
+          "person": "du"
+         }
+        },
+        {
+         "text": "Ihr ___ morgen, oder? (arbeiten)",
+         "answers": [
+          "arbeitet"
+         ],
+         "dims": {
+          "person": "ihr"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "arbeiten",
+        "tanzen",
+        "Büro"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Erkennen",
+     "scene": {
+      "title": "Der Plan am Kühlschrank",
+      "context": "Domingo · 20:00 · Jana armó un plan semanal con cuatro colores; Paul todavía busca el suyo"
+     },
+     "exercises": [
+      {
+       "id": "u2t1-2-ord-montag",
+       "type": "order",
+       "tag": "a1.satz.v2",
+       "prompt": "Leé el plan en voz alta. Empezá por el día.",
+       "chunks": [
+        "Jana",
+        "kocht",
+        "am Montag"
+       ],
+       "answers": [
+        [
+         "am Montag",
+         "kocht",
+         "Jana"
+        ]
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-2-se-paul",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "prompt": "Jana anotó algo apurada. Tiene un error.",
+       "tokens": [
+        "Paul",
+        "kaufen",
+        "am",
+        "Dienstag",
+        "Brot."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "kauft"
+       ],
+       "rule": "El sujeto es Paul, una sola persona: el verbo quedó en infinitivo y hay que conjugarlo.",
+       "dims": {
+        "person": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "Brot",
+        "kaufen"
+       ]
+      },
+      {
+       "id": "u2t1-2-ord-abend",
+       "type": "order",
+       "tag": "a1.satz.v2",
+       "prompt": "Contá qué hacen a la noche. Empezá por *heute Abend*.",
+       "chunks": [
+        "Karten",
+        "spielen",
+        "heute Abend",
+        "wir"
+       ],
+       "answers": [
+        [
+         "heute Abend",
+         "spielen",
+         "wir",
+         "Karten"
+        ]
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "reviewed": true,
+       "words": [
+        "Karte",
+        "spielen"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-du",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "prompt": "Papelito de Paul para vos. Tiene un error.",
+       "tokens": [
+        "Hey",
+        "Leo,",
+        "du",
+        "kocht",
+        "am",
+        "Freitag!"
+       ],
+       "wrong": 3,
+       "corrections": [
+        "kochst"
+       ],
+       "rule": "Esa forma es la de *er/sie* y la de *ihr*: Paul te habla a vos solo, de *du*.",
+       "dims": {
+        "person": "du"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-2-ch-mittwoch",
+       "type": "choice",
+       "tag": "a1.satz.v2",
+       "prompt": "Mia pregunta qué pasa los miércoles en tu casa. ¿Qué frase está bien armada?",
+       "options": [
+        {
+         "text": "Am Mittwoch putzt Paul das Bad.",
+         "correct": true
+        },
+        {
+         "text": "Am Mittwoch Paul putzt das Bad.",
+         "rule": "*Am Mittwoch* ya ocupa el primer lugar: antes del verbo no entra nada más."
+        },
+        {
+         "text": "Am Mittwoch Paul das Bad putzt.",
+         "rule": "El verbo conjugado no va al final de una afirmación: ocupa el segundo lugar."
+        }
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "curiosities": [
+        "*Mittwoch* es 'mitad de semana'. Los otros días alemanes llevan un dios o un astro; el miércoles perdió el suyo (*Wotan*, el del inglés *Wednesday*)."
+       ],
+       "reviewed": true,
+       "words": [
+        "Bad"
+       ]
+      },
+      {
+       "id": "u2t1-2-ord-kueche",
+       "type": "order",
+       "tag": "a1.satz.v2",
+       "prompt": "¿Quién ocupa la cocina a las dos de la mañana? Contá qué hace Paul ahí, empezando por el lugar.",
+       "chunks": [
+        "Paul",
+        "Musik",
+        "in der Küche",
+        "hört"
+       ],
+       "answers": [
+        [
+         "in der Küche",
+         "hört",
+         "Paul",
+         "Musik"
+        ]
+       ],
+       "dims": {
+        "first": "ort"
+       },
+       "reviewed": true,
+       "words": [
+        "Küche",
+        "Musik"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-ich",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "prompt": "Tu propia línea en el plan. Tiene un error.",
+       "tokens": [
+        "Am",
+        "Samstag",
+        "besucht",
+        "ich",
+        "Mia."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "besuche"
+       ],
+       "rule": "El sujeto es *ich*, aunque esté después del verbo: esa terminación es la de *er/sie* o *ihr*.",
+       "dims": {
+        "person": "ich"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-2-ord-tee",
+       "type": "order",
+       "tag": "a1.satz.v2",
+       "prompt": "Jana y Paul no toman lo mismo. Decí qué toma Jana (dos órdenes valen).",
+       "chunks": [
+        "trinkt",
+        "Tee",
+        "Jana"
+       ],
+       "answers": [
+        [
+         "Jana",
+         "trinkt",
+         "Tee"
+        ],
+        [
+         "Tee",
+         "trinkt",
+         "Jana"
+        ]
+       ],
+       "dims": {
+        "first": "subjekt"
+       },
+       "curiosities": [
+        "*Tee trinkt Jana* no es un error: destaca el té ('té es lo que toma Jana'). Aunque el té vaya primero, nadie piensa que el té se toma a Jana."
+       ],
+       "reviewed": true,
+       "words": [
+        "Tee"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-ihr",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "prompt": "Jana les escribe a vos y a Paul. Tiene un error.",
+       "tokens": [
+        "Hallo",
+        "Jungs,",
+        "ihr",
+        "putzen",
+        "am",
+        "Donnerstag",
+        "die",
+        "Küche."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "putzt"
+       ],
+       "rule": "Esa forma es la de *wir* y *sie*: con *ihr* (ustedes, en confianza) la terminación es otra.",
+       "dims": {
+        "person": "ihr"
+       },
+       "reviewed": true,
+       "words": [
+        "Küche",
+        "putzen"
+       ]
+      },
+      {
+       "id": "u2t1-2-ch-tanzen",
+       "type": "choice",
+       "tag": "a1.praesens.regular",
+       "prompt": "El viernes hay salsa en el plan (idea de Mia). Preguntale a Paul si baila bien: '¿Vos bailás bien, Paul?'",
+       "options": [
+        {
+         "text": "Tanzt du gut, Paul?",
+         "correct": true
+        },
+        {
+         "text": "Tanzst du gut, Paul?",
+         "rule": "La raíz ya termina en *-z*: la *-s-* de la terminación de *du* no se suma."
+        },
+        {
+         "text": "Tanzen du gut, Paul?",
+         "rule": "Esa forma es la del infinitivo; con *du* el verbo lleva su terminación."
+        }
+       ],
+       "dims": {
+        "person": "du"
+       },
+       "reviewed": true,
+       "words": [
+        "tanzen"
+       ]
+      },
+      {
+       "id": "u2t1-2-ord-sonntag",
+       "type": "order",
+       "tag": "a1.satz.v2",
+       "prompt": "El domingo no hay plan, hay siesta. Empezá por *am Sonntag*.",
+       "chunks": [
+        "nichts",
+        "machen",
+        "am Sonntag",
+        "wir"
+       ],
+       "answers": [
+        [
+         "am Sonntag",
+         "machen",
+         "wir",
+         "nichts"
+        ]
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "reviewed": true,
+       "words": [
+        "machen"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-arbeiten",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "prompt": "Paul explica por qué falta en la foto. Tiene un error.",
+       "tokens": [
+        "Jana",
+        "arbeitt",
+        "heute",
+        "bis",
+        "acht."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "arbeitet"
+       ],
+       "rule": "La raíz termina en *-t*: hace falta una vocal en el medio para que se oiga la terminación.",
+       "dims": {
+        "person": "er"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-2-ord-leipzig",
+       "type": "order",
+       "tag": "a1.satz.v2",
+       "prompt": "Contale a tu familia dónde viven Tom y Lea ahora. Empezá por *jetzt*.",
+       "chunks": [
+        "in Leipzig",
+        "jetzt",
+        "Tom und Lea",
+        "wohnen"
+       ],
+       "answers": [
+        [
+         "jetzt",
+         "wohnen",
+         "Tom und Lea",
+         "in Leipzig"
+        ]
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "reviewed": true,
+       "words": [
+        "wohnen"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-sie",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "prompt": "Jana, resignada, sobre los vecinos. Tiene un error.",
+       "tokens": [
+        "Die",
+        "Nachbarn",
+        "spielt",
+        "jeden",
+        "Abend",
+        "Klavier."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "spielen"
+       ],
+       "rule": "*Die Nachbarn* son varios (el singular es *der Nachbar*): el verbo va en plural.",
+       "dims": {
+        "person": "sie"
+       },
+       "reviewed": true,
+       "words": [
+        "Nachbar",
+        "spielen"
+       ]
+      },
+      {
+       "id": "u2t1-2-ord-morgen",
+       "type": "order",
+       "tag": "a1.satz.v2",
+       "reserve": true,
+       "prompt": "Avisá en casa quién visita a quién. Empezá por *morgen*.",
+       "chunks": [
+        "besucht",
+        "uns",
+        "morgen",
+        "Mia"
+       ],
+       "answers": [
+        [
+         "morgen",
+         "besucht",
+         "uns",
+         "Mia"
+        ],
+        [
+         "morgen",
+         "besucht",
+         "Mia",
+         "uns"
+        ]
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-2-ord-kaffee",
+       "type": "order",
+       "tag": "a1.satz.v2",
+       "reserve": true,
+       "prompt": "El café es sagrado en esta casa. Empezá por *Kaffee*.",
+       "chunks": [
+        "Kaffee",
+        "immer",
+        "trinken",
+        "wir"
+       ],
+       "answers": [
+        [
+         "Kaffee",
+         "trinken",
+         "wir",
+         "immer"
+        ]
+       ],
+       "dims": {
+        "first": "objekt"
+       },
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "trinken"
+       ]
+      },
+      {
+       "id": "u2t1-2-se-finden",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "reserve": true,
+       "prompt": "Paul busca su color en el plan. Tiene un error.",
+       "tokens": [
+        "Jana,",
+        "wie",
+        "findst",
+        "du",
+        "Blau",
+        "für",
+        "mich?"
+       ],
+       "wrong": 2,
+       "corrections": [
+        "findest"
+       ],
+       "rule": "La raíz termina en *-d*: hace falta una vocal en el medio para que se oiga la terminación.",
+       "dims": {
+        "person": "du"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-2-se-wir",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "reserve": true,
+       "prompt": "Nota de Mia pegada en la heladera. Tiene un error.",
+       "tokens": [
+        "Leo",
+        "und",
+        "ich",
+        "kocht",
+        "am",
+        "Samstag",
+        "Curry!"
+       ],
+       "wrong": 3,
+       "corrections": [
+        "kochen"
+       ],
+       "rule": "*Leo und ich* somos nosotros: el verbo va con la forma de *wir*.",
+       "dims": {
+        "person": "wir"
+       },
+       "reviewed": true,
+       "words": [
+        "kochen"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Im Kontext anwenden",
+     "scene": {
+      "title": "Mias neues Leben",
+      "context": "Miércoles · 13:10 · Mia mandó un mail largo desde su trabajo nuevo; claramente no está trabajando"
+     },
+     "exercises": [
+      {
+       "id": "u2t1-3-read-mia",
+       "type": "reading",
+       "title": "Grüße aus dem Büro",
+       "text": "Hallo Leo,\njetzt arbeite ich in einem Reisebüro! Am Morgen trinke ich drei Kaffee, und dann beantworte ich E-Mails. Meine Kollegin heißt Sabine. Sie kommt aus Dresden und tanzt am Wochenende Tango. Am Mittag kochen wir zusammen, denn das Büro hat eine kleine Küche. Am Freitag lerne ich nie: Da spielen Tom, Lea und ich Karten. Und du? Lernst du viel, oder spielst du nur Gitarre?\nLiebe Grüße\nMia\n",
+       "questions": [
+        {
+         "tag": "a1.praesens.regular",
+         "prompt": "Was macht Sabine am Wochenende?",
+         "answers": [
+          "Sie tanzt Tango",
+          "Sabine tanzt Tango",
+          "Sie tanzt",
+          "Sabine tanzt",
+          "Sie tanzt am Wochenende Tango",
+          "Sabine tanzt am Wochenende Tango",
+          "Am Wochenende tanzt sie Tango",
+          "Am Wochenende tanzt Sabine Tango",
+          "Tango tanzen",
+          "Tango"
+         ],
+         "errors": [
+          {
+           "answer": "Sie tanzen Tango",
+           "rule": "Sabine es una sola persona: esa forma es la del plural."
+          },
+          {
+           "answer": "Ich tanze Tango",
+           "rule": "La pregunta es por Sabine, no por vos: el sujeto y el verbo van en tercera persona."
+          }
+         ],
+         "dims": {
+          "person": "er"
+         }
+        },
+        {
+         "tag": "a1.praesens.regular",
+         "prompt": "Woher kommt Sabine?",
+         "answers": [
+          "Aus Dresden",
+          "Dresden",
+          "Sie kommt aus Dresden",
+          "Sabine kommt aus Dresden",
+          "Aus Dresden kommt sie",
+          "Sie ist aus Dresden",
+          "Sabine ist aus Dresden"
+         ],
+         "errors": [
+          {
+           "answer": "Sie komme aus Dresden",
+           "rule": "Esa terminación es la de *ich*; el sujeto es Sabine."
+          }
+         ],
+         "dims": {
+          "person": "er"
+         }
+        },
+        {
+         "tag": "a1.satz.v2",
+         "prompt": "Was macht Mia am Freitag?",
+         "options": [
+          {
+           "text": "Am Freitag spielt sie Karten.",
+           "correct": true
+          },
+          {
+           "text": "Am Freitag sie spielt Karten.",
+           "rule": "*Am Freitag* ya ocupa el primer lugar: el sujeto pasa atrás del verbo."
+          },
+          {
+           "text": "Am Freitag lernt sie Deutsch.",
+           "rule": "El orden está bien, pero el mail dice otra cosa: buscá qué pasa los viernes."
+          }
+         ],
+         "dims": {
+          "first": "zeit"
+         }
+        },
+        {
+         "tag": "a1.satz.v2",
+         "prompt": "Wo kochen Mia und Sabine?",
+         "options": [
+          {
+           "text": "Sie kochen im Büro.",
+           "correct": true
+          },
+          {
+           "text": "Sie im Büro kochen.",
+           "rule": "En una afirmación el verbo conjugado ocupa el segundo lugar, no el último."
+          },
+          {
+           "text": "Sie kochen zu Hause.",
+           "rule": "El orden está bien, pero el mail dice otra cosa: fijate dónde está la cocina."
+          }
+         ],
+         "dims": {
+          "first": "subjekt"
+         }
+        }
+       ],
+       "curiosities": [
+        "*Reisebüro* es 'oficina de viajes': *die Reise* (viaje) + *das Büro*. Manda la última parte, así que es neutro."
+       ],
+       "reviewed": true,
+       "words": [
+        "Küche",
+        "Kaffee",
+        "Karte",
+        "Gitarre",
+        "spielen",
+        "kochen",
+        "tanzen",
+        "Büro",
+        "Kollegin"
+       ]
+      },
+      {
+       "id": "u2t1-3-tr-heute",
+       "type": "translate",
+       "tag": "a1.satz.v2",
+       "from": "es",
+       "source": "Hoy cocino yo.",
+       "answers": [
+        "Heute koche ich.",
+        "Ich koche heute."
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "errors": [
+        {
+         "answer": "Heute ich koche.",
+         "rule": "*Heute* ya ocupa el primer lugar: el verbo va segundo, y el sujeto pasa atrás."
+        },
+        {
+         "answer": "Heute koche.",
+         "rule": "En alemán el sujeto no se omite: el pronombre va siempre."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-3-se-kommen",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "prompt": "Tom contesta en el grupo. Tiene un error.",
+       "tokens": [
+        "Lea",
+        "und",
+        "ich",
+        "kommt",
+        "am",
+        "Freitag",
+        "um",
+        "acht.",
+        "Wer",
+        "bringt",
+        "Chips?"
+       ],
+       "wrong": 3,
+       "corrections": [
+        "kommen"
+       ],
+       "rule": "*Lea und ich* somos nosotros: el verbo va con la forma de *wir*.",
+       "dims": {
+        "person": "wir"
+       },
+       "reviewed": true,
+       "words": [
+        "kommen"
+       ]
+      },
+      {
+       "id": "u2t1-3-tr-arbeiten",
+       "type": "translate",
+       "tag": "a1.praesens.regular",
+       "from": "en",
+       "source": "She works in Dresden.",
+       "answers": [
+        "Sie arbeitet in Dresden.",
+        "In Dresden arbeitet sie."
+       ],
+       "dims": {
+        "person": "er"
+       },
+       "errors": [
+        {
+         "answer": "Sie arbeiten in Dresden.",
+         "rule": "Así sería 'ellos trabajan' o 'usted trabaja': *she* es una sola persona."
+        },
+        {
+         "answer": "Sie ist arbeiten in Dresden.",
+         "rule": "El presente alemán va sin auxiliar: se conjuga el verbo mismo."
+        },
+        {
+         "answer": "Sie arbeitt in Dresden.",
+         "rule": "La raíz termina en *-t*: hace falta una vocal en el medio para que se oiga la terminación."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-3-se-fragen",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "prompt": "Nota de Frau Sommer en tu cuaderno. Tiene un error.",
+       "tokens": [
+        "Sehr",
+        "gut,",
+        "Leo!",
+        "Aber",
+        "du",
+        "fragen",
+        "zu",
+        "wenig."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "fragst"
+       ],
+       "rule": "Frau Sommer te habla de *du*: el verbo quedó en infinitivo y hay que conjugarlo.",
+       "dims": {
+        "person": "du"
+       },
+       "reviewed": true,
+       "words": [
+        "fragen"
+       ]
+      },
+      {
+       "id": "u2t1-3-tr-lernen",
+       "type": "translate",
+       "tag": "a1.praesens.regular",
+       "from": "es",
+       "source": "Estoy aprendiendo alemán.",
+       "answers": [
+        "Ich lerne Deutsch.",
+        "Ich lerne gerade Deutsch.",
+        "Deutsch lerne ich.",
+        "Gerade lerne ich Deutsch.",
+        "Ich lerne jetzt Deutsch.",
+        "Jetzt lerne ich Deutsch."
+       ],
+       "dims": {
+        "person": "ich"
+       },
+       "errors": [
+        {
+         "answer": "Ich bin lernen Deutsch.",
+         "rule": "El alemán no tiene 'estar + gerundio': alcanza con el presente del verbo."
+        },
+        {
+         "answer": "Ich bin Deutsch lernen.",
+         "rule": "El alemán no tiene 'estar + gerundio': alcanza con el presente del verbo."
+        },
+        {
+         "answer": "Lerne Deutsch.",
+         "rule": "Sin sujeto se lee como una orden: en alemán el pronombre va siempre."
+        }
+       ],
+       "curiosities": [
+        "*Ich lerne Deutsch* es 'aprendo' y 'estoy aprendiendo'. Si querés subrayar el 'ahora mismo', se agrega *gerade*."
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-3-se-wohnen",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "prompt": "Mail de Akira a la escuela. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "heiße",
+        "Akira",
+        "und",
+        "wohnen",
+        "neben",
+        "der",
+        "Schule."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "wohne"
+       ],
+       "rule": "El sujeto sigue siendo *ich*, aunque no se repita después de *und*: el segundo verbo también se conjuga.",
+       "dims": {
+        "person": "ich"
+       },
+       "reviewed": true,
+       "words": [
+        "wohnen",
+        "Schule"
+       ]
+      },
+      {
+       "id": "u2t1-3-tr-abend",
+       "type": "translate",
+       "tag": "a1.satz.v2",
+       "from": "es",
+       "source": "A la noche tomamos té.",
+       "answers": [
+        "Am Abend trinken wir Tee.",
+        "Abends trinken wir Tee.",
+        "Wir trinken am Abend Tee.",
+        "Wir trinken abends Tee.",
+        "Tee trinken wir am Abend.",
+        "Tee trinken wir abends.",
+        "In der Nacht trinken wir Tee.",
+        "Wir trinken in der Nacht Tee.",
+        "Nachts trinken wir Tee.",
+        "Wir trinken nachts Tee."
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "errors": [
+        {
+         "answer": "Am Abend wir trinken Tee.",
+         "rule": "*Am Abend* ya ocupa el primer lugar: el verbo va segundo, y el sujeto pasa atrás."
+        },
+        {
+         "answer": "Abends wir trinken Tee.",
+         "rule": "La palabra de tiempo ya ocupa el primer lugar: el verbo va segundo, y el sujeto pasa atrás."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Nacht",
+        "Tee",
+        "trinken"
+       ]
+      },
+      {
+       "id": "u2t1-3-se-spielen",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "prompt": "Paul te defiende en el grupo. Tiene un error.",
+       "tokens": [
+        "Leo",
+        "lernt",
+        "viel!",
+        "Er",
+        "spiele",
+        "nur",
+        "am",
+        "Sonntag",
+        "Gitarre."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "spielt"
+       ],
+       "rule": "Esa terminación es la de *ich*: Paul habla de otra persona.",
+       "dims": {
+        "person": "er"
+       },
+       "reviewed": true,
+       "words": [
+        "Gitarre",
+        "Spiel"
+       ]
+      },
+      {
+       "id": "u2t1-3-se-suchen",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "reserve": true,
+       "prompt": "Mensaje de Lea a vos y a Mia. Tiene un error.",
+       "tokens": [
+        "Wo",
+        "seid",
+        "ihr?",
+        "Was",
+        "macht",
+        "ihr?",
+        "Tom",
+        "sucht",
+        "euch,",
+        "und",
+        "ich",
+        "warten!"
+       ],
+       "wrong": 11,
+       "corrections": [
+        "warte"
+       ],
+       "rule": "El sujeto es *ich*: el verbo quedó en infinitivo y hay que conjugarlo.",
+       "dims": {
+        "person": "ich"
+       },
+       "reviewed": true,
+       "words": [
+        "warten"
+       ]
+      },
+      {
+       "id": "u2t1-3-se-brauchen",
+       "type": "spot-error",
+       "tag": "a1.praesens.regular",
+       "reserve": true,
+       "prompt": "Paul, en la cocina con Mia y Tom. Tiene un error.",
+       "tokens": [
+        "Was",
+        "braucht",
+        "wir",
+        "für",
+        "das",
+        "Curry?"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "brauchen"
+       ],
+       "rule": "Esa forma es la de *er/sie* y la de *ihr*: Paul pregunta por *wir*.",
+       "dims": {
+        "person": "wir"
+       },
+       "reviewed": true,
+       "words": [
+        "brauchen"
+       ]
+      },
+      {
+       "id": "u2t1-3-tr-morgen",
+       "type": "translate",
+       "tag": "a1.satz.v2",
+       "reserve": true,
+       "from": "en",
+       "source": "Tomorrow Mia is coming.",
+       "answers": [
+        "Morgen kommt Mia.",
+        "Mia kommt morgen."
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "errors": [
+        {
+         "answer": "Morgen Mia kommt.",
+         "rule": "*Morgen* ya ocupa el primer lugar: el verbo va segundo, y el sujeto pasa atrás."
+        },
+        {
+         "answer": "Morgen ist Mia kommen.",
+         "rule": "El presente alemán va sin auxiliar: se conjuga el verbo mismo, también para hablar de mañana."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-3-tr-wohnen",
+       "type": "translate",
+       "tag": "a1.praesens.regular",
+       "reserve": true,
+       "from": "es",
+       "source": "¿Dónde viven ustedes? (en confianza)",
+       "answers": [
+        "Wo wohnt ihr?",
+        "Wo lebt ihr?"
+       ],
+       "dims": {
+        "person": "ihr"
+       },
+       "errors": [
+        {
+         "answer": "Wo wohnen ihr?",
+         "rule": "Esa forma es la de *wir* y *sie*; con *ihr* la terminación es otra."
+        },
+        {
+         "answer": "Wo wohnen Sie?",
+         "rule": "Eso es el trato formal, y acá hablás con amigos."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Angeleitet produzieren",
+     "scene": {
+      "title": "Sonntag im Park",
+      "context": "Domingo · 15:00 · sol, una guitarra desafinada y una manta demasiado chica para seis"
+     },
+     "field": "freizeit",
+     "generated": 4,
+     "exercises": [
+      {
+       "id": "u2t1-4-sit-gitarre",
+       "type": "situation",
+       "scene": {
+        "title": "Im Park",
+        "context": "15:05 · se acerca una chica con un perro"
+       },
+       "prompt": "Completá con *spielen* y *lernen*, en ese orden.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Hi! Ist das deine Gitarre?"
+        },
+        {
+         "who": "me",
+         "text": "Ja! Aber ich ___ noch nicht so gut."
+        },
+        {
+         "who": "them",
+         "text": "Das höre ich. Und dein Freund?"
+        },
+        {
+         "who": "me",
+         "text": "Paul? Er ___ seit zehn Jahren Klavier. Man hört es nicht."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.praesens.regular",
+         "answers": [
+          "spiele",
+          "spiel"
+         ],
+         "dims": {
+          "person": "ich"
+         },
+         "errors": [
+          {
+           "answer": "spielt",
+           "rule": "Esa terminación es la de *er/sie* o *ihr*: acá hablás de vos."
+          },
+          {
+           "answer": "spielen",
+           "rule": "Esa es la forma del infinitivo: con *ich* el verbo lleva su terminación."
+          }
+         ]
+        },
+        {
+         "tag": "a1.praesens.regular",
+         "answers": [
+          "lernt"
+         ],
+         "dims": {
+          "person": "er"
+         },
+         "errors": [
+          {
+           "answer": "lerne",
+           "rule": "Esa terminación es la de *ich*: acá hablás de Paul."
+          },
+          {
+           "answer": "lernen",
+           "rule": "Esa es la forma del infinitivo: el sujeto es una sola persona, Paul."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Freund",
+        "Gitarre",
+        "Spiel"
+       ]
+      },
+      {
+       "id": "u2t1-4-tf-jana",
+       "type": "transform",
+       "tag": "a1.praesens.regular",
+       "source": "Ich liebe Musik.",
+       "instruction": "Jetzt mit *Jana*.",
+       "answers": [
+        "Jana liebt Musik.",
+        "Musik liebt Jana."
+       ],
+       "dims": {
+        "person": "er"
+       },
+       "errors": [
+        {
+         "answer": "Jana liebe Musik.",
+         "rule": "Cambió el sujeto y el verbo quedó con la terminación de *ich*."
+        },
+        {
+         "answer": "Jana lieben Musik.",
+         "rule": "Jana es una sola persona: esa forma es la del plural."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Musik"
+       ]
+      },
+      {
+       "id": "u2t1-4-tf-samstag",
+       "type": "transform",
+       "tag": "a1.satz.v2",
+       "source": "Wir tanzen am Samstag.",
+       "instruction": "Beginne mit *Am Samstag*.",
+       "answers": [
+        "Am Samstag tanzen wir."
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "errors": [
+        {
+         "answer": "Am Samstag wir tanzen.",
+         "rule": "*Am Samstag* ya ocupa el primer lugar: el verbo va segundo, y el sujeto pasa atrás."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "tanzen"
+       ]
+      },
+      {
+       "id": "u2t1-4-sit-kino",
+       "type": "situation",
+       "scene": {
+        "title": "Im Park",
+        "context": "15:40 · Tom organiza la noche, con la boca llena"
+       },
+       "prompt": "Completá con *gehen* y *kommen*, en ese orden.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Leo, was macht ihr heute Abend?"
+        },
+        {
+         "who": "me",
+         "text": "Mia und ich ___ ins Kino."
+        },
+        {
+         "who": "them",
+         "text": "Cool! Welcher Film?"
+        },
+        {
+         "who": "me",
+         "text": "Ein Film aus Chile. ___ ihr auch, du und Lea?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.praesens.regular",
+         "answers": [
+          "gehen",
+          "gehn"
+         ],
+         "dims": {
+          "person": "wir"
+         },
+         "errors": [
+          {
+           "answer": "geht",
+           "rule": "*Mia und ich* somos nosotros: esa forma es la de *er/sie* o *ihr*."
+          },
+          {
+           "answer": "gehe",
+           "rule": "Esa terminación es la de *ich* solo: acá van Mia y vos."
+          }
+         ]
+        },
+        {
+         "tag": "a1.praesens.regular",
+         "answers": [
+          "Kommt"
+         ],
+         "dims": {
+          "person": "ihr"
+         },
+         "errors": [
+          {
+           "answer": "Kommen",
+           "rule": "Esa forma es la de *wir* y *sie*: le preguntás a dos personas en confianza, *ihr*."
+          },
+          {
+           "answer": "Kommst",
+           "rule": "Esa forma es la de *du*, para una sola persona: acá son Tom y Lea."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Chile",
+        "gehen",
+        "Kino",
+        "Film"
+       ]
+      },
+      {
+       "id": "u2t1-4-tf-du",
+       "type": "transform",
+       "tag": "a1.praesens.regular",
+       "source": "Ich arbeite am Sonntag nie.",
+       "instruction": "Jetzt mit *du*.",
+       "answers": [
+        "Du arbeitest am Sonntag nie.",
+        "Am Sonntag arbeitest du nie.",
+        "Du arbeitest nie am Sonntag."
+       ],
+       "dims": {
+        "person": "du"
+       },
+       "errors": [
+        {
+         "answer": "Du arbeitst am Sonntag nie.",
+         "rule": "La raíz termina en *-t*: hace falta una vocal en el medio para que se oiga la terminación."
+        },
+        {
+         "answer": "Du arbeite am Sonntag nie.",
+         "rule": "Cambió el sujeto y el verbo quedó con la terminación de *ich*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-4-gap-besuchen",
+       "type": "gap",
+       "tag": "a1.praesens.regular",
+       "context": "Lea explica por qué se va temprano. (Verb: *besuchen*)",
+       "text": "Heute Abend ___ wir meine Schwester.",
+       "answers": [
+        "besuchen"
+       ],
+       "dims": {
+        "person": "wir"
+       },
+       "errors": [
+        {
+         "answer": "besucht",
+         "rule": "Esa forma es la de *er/sie* o *ihr*: el sujeto es *wir*, aunque esté después del verbo."
+        },
+        {
+         "answer": "besuche",
+         "rule": "Esa terminación es la de *ich*: el sujeto es *wir*, aunque esté después del verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Schwester",
+        "besuchen"
+       ]
+      },
+      {
+       "id": "u2t1-4-tf-buch",
+       "type": "transform",
+       "tag": "a1.satz.v2",
+       "source": "Akira kauft jeden Monat ein Buch.",
+       "instruction": "Beginne mit *Jeden Monat*.",
+       "answers": [
+        "Jeden Monat kauft Akira ein Buch."
+       ],
+       "dims": {
+        "first": "zeit"
+       },
+       "errors": [
+        {
+         "answer": "Jeden Monat Akira kauft ein Buch.",
+         "rule": "*Jeden Monat* es un solo bloque y ya ocupa el primer lugar: el verbo va segundo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Buch"
+       ]
+      },
+      {
+       "id": "u2t1-4-sit-reisen",
+       "type": "situation",
+       "scene": {
+        "title": "Im Park",
+        "context": "16:20 · Akira cuenta sus vacaciones con un mapa de papel"
+       },
+       "prompt": "Completá con *reisen* y *heißen*, en ese orden.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Im Sommer fahre ich nach Wien."
+        },
+        {
+         "who": "me",
+         "text": "Super! ___ du allein?"
+        },
+        {
+         "who": "them",
+         "text": "Nein, mit meinem Bruder."
+        },
+        {
+         "who": "me",
+         "text": "Und wie ___ dein Bruder?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.praesens.regular",
+         "answers": [
+          "Reist"
+         ],
+         "dims": {
+          "person": "du"
+         },
+         "errors": [
+          {
+           "answer": "Reisst",
+           "rule": "La raíz ya termina en *-s*: la terminación de *du* no suma otra."
+          },
+          {
+           "answer": "Reisen",
+           "rule": "Esa es la forma del infinitivo: con *du* el verbo lleva su terminación."
+          }
+         ]
+        },
+        {
+         "tag": "a1.praesens.regular",
+         "answers": [
+          "heißt"
+         ],
+         "dims": {
+          "person": "er"
+         },
+         "errors": [
+          {
+           "answer": "heiße",
+           "rule": "Esa terminación es la de *ich*: preguntás por el hermano."
+          },
+          {
+           "answer": "heißen",
+           "rule": "Esa es la forma del infinitivo: el hermano es uno solo."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Bruder"
+       ]
+      },
+      {
+       "id": "u2t1-4-sit-hund",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Im Park",
+        "context": "16:45 · el perro de la chica se comió la última salchicha"
+       },
+       "prompt": "Completá con *machen* y *trinken*, en ese orden.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Oh nein, Bruno! Sorry!"
+        },
+        {
+         "who": "me",
+         "text": "Kein Problem. Was ___ ihr jetzt, du und Bruno?"
+        },
+        {
+         "who": "them",
+         "text": "Wir gehen nach Hause. Und ihr?"
+        },
+        {
+         "who": "me",
+         "text": "Wir bleiben hier und ___ noch einen Kaffee."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.praesens.regular",
+         "answers": [
+          "macht"
+         ],
+         "dims": {
+          "person": "ihr"
+         },
+         "errors": [
+          {
+           "answer": "machen",
+           "rule": "Esa forma es la de *wir* y *sie*: con *ihr* la terminación es otra."
+          },
+          {
+           "answer": "machst",
+           "rule": "Esa forma es la de *du*: acá preguntás por dos (uno es un perro, pero cuenta)."
+          }
+         ]
+        },
+        {
+         "tag": "a1.praesens.regular",
+         "answers": [
+          "trinken"
+         ],
+         "dims": {
+          "person": "wir"
+         },
+         "errors": [
+          {
+           "answer": "trinkt",
+           "rule": "El sujeto sigue siendo *wir*, aunque no se repita después de *und*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "trinken",
+        "gehen",
+        "bleiben"
+       ]
+      },
+      {
+       "id": "u2t1-4-tf-park",
+       "type": "transform",
+       "tag": "a1.satz.v2",
+       "reserve": true,
+       "source": "Die Kinder spielen im Park.",
+       "instruction": "Beginne mit *Im Park*.",
+       "answers": [
+        "Im Park spielen die Kinder."
+       ],
+       "dims": {
+        "first": "ort"
+       },
+       "errors": [
+        {
+         "answer": "Im Park die Kinder spielen.",
+         "rule": "*Im Park* ya ocupa el primer lugar: el verbo va segundo, y el sujeto pasa atrás."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kind",
+        "Park",
+        "spielen"
+       ]
+      },
+      {
+       "id": "u2t1-4-gap-hoeren",
+       "type": "gap",
+       "tag": "a1.praesens.regular",
+       "reserve": true,
+       "context": "Paul no contesta el teléfono. (Verb: *hören*)",
+       "text": "Paul ___ schon wieder Musik.",
+       "answers": [
+        "hört"
+       ],
+       "dims": {
+        "person": "er"
+       },
+       "errors": [
+        {
+         "answer": "höre",
+         "rule": "Esa terminación es la de *ich*: el sujeto es Paul."
+        },
+        {
+         "answer": "hören",
+         "rule": "Esa es la forma del infinitivo: el sujeto es una sola persona."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "hören",
+        "Musik"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Freies Schreiben",
+     "scene": {
+      "title": "Tandempartner gesucht",
+      "context": "Lunes · 21:00 · Frau Sommer pasó una web para practicar con alemanes; tu perfil sigue en blanco"
+     },
+     "exercises": [
+      {
+       "id": "u2t1-5-wg-profil",
+       "type": "writing-guided",
+       "topic": "a1.u2.t1",
+       "prompt": "Escribí tu perfil para la web de tándem: dónde vivís, qué hacés (trabajo o estudio) y qué te gusta hacer.",
+       "constraints": [
+        "Al menos 4 verbos distintos en presente.",
+        "Una oración que empiece con una palabra de tiempo (*am Wochenende*, *heute*, *abends*…).",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Para 'me gusta': verbo + *gern*. *Ich tanze gern.*",
+        "Si empezás con el tiempo, el verbo va enseguida y *ich* pasa atrás: *Am Wochenende koche ich.*"
+       ],
+       "checklist": [
+        "Dije dónde vivo, qué hago y qué me gusta.",
+        "En cada oración el verbo está en el segundo lugar.",
+        "Cada verbo tiene la terminación de su sujeto."
+       ],
+       "model": "Hallo! Ich heiße Leo und wohne in Leipzig. Ich lerne seit zwei Monaten Deutsch. Am Wochenende koche ich gern für Freunde. Abends höre ich Musik oder spiele Gitarre. Suchst du auch einen Tandempartner?",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-5-wg-woche",
+       "type": "writing-guided",
+       "topic": "a1.u2.t1",
+       "prompt": "Tu nuevo tándem, Nina, pregunta cómo es una semana en tu casa. Contale qué hace cada uno y qué día.",
+       "constraints": [
+        "Al menos 3 personas distintas como sujeto (vos, Jana, Paul, *wir*…).",
+        "Al menos 3 días; dos oraciones tienen que empezar con el día."
+       ],
+       "tips": [
+        "Los días van con *am*: *am Montag*, *am Dienstag*, *am Mittwoch*, *am Donnerstag*, *am Freitag*, *am Samstag*, *am Sonntag*.",
+        "*Jana und ich* son *wir*; *Jana und Paul* son *sie*."
+       ],
+       "checklist": [
+        "Se entiende quién hace qué y cuándo.",
+        "En las oraciones que empiezan con el día, el sujeto está después del verbo.",
+        "Revisé la terminación de cada verbo."
+       ],
+       "model": "Hallo Nina! Am Montag kocht Jana für alle. Am Mittwoch putzt Paul das Bad, und ich kaufe Brot und Milch. Jana und Paul arbeiten am Freitag bis sechs. Am Sonntag machen wir nichts. Und was macht ihr am Wochenende?",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t1-5-wf-freund",
+       "type": "writing-free",
+       "topic": "a1.u2.t1",
+       "prompt": "Presentale a Nina a una persona que te caiga bien (real o inventada): de dónde es, dónde vive, qué hace y por qué es especial.",
+       "tips": [
+        "Todo en tercera persona: *er* o *sie*, y el verbo con su terminación.",
+        "Variá el comienzo: no todas las oraciones tienen que empezar con *er* o *sie*."
+       ],
+       "checklist": [
+        "Conté de dónde es, dónde vive y qué hace.",
+        "Al menos una oración empieza con algo que no es el sujeto.",
+        "Revisé la terminación de cada verbo."
+       ],
+       "model": "Mein Freund Akira kommt aus Japan. Jetzt wohnt er in Leipzig und arbeitet in einem Hotel. Jeden Morgen lernt er zehn Wörter. Am Abend kocht er oft für Freunde. Er kommt immer pünktlich, und das ist hier sehr praktisch!",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a1.u2.t2",
+   "tags": [
+    "a1.praesens.irregular"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Algunos verbos muy usados cambian la vocal de la raíz, pero solo en dos lugares: *du* y *er/sie/es*. *Ich fahre, du fährst, er fährt, wir fahren.*",
+     "Hay tres cambios: *a → ä* (*fahren, schlafen, tragen, laufen*), *e → i* (*geben, helfen, essen, sprechen*) y *e → ie* (*sehen, lesen*).",
+     "Las terminaciones son las de siempre. Lo único nuevo es la vocal.",
+     "La trampa es *ihr*: termina en *-t* como *er*, pero no cambia la vocal. *Er fährt*, pero *ihr fahrt*.",
+     "*nehmen* cambia también las consonantes: *du nimmst, er nimmt*. Y *wissen* (saber) es un caso aparte: *ich weiß, du weißt, er weiß, wir wissen*."
+    ],
+    "table": {
+     "head": [
+      "Persona",
+      "fahren (a → ä)",
+      "helfen (e → i)",
+      "lesen (e → ie)",
+      "nehmen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "fahre",
+       "helfe",
+       "lese",
+       "nehme"
+      ],
+      [
+       "du",
+       "f*ä*hrst",
+       "h*i*lfst",
+       "l*ie*st",
+       "n*imm*st"
+      ],
+      [
+       "er · sie · es",
+       "f*ä*hrt",
+       "h*i*lft",
+       "l*ie*st",
+       "n*imm*t"
+      ],
+      [
+       "wir",
+       "fahren",
+       "helfen",
+       "lesen",
+       "nehmen"
+      ],
+      [
+       "ihr",
+       "fahrt",
+       "helft",
+       "lest",
+       "nehmt"
+      ],
+      [
+       "sie · Sie",
+       "fahren",
+       "helfen",
+       "lesen",
+       "nehmen"
+      ]
+     ]
+    },
+    "more": [
+     "El español hace lo mismo y nadie se queja: *dormir → duermo, duerme*, pero *dormimos*; *pedir → pido, pide*, pero *pedimos*. Cambia la vocal en unas personas y en otras no. El alemán solo eligió otras personas.",
+     "Por qué cambia. Hace más de mil años las terminaciones de *du* y *er* tenían una *i* (*-is*, *-it*). Esa *i* contagió a la vocal de la raíz y la tiró para arriba: *a* pasó a *ä*, y *e* a *i*. Después la *i* de la terminación desapareció, pero la huella quedó.",
+     "Por qué *ihr* se salva: su terminación nunca tuvo esa *i*. No es un capricho: donde no hubo contagio, no hay cambio.",
+     "¿Qué verbos? No se puede adivinar mirando el infinitivo: *machen* y *kaufen* tienen *a* y son regulares; *leben* y *gehen* tienen *e* y también. Pero la lista de los que cambian es corta y son verbos de todos los días. Conviene aprender el infinitivo junto con la forma de *er*: *fahren, er fährt*.",
+     "*sehen* y *lesen* llevan *ie* porque su *e* es larga: la vocal nueva también es larga, y *ie* es la forma alemana de escribir una *i* larga. En *helfen* o *essen* la *e* es corta, y queda *i* sola.",
+     "Con *lesen* y *essen*, *du* y *er* suenan igual: *du liest, er liest*; *du isst, er isst*. La raíz ya termina en *s*, y la *-s-* de *-st* no se suma.",
+     "*fahren* es 'ir' en algo con ruedas (o en barco); *gehen* es 'ir' a pie. *Ich gehe nach Berlin* desde Leipzig son 190 kilómetros caminando.",
+     "*laufen* cambia *au → äu* y suena 'oi': *er läuft*. Quiere decir correr, y en la conversación también caminar."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Entdecken",
+     "scene": {
+      "title": "Im Zug nach Berlin",
+      "context": "Sábado · 7:12 · vagón 9, asiento 42, y una abuela con doce sándwiches en papel aluminio"
+     },
+     "exercises": [
+      {
+       "id": "u2t2-1-det-fahren",
+       "type": "detective",
+       "tag": "a1.praesens.irregular",
+       "sentences": [
+        {
+         "de": "Ich fahre heute nach Berlin.",
+         "highlight": "fahre"
+        },
+        {
+         "de": "Du fährst auch nach Berlin?",
+         "highlight": "fährst"
+        },
+        {
+         "de": "Oma Hilde fährt jeden Monat hin.",
+         "highlight": "fährt"
+        },
+        {
+         "de": "Wir fahren zusammen.",
+         "highlight": "fahren"
+        },
+        {
+         "de": "Fahrt ihr auch zurück?",
+         "highlight": "Fahrt"
+        },
+        {
+         "de": "Tom und Lea fahren mit dem Bus.",
+         "highlight": "fahren"
+        }
+       ],
+       "rules": [
+        {
+         "text": "La vocal de la raíz cambia solo con *du* y con *er/sie/es*.",
+         "correct": true
+        },
+        {
+         "text": "La vocal de la raíz cambia en todo el singular, también con *ich*."
+        },
+        {
+         "text": "La vocal cambia siempre que la terminación es *-t*."
+        },
+        {
+         "text": "La vocal cambia en las preguntas."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Mia ___ im Zug immer. (schlafen)",
+         "answers": [
+          "schläft"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "schlafen"
+         }
+        },
+        {
+         "text": "Ich ___ im Zug nie. (schlafen)",
+         "answers": [
+          "schlafe"
+         ],
+         "dims": {
+          "person": "ich",
+          "verb": "schlafen"
+         }
+        },
+        {
+         "text": "Du ___ ja vier Koffer! (tragen)",
+         "answers": [
+          "trägst"
+         ],
+         "dims": {
+          "person": "du",
+          "verb": "tragen"
+         }
+        }
+       ],
+       "curiosities": [
+        "*fahren* es pariente del inglés *fare*, que hoy es 'tarifa de transporte': lo que pagás para ir."
+       ],
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "schlafen",
+        "Zug",
+        "Bus",
+        "fahren",
+        "tragen",
+        "Oma"
+       ]
+      },
+      {
+       "id": "u2t2-1-ch-essen",
+       "type": "choice",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Oma Hilde te mira el sándwich a medio terminar. Contale a Mia lo que pasa: 'Oma Hilde ya va por el tercero'.",
+       "options": [
+        {
+         "text": "Oma Hilde isst schon das dritte Brot.",
+         "correct": true
+        },
+        {
+         "text": "Oma Hilde esst schon das dritte Brot.",
+         "rule": "La terminación está bien, pero *essen* es de los que cambian la vocal con *er/sie/es*."
+        },
+        {
+         "text": "Oma Hilde essen schon das dritte Brot.",
+         "rule": "Esa es la forma del infinitivo: el sujeto es una sola persona."
+        }
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "essen"
+       },
+       "reviewed": true,
+       "words": [
+        "Brot",
+        "essen",
+        "Oma"
+       ]
+      },
+      {
+       "id": "u2t2-1-det-e",
+       "type": "detective",
+       "tag": "a1.praesens.irregular",
+       "sentences": [
+        {
+         "de": "Ich lese die Zeitung.",
+         "highlight": "lese"
+        },
+        {
+         "de": "Mia liest ein Buch.",
+         "highlight": "liest"
+        },
+        {
+         "de": "Ich helfe Oma Hilde.",
+         "highlight": "helfe"
+        },
+        {
+         "de": "Herr Wolf hilft ihr auch.",
+         "highlight": "hilft"
+        },
+        {
+         "de": "Ich gebe dir ein Brot.",
+         "highlight": "gebe"
+        },
+        {
+         "de": "Du gibst mir noch eins?",
+         "highlight": "gibst"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En estos verbos la *e* de la raíz pasa a *i* o *ie* con *du* y *er/sie/es*.",
+         "correct": true
+        },
+        {
+         "text": "En estos verbos la *e* pasa a *i* cuando el objeto es una persona."
+        },
+        {
+         "text": "Todos los verbos con *e* cambian a *i* en singular."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Oma Hilde ___ sehr schnell. (sprechen)",
+         "answers": [
+          "spricht"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "sprechen"
+         }
+        },
+        {
+         "text": "Du ___ immer dein Handy! (vergessen)",
+         "answers": [
+          "vergisst"
+         ],
+         "dims": {
+          "person": "du",
+          "verb": "vergessen"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Brot",
+        "Zeitung",
+        "sprechen",
+        "Buch",
+        "vergessen",
+        "Oma"
+       ]
+      },
+      {
+       "id": "u2t2-1-ch-ihr",
+       "type": "choice",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Tom y Lea mandan una foto desde el micro, con los ojos cerrados. Preguntales si duermen.",
+       "options": [
+        {
+         "text": "Schlaft ihr?",
+         "correct": true
+        },
+        {
+         "text": "Schläft ihr?",
+         "rule": "La terminación es la misma que la de *er*, pero con *ihr* la vocal de la raíz no cambia."
+        },
+        {
+         "text": "Schlafen ihr?",
+         "rule": "Esa forma es la de *wir* y *sie*; con *ihr* la terminación es otra."
+        }
+       ],
+       "dims": {
+        "person": "ihr",
+        "verb": "schlafen"
+       },
+       "reviewed": true,
+       "words": [
+        "schlafen"
+       ]
+      },
+      {
+       "id": "u2t2-1-ch-sehen",
+       "type": "choice",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Por la ventanilla pasa la torre de televisión. Preguntale a Mia si la ve.",
+       "options": [
+        {
+         "text": "Siehst du den Fernsehturm?",
+         "correct": true
+        },
+        {
+         "text": "Sehst du den Fernsehturm?",
+         "rule": "*sehen* es de los que cambian la vocal con *du*."
+        },
+        {
+         "text": "Sieht du den Fernsehturm?",
+         "rule": "La vocal está bien, pero esa terminación es la de *er/sie/es*."
+        }
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "sehen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-1-det-nehmen",
+       "type": "detective",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "sentences": [
+        {
+         "de": "Ich nehme den Bus.",
+         "highlight": "nehme"
+        },
+        {
+         "de": "Tom nimmt ein Taxi.",
+         "highlight": "nimmt"
+        },
+        {
+         "de": "Ich laufe zum Bahnhof.",
+         "highlight": "laufe"
+        },
+        {
+         "de": "Lea läuft auch.",
+         "highlight": "läuft"
+        },
+        {
+         "de": "Nehmt ihr den Zug um neun?",
+         "highlight": "Nehmt"
+        },
+        {
+         "de": "Lauft ihr immer so langsam?",
+         "highlight": "Lauft"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*er* y *ihr* comparten la terminación, pero la raíz cambia solo con *er*.",
+         "correct": true
+        },
+        {
+         "text": "*er* y *ihr* tienen siempre la misma forma."
+        },
+        {
+         "text": "La raíz cambia solo en los verbos de transporte."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Paul ___ immer den letzten Bus. (nehmen)",
+         "answers": [
+          "nimmt"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "nehmen"
+         }
+        },
+        {
+         "text": "Ihr ___ viel zu schnell! (laufen)",
+         "answers": [
+          "lauft"
+         ],
+         "dims": {
+          "person": "ihr",
+          "verb": "laufen"
+         }
+        },
+        {
+         "text": "Du ___ jeden Tag fünf Kilometer? (laufen)",
+         "answers": [
+          "läufst"
+         ],
+         "dims": {
+          "person": "du",
+          "verb": "laufen"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "nehmen",
+        "Zug",
+        "Bus",
+        "Bahnhof",
+        "laufen"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Erkennen",
+     "scene": {
+      "title": "Am Hauptbahnhof",
+      "context": "Sábado · 8:40 · cuatro niveles, cien carteles y Paul que 'ya está llegando' desde hace una hora"
+     },
+     "exercises": [
+      {
+       "id": "u2t2-2-se-fahren",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Mensaje de Mia desde el andén equivocado. Tiene un error.",
+       "tokens": [
+        "Der",
+        "Bus",
+        "fahrt",
+        "in",
+        "fünf",
+        "Minuten!"
+       ],
+       "wrong": 2,
+       "corrections": [
+        "fährt"
+       ],
+       "rule": "*fahren* cambia la vocal de la raíz con *er/sie/es*; así como está, es la forma de *ihr*.",
+       "dims": {
+        "person": "er",
+        "verb": "fahren"
+       },
+       "reviewed": true,
+       "words": [
+        "Bus"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-zug",
+       "type": "order",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Paul por fin avisa cómo viene. Contáselo a los demás.",
+       "chunks": [
+        "nimmt",
+        "den Zug",
+        "Paul",
+        "um neun"
+       ],
+       "answers": [
+        [
+         "Paul",
+         "nimmt",
+         "den Zug",
+         "um neun"
+        ],
+        [
+         "den Zug",
+         "um neun",
+         "nimmt",
+         "Paul"
+        ],
+        [
+         "um neun",
+         "nimmt",
+         "Paul",
+         "den Zug"
+        ],
+        [
+         "Paul",
+         "nimmt",
+         "um neun",
+         "den Zug"
+        ],
+        [
+         "den Zug",
+         "nimmt",
+         "Paul",
+         "um neun"
+        ]
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "nehmen"
+       },
+       "reviewed": true,
+       "words": [
+        "Zug"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-lesen",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Lea se queja de Tom. Tiene un error.",
+       "tokens": [
+        "Tom",
+        "lest",
+        "die",
+        "Karte",
+        "falsch."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "liest"
+       ],
+       "rule": "*lesen* cambia la vocal de la raíz con *er/sie/es*; así como está, es la forma de *ihr*.",
+       "dims": {
+        "person": "er",
+        "verb": "lesen"
+       },
+       "reviewed": true,
+       "words": [
+        "Karte"
+       ]
+      },
+      {
+       "id": "u2t2-2-ch-helfen",
+       "type": "choice",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Oma Hilde no puede con la valija y Tom mira el celular. Dale una indirecta: '¿La ayudás?'",
+       "options": [
+        {
+         "text": "Hilfst du ihr?",
+         "correct": true
+        },
+        {
+         "text": "Helfst du ihr?",
+         "rule": "*helfen* es de los que cambian la vocal con *du*."
+        },
+        {
+         "text": "Hilft du ihr?",
+         "rule": "La vocal está bien, pero esa terminación es la de *er/sie/es*."
+        }
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "helfen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-2-se-wir",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Mia propone un plan. Tiene un error.",
+       "tokens": [
+        "Wir",
+        "läufen",
+        "zum",
+        "Hotel,",
+        "das",
+        "ist",
+        "nicht",
+        "weit."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "laufen"
+       ],
+       "rule": "La vocal cambia solo con *du* y *er/sie/es*: con *wir* queda la del infinitivo.",
+       "dims": {
+        "person": "wir",
+        "verb": "laufen"
+       },
+       "reviewed": true,
+       "words": [
+        "laufen",
+        "Hotel"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-du",
+       "type": "order",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Tom se tomó tres cafés. Preguntale qué come.",
+       "chunks": [
+        "du",
+        "was",
+        "isst"
+       ],
+       "answers": [
+        [
+         "was",
+         "isst",
+         "du"
+        ]
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "essen"
+       },
+       "curiosities": [
+        "*du isst* (comés) y *er ist* (él es) suenan igual. De ahí el chiste alemán *Man ist, was man isst*: uno es lo que come."
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-2-se-sprechen",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Paul, impresionado por un cartel. Tiene un error.",
+       "tokens": [
+        "Du",
+        "sprechst",
+        "Spanisch",
+        "und",
+        "Deutsch,",
+        "wow!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "sprichst"
+       ],
+       "rule": "*sprechen* cambia la vocal de la raíz con *du*.",
+       "dims": {
+        "person": "du",
+        "verb": "sprechen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-2-ch-vergessen",
+       "type": "choice",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Paul llegó, sin mochila. Contale a Jana: 'Paul se olvida de todo'.",
+       "options": [
+        {
+         "text": "Paul vergisst alles.",
+         "correct": true
+        },
+        {
+         "text": "Paul vergesst alles.",
+         "rule": "*vergessen* es de los que cambian la vocal con *er/sie/es*; así es la forma de *ihr*."
+        },
+        {
+         "text": "Paul vergessen alles.",
+         "rule": "Esa es la forma del infinitivo: el sujeto es una sola persona."
+        }
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "vergessen"
+       },
+       "reviewed": true,
+       "words": [
+        "vergessen"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-ihr",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Herr Wolf, el guarda, a vos y a Mia. Tiene un error.",
+       "tokens": [
+        "Hallo,",
+        "ihr",
+        "zwei!",
+        "Trefft",
+        "ihr",
+        "hier",
+        "Freunde,",
+        "oder",
+        "fährt",
+        "ihr",
+        "allein?"
+       ],
+       "wrong": 8,
+       "corrections": [
+        "fahrt"
+       ],
+       "rule": "Con *ihr* la vocal de la raíz no cambia; así como está, es la forma de *er/sie/es*.",
+       "dims": {
+        "person": "ihr",
+        "verb": "fahren"
+       },
+       "reviewed": true,
+       "words": [
+        "Freund"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-oma",
+       "type": "order",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Contá qué hace Oma Hilde con los sándwiches que sobran. Empezá por ella.",
+       "chunks": [
+        "dem Hund",
+        "gibt",
+        "Oma Hilde",
+        "ein Brot"
+       ],
+       "answers": [
+        [
+         "Oma Hilde",
+         "gibt",
+         "dem Hund",
+         "ein Brot"
+        ]
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "geben"
+       },
+       "reviewed": true,
+       "words": [
+        "Brot",
+        "Oma",
+        "Hund"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-ich",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Tu mensaje para Jana. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "siehe",
+        "Paul!",
+        "Er",
+        "läuft",
+        "in",
+        "die",
+        "falsche",
+        "Richtung."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "sehe"
+       ],
+       "rule": "La vocal cambia solo con *du* y *er/sie/es*: con *ich* queda la del infinitivo.",
+       "dims": {
+        "person": "ich",
+        "verb": "sehen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-2-ord-ihr",
+       "type": "order",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Preguntales a Tom y a Lea dónde se encuentran con Mia.",
+       "chunks": [
+        "ihr",
+        "trefft",
+        "wo",
+        "Mia"
+       ],
+       "answers": [
+        [
+         "wo",
+         "trefft",
+         "ihr",
+         "Mia"
+        ]
+       ],
+       "dims": {
+        "person": "ihr",
+        "verb": "treffen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-2-ch-tragen",
+       "type": "choice",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Mia lleva su mochila, la tuya y la de Tom. ¿Cómo lo contás?",
+       "options": [
+        {
+         "text": "Mia trägt drei Rucksäcke.",
+         "correct": true
+        },
+        {
+         "text": "Mia tragt drei Rucksäcke.",
+         "rule": "*tragen* es de los que cambian la vocal con *er/sie/es*; así es la forma de *ihr*."
+        },
+        {
+         "text": "Mia trägst drei Rucksäcke.",
+         "rule": "La vocal está bien, pero esa terminación es la de *du*."
+        }
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "tragen"
+       },
+       "reviewed": true,
+       "words": [
+        "Rucksack"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-nehmen",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Consejo de Oma Hilde para Mia. Tiene un error.",
+       "tokens": [
+        "Kind,",
+        "du",
+        "nehmst",
+        "besser",
+        "die",
+        "U-Bahn."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "nimmst"
+       ],
+       "rule": "*nehmen* cambia la raíz con *du*, y no solo la vocal.",
+       "dims": {
+        "person": "du",
+        "verb": "nehmen"
+       },
+       "reviewed": true,
+       "words": [
+        "Kind"
+       ]
+      },
+      {
+       "id": "u2t2-2-ord-schlafen",
+       "type": "order",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "prompt": "Preguntale a Herr Wolf dónde duerme Paul (se quedó en algún vagón).",
+       "chunks": [
+        "Paul",
+        "schläft",
+        "wo"
+       ],
+       "answers": [
+        [
+         "wo",
+         "schläft",
+         "Paul"
+        ]
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "schlafen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-2-ord-treffen",
+       "type": "order",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "prompt": "Mia tiene planes para la noche. Empezá por *heute Abend*.",
+       "chunks": [
+        "Mia",
+        "trifft",
+        "heute Abend",
+        "Freunde"
+       ],
+       "answers": [
+        [
+         "heute Abend",
+         "trifft",
+         "Mia",
+         "Freunde"
+        ]
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "treffen"
+       },
+       "reviewed": true,
+       "words": [
+        "Freund"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-geben",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "prompt": "Cartel hecho a mano en un kiosco de la estación. Tiene un error.",
+       "tokens": [
+        "Heute",
+        "gebt",
+        "es",
+        "Suppe!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "gibt"
+       ],
+       "rule": "*geben* cambia la vocal de la raíz con *er/sie/es*: el sujeto acá es *es*.",
+       "dims": {
+        "person": "er",
+        "verb": "geben"
+       },
+       "curiosities": [
+        "*es gibt* (hay) es, literalmente, 'ello da'. Por eso lo que hay va en *Akkusativ*: es lo dado."
+       ],
+       "reviewed": true,
+       "words": [
+        "Suppe"
+       ]
+      },
+      {
+       "id": "u2t2-2-se-sie-pl",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "prompt": "Tom comenta la escena del bar de la estación. Tiene un error.",
+       "tokens": [
+        "Lea",
+        "und",
+        "Mia",
+        "isst",
+        "schon",
+        "wieder",
+        "Pommes."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "essen"
+       ],
+       "rule": "*Lea und Mia* son dos: con el plural la vocal de la raíz no cambia.",
+       "dims": {
+        "person": "sie",
+        "verb": "essen"
+       },
+       "reviewed": true,
+       "words": [
+        "essen"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Im Kontext anwenden",
+     "scene": {
+      "title": "Leas Reiseblog",
+      "context": "Domingo · 10:20 · Lea publicó la crónica del viaje antes del desayuno; nadie le pidió permiso a nadie"
+     },
+     "exercises": [
+      {
+       "id": "u2t2-3-read-blog",
+       "type": "reading",
+       "title": "Vier Freunde in Berlin",
+       "text": "Wir sind in Berlin! Das Hotel ist klein, aber gut. Tom schläft bis zehn und sieht deshalb nur die halbe Stadt. Mia läuft jeden Morgen durch den Park und trifft dort Hunde. Sie kennt schon alle Namen. Leo spricht mit allen Leuten Deutsch, auch mit den Touristen. Und Paul? Paul vergisst alles: Heute trägt er Schuhe von Tom, denn seine Schuhe sind noch im Zug. Am Abend essen wir zusammen Pizza. Danach fährt Paul zum Bahnhof und sucht seine Schuhe.\n",
+       "questions": [
+        {
+         "tag": "a1.praesens.irregular",
+         "prompt": "Wie lange schläft Tom?",
+         "answers": [
+          "Bis zehn",
+          "Bis zehn Uhr",
+          "Bis 10",
+          "Bis 10 Uhr",
+          "Er schläft bis zehn",
+          "Er schläft bis zehn Uhr",
+          "Tom schläft bis zehn",
+          "Tom schläft bis zehn Uhr",
+          "Er schläft bis 10",
+          "Er schläft bis 10 Uhr",
+          "Tom schläft bis 10",
+          "Tom schläft bis 10 Uhr"
+         ],
+         "errors": [
+          {
+           "answer": "Er schlaft bis zehn",
+           "rule": "*schlafen* cambia la vocal de la raíz con *er/sie/es*."
+          }
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "schlafen"
+         }
+        },
+        {
+         "tag": "a1.praesens.irregular",
+         "prompt": "Wo läuft Mia?",
+         "options": [
+          {
+           "text": "Sie läuft durch den Park.",
+           "correct": true
+          },
+          {
+           "text": "Sie lauft durch den Park.",
+           "rule": "*laufen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+          },
+          {
+           "text": "Sie läuft zum Bahnhof.",
+           "rule": "El verbo está bien, pero el blog dice otra cosa: al Bahnhof va otra persona."
+          }
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "laufen"
+         }
+        },
+        {
+         "tag": "a1.praesens.irregular",
+         "prompt": "Was vergisst Paul?",
+         "answers": [
+          "Alles",
+          "Er vergisst alles",
+          "Paul vergisst alles",
+          "Seine Schuhe",
+          "Die Schuhe",
+          "Er vergisst seine Schuhe",
+          "Paul vergisst seine Schuhe",
+          "Er vergisst die Schuhe",
+          "Paul vergisst die Schuhe",
+          "Schuhe",
+          "Alles vergisst er",
+          "Alles vergisst Paul"
+         ],
+         "errors": [
+          {
+           "answer": "Er vergesst alles",
+           "rule": "*vergessen* cambia la vocal de la raíz con *er/sie/es*."
+          },
+          {
+           "answer": "Er vergesst seine Schuhe",
+           "rule": "*vergessen* cambia la vocal de la raíz con *er/sie/es*."
+          }
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "vergessen"
+         }
+        },
+        {
+         "tag": "a1.praesens.irregular",
+         "prompt": "Was macht Paul nach dem Essen?",
+         "options": [
+          {
+           "text": "Er fährt zum Bahnhof.",
+           "correct": true
+          },
+          {
+           "text": "Er fahrt zum Bahnhof.",
+           "rule": "*fahren* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+          },
+          {
+           "text": "Er liest ein Buch.",
+           "rule": "El verbo está bien, pero el blog dice otra cosa: releé la última oración."
+          }
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "fahren"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Uhr",
+        "Name",
+        "Stadt",
+        "essen",
+        "Buch",
+        "Park",
+        "Zug",
+        "Bahnhof",
+        "Schuh",
+        "Hund",
+        "Hotel"
+       ]
+      },
+      {
+       "id": "u2t2-3-tr-lesen",
+       "type": "translate",
+       "tag": "a1.praesens.irregular",
+       "from": "es",
+       "source": "Mia lee un libro.",
+       "answers": [
+        "Mia liest ein Buch.",
+        "Ein Buch liest Mia.",
+        "Mia liest gerade ein Buch."
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "lesen"
+       },
+       "errors": [
+        {
+         "answer": "Mia lest ein Buch.",
+         "rule": "*lesen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+        },
+        {
+         "answer": "Mia lesen ein Buch.",
+         "rule": "Esa es la forma del infinitivo: el sujeto es una sola persona."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Buch"
+       ]
+      },
+      {
+       "id": "u2t2-3-se-kommentar",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Comentario de Tom en el blog. Tiene un error.",
+       "tokens": [
+        "Lüge!",
+        "Ich",
+        "schläfe",
+        "nur",
+        "bis",
+        "neun."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "schlafe"
+       ],
+       "rule": "La vocal cambia solo con *du* y *er/sie/es*: con *ich* queda la del infinitivo.",
+       "dims": {
+        "person": "ich",
+        "verb": "schlafen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-3-tr-sprechen",
+       "type": "translate",
+       "tag": "a1.praesens.irregular",
+       "from": "en",
+       "source": "Do you speak German? (informal, one person)",
+       "answers": [
+        "Sprichst du Deutsch?"
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "sprechen"
+       },
+       "errors": [
+        {
+         "answer": "Sprechst du Deutsch?",
+         "rule": "*sprechen* cambia la vocal de la raíz con *du*."
+        },
+        {
+         "answer": "Tust du Deutsch sprechen?",
+         "rule": "El alemán estándar no usa un auxiliar como *do*: el verbo mismo abre la pregunta."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-3-se-jana",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Jana comenta desde casa. Tiene un error.",
+       "tokens": [
+        "Paul,",
+        "du",
+        "vergesst",
+        "sogar",
+        "deinen",
+        "Kopf!"
+       ],
+       "wrong": 2,
+       "corrections": [
+        "vergisst"
+       ],
+       "rule": "*vergessen* cambia la vocal de la raíz con *du*.",
+       "dims": {
+        "person": "du",
+        "verb": "vergessen"
+       },
+       "reviewed": true,
+       "words": [
+        "Kopf"
+       ]
+      },
+      {
+       "id": "u2t2-3-tr-bus",
+       "type": "translate",
+       "tag": "a1.praesens.irregular",
+       "from": "es",
+       "source": "Él se toma el colectivo.",
+       "answers": [
+        "Er nimmt den Bus.",
+        "Den Bus nimmt er."
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "nehmen"
+       },
+       "errors": [
+        {
+         "answer": "Er nehmt den Bus.",
+         "rule": "*nehmen* cambia la raíz con *er/sie/es*, y no solo la vocal."
+        },
+        {
+         "answer": "Er trinkt den Bus.",
+         "rule": "Eso es bebérselo: para usar un transporte, el alemán dice 'agarrar', no 'beber'."
+        },
+        {
+         "answer": "Er nimmt der Bus.",
+         "rule": "El verbo está bien; el colectivo es el objeto directo y va en *Akkusativ*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Bus"
+       ]
+      },
+      {
+       "id": "u2t2-3-se-hotel",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Mensaje de la recepción del hotel. Tiene un error.",
+       "tokens": [
+        "Lieber",
+        "Gast,",
+        "das",
+        "Frühstück",
+        "ist",
+        "um",
+        "acht.",
+        "Es",
+        "gebt",
+        "Brötchen",
+        "und",
+        "Obst."
+       ],
+       "wrong": 8,
+       "corrections": [
+        "gibt"
+       ],
+       "rule": "*geben* cambia la vocal de la raíz con *er/sie/es*: el sujeto acá es *es*.",
+       "dims": {
+        "person": "er",
+        "verb": "geben"
+       },
+       "reviewed": true,
+       "words": [
+        "Gast",
+        "Frühstück",
+        "Brötchen",
+        "Obst"
+       ]
+      },
+      {
+       "id": "u2t2-3-tr-fahren",
+       "type": "translate",
+       "tag": "a1.praesens.irregular",
+       "from": "es",
+       "source": "¿Vas a Berlín? (en tren, a un amigo)",
+       "answers": [
+        "Fährst du nach Berlin?",
+        "Fährst du mit dem Zug nach Berlin?"
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "fahren"
+       },
+       "errors": [
+        {
+         "answer": "Fahrst du nach Berlin?",
+         "rule": "*fahren* cambia la vocal de la raíz con *du*."
+        },
+        {
+         "answer": "Gehst du nach Berlin?",
+         "rule": "*gehen* es ir a pie: para un viaje en tren va otro verbo."
+        },
+        {
+         "answer": "Fährst du zu Berlin?",
+         "rule": "El verbo está bien; con ciudades la dirección lleva otra preposición."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Zug"
+       ]
+      },
+      {
+       "id": "u2t2-3-se-lea",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "prompt": "Lea responde a los comentarios. Tiene un error.",
+       "tokens": [
+        "Ihr",
+        "liest",
+        "also",
+        "doch",
+        "meinen",
+        "Blog!",
+        "Danke!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "lest"
+       ],
+       "rule": "Con *ihr* la vocal de la raíz no cambia; así como está, es la forma de *du* y *er/sie/es*.",
+       "dims": {
+        "person": "ihr",
+        "verb": "lesen"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-3-se-mia",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "prompt": "Mia agrega un dato. Tiene un error.",
+       "tokens": [
+        "Der",
+        "Hund",
+        "im",
+        "Park",
+        "heißt",
+        "Otto.",
+        "Er",
+        "esst",
+        "am",
+        "liebsten",
+        "Schuhe."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "isst",
+        "frisst"
+       ],
+       "rule": "*essen* cambia la vocal de la raíz con *er/sie/es*.",
+       "dims": {
+        "person": "er",
+        "verb": "essen"
+       },
+       "curiosities": [
+        "Para los animales el alemán tiene un verbo propio, *fressen*. Dicho de una persona, es 'comer como un animal'."
+       ],
+       "reviewed": true,
+       "words": [
+        "Park",
+        "Schuh",
+        "Hund"
+       ]
+      },
+      {
+       "id": "u2t2-3-se-wir-sehen",
+       "type": "spot-error",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "prompt": "Paul, después de comer. Tiene un error.",
+       "tokens": [
+        "Tschüss,",
+        "ich",
+        "suche",
+        "die",
+        "Schuhe!",
+        "Wir",
+        "siehen",
+        "uns",
+        "später!"
+       ],
+       "wrong": 6,
+       "corrections": [
+        "sehen"
+       ],
+       "rule": "La vocal cambia solo con *du* y *er/sie/es*: con *wir* queda la del infinitivo.",
+       "dims": {
+        "person": "wir",
+        "verb": "sehen"
+       },
+       "reviewed": true,
+       "words": [
+        "sehen",
+        "Schuh"
+       ]
+      },
+      {
+       "id": "u2t2-3-tr-schlafen",
+       "type": "translate",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "from": "en",
+       "source": "The baby is sleeping.",
+       "answers": [
+        "Das Baby schläft.",
+        "Das Baby schläft gerade.",
+        "Das Baby schläft jetzt."
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "schlafen"
+       },
+       "errors": [
+        {
+         "answer": "Das Baby schlaft.",
+         "rule": "*schlafen* cambia la vocal de la raíz con *er/sie/es*."
+        },
+        {
+         "answer": "Das Baby ist schlafen.",
+         "rule": "El presente alemán va sin auxiliar: se conjuga el verbo mismo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Baby"
+       ]
+      },
+      {
+       "id": "u2t2-3-tr-helfen",
+       "type": "translate",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "from": "es",
+       "source": "Tom siempre ayuda.",
+       "answers": [
+        "Tom hilft immer.",
+        "Immer hilft Tom."
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "helfen"
+       },
+       "errors": [
+        {
+         "answer": "Tom helft immer.",
+         "rule": "*helfen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+        },
+        {
+         "answer": "Tom immer hilft.",
+         "rule": "La forma está bien; en una afirmación el verbo conjugado ocupa el segundo lugar."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Angeleitet produzieren",
+     "scene": {
+      "title": "Der letzte Zug",
+      "context": "Domingo · 21:48 · el último tren sale en doce minutos y falta Paul (por supuesto)"
+     },
+     "field": "unterwegs",
+     "generated": 4,
+     "exercises": [
+      {
+       "id": "u2t2-4-sit-paul",
+       "type": "situation",
+       "scene": {
+        "title": "Auf Gleis 7",
+        "context": "21:49 · Jana llama por teléfono"
+       },
+       "prompt": "Completá con *laufen* y *tragen*, en ese orden.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Na, seid ihr alle im Zug?"
+        },
+        {
+         "who": "me",
+         "text": "Fast. Paul ___ noch über den Bahnhof."
+        },
+        {
+         "who": "them",
+         "text": "Typisch! Hat er wenigstens Schuhe?"
+        },
+        {
+         "who": "me",
+         "text": "Ja, er ___ sie in der Hand."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.praesens.irregular",
+         "answers": [
+          "läuft"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "laufen"
+         },
+         "errors": [
+          {
+           "answer": "lauft",
+           "rule": "*laufen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+          },
+          {
+           "answer": "laufen",
+           "rule": "Esa es la forma del infinitivo: el sujeto es una sola persona."
+          }
+         ]
+        },
+        {
+         "tag": "a1.praesens.irregular",
+         "answers": [
+          "trägt"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "tragen"
+         },
+         "errors": [
+          {
+           "answer": "tragt",
+           "rule": "*tragen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+          },
+          {
+           "answer": "trage",
+           "rule": "Esa es la forma de *ich*: acá hablás de Paul."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Zug",
+        "Bahnhof",
+        "Schuh"
+       ]
+      },
+      {
+       "id": "u2t2-4-tf-er",
+       "type": "transform",
+       "tag": "a1.praesens.irregular",
+       "source": "Ich fahre nach Hause.",
+       "instruction": "Jetzt mit *er*.",
+       "answers": [
+        "Er fährt nach Hause.",
+        "Nach Hause fährt er."
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "fahren"
+       },
+       "errors": [
+        {
+         "answer": "Er fahrt nach Hause.",
+         "rule": "*fahren* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-4-tf-ihr",
+       "type": "transform",
+       "tag": "a1.praesens.irregular",
+       "source": "Er schläft im Zug.",
+       "instruction": "Jetzt mit *ihr*.",
+       "answers": [
+        "Ihr schlaft im Zug.",
+        "Im Zug schlaft ihr."
+       ],
+       "dims": {
+        "person": "ihr",
+        "verb": "schlafen"
+       },
+       "errors": [
+        {
+         "answer": "Ihr schläft im Zug.",
+         "rule": "La terminación coincide, pero con *ihr* la vocal de la raíz no cambia."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Zug"
+       ]
+      },
+      {
+       "id": "u2t2-4-sit-wolf",
+       "type": "situation",
+       "scene": {
+        "title": "Im Zug",
+        "context": "21:58 · Herr Wolf controla pasajes y ya te conoce"
+       },
+       "prompt": "Completá con *vergessen* y *sehen*, en ese orden.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Guten Abend! Die Fahrkarten, bitte."
+        },
+        {
+         "who": "me",
+         "text": "Hier. Mein Freund kommt gleich. Er ___ immer die Zeit."
+        },
+        {
+         "who": "them",
+         "text": "Der Mann ohne Schuhe?"
+        },
+        {
+         "who": "me",
+         "text": "Ja, genau der! Mia, ___ du ihn schon?"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.praesens.irregular",
+         "answers": [
+          "vergisst"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "vergessen"
+         },
+         "errors": [
+          {
+           "answer": "vergesst",
+           "rule": "*vergessen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+          }
+         ]
+        },
+        {
+         "tag": "a1.praesens.irregular",
+         "answers": [
+          "siehst"
+         ],
+         "dims": {
+          "person": "du",
+          "verb": "sehen"
+         },
+         "errors": [
+          {
+           "answer": "sehst",
+           "rule": "*sehen* cambia la vocal de la raíz con *du*."
+          },
+          {
+           "answer": "sieht",
+           "rule": "La vocal está bien, pero esa terminación es la de *er/sie/es*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Mann",
+        "Freund",
+        "Fahrkarte",
+        "Schuh"
+       ]
+      },
+      {
+       "id": "u2t2-4-tf-du",
+       "type": "transform",
+       "tag": "a1.praesens.irregular",
+       "source": "Ich gebe Paul den Rucksack.",
+       "instruction": "Jetzt mit *du*.",
+       "answers": [
+        "Du gibst Paul den Rucksack.",
+        "Paul gibst du den Rucksack.",
+        "Den Rucksack gibst du Paul.",
+        "Du gibst den Rucksack Paul."
+       ],
+       "dims": {
+        "person": "du",
+        "verb": "geben"
+       },
+       "errors": [
+        {
+         "answer": "Du gebst Paul den Rucksack.",
+         "rule": "*geben* cambia la vocal de la raíz con *du*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Rucksack"
+       ]
+      },
+      {
+       "id": "u2t2-4-gap-treffen",
+       "type": "gap",
+       "tag": "a1.praesens.irregular",
+       "context": "Paul por fin sube, con una explicación. Contásela a Jana. (Verb: *treffen*)",
+       "text": "Paul ___ überall Freunde, sogar im Fundbüro.",
+       "answers": [
+        "trifft"
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "treffen"
+       },
+       "errors": [
+        {
+         "answer": "trefft",
+         "rule": "*treffen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+        }
+       ],
+       "curiosities": [
+        "*das Fundbüro* es la oficina de objetos perdidos. En alemán es optimista: 'oficina de lo encontrado'."
+       ],
+       "reviewed": true,
+       "words": [
+        "Freund",
+        "treffen"
+       ]
+      },
+      {
+       "id": "u2t2-4-tf-wir",
+       "type": "transform",
+       "tag": "a1.praesens.irregular",
+       "source": "Mia isst ein Brot von Oma Hilde.",
+       "instruction": "Jetzt mit *wir*.",
+       "answers": [
+        "Wir essen ein Brot von Oma Hilde.",
+        "Ein Brot von Oma Hilde essen wir."
+       ],
+       "dims": {
+        "person": "wir",
+        "verb": "essen"
+       },
+       "errors": [
+        {
+         "answer": "Wir issen ein Brot von Oma Hilde.",
+         "rule": "La vocal cambia solo con *du* y *er/sie/es*: con *wir* queda la del infinitivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Brot",
+        "essen",
+        "Oma"
+       ]
+      },
+      {
+       "id": "u2t2-4-sit-platz",
+       "type": "situation",
+       "scene": {
+        "title": "Im Zug",
+        "context": "22:10 · alguien duerme en tu asiento reservado"
+       },
+       "prompt": "Completá con *schlafen* y *nehmen*, en ese orden.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Leo, wo ist dein Platz?"
+        },
+        {
+         "who": "me",
+         "text": "Da. Aber ein Mann ___ auf meinem Platz."
+        },
+        {
+         "who": "them",
+         "text": "Und jetzt?"
+        },
+        {
+         "who": "me",
+         "text": "Du ___ den Platz am Fenster, und ich stehe."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.praesens.irregular",
+         "answers": [
+          "schläft"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "schlafen"
+         },
+         "errors": [
+          {
+           "answer": "schlaft",
+           "rule": "*schlafen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+          }
+         ]
+        },
+        {
+         "tag": "a1.praesens.irregular",
+         "answers": [
+          "nimmst"
+         ],
+         "dims": {
+          "person": "du",
+          "verb": "nehmen"
+         },
+         "errors": [
+          {
+           "answer": "nehmst",
+           "rule": "*nehmen* cambia la raíz con *du*, y no solo la vocal."
+          },
+          {
+           "answer": "nimmt",
+           "rule": "La raíz está bien, pero esa terminación es la de *er/sie/es*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Fenster",
+        "Mann",
+        "Platz"
+       ]
+      },
+      {
+       "id": "u2t2-4-sit-oma",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Im Zug",
+        "context": "22:25 · Oma Hilde también vuelve hoy, con más sándwiches"
+       },
+       "prompt": "Completá con *lesen* y *helfen*, en ese orden.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Junger Mann! Was macht denn deine Freundin?"
+        },
+        {
+         "who": "me",
+         "text": "Mia? Sie ___ ein Buch."
+        },
+        {
+         "who": "them",
+         "text": "Und wer nimmt meinen Koffer?"
+        },
+        {
+         "who": "me",
+         "text": "Ich! Und Paul ___ mir."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a1.praesens.irregular",
+         "answers": [
+          "liest"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "lesen"
+         },
+         "errors": [
+          {
+           "answer": "lest",
+           "rule": "*lesen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+          },
+          {
+           "answer": "lesen",
+           "rule": "Así sería 'ellos leen': Mia es una sola persona."
+          }
+         ]
+        },
+        {
+         "tag": "a1.praesens.irregular",
+         "answers": [
+          "hilft"
+         ],
+         "dims": {
+          "person": "er",
+          "verb": "helfen"
+         },
+         "errors": [
+          {
+           "answer": "helft",
+           "rule": "*helfen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "Mann",
+        "Freundin",
+        "Buch"
+       ]
+      },
+      {
+       "id": "u2t2-4-tf-sprechen",
+       "type": "transform",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "source": "Wir sprechen Deutsch.",
+       "instruction": "Jetzt mit *Mia*.",
+       "answers": [
+        "Mia spricht Deutsch.",
+        "Deutsch spricht Mia."
+       ],
+       "dims": {
+        "person": "er",
+        "verb": "sprechen"
+       },
+       "errors": [
+        {
+         "answer": "Mia sprecht Deutsch.",
+         "rule": "*sprechen* cambia la vocal de la raíz con *er/sie/es*; así es la forma de *ihr*."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "sprechen"
+       ]
+      },
+      {
+       "id": "u2t2-4-gap-fahren",
+       "type": "gap",
+       "tag": "a1.praesens.irregular",
+       "reserve": true,
+       "context": "Oma Hilde les pregunta a vos y a Mia, en confianza. (Verb: *fahren*)",
+       "text": "Wann ___ ihr wieder nach Berlin?",
+       "answers": [
+        "fahrt"
+       ],
+       "dims": {
+        "person": "ihr",
+        "verb": "fahren"
+       },
+       "errors": [
+        {
+         "answer": "fährt",
+         "rule": "La terminación coincide, pero con *ihr* la vocal de la raíz no cambia."
+        },
+        {
+         "answer": "fahren",
+         "rule": "Esa forma es la de *wir* y *sie*: con *ihr* la terminación es otra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "fahren",
+        "Oma"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Freies Schreiben",
+     "scene": {
+      "title": "Mitbewohner-Bericht",
+      "context": "Lunes · 19:00 · la mamá de Paul te escribió: quiere saber cómo vive su hijo, 'con sinceridad'"
+     },
+     "exercises": [
+      {
+       "id": "u2t2-5-wg-paul",
+       "type": "writing-guided",
+       "topic": "a1.u2.t2",
+       "prompt": "Contale a la mamá de Paul cómo es un día de su hijo: cuánto duerme, qué come, qué se olvida.",
+       "constraints": [
+        "Al menos 4 de estos verbos, con *er* o *Paul*: *schlafen*, *essen*, *fahren*, *lesen*, *vergessen*, *helfen*, *sehen*.",
+        "Entre 4 y 6 oraciones."
+       ],
+       "tips": [
+        "Con *er*, estos verbos cambian la vocal: decilos en voz alta con el infinitivo al lado (*fahren, er fährt*).",
+        "Es la mamá: tratala de *Sie* y poné algo lindo al final."
+       ],
+       "checklist": [
+        "Revisé la vocal de cada verbo con *er* o *Paul*.",
+        "En cada oración el verbo está en el segundo lugar.",
+        "La mamá se queda tranquila (más o menos)."
+       ],
+       "model": "Liebe Frau Schmidt, Paul geht es gut! Er schläft lange, aber er isst jeden Tag Gemüse. Am Morgen fährt er mit dem Fahrrad zur Arbeit. Manchmal vergisst er den Schlüssel. Am Abend liest er oder hilft Jana in der Küche. Viele Grüße von Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-5-wg-fragen",
+       "type": "writing-guided",
+       "topic": "a1.u2.t2",
+       "prompt": "Tu tándem Nina viene el fin de semana. Escribile y preguntale por sus costumbres, para organizarte.",
+       "constraints": [
+        "Al menos 3 preguntas con *du* y un verbo que cambie la vocal.",
+        "Contá también algo de vos con *ich* (sin cambio de vocal)."
+       ],
+       "tips": [
+        "Preguntas útiles: qué come, hasta qué hora duerme, si viene en tren o en auto, qué idiomas habla.",
+        "Mirá la diferencia: *Ich esse alles. Was isst du?*"
+       ],
+       "checklist": [
+        "Cada verbo con *du* tiene su vocal nueva y termina en *-st* (o *-t* si la raíz ya termina en *s*).",
+        "Con *ich* dejé la vocal del infinitivo.",
+        "Nina puede contestar todo."
+       ],
+       "model": "Hallo Nina! Fährst du mit dem Zug oder mit dem Auto? Ich fahre am Samstag zum Bahnhof und warte dort. Isst du Fleisch? Ich esse alles. Und wie lange schläfst du am Sonntag? Wir schlafen immer bis zehn. Bis bald!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "u2t2-5-wf-reise",
+       "type": "writing-free",
+       "topic": "a1.u2.t2",
+       "prompt": "Escribí tu propio blog de viaje: vos y dos personas más en una ciudad. Qué hace cada uno durante el día (en presente, como Lea).",
+       "tips": [
+        "Usá los nombres y *er* o *sie*: ahí es donde cambia la vocal.",
+        "Un detalle ridículo por persona ayuda mucho."
+       ],
+       "checklist": [
+        "Hay al menos dos personas distintas de mí, y cada una hace algo.",
+        "Revisé la vocal de los verbos con *er* y *sie* (una persona).",
+        "Con *wir* dejé la vocal del infinitivo."
+       ],
+       "model": "Wir sind in Hamburg! Lea läuft jeden Morgen zum Hafen. Dort sieht sie die Schiffe und trinkt Kaffee. Tom schläft noch, denn er liest nachts Krimis. Mittags essen wir Fischbrötchen. Tom isst immer drei. Am Abend fahren wir mit dem Schiff und sehen die Stadt.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

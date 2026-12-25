@@ -1,0 +1,681 @@
+# A2, unidad 1, tema 1: Perfekt completo (separables, sin ge-, cambios de estado con sein).
+# Personajes: Leo (vos), Paul (cumplió 30 anoche), Jana, Mia, Tom, Lea, Oma Hilde y Frau Keller, la vecina del primer piso.
+# Política de respuestas:
+# - Los verbos se nombran en infinitivo o salen de la oración original; vale solo ese verbo.
+# - La consigna dice "(Perfekt)" cuando el Präteritum también sería correcto.
+# - *anfangen* y *beginnen* van con *haben*; *einschlafen*, *aufstehen*, *passieren* y *werden*, con *sein*.
+# - Las reglas de error nombran la clase del verbo o el auxiliar escrito; nunca el participio que va.
+topic: a2.u1.t1
+tags: [a2.perfekt, a2.perfekt.ohne-ge, a2.perfekt.sein]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Los separables meten *ge* en el medio: *aufräumen → aufgeräumt*, *anrufen → angerufen*. Todo junto, una sola palabra."
+    - "Los inseparables (*be-, ge-, er-, ver-, ent-, zer-*) no llevan *ge-*: *bezahlen → bezahlt*, *verlieren → verloren*."
+    - "Los que terminan en *-ieren* tampoco, y siempre cierran en *-t*: *probieren → probiert*."
+    - "Con *sein* van los que te llevan a otro lado y también los que te cambian de estado: *einschlafen, aufstehen, werden*. Y *passieren*."
+  table:
+    head: ["Clase", "Infinitivo", "Participio", "Auxiliar"]
+    rows:
+      - ["separable", "aufräumen", "auf*ge*räumt", "haben"]
+      - ["separable, irregular", "anfangen", "an*ge*fangen", "haben"]
+      - ["inseparable", "bekommen", "bekommen", "haben"]
+      - ["-ieren", "probieren", "probiert", "haben"]
+      - ["cambio de estado", "einschlafen", "ein*ge*schlafen", "*sein*"]
+      - ["", "passieren", "passiert", "*sein*"]
+      - ["", "werden", "geworden", "*sein*"]
+  more:
+    - "¿Separable o no? Escuchá el acento. Si cae en el prefijo, se separa: *ÁNrufen*. Si cae después, no: *beZÁHlen*."
+    - "Un separable irregular combina las dos cosas: el *ge* en el medio y la raíz irregular. *stehen → gestanden*, entonces *aufstehen → aufgestanden*."
+    - "*schlafen* y *einschlafen* no comparten auxiliar: *Ich habe geschlafen* (un estado que dura), *Ich bin eingeschlafen* (pasás de despierto a dormido)."
+    - "*bekommen* no es *become*: es 'recibir'. *Ich habe einen Hund bekommen* da alegría; en el otro sentido, preocupa."
+    - "*passieren* tiene como sujeto la cosa, no la persona: *Was ist passiert?*"
+    - "Algunos participios quedan iguales al infinitivo: *bekommen, vergessen*. El auxiliar te avisa que es pasado."
+    - "Dos cosas seguidas con el mismo auxiliar no lo repiten: *Ich habe eingekauft und gekocht.*"
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Der Morgen danach", context: "Domingo · 11:00 · anoche Paul cumplió 30; hay un globo en la heladera y nadie sabe por qué"}
+    exercises:
+      - id: a2u1t1-1-det-ge
+        type: detective
+        tag: a2.perfekt
+        sentences:
+          - {de: "Ich räume die Küche auf. Ich habe die Küche aufgeräumt.", highlight: "aufgeräumt"}
+          - {de: "Tom bringt Kuchen mit. Tom hat Kuchen mitgebracht.", highlight: "mitgebracht"}
+          - {de: "Jana ruft an. Jana hat angerufen.", highlight: "angerufen"}
+          - {de: "Wir kaufen ein. Wir haben eingekauft.", highlight: "eingekauft"}
+        rules:
+          - {text: "En los separables, *ge* va entre el prefijo y la raíz, y todo se escribe junto.", correct: true}
+          - {text: "En los separables, *ge* va al principio de todo."}
+          - {text: "Los separables no llevan *ge*."}
+          - {text: "En los separables, el prefijo queda suelto al final."}
+        apply:
+          - {text: "Mia hat Oma ___. (abholen)", answers: ["abgeholt"], dims: {verb: abholen}}
+          - {text: "Paul hat alle Nachbarn ___. (einladen)", answers: ["eingeladen"], dims: {verb: einladen}}
+          - {text: "Hast du schon ___? (einkaufen)", answers: ["eingekauft"], dims: {verb: einkaufen}}
+        curiosities: ["El *ge* en el medio parece un capricho, pero es lógico: el prefijo era una palabra aparte, y *ge-* siempre se pegó a la raíz."]
+        reviewed: true
+      - id: a2u1t1-1-ch-bezahlt
+        type: choice
+        tag: a2.perfekt.ohne-ge
+        prompt: "Hay una caja de pizza vacía. Jana la pagó."
+        options:
+          - {text: "Jana hat die Pizza bezahlt.", correct: true}
+          - {text: "Jana hat die Pizza gebezahlt.", rule: "*be-* es un prefijo inseparable: ocupa el lugar del *ge-*."}
+          - {text: "Jana hat die Pizza begezahlt.", rule: "*be-* no se separa, así que nada se mete en el medio."}
+        dims: {verb: bezahlen}
+        reviewed: true
+      - id: a2u1t1-1-det-ohne
+        type: detective
+        tag: a2.perfekt.ohne-ge
+        sentences:
+          - {de: "Paul hat ein Fahrrad bekommen.", highlight: "bekommen"}
+          - {de: "Oma hat eine Geschichte erzählt.", highlight: "erzählt"}
+          - {de: "Tom hat seine Brille verloren.", highlight: "verloren"}
+          - {de: "Wir haben den Kuchen probiert.", highlight: "probiert"}
+          - {de: "Mia hat alles fotografiert.", highlight: "fotografiert"}
+        rules:
+          - {text: "No llevan *ge-* los que empiezan con *be-, er-, ver-* ni los que terminan en *-ieren*.", correct: true}
+          - {text: "No llevan *ge-* los verbos largos."}
+          - {text: "No llevan *ge-* los verbos que hablan de regalos y fiestas."}
+        apply:
+          - {text: "Ich habe die Kerzen ___. (vergessen)", answers: ["vergessen"], dims: {verb: vergessen}}
+          - {text: "Tom hat die Lampe ___. (reparieren)", answers: ["repariert"], dims: {verb: reparieren}}
+        reviewed: true
+      - id: a2u1t1-1-ch-eingeschlafen
+        type: choice
+        tag: a2.perfekt.sein
+        prompt: "Paul se durmió en la bañera, con el gorro puesto."
+        options:
+          - {text: "Paul ist im Bad eingeschlafen.", correct: true}
+          - {text: "Paul hat im Bad eingeschlafen.", rule: "Dormirse es pasar de un estado a otro: esos verbos no van con *haben*."}
+          - {text: "Paul ist im Bad geeinschlafen.", rule: "El auxiliar está bien, pero en los separables *ge* no va al principio."}
+        dims: {verb: einschlafen}
+        reviewed: true
+      - id: a2u1t1-1-ch-passiert
+        type: choice
+        tag: a2.perfekt.sein
+        prompt: "Jana ve el globo en la heladera. ¿Qué pregunta?"
+        options:
+          - {text: "Was ist hier passiert?", correct: true}
+          - {text: "Was hat hier passiert?", rule: "*passieren* no va con *haben*: es de la familia de los cambios de estado."}
+          - {text: "Was ist hier gepassiert?", rule: "El auxiliar está bien, pero los verbos en *-ieren* no aceptan *ge-*."}
+        dims: {verb: passieren}
+        reviewed: true
+      - id: a2u1t1-1-det-sein
+        type: detective
+        tag: a2.perfekt.sein
+        reserve: true
+        sentences:
+          - {de: "Ich bin um elf aufgestanden.", highlight: "bin"}
+          - {de: "Oma ist im Sessel eingeschlafen.", highlight: "ist"}
+          - {de: "Paul ist gestern dreißig geworden.", highlight: "ist"}
+          - {de: "Ich habe zehn Stunden geschlafen.", highlight: "habe"}
+          - {de: "Wir haben bis drei gefeiert.", highlight: "haben"}
+        rules:
+          - {text: "Van con *sein* los verbos que cambian de estado, no los que cuentan un estado que dura.", correct: true}
+          - {text: "Van con *sein* todos los verbos de la mañana."}
+          - {text: "Van con *sein* los verbos separables."}
+        apply:
+          - {text: "Wann ___ du aufgestanden?", answers: ["bist"], dims: {verb: aufstehen}}
+          - {text: "Wir ___ sehr müde geworden.", answers: ["sind"], dims: {verb: werden}}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Wer war das?", context: "Domingo · 13:00 · Frau Keller pegó un cartel en la escalera, con tres signos de pregunta y uno de exclamación"}
+    exercises:
+      - id: a2u1t1-2-ord-aufraeumen
+        type: order
+        tag: a2.perfekt
+        prompt: "Contá qué hizo Mia. Empezá por ella."
+        chunks: ["die Küche", "hat", "aufgeräumt", "Mia"]
+        answers: [["Mia", "hat", "die Küche", "aufgeräumt"]]
+        dims: {verb: aufräumen}
+        reviewed: true
+      - id: a2u1t1-2-se-angerufen
+        type: spot-error
+        tag: a2.perfekt
+        prompt: "Lea recuerda la noche. Tiene un error."
+        tokens: ["Um", "zwei", "Uhr", "hat", "Frau", "Keller", "geanruft."]
+        wrong: 6
+        corrections: ["angerufen"]
+        rule: "En los separables, *ge* no va al principio; y *rufen* es irregular, así que tampoco termina en *-t*."
+        dims: {verb: anrufen}
+        reviewed: true
+      - id: a2u1t1-2-ord-geschenk
+        type: order
+        tag: a2.perfekt.ohne-ge
+        prompt: "Contá qué recibió Paul. Empezá por *Paul*."
+        chunks: ["einen Ballon", "bekommen", "Paul", "von Tom", "hat"]
+        answers: [["Paul", "hat", "von Tom", "einen Ballon", "bekommen"], ["Paul", "hat", "einen Ballon", "von Tom", "bekommen"]]
+        dims: {verb: bekommen}
+        reviewed: true
+      - id: a2u1t1-2-ch-verloren
+        type: choice
+        tag: a2.perfekt.ohne-ge
+        prompt: "Tom busca su llave debajo de la torta."
+        options:
+          - {text: "Tom hat seinen Schlüssel verloren.", correct: true}
+          - {text: "Tom hat seinen Schlüssel geverloren.", rule: "*ver-* es un prefijo inseparable: ocupa el lugar del *ge-*."}
+          - {text: "Tom hat seinen Schlüssel verliert.", rule: "Esa es la forma de *er* en presente: al final va el participio, y este verbo es irregular."}
+        dims: {verb: verlieren}
+        reviewed: true
+      - id: a2u1t1-2-se-aufgestanden
+        type: spot-error
+        tag: a2.perfekt.sein
+        prompt: "Paul da señales de vida. Tiene un error."
+        tokens: ["Guten", "Morgen!", "Ich", "habe", "gerade", "aufgestanden."]
+        wrong: 3
+        corrections: ["bin"]
+        rule: "Levantarse es cambiar de estado: esos verbos no van con *haben*."
+        dims: {verb: aufstehen}
+        reviewed: true
+      - id: a2u1t1-2-ord-passiert
+        type: order
+        tag: a2.perfekt.sein
+        prompt: "Preguntá qué pasó anoche."
+        chunks: ["passiert", "gestern", "was", "ist"]
+        answers: [["was", "ist", "gestern", "passiert"]]
+        dims: {verb: passieren}
+        reviewed: true
+      - id: a2u1t1-2-se-probiert
+        type: spot-error
+        tag: a2.perfekt.ohne-ge
+        prompt: "Oma Hilde opina de la torta. Tiene un error."
+        tokens: ["Sehr", "trocken!", "Ich", "habe", "den", "Kuchen", "geprobiert."]
+        wrong: 6
+        corrections: ["probiert"]
+        rule: "Los verbos en *-ieren* no aceptan *ge-*."
+        dims: {verb: probieren}
+        reviewed: true
+      - id: a2u1t1-2-ord-eingeladen
+        type: order
+        tag: a2.perfekt
+        prompt: "Preguntale a Paul si invitó a Frau Keller."
+        chunks: ["Frau Keller", "du", "eingeladen", "hast"]
+        answers: [["hast", "du", "Frau Keller", "eingeladen"]]
+        dims: {verb: einladen}
+        reviewed: true
+      - id: a2u1t1-2-ch-angefangen
+        type: choice
+        tag: a2.perfekt
+        prompt: "La música empezó a las nueve; Frau Keller lo anotó."
+        options:
+          - {text: "Die Musik hat um neun angefangen.", correct: true}
+          - {text: "Die Musik hat um neun angefangt.", rule: "El *ge* está en su lugar, pero *fangen* es irregular: esa terminación es de los regulares."}
+          - {text: "Die Musik hat um neun fangen an.", rule: "Eso es el infinitivo partido: el participio va entero, con el *ge* adentro."}
+        dims: {verb: anfangen}
+        reviewed: true
+      - id: a2u1t1-2-se-geworden
+        type: spot-error
+        tag: a2.perfekt.sein
+        prompt: "Jana le escribe a su mamá. Tiene un error."
+        tokens: ["Paul", "hat", "gestern", "dreißig", "geworden."]
+        wrong: 1
+        corrections: ["ist"]
+        rule: "Cumplir años es cambiar de estado, aunque no se note: esos verbos no van con *haben*."
+        dims: {verb: werden}
+        reviewed: true
+      - id: a2u1t1-2-ord-erzaehlt
+        type: order
+        tag: a2.perfekt.ohne-ge
+        prompt: "Contá qué hizo Opa. Empezá por *Opa*."
+        chunks: ["erzählt", "einen Witz", "Opa", "hat"]
+        answers: [["Opa", "hat", "einen Witz", "erzählt"]]
+        dims: {verb: erzählen}
+        reviewed: true
+      - id: a2u1t1-2-se-mitgebracht
+        type: spot-error
+        tag: a2.perfekt
+        prompt: "Tom aclara lo del globo. Tiene un error."
+        tokens: ["Den", "Ballon", "habe", "ich", "mitbringen."]
+        wrong: 4
+        corrections: ["mitgebracht"]
+        rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+        dims: {verb: mitbringen}
+        reviewed: true
+      - id: a2u1t1-2-ord-eingeschlafen
+        type: order
+        tag: a2.perfekt.sein
+        prompt: "Contá dónde se durmió Oma. Empezá por *Oma*."
+        chunks: ["auf dem Sofa", "Oma", "eingeschlafen", "ist"]
+        answers: [["Oma", "ist", "auf dem Sofa", "eingeschlafen"]]
+        dims: {verb: einschlafen}
+        reviewed: true
+      - id: a2u1t1-2-se-verstanden
+        type: spot-error
+        tag: a2.perfekt.ohne-ge
+        prompt: "Paul lee el cartel de Frau Keller. Tiene un error."
+        tokens: ["Das", "habe", "ich", "leider", "nicht", "geversteht."]
+        wrong: 5
+        corrections: ["verstanden"]
+        rule: "*ver-* ocupa el lugar del *ge-*; además *stehen* es irregular, y su raíz cambia."
+        dims: {verb: verstehen}
+        reviewed: true
+      # Reserva
+      - id: a2u1t1-2-ord-einkaufen
+        type: order
+        tag: a2.perfekt
+        reserve: true
+        prompt: "Contá qué hicieron ustedes ayer. Empezá por *gestern*."
+        chunks: ["wir", "eingekauft", "gestern", "haben"]
+        answers: [["gestern", "haben", "wir", "eingekauft"]]
+        dims: {verb: einkaufen}
+        reviewed: true
+      - id: a2u1t1-2-se-ferngesehen
+        type: spot-error
+        tag: a2.perfekt
+        reserve: true
+        prompt: "Oma, ya despierta. Tiene un error."
+        tokens: ["Danach", "habe", "ich", "bis", "vier", "gefernsehen."]
+        wrong: 5
+        corrections: ["ferngesehen"]
+        rule: "En los separables, *ge* no va al principio de todo."
+        dims: {verb: fernsehen}
+        reviewed: true
+      - id: a2u1t1-2-ord-bezahlt
+        type: order
+        tag: a2.perfekt.ohne-ge
+        reserve: true
+        prompt: "Preguntá quién pagó la pizza."
+        chunks: ["die Pizza", "bezahlt", "wer", "hat"]
+        answers: [["wer", "hat", "die Pizza", "bezahlt"]]
+        dims: {verb: bezahlen}
+        reviewed: true
+      - id: a2u1t1-2-se-angekommen
+        type: spot-error
+        tag: a2.perfekt.sein
+        reserve: true
+        prompt: "Mia reconstruye los hechos. Tiene un error."
+        tokens: ["Oma", "hat", "um", "acht", "angekommen."]
+        wrong: 1
+        corrections: ["ist"]
+        rule: "Llegar te lleva de un lugar a otro: esos verbos no van con *haben*."
+        dims: {verb: ankommen}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Liebe Nachbarn", context: "Domingo · 18:00 · Paul escribe una disculpa; es el tercer borrador y el primero sin chistes"}
+    exercises:
+      - id: a2u1t1-3-read-brief
+        type: reading
+        title: "Entschuldigung!"
+        text: |
+          Liebe Frau Keller,
+          gestern bin ich dreißig geworden und wir haben gefeiert. Ich habe das ganze Haus eingeladen, aber Ihre Einladung habe ich vergessen. Das tut mir leid! Um neun haben wir mit der Musik angefangen. Um zwei haben Sie angerufen, aber ich habe das Telefon nicht gehört. Dann ist auch noch die Lampe im Flur kaputtgegangen. Tom hat sie heute repariert, und ich habe die Treppe geputzt. Ich habe Ihnen ein Stück Kuchen mitgebracht. Er ist etwas trocken.
+          Ihr Paul Adler
+        questions:
+          - tag: a2.perfekt.ohne-ge
+            prompt: "Was hat Paul vergessen?"
+            answers: ["Die Einladung", "Ihre Einladung", "Die Einladung für Frau Keller", "Er hat die Einladung vergessen", "Paul hat die Einladung vergessen", "Die Einladung von Frau Keller", "Er hat die Einladung für Frau Keller vergessen", "Er hat ihre Einladung vergessen"]
+            errors:
+              - {answer: "Er hat die Einladung gevergessen", rule: "*ver-* es un prefijo inseparable: ocupa el lugar del *ge-*."}
+            dims: {verb: vergessen}
+          - tag: a2.perfekt
+            prompt: "Was ist um zwei Uhr passiert?"
+            options:
+              - {text: "Frau Keller hat angerufen.", correct: true}
+              - {text: "Frau Keller hat geanrufen.", rule: "En los separables, *ge* no va al principio de todo."}
+              - {text: "Die Musik hat angefangen.", rule: "La frase está bien, pero eso fue cinco horas antes: releé la carta."}
+            dims: {verb: anrufen}
+          - tag: a2.perfekt.ohne-ge
+            prompt: "Wer hat die Lampe repariert?"
+            answers: ["Tom", "Tom hat die Lampe repariert", "Tom hat sie repariert", "Das war Tom", "Tom hat das gemacht"]
+            errors:
+              - {answer: "Tom hat sie gerepariert", rule: "Los verbos en *-ieren* no aceptan *ge-*."}
+            dims: {verb: reparieren}
+          - tag: a2.perfekt.sein
+            prompt: "Warum hat Paul gefeiert?"
+            options:
+              - {text: "Er ist dreißig geworden.", correct: true}
+              - {text: "Er hat dreißig geworden.", rule: "Cumplir años es cambiar de estado: esos verbos no van con *haben*."}
+              - {text: "Er hat eine Lampe bekommen.", rule: "La frase está bien, pero la carta no habla de ese regalo."}
+            dims: {verb: werden}
+        reviewed: true
+      - id: a2u1t1-3-tr-llamaste
+        type: translate
+        tag: a2.perfekt
+        from: es
+        source: "¿Llamaste a tu mamá? (Perfekt)"
+        answers: ["Hast du deine Mutter angerufen?", "Hast du deine Mama angerufen?", "Hast du mit deiner Mutter telefoniert?"]
+        dims: {verb: anrufen}
+        errors:
+          - {answer: "Hast du deine Mutter geanrufen?", rule: "En los separables, *ge* no va al principio de todo."}
+          - {answer: "Hast du deine Mutter an gerufen?", rule: "El orden de las piezas está bien, pero el participio se escribe en una sola palabra."}
+          - {answer: "Hast du angerufen deine Mutter?", rule: "El participio cierra la oración: todo lo demás va antes."}
+        reviewed: true
+      - id: a2u1t1-3-se-keller
+        type: spot-error
+        tag: a2.perfekt.ohne-ge
+        prompt: "Frau Keller contesta. Tiene un error."
+        tokens: ["Lieber", "Herr", "Adler,", "ich", "habe", "Ihren", "Brief", "gebekommen."]
+        wrong: 7
+        corrections: ["bekommen"]
+        rule: "*be-* es un prefijo inseparable: ocupa el lugar del *ge-*."
+        dims: {verb: bekommen}
+        reviewed: true
+      - id: a2u1t1-3-tr-asleep
+        type: translate
+        tag: a2.perfekt.sein
+        from: en
+        source: "I fell asleep at eleven. (Perfekt)"
+        answers: ["Ich bin um elf eingeschlafen.", "Um elf bin ich eingeschlafen.", "Ich bin um elf Uhr eingeschlafen.", "Um elf Uhr bin ich eingeschlafen."]
+        dims: {verb: einschlafen}
+        errors:
+          - {answer: "Ich habe um elf eingeschlafen.", rule: "Dormirse es pasar de un estado a otro: esos verbos no van con *haben*."}
+          - {answer: "Ich habe um elf geschlafen.", rule: "Eso dice que a las once estabas durmiendo; acá importa el momento en que te dormiste, y es otro verbo."}
+          - {answer: "Ich bin um elf eingeschlaft.", rule: "El *ge* está en su lugar, pero *schlafen* es irregular: esa terminación es de los regulares."}
+        reviewed: true
+      - id: a2u1t1-3-se-kuchen
+        type: spot-error
+        tag: a2.perfekt
+        prompt: "Sigue Frau Keller. Tiene un error."
+        tokens: ["Meine", "Katze", "hat", "den", "Kuchen", "gegessen", "und", "dann", "das", "Sofa", "geaufräumt!"]
+        wrong: 10
+        corrections: ["aufgeräumt"]
+        rule: "En los separables, *ge* no va al principio de todo."
+        dims: {verb: aufräumen}
+        curiosities: ["Los alemanes distinguen *essen* (personas) de *fressen* (animales). Frau Keller usa *gegessen* para la gata, y eso lo dice todo."]
+        reviewed: true
+      - id: a2u1t1-3-tr-perdi
+        type: translate
+        tag: a2.perfekt.ohne-ge
+        from: es
+        source: "Perdí mi llave. (Perfekt)"
+        answers: ["Ich habe meinen Schlüssel verloren.", "Ich hab meinen Schlüssel verloren.", "Meinen Schlüssel habe ich verloren."]
+        dims: {verb: verlieren}
+        errors:
+          - {answer: "Ich habe meinen Schlüssel geverloren.", rule: "*ver-* es un prefijo inseparable: ocupa el lugar del *ge-*."}
+          - {answer: "Ich habe meinen Schlüssel verliert.", rule: "El *ge-* no hace falta, pero este verbo es irregular: esa terminación es de los regulares."}
+          - {answer: "Ich bin meinen Schlüssel verloren.", rule: "Perder algo no te lleva a ningún lado ni te cambia de estado: ese auxiliar no va."}
+        reviewed: true
+      - id: a2u1t1-3-se-passiert
+        type: spot-error
+        tag: a2.perfekt.sein
+        prompt: "La mamá de Paul se enteró. Tiene un error."
+        tokens: ["Paul,", "was", "hat", "denn", "bei", "euch", "passiert?"]
+        wrong: 2
+        corrections: ["ist"]
+        rule: "*passieren* no va con *haben*: es de la familia de los cambios de estado."
+        dims: {verb: passieren}
+        reviewed: true
+      - id: a2u1t1-3-tr-brought
+        type: translate
+        tag: a2.perfekt
+        from: en
+        source: "Tom brought a cake. (Perfekt)"
+        answers: ["Tom hat einen Kuchen mitgebracht.", "Tom hat Kuchen mitgebracht.", "Tom hat eine Torte mitgebracht.", "Tom hat einen Kuchen gebracht."]
+        dims: {verb: mitbringen}
+        errors:
+          - {answer: "Tom hat einen Kuchen mitgebringt.", rule: "El *ge* está en su lugar; *bringen* es mixto: termina como un regular, pero la raíz cambia."}
+          - {answer: "Tom hat einen Kuchen gemitbracht.", rule: "En los separables, *ge* no va al principio de todo."}
+        reviewed: true
+      - id: a2u1t1-3-se-mama
+        type: spot-error
+        tag: a2.perfekt
+        prompt: "La mamá de Paul no afloja. Tiene un error."
+        tokens: ["Hast", "du", "wenigstens", "die", "Fenster", "zumachen?"]
+        wrong: 5
+        corrections: ["zugemacht"]
+        rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."
+        dims: {verb: zumachen}
+        reviewed: true
+      # Reserva
+      - id: a2u1t1-3-se-foto
+        type: spot-error
+        tag: a2.perfekt.ohne-ge
+        reserve: true
+        prompt: "Mia confiesa. Tiene un error."
+        tokens: ["Ich", "habe", "dich", "im", "Bad", "gefotografiert."]
+        wrong: 5
+        corrections: ["fotografiert"]
+        rule: "Los verbos en *-ieren* no aceptan *ge-*."
+        dims: {verb: fotografieren}
+        reviewed: true
+      - id: a2u1t1-3-tr-levante
+        type: translate
+        tag: a2.perfekt.sein
+        reserve: true
+        from: es
+        source: "Me levanté a las siete. (Perfekt)"
+        answers: ["Ich bin um sieben aufgestanden.", "Um sieben bin ich aufgestanden.", "Ich bin um sieben Uhr aufgestanden.", "Um sieben Uhr bin ich aufgestanden."]
+        dims: {verb: aufstehen}
+        errors:
+          - {answer: "Ich habe um sieben aufgestanden.", rule: "Levantarse es cambiar de estado: esos verbos no van con *haben*."}
+          - {answer: "Ich bin um sieben aufgesteht.", rule: "El *ge* está en su lugar, pero *stehen* es irregular: su raíz cambia."}
+        reviewed: true
+      - id: a2u1t1-3-tr-paid
+        type: translate
+        tag: a2.perfekt.ohne-ge
+        reserve: true
+        from: en
+        source: "We paid the bill. (Perfekt)"
+        answers: ["Wir haben die Rechnung bezahlt.", "Wir haben die Rechnung gezahlt."]
+        dims: {verb: bezahlen}
+        errors:
+          - {answer: "Wir haben die Rechnung gebezahlt.", rule: "*be-* es un prefijo inseparable: ocupa el lugar del *ge-*."}
+          - {answer: "Wir haben bezahlt die Rechnung.", rule: "El participio cierra la oración: todo lo demás va antes."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Hausversammlung", context: "Lunes · 19:00 · reunión de consorcio en la escalera; Frau Keller trajo una lista"}
+    field: fest
+    generated: 4
+    exercises:
+      - id: a2u1t1-4-sit-liste
+        type: situation
+        scene: {title: "Punkt eins", context: "19:02 · Frau Keller se pone los anteojos"}
+        prompt: "Completá con el participio de *einladen* y de *aufräumen*."
+        bubbles:
+          - {who: them, text: "Herr Adler, warum waren hier vierzig Leute?"}
+          - {who: me, text: "Paul hat zu viele Freunde ___."}
+          - {who: them, text: "Und die Flaschen auf der Treppe?"}
+          - {who: me, text: "Die Treppe haben wir gestern schon ___."}
+        gaps:
+          - tag: a2.perfekt
+            answers: ["eingeladen"]
+            dims: {verb: einladen}
+            errors:
+              - {answer: "geeinladen", rule: "En los separables, *ge* no va al principio de todo."}
+              - {answer: "eingeladet", rule: "El *ge* está en su lugar, pero *laden* es irregular: esa terminación es de los regulares."}
+          - tag: a2.perfekt
+            answers: ["aufgeräumt"]
+            dims: {verb: aufräumen}
+            errors:
+              - {answer: "geaufräumt", rule: "En los separables, *ge* no va al principio de todo."}
+              - {answer: "aufgeräumen", rule: "El *ge* está en su lugar, pero *räumen* es regular: esa terminación es de los irregulares."}
+              - {answer: "aufräumen", rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."}
+        reviewed: true
+      - id: a2u1t1-4-tf-abholen
+        type: transform
+        tag: a2.perfekt
+        source: "Jana holt Oma ab."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Jana hat Oma abgeholt."]
+        dims: {verb: abholen}
+        errors:
+          - {answer: "Jana hat Oma geabholt.", rule: "En los separables, *ge* no va al principio de todo."}
+          - {answer: "Jana hat Oma geholt ab.", rule: "En el participio el prefijo no queda suelto: todo es una sola palabra."}
+        reviewed: true
+      - id: a2u1t1-4-tf-beginnen
+        type: transform
+        tag: a2.perfekt.ohne-ge
+        source: "Die Party beginnt um acht."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Die Party hat um acht begonnen.", "Um acht hat die Party begonnen."]
+        dims: {verb: beginnen}
+        errors:
+          - {answer: "Die Party hat um acht gebeginnt.", rule: "*be-* ocupa el lugar del *ge-*; además este verbo es irregular, y su vocal cambia."}
+          - {answer: "Die Party hat um acht beginnt.", rule: "Esa es la forma del presente: al final va el participio, y este verbo es irregular."}
+        reviewed: true
+      - id: a2u1t1-4-sit-tom
+        type: situation
+        scene: {title: "Punkt sieben", context: "19:40 · le toca declarar a Tom, que se durmió parado"}
+        prompt: "Completá con el auxiliar que corresponde."
+        bubbles:
+          - {who: them, text: "Und Sie, junger Mann? Was haben Sie um drei gemacht?"}
+          - {who: me, text: "Tom ___ um zwei auf der Treppe eingeschlafen."}
+          - {who: them, text: "Auf der Treppe?"}
+          - {who: me, text: "Ja. Er ___ dort sehr gut geschlafen."}
+        gaps:
+          - tag: a2.perfekt.sein
+            answers: ["ist"]
+            dims: {verb: einschlafen}
+            errors:
+              - {answer: "hat", rule: "Dormirse es pasar de un estado a otro: esos verbos no van con *haben*."}
+          - tag: a2.perfekt.sein
+            answers: ["hat"]
+            dims: {verb: schlafen}
+            errors:
+              - {answer: "ist", rule: "Acá Tom ya está dormido y no cambia nada: es un estado que dura."}
+        reviewed: true
+      - id: a2u1t1-4-tf-werden
+        type: transform
+        tag: a2.perfekt.sein
+        source: "Das Wetter wird schlecht."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Das Wetter ist schlecht geworden."]
+        dims: {verb: werden}
+        errors:
+          - {answer: "Das Wetter hat schlecht geworden.", rule: "*werden* es el cambio de estado por excelencia: no va con *haben*."}
+          - {answer: "Das Wetter ist schlecht gewerdet.", rule: "El auxiliar está bien; *werden* es irregular: ni la terminación ni la vocal son las de un regular."}
+        reviewed: true
+      - id: a2u1t1-4-tf-frage
+        type: transform
+        tag: a2.perfekt.ohne-ge
+        source: "Verstehst du die Regel?"
+        instruction: "Setze die Frage ins Perfekt."
+        answers: ["Hast du die Regel verstanden?"]
+        dims: {verb: verstehen}
+        errors:
+          - {answer: "Hast du die Regel geverstanden?", rule: "La raíz está bien, pero *ver-* ocupa el lugar del *ge-*."}
+          - {answer: "Hast du die Regel versteht?", rule: "Esa es la forma del presente: al final va el participio, y *stehen* es irregular."}
+        reviewed: true
+      - id: a2u1t1-4-gap-erzaehlen
+        type: gap
+        tag: a2.perfekt.ohne-ge
+        context: "Frau Keller quiere saber cómo se enteró el portero. (Verb: *erzählen*)"
+        text: "Wer hat diese Geschichte ___?"
+        answers: ["erzählt"]
+        dims: {verb: erzählen}
+        errors:
+          - {answer: "geerzählt", rule: "*er-* es un prefijo inseparable: ocupa el lugar del *ge-*."}
+          - {answer: "ergezählt", rule: "*er-* no se separa, así que nada se mete en el medio."}
+          - {answer: "erzählen", rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."}
+        reviewed: true
+      - id: a2u1t1-4-tf-aufstehen
+        type: transform
+        tag: a2.perfekt.sein
+        source: "Wann stehst du auf?"
+        instruction: "Setze die Frage ins Perfekt."
+        answers: ["Wann bist du aufgestanden?"]
+        dims: {verb: aufstehen}
+        errors:
+          - {answer: "Wann hast du aufgestanden?", rule: "Levantarse es cambiar de estado: esos verbos no van con *haben*."}
+          - {answer: "Wann bist du geaufstanden?", rule: "El auxiliar está bien, pero en los separables *ge* no va al principio."}
+        reviewed: true
+      # Reserva
+      - id: a2u1t1-4-sit-keller
+        type: situation
+        reserve: true
+        scene: {title: "Nach der Versammlung", context: "20:15 · Frau Keller baja la voz: hay algo que no estaba en la lista"}
+        prompt: "Completá con el participio de *probieren* y de *mitbringen*."
+        bubbles:
+          - {who: them, text: "Sagen Sie Herrn Adler: Ich habe seinen Kuchen ___."}
+          - {who: me, text: "Und? War er zu trocken?"}
+          - {who: them, text: "Mit Kaffee geht es. Wo ist denn Ihre Tasse?"}
+          - {who: me, text: "Moment! Ich habe zwei Tassen ___."}
+        gaps:
+          - tag: a2.perfekt.ohne-ge
+            answers: ["probiert"]
+            dims: {verb: probieren}
+            errors:
+              - {answer: "geprobiert", rule: "Los verbos en *-ieren* no aceptan *ge-*."}
+              - {answer: "probieren", rule: "Ese es el infinitivo: con *haben*, el pasado pide el participio."}
+          - tag: a2.perfekt
+            answers: ["mitgebracht"]
+            dims: {verb: mitbringen}
+            errors:
+              - {answer: "mitgebringt", rule: "El *ge* está en su lugar; *bringen* es mixto: termina como un regular, pero la raíz cambia."}
+              - {answer: "gemitbracht", rule: "En los separables, *ge* no va al principio de todo."}
+        reviewed: true
+      - id: a2u1t1-4-tf-anrufen
+        type: transform
+        tag: a2.perfekt
+        reserve: true
+        source: "Ich rufe den Techniker an."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Ich habe den Techniker angerufen.", "Ich hab den Techniker angerufen."]
+        dims: {verb: anrufen}
+        errors:
+          - {answer: "Ich habe den Techniker angeruft.", rule: "El *ge* está en su lugar, pero *rufen* es irregular: esa terminación es de los regulares."}
+          - {answer: "Ich habe an den Techniker gerufen.", rule: "En el participio el prefijo no queda suelto: todo es una sola palabra, al final."}
+        reviewed: true
+      - id: a2u1t1-4-gap-ankommen
+        type: gap
+        tag: a2.perfekt.sein
+        reserve: true
+        context: "Paul mandó a Oma Hilde en tren y espera noticias. Falta el auxiliar."
+        text: "Oma, ___ du gut angekommen?"
+        answers: ["bist"]
+        dims: {verb: ankommen}
+        errors:
+          - {answer: "hast", rule: "Llegar te lleva de un lugar a otro: esos verbos no van con *haben*."}
+          - {answer: "ist", rule: "El verbo auxiliar está bien elegido, pero le hablás a Oma directamente."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Die ganze Geschichte", context: "Martes · 21:00 · todos preguntan por la fiesta, y tu versión todavía no la contaste"}
+    exercises:
+      - id: a2u1t1-5-wg-party
+        type: writing-guided
+        topic: a2.u1.t1
+        prompt: "Nina no pudo venir a la fiesta. Contale qué se perdió, en orden."
+        constraints:
+          - "Al menos 6 verbos en Perfekt; 2 separables y 2 sin *ge-*."
+          - "Al menos un cambio de estado con *sein*."
+        tips:
+          - "Para ordenar: *zuerst, dann, danach, am Ende*. El auxiliar va justo después."
+          - "Verbos útiles: *einladen, mitbringen, anfangen, bekommen, erzählen, einschlafen*."
+        checklist:
+          - "Los separables tienen el *ge* en el medio."
+          - "Ningún verbo con *be-, er-, ver-* ni en *-ieren* lleva *ge-*."
+          - "Nina lamenta no haber venido."
+        model: "Liebe Nina, du hast viel verpasst! Paul hat vierzig Leute eingeladen. Zuerst hat er Geschenke bekommen: einen Ballon und ein altes Fahrrad. Dann hat die Musik angefangen und wir haben bis drei getanzt. Oma Hilde hat Witze erzählt. Am Ende ist Paul im Bad eingeschlafen. Wann kommst du wieder? Dein Leo"
+        reviewed: true
+      - id: a2u1t1-5-wg-entschuldigung
+        type: writing-guided
+        topic: a2.u1.t1
+        prompt: "Rompiste algo de un vecino. Escribile: qué pasó, qué hiciste para arreglarlo y cómo lo vas a compensar."
+        constraints:
+          - "Entre 50 y 70 palabras, de *Sie*."
+          - "Usá *passieren* y al menos dos verbos en *-ieren* o con *be-, er-, ver-*."
+        tips:
+          - "Para disculparte: *Es tut mir sehr leid. / Entschuldigen Sie bitte.*"
+          - "Para compensar: *Ich möchte gern …* + infinitivo al final."
+        checklist:
+          - "Cada verbo tiene su auxiliar correcto."
+          - "El vecino entiende qué pasó sin preguntar."
+          - "Hay un saludo y una firma."
+        model: "Lieber Herr Wolf, es tut mir sehr leid! Gestern ist mir etwas Dummes passiert. Ich habe im Hof Fußball gespielt und Ihre Lampe getroffen. Ich habe sie sofort repariert, aber sie ist nicht mehr schön. Heute habe ich eine neue Lampe bestellt und schon bezahlt. Ich möchte Sie auch gern zum Kaffee einladen. Viele Grüße von Leo"
+        reviewed: true
+      - id: a2u1t1-5-wf-tag
+        type: writing-free
+        topic: a2.u1.t1
+        prompt: "Contá el día más raro que te acuerdes, desde que te levantaste hasta que te dormiste."
+        tips:
+          - "Empezá con *Ich bin um … aufgestanden* y terminá con *… eingeschlafen*."
+          - "Para lo inesperado: *Plötzlich ist … passiert. / Dann habe ich … gefunden.*"
+        checklist:
+          - "Usé *haben* y *sein*, y revisé cada uno."
+          - "Hay al menos un separable y uno sin *ge-*."
+          - "Se entiende por qué fue raro."
+        model: "Letztes Jahr bin ich an einem Montag um fünf aufgestanden. Vor meiner Tür habe ich einen Hund gefunden. Er hat mich bis zur Haltestelle begleitet und ist mit mir in den Bus gekommen. Der Fahrer hat nichts gesagt. Im Büro hat der Hund mein Brot gegessen. Am Abend hat seine Familie angerufen. Ich bin traurig eingeschlafen."
+        reviewed: true

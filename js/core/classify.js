@@ -3,8 +3,9 @@
 // Tipos: 'spelling' (letra de más o de menos), 'accent' (diacrítico/umlaut que cambia la palabra), 'content' (el dato
 // o la palabra no corresponde), 'grammar-tag' (forma del tema del ejercicio), 'grammar-other' (forma de otro tema)
 // y 'unknown': se abstiene cuando no puede decidir, y la app muestra un mensaje neutro.
-import { present } from './morph.js';
+import { imperative, praeteritum, present } from './morph.js';
 
+const IMPERATIVES = ['du', 'ihr', 'Sie'];
 const PERSONS = ['ich', 'du', 'er', 'wir', 'ihr', 'sie'];
 const lower = s => String(s).toLocaleLowerCase('de-DE').normalize('NFC');
 const fold = s => lower(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC');
@@ -16,9 +17,29 @@ const ART = new Set([
   'kein', 'keine', 'keinen', 'keinem', 'keiner', 'keines',
 ]);
 const PREP = new Set([
-  'in', 'im', 'an', 'am', 'auf', 'aus', 'bei', 'mit', 'nach', 'seit', 'von', 'zu', 'zum', 'zur',
+  'in', 'im', 'ins', 'beim', 'vom', 'bis', 'ab', 'an', 'am', 'auf', 'aus', 'bei', 'mit', 'nach', 'seit', 'von', 'zu', 'zum', 'zur',
   'für', 'ohne', 'durch', 'gegen', 'um', 'unter', 'über', 'vor', 'hinter', 'neben', 'zwischen',
 ]);
+const forms = (stems, endings) => stems.flatMap(s => endings.map(e => s + e));
+const POSS = new Set([
+  ...forms(['mein', 'dein', 'sein', 'ihr', 'unser'], ['', 'e', 'en', 'em', 'er', 'es']),
+  'euer', ...forms(['eur'], ['e', 'en', 'em', 'er', 'es']),
+]);
+const KONN = new Set(['und', 'aber', 'oder', 'denn', 'sondern', 'weil', 'dann']);
+const PREFIX = new Set(['ab', 'an', 'auf', 'aus', 'ein', 'fern', 'los', 'mit', 'vor', 'weg', 'zu', 'zurück']);
+// Las palabras propias de un tema: si la diferencia toca una de ellas, el error es del tema.
+const OWN = {
+  'a1.possessiv': POSS,
+  'a1.possessiv.endung': POSS,
+  'a1.negation': new Set(['nicht', ...forms(['kein'], ['', 'e', 'en', 'em', 'er', 'es'])]),
+  'a1.trennbar': PREFIX,
+  'a1.praep': PREP,
+  'a1.praep.ort': PREP,
+  'a1.konnektor': KONN,
+  'a1.konnektor.position': KONN,
+};
+// Temas que evalúan el orden: las mismas palabras en otro orden son un error del tema.
+const ORDER = /^(a1\.(satz|modal|trennbar|negation|imperativ|konnektor|perfekt)|a2\.(perfekt|praet))/;
 const PRON = new Set(['ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'mich', 'dich', 'sich', 'uns', 'euch', 'mir', 'dir', 'ihm', 'ihnen']);
 
 const SEIN = new Set(['sein', 'bin', 'bist', 'ist', 'sind', 'seid', 'war', 'warst', 'waren', 'wart']);
@@ -30,13 +51,30 @@ function indexOf(lexicon) {
   if (!indexes.has(lexicon)) {
     const verbs = new Map();
     for (const v of lexicon.filter(w => w.pos === 'verb')) {
-      verbs.set(lower(v.lemma), v.lemma);
-      for (const p of PERSONS) for (const f of present(v, p)) verbs.set(lower(f), v.lemma);
+      for (const f of [v.lemma, v.partizip, ...IMPERATIVES.flatMap(p => imperative(v, p).map(x => x.split(' ')[0]))]) if (f) verbs.set(lower(f), v.lemma);
+      for (const p of PERSONS) {
+        for (const f of praeteritum(v, p)) verbs.set(lower(f), v.lemma);
+        for (const f of present(v, p)) {
+          if (!v.prefix) { verbs.set(lower(f), v.lemma); continue; }
+          const [stem] = f.split(' ');
+          for (const x of [stem, v.prefix + stem]) verbs.set(lower(x), v.lemma); // *stehe … auf* y el error *aufstehe*
+        }
+      }
     }
     const words = new Set(lexicon.flatMap(w => [w.lemma, w.plural].filter(Boolean).map(lower)));
     indexes.set(lexicon, { verbs, words });
   }
   return indexes.get(lexicon);
+}
+
+// Formas de verbos irregulares: en los tags con `umlaut` la diéresis es lo que se evalúa (*fahrt* / *fährt*).
+const vowelForms = new WeakMap();
+export function vowelVerb(lexicon) {
+  if (!vowelForms.has(lexicon)) {
+    const verbs = lexicon.filter(w => w.pos === 'verb' && w.irregular);
+    vowelForms.set(lexicon, new Set(verbs.flatMap(v => [v.lemma, ...[...PERSONS.flatMap(p => [...present(v, p), ...praeteritum(v, p)]), ...IMPERATIVES.flatMap(p => imperative(v, p))].map(f => f.split(' ')[0])]).map(lower)));
+  }
+  return w => vowelForms.get(lexicon).has(lower(w));
 }
 
 // Familia gramatical de una palabra: sein y haben aparte porque tienen tags propios.
@@ -47,16 +85,19 @@ function familyOf(w, idx) {
   if (idx.verbs.has(x)) return 'verb';
   if (ART.has(x) || PREP.has(x)) return 'det';
   if (PRON.has(x)) return 'pron';
+  if (POSS.has(x)) return 'det';
   return null;
 }
 const sameGroup = (a, b) => a === b || (a?.startsWith('verb') && b?.startsWith('verb'));
 
 // Las familias de palabras que evalúa cada tag en DeutschLernen.
 export function tagFamilies(tag = '') {
-  if (/^a1\.(nom|akk)\./.test(tag) || /^a2\.(dativ|preposiciones)/.test(tag)) return ['det'];
+  if (/^a1\.(nom|akk|possessiv)/.test(tag) || /^a2\.dativ/.test(tag)) return ['det'];
+  if (tag === 'a2.pron.dativ') return ['pron'];
+  if (tag === 'a2.verb.dativ') return ['det', 'pron'];
   if (tag === 'a1.sein.praesens') return ['verb:sein'];
   if (tag === 'a1.haben.praesens') return ['verb:haben'];
-  if (/^a1\.(praesens|modales)/.test(tag) || /^a2\.(perfekt|praeteritum)/.test(tag)) return ['verb', 'verb:sein', 'verb:haben'];
+  if (/^a1\.(praesens|modal|trennbar|imperativ|perfekt)/.test(tag) || /^a2\.(perfekt|praet)/.test(tag)) return ['verb', 'verb:sein', 'verb:haben'];
   if (tag === 'a1.pron.personal') return ['pron'];
   return [];
 }
@@ -107,6 +148,7 @@ const endingChanged = (w, t) => fold(w).slice(-2) !== fold(t).slice(-2);
 
 function kindOf({ a, t }, tag, idx) {
   const w = a?.w ?? null;
+  if (OWN[tag]?.has(lower(w ?? '')) || OWN[tag]?.has(lower(t ?? ''))) return 'grammar-tag';
   if (w && t && fold(w) === fold(t)) return 'accent';
   const fw = w && familyOf(w, idx), ft = t && familyOf(t, idx);
   const fams = tagFamilies(tag);
@@ -133,6 +175,8 @@ export function classifyMiss(answer, accepted, { tag, reading = false, lexicon =
   if (!a.length || !targets.length) return { type: 'unknown', wrong: [] };
   const best = targets.map(x => diff(a, tokens(x).map(y => y.w))).sort((x, y) => y.score - x.score)[0];
   const wrong = best.ops.filter(o => o.a).map(o => ({ offset: o.a.offset, length: o.a.length }));
+  const bag = xs => xs.map(lower).sort().join(' ');
+  if (ORDER.test(tag) && targets.some(x => bag(tokens(x).map(y => y.w)) === bag(a.map(x => x.w)))) return { type: 'grammar-tag', wrong };
   if (!best.ops.length || best.ops.length > 3) return { type: 'unknown', wrong };
   const kinds = new Set(best.ops.map(o => kindOf(o, tag, idx)));
   if (!tagFamilies(tag).length && kinds.delete('grammar-other')) kinds.add('grammar-tag');
