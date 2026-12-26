@@ -1291,7 +1291,8 @@
        },
        "reviewed": true,
        "words": [
-        "warten"
+        "warten",
+        "Abend"
        ]
       },
       {
@@ -1582,7 +1583,8 @@
         "Frau",
         "haben",
         "kommen",
-        "Gitarre"
+        "Gitarre",
+        "Abend"
        ]
       },
       {
@@ -2076,7 +2078,8 @@
         "Zug",
         "Museum",
         "Konzert",
-        "Geburtstag"
+        "Geburtstag",
+        "Abend"
        ]
       },
       {
@@ -2606,7 +2609,9 @@
         "praep": "am"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "Abend"
+       ]
       },
       {
        "id": "u5t2-2-se-zug",
@@ -2799,7 +2804,8 @@
        "reviewed": true,
        "words": [
         "gehen",
-        "tanzen"
+        "tanzen",
+        "Abend"
        ]
       }
      ]
@@ -2917,7 +2923,8 @@
         "Zug",
         "Bus",
         "fahren",
-        "Museum"
+        "Museum",
+        "Abend"
        ]
       },
       {
@@ -2986,7 +2993,8 @@
        },
        "reviewed": true,
        "words": [
-        "Tante"
+        "Tante",
+        "Liebe"
        ]
       },
       {
@@ -3132,7 +3140,9 @@
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "Abend"
+       ]
       },
       {
        "id": "u5t2-3-se-oeffnung",
@@ -3458,7 +3468,8 @@
         "Argentinien",
         "Bus",
         "fahren",
-        "Krankenhaus"
+        "Krankenhaus",
+        "Tourist"
        ]
       },
       {
@@ -3590,7 +3601,8 @@
        "reviewed": true,
        "words": [
         "Kuchen",
-        "Oma"
+        "Oma",
+        "Abend"
        ]
       },
       {
@@ -3669,7 +3681,8 @@
        "reviewed": true,
        "words": [
         "Uhr",
-        "Konzert"
+        "Konzert",
+        "Abend"
        ]
       },
       {
@@ -3764,7 +3777,8 @@
        ],
        "reviewed": true,
        "words": [
-        "arbeiten"
+        "arbeiten",
+        "Arbeit"
        ]
       },
       {

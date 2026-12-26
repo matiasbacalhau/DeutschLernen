@@ -1,0 +1,684 @@
+# A2, unidad 5, tema 2: verbos con preposición (cuál va, con qué caso, y worauf / auf wen).
+# Personajes: Paul (espera en el Café Haydn), Nora (espera en el Café Mozart), el Kellner, Leo (vos), Tom, Lea, Mia, Frau Keller, Luna y Waldi.
+# Política de respuestas:
+# - *sich freuen auf* (lo que viene) y *über* (lo que ya está) solo aparecen con un contexto que decide.
+# - *Auf was wartest du?* es coloquial y frecuente: se acepta en las respuestas escritas, y la ficha enseña *worauf*.
+# - No se usan como error frases posibles con otro sentido, salvo que la consigna las descarte (*auf dem Bus warten* es estar arriba).
+# - Las reglas de error nombran el sentido de la preposición escrita o el caso; nunca la preposición ni el artículo que van.
+topic: a2.u5.t2
+tags: [a2.verbpraep, a2.verbpraep.kasus, a2.verbpraep.frage]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Muchos verbos traen su preposición: *warten auf, denken an, träumen von*. Se aprende junto con el verbo."
+    - "No se traduce: 'pensar en' es *denken an* y 'soñar con' es *träumen von*."
+    - "El caso también viene fijo: *Ich warte auf den Bus. Ich träume von dem Bus.*"
+    - "Para preguntar por cosas, *worauf, woran, wovon…*; por personas, *auf wen, an wen, von wem…*"
+  table:
+    head: ["Verbo", "Caso", "Ejemplo"]
+    rows:
+      - ["warten *auf*", "Akk.", "auf den Bus"]
+      - ["denken *an*", "Akk.", "an dich"]
+      - ["sich interessieren *für*", "Akk.", "für Musik"]
+      - ["sich kümmern *um*", "Akk.", "um die Katze"]
+      - ["sich ärgern *über*", "Akk.", "über den Lärm"]
+      - ["sprechen *mit*", "Dat.", "mit dem Kellner"]
+      - ["träumen *von*", "Dat.", "von einer Reise"]
+      - ["Angst haben *vor*", "Dat.", "vor dem Hund"]
+  more:
+    - "*auf, an* y *über* acá no son lugares: no preguntes *Wo?* ni *Wohin?*. Con estos verbos van con Akkusativ."
+    - "*sich freuen* tiene dos: *auf* para lo que todavía no llegó (*auf das Wochenende*) y *über* para lo que ya está (*über das Geschenk*)."
+    - "*sprechen* también: *mit* la persona y *über* el tema. *Ich spreche mit Tom über den Film.*"
+    - "La *r* de *worauf, woran, worüber* está para no chocar dos vocales. *wovon* y *wofür* no la necesitan."
+    - "Hablando vas a oír *auf was* en vez de *worauf*. Se entiende y se usa; por escrito, mejor *worauf*."
+    - "Más parejas útiles: *sich erinnern an*, *sich verlieben in* (Akk.), *telefonieren mit*, *fragen nach*, *gratulieren zu* (Dat.), *danken für* (Akk.)."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Zwei Cafés", context: "Sábado · 19:15 · Nora espera en el Café Mozart; Paul, en el Café Haydn. Los dos están seguros de estar en el correcto"}
+    exercises:
+      - id: a2u5t2-1-det-praep
+        type: detective
+        tag: a2.verbpraep
+        sentences:
+          - {de: "Nora wartet auf Paul.", highlight: "auf"}
+          - {de: "Paul denkt an Nora.", highlight: "an"}
+          - {de: "Nora interessiert sich für Musik.", highlight: "für"}
+          - {de: "Waldi träumt von einer Wurst.", highlight: "von"}
+          - {de: "Frau Keller kümmert sich um Luna.", highlight: "um"}
+        rules:
+          - {text: "Cada verbo trae su propia preposición, y no siempre es la que usaría el español.", correct: true}
+          - {text: "La preposición depende de si se habla de una persona o de una cosa."}
+          - {text: "Se puede usar cualquiera: el sentido lo da el verbo."}
+          - {text: "La preposición es siempre la traducción de la española."}
+        apply:
+          - {text: "Wir warten ___ den Bus.", answers: ["auf"], dims: {verb: warten}}
+          - {text: "Denkst du oft ___ deine Oma?", answers: ["an"], dims: {verb: denken}}
+          - {text: "Tom interessiert sich ___ Filme.", answers: ["für"], dims: {verb: interessieren}}
+        curiosities: ["El inglés espera *for*, el alemán espera *auf* y el español espera a secas. El colectivo tarda lo mismo."]
+        reviewed: true
+      - id: a2u5t2-1-ch-denken
+        type: choice
+        tag: a2.verbpraep
+        prompt: "Paul piensa en Nora."
+        options:
+          - {text: "Paul denkt an Nora.", correct: true}
+          - {text: "Paul denkt in Nora.", rule: "Esa es la traducción del español: en alemán suena a que Paul está adentro."}
+          - {text: "Paul denkt für Nora.", rule: "Así Paul piensa en lugar de ella, y ella piensa muy bien sola."}
+        dims: {verb: denken}
+        reviewed: true
+      - id: a2u5t2-1-det-kasus
+        type: detective
+        tag: a2.verbpraep.kasus
+        sentences:
+          - {de: "Nora wartet auf den Kellner.", highlight: "den"}
+          - {de: "Nora spricht mit dem Kellner.", highlight: "dem"}
+          - {de: "Paul denkt an den Abend.", highlight: "den"}
+          - {de: "Paul träumt von dem Abend.", highlight: "dem"}
+        rules:
+          - {text: "Cada verbo fija también el caso: *auf* y *an* van acá con Akkusativ; *mit* y *von*, con Dativ.", correct: true}
+          - {text: "Con *auf* va Dativ, porque nadie se mueve."}
+          - {text: "El caso depende de si el sujeto es Paul o Nora."}
+        apply:
+          - {text: "Ich warte auf ___ Zug. (der Zug)", answers: ["den"], dims: {kase: akk}}
+          - {text: "Mia spricht mit ___ Kellnerin. (die Kellnerin)", answers: ["der"], dims: {kase: dat}}
+        reviewed: true
+      - id: a2u5t2-1-ch-bus
+        type: choice
+        tag: a2.verbpraep.kasus
+        prompt: "Tom está en la parada y el autobús no viene."
+        options:
+          - {text: "Tom wartet auf den Bus.", correct: true}
+          - {text: "Tom wartet auf dem Bus.", rule: "Con ese caso contesta *Wo?*: Tom espera sentado en el techo del autobús."}
+          - {text: "Tom wartet auf der Bus.", rule: "La preposición está bien, pero esa forma es la del sujeto."}
+        dims: {kase: akk}
+        reviewed: true
+      - id: a2u5t2-1-det-frage
+        type: detective
+        tag: a2.verbpraep.frage
+        sentences:
+          - {de: "Worauf wartest du? Auf den Bus.", highlight: "Worauf"}
+          - {de: "Auf wen wartest du? Auf Paul.", highlight: "Auf wen"}
+          - {de: "Woran denkst du? An den Film.", highlight: "Woran"}
+          - {de: "An wen denkst du? An Nora.", highlight: "An wen"}
+        rules:
+          - {text: "Por una cosa se pregunta con *wo(r)-* y la preposición juntas; por una persona, con la preposición y *wen*.", correct: true}
+          - {text: "Con *wo(r)-* se pregunta por un lugar; con *wen*, por una cosa."}
+          - {text: "Las dos formas preguntan lo mismo; una es más formal."}
+        apply:
+          - {text: "___ wartet Tom? – Auf den Zug.", answers: ["Worauf", "Auf was"], dims: {frage: sache}}
+          - {text: "___ wartet Nora? – Auf Paul.", answers: ["Auf wen"], dims: {frage: person}}
+        lt_ignore: "*auf was* es coloquial y se acepta; LanguageTool solo recomienda *worauf*"
+        reviewed: true
+      # Reserva
+      - id: a2u5t2-1-ch-wofuer
+        type: choice
+        tag: a2.verbpraep.frage
+        reserve: true
+        prompt: "Querés saber qué temas le interesan a Mia."
+        options:
+          - {text: "Wofür interessierst du dich?", correct: true}
+          - {text: "Für wen interessierst du dich?", rule: "Así preguntás por una persona: Mia se va a poner colorada."}
+          - {text: "Wovon interessierst du dich?", rule: "La forma sirve para cosas, pero esa preposición es de otro verbo, como soñar."}
+        dims: {frage: sache}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Noch ein Tee", context: "Sábado · 19:30 · en los dos cafés, el mozo ya trajo el segundo té y mira con pena"}
+    exercises:
+      - id: a2u5t2-2-ord-denkst
+        type: order
+        tag: a2.verbpraep
+        prompt: "Preguntale a Nora si piensa en Paul. Empezá por el verbo."
+        chunks: ["an", "denkst", "Paul", "du"]
+        answers: [["denkst", "du", "an", "Paul"]]
+        dims: {verb: denken}
+        reviewed: true
+      - id: a2u5t2-2-se-stunde
+        type: spot-error
+        tag: a2.verbpraep
+        prompt: "Paul le escribe a Nora. Tiene un error."
+        tokens: ["Ich", "warte", "schon", "lange", "für", "dich!"]
+        wrong: 4
+        corrections: ["auf"]
+        rule: "Esa preposición viene del inglés: *warten* trae otra."
+        dims: {verb: warten}
+        reviewed: true
+      - id: a2u5t2-2-ord-abend
+        type: order
+        tag: a2.verbpraep
+        prompt: "La noche todavía no empezó, y Nora está contenta de que llegue. Empezá por *Nora*."
+        chunks: ["auf", "Nora", "den Abend", "freut", "sich"]
+        answers: [["Nora", "freut", "sich", "auf", "den Abend"]]
+        dims: {verb: freuen}
+        reviewed: true
+      - id: a2u5t2-2-se-freund
+        type: spot-error
+        tag: a2.verbpraep.kasus
+        prompt: "El mozo del Café Mozart quiere ayudar. Tiene un error."
+        tokens: ["Warten", "Sie", "vielleicht", "auf", "einem", "Freund?"]
+        wrong: 4
+        corrections: ["einen"]
+        rule: "Acá *auf* no es un lugar: con este verbo pide el otro caso."
+        dims: {kase: akk}
+        reviewed: true
+      - id: a2u5t2-2-ch-musik
+        type: choice
+        tag: a2.verbpraep
+        prompt: "A Nora le interesa la música."
+        options:
+          - {text: "Nora interessiert sich für Musik.", correct: true}
+          - {text: "Nora interessiert sich in Musik.", rule: "Esa preposición viene del inglés: este verbo trae otra."}
+          - {text: "Nora interessiert für Musik.", rule: "La preposición está bien, pero este verbo es reflexivo: falta una pieza."}
+        dims: {verb: interessieren}
+        reviewed: true
+      - id: a2u5t2-2-ord-luna
+        type: order
+        tag: a2.verbpraep
+        prompt: "Contá de quién se ocupa Frau Keller: de Luna. Empezá por *Frau Keller*."
+        chunks: ["Luna", "kümmert", "um", "Frau Keller", "sich"]
+        answers: [["Frau Keller", "kümmert", "sich", "um", "Luna"]]
+        dims: {verb: kümmern}
+        reviewed: true
+      - id: a2u5t2-2-se-pizza
+        type: spot-error
+        tag: a2.verbpraep
+        prompt: "Paul tiene hambre y le cuenta al mozo. Tiene un error."
+        tokens: ["Heute", "Nacht", "habe", "ich", "mit", "Pizza", "geträumt."]
+        wrong: 4
+        corrections: ["von"]
+        rule: "Esa es la preposición del español: así, la pizza dormía al lado de Paul."
+        dims: {verb: träumen}
+        reviewed: true
+      - id: a2u5t2-2-ord-worauf
+        type: order
+        tag: a2.verbpraep.frage
+        prompt: "Preguntá qué cosa espera Tom todavía. Empezá por la palabra interrogativa."
+        chunks: ["Tom", "worauf", "noch", "wartet"]
+        answers: [["worauf", "wartet", "Tom", "noch"]]
+        dims: {frage: sache}
+        reviewed: true
+      - id: a2u5t2-2-se-kellner
+        type: spot-error
+        tag: a2.verbpraep.kasus
+        prompt: "Tom espía por la vidriera del Café Haydn. Tiene un error."
+        tokens: ["Paul", "spricht", "schon", "wieder", "mit", "den", "Kellner."]
+        wrong: 5
+        corrections: ["dem"]
+        rule: "Esa preposición mantiene siempre su caso, también con un verbo, y esa forma es la del otro."
+        dims: {kase: dat}
+        reviewed: true
+      - id: a2u5t2-2-ord-laerm
+        type: order
+        tag: a2.verbpraep.kasus
+        prompt: "Contá qué le molesta a Tom: el ruido. Empezá por *Tom*."
+        chunks: ["über", "Lärm", "sich", "den", "Tom", "ärgert"]
+        answers: [["Tom", "ärgert", "sich", "über", "den", "Lärm"]]
+        dims: {kase: akk}
+        reviewed: true
+      - id: a2u5t2-2-se-wen
+        type: spot-error
+        tag: a2.verbpraep.frage
+        prompt: "El mozo le pregunta a Paul por la persona que falta. Tiene un error."
+        tokens: ["Worauf", "warten", "Sie?", "Auf", "Ihre", "Freundin?"]
+        wrong: 0
+        corrections: ["Auf wen"]
+        rule: "Esa forma pregunta por una cosa, y el mozo pregunta por una persona."
+        dims: {frage: person}
+        reviewed: true
+      - id: a2u5t2-2-ord-film
+        type: order
+        tag: a2.verbpraep.kasus
+        prompt: "Contá con quién habla Nora: con la moza. Empezá por *Nora*."
+        chunks: ["der", "Nora", "Kellnerin", "mit", "spricht"]
+        answers: [["Nora", "spricht", "mit", "der", "Kellnerin"]]
+        dims: {kase: dat}
+        reviewed: true
+      - id: a2u5t2-2-se-interesse
+        type: spot-error
+        tag: a2.verbpraep
+        prompt: "La moza hace charla. Tiene un error."
+        tokens: ["Interessieren", "Sie", "sich", "an", "Klaviere?"]
+        wrong: 3
+        corrections: ["für"]
+        rule: "Esa preposición es de otro verbo, como pensar o acordarse."
+        dims: {verb: interessieren}
+        reviewed: true
+      - id: a2u5t2-2-ch-angst
+        type: choice
+        tag: a2.verbpraep.kasus
+        prompt: "En la mesa de al lado hay un perro enorme, y Paul le tiene miedo."
+        options:
+          - {text: "Paul hat Angst vor dem Hund.", correct: true}
+          - {text: "Paul hat Angst vor den Hund.", rule: "La preposición está bien; con el miedo pide el otro caso."}
+          - {text: "Paul hat Angst von dem Hund.", rule: "El caso está bien, pero esa es la traducción del español: el miedo trae otra preposición."}
+        dims: {kase: dat}
+        reviewed: true
+      # Reserva
+      - id: a2u5t2-2-ord-woran
+        type: order
+        tag: a2.verbpraep.frage
+        reserve: true
+        prompt: "Preguntale a Paul en qué cosa está pensando. Empezá por la palabra interrogativa."
+        chunks: ["du", "gerade", "woran", "denkst"]
+        answers: [["woran", "denkst", "du", "gerade"]]
+        dims: {frage: sache}
+        reviewed: true
+      - id: a2u5t2-2-se-danke
+        type: spot-error
+        tag: a2.verbpraep
+        reserve: true
+        prompt: "Nora se despide de la moza. Tiene un error."
+        tokens: ["Vielen", "Dank", "von", "Ihre", "Hilfe!"]
+        wrong: 2
+        corrections: ["für"]
+        rule: "Esa preposición dice de quién viene el agradecimiento, no por qué cosa se agradece."
+        dims: {verb: danken}
+        reviewed: true
+      - id: a2u5t2-2-ord-oma
+        type: order
+        tag: a2.verbpraep
+        reserve: true
+        prompt: "Contá que felicitan a Oma por el cumpleaños. Empezá por *wir*."
+        chunks: ["Oma", "gratulieren", "zum", "wir", "Geburtstag"]
+        answers: [["wir", "gratulieren", "Oma", "zum", "Geburtstag"]]
+        dims: {verb: gratulieren}
+        reviewed: true
+      - id: a2u5t2-2-se-film
+        type: spot-error
+        tag: a2.verbpraep.kasus
+        reserve: true
+        prompt: "Tom y Lea van al cine. Tiene un error."
+        tokens: ["Ich", "freue", "mich", "so", "auf", "dem", "Film!"]
+        wrong: 5
+        corrections: ["den"]
+        rule: "Acá *auf* no es un lugar: con este verbo pide el otro caso."
+        dims: {kase: akk}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Noras Nachricht", context: "Sábado · 19:50 · Nora le deja un mensaje a Paul; el teléfono de Paul suena, muy lejos y muy frío"}
+    exercises:
+      - id: a2u5t2-3-read-nachricht
+        type: reading
+        title: "Wo bist du?"
+        text: |
+          Hallo Paul,
+          ich sitze seit sieben Uhr im Café Mozart und warte auf dich. Der Kellner kümmert sich sehr nett um mich. Er erzählt mir von seinen Katzen, und ich habe schon drei Tassen Tee getrunken. Leider interessiere ich mich nicht für Katzen. Er hat große Angst vor seiner Chefin, deshalb spricht er sehr leise.
+          Ich habe dich fünfmal angerufen. Langsam ärgere ich mich über dein Handy! Liegt es wieder im Kühlschrank? Ich freue mich trotzdem auf den Abend.
+          Nora
+        questions:
+          - tag: a2.verbpraep
+            prompt: "Auf wen wartet Nora?"
+            answers: ["Auf Paul", "Sie wartet auf Paul", "Nora wartet auf Paul"]
+            errors:
+              - {answer: "Paul", rule: "La persona es esa, pero la respuesta también lleva la preposición del verbo."}
+              - {answer: "Für Paul", rule: "Esa preposición viene del inglés: la pregunta ya te muestra la que va."}
+            dims: {verb: warten}
+          - tag: a2.verbpraep.kasus
+            prompt: "Vor wem hat der Kellner Angst?"
+            options:
+              - {text: "Vor seiner Chefin.", correct: true}
+              - {text: "Vor seine Chefin.", rule: "La persona es esa, pero con el miedo esa preposición pide el otro caso."}
+              - {text: "Vor seinen Katzen.", rule: "La forma está bien, pero de las gatas habla con cariño: releé el mensaje."}
+            dims: {kase: dat}
+          - tag: a2.verbpraep.kasus
+            prompt: "Worüber ärgert sich Nora?"
+            answers: ["Über Pauls Handy", "Über das Handy", "Über das Handy von Paul", "Über sein Handy", "Sie ärgert sich über Pauls Handy", "Sie ärgert sich über das Handy", "Sie ärgert sich über das Handy von Paul", "Sie ärgert sich über sein Handy", "Nora ärgert sich über Pauls Handy", "Nora ärgert sich über das Handy"]
+            errors:
+              - {answer: "Über dem Handy", rule: "Acá *über* no es un lugar: con este verbo pide el otro caso."}
+              - {answer: "Über dein Handy", rule: "El caso está bien, pero el teléfono no es tuyo: ahora hablás de Paul."}
+            dims: {kase: akk}
+          - tag: a2.verbpraep
+            prompt: "Was stimmt?"
+            options:
+              - {text: "Nora interessiert sich nicht für Katzen.", correct: true}
+              - {text: "Nora interessiert sich nicht an Katzen.", rule: "El dato es ese, pero esa preposición es de otro verbo."}
+              - {text: "Nora freut sich nicht auf den Abend.", rule: "La forma está bien, pero Nora escribe lo contrario: releé el final."}
+            dims: {verb: interessieren}
+        reviewed: true
+      - id: a2u5t2-3-tr-autobus
+        type: translate
+        tag: a2.verbpraep.kasus
+        from: es
+        source: "Estoy esperando el autobús. (*Bus*)"
+        answers: ["Ich warte auf den Bus.", "Ich warte gerade auf den Bus."]
+        dims: {kase: akk}
+        errors:
+          - {answer: "Ich warte auf dem Bus.", rule: "Con ese caso contesta *Wo?*: estás esperando en el techo."}
+          - {answer: "Ich warte den Bus.", rule: "En español va sin nada; en alemán, este verbo trae su preposición."}
+        reviewed: true
+      - id: a2u5t2-3-se-zeit
+        type: spot-error
+        tag: a2.verbpraep
+        prompt: "Paul escribe en una servilleta, porque no tiene teléfono. Tiene un error."
+        tokens: ["Liebe Nora,", "ich", "denke", "die", "ganze", "Zeit", "in", "dich."]
+        wrong: 6
+        corrections: ["an"]
+        rule: "Esa es la preposición del español: *denken* trae otra."
+        dims: {verb: denken}
+        reviewed: true
+      - id: a2u5t2-3-tr-waiter
+        type: translate
+        tag: a2.verbpraep.kasus
+        from: en
+        source: "She is talking to the waiter. (*sprechen*, *Kellner*)"
+        answers: ["Sie spricht mit dem Kellner.", "Sie spricht gerade mit dem Kellner."]
+        dims: {kase: dat}
+        errors:
+          - {answer: "Sie spricht mit den Kellner.", rule: "La preposición está bien, pero pide el otro caso."}
+          - {answer: "Sie spricht zu dem Kellner.", rule: "Esa es la traducción de *to*: suena a discurso, no a charla."}
+        reviewed: true
+      - id: a2u5t2-3-se-kuchen
+        type: spot-error
+        tag: a2.verbpraep.kasus
+        prompt: "El mozo del Café Haydn intenta consolar a Paul. Tiene un error."
+        tokens: ["Interessieren", "Sie", "sich", "vielleicht", "für", "einem", "Kuchen?"]
+        wrong: 5
+        corrections: ["einen"]
+        rule: "Esa preposición mantiene siempre su caso, también con un verbo, y esa forma es la del otro."
+        dims: {kase: akk}
+        reviewed: true
+      - id: a2u5t2-3-tr-miedo
+        type: translate
+        tag: a2.verbpraep.frage
+        from: es
+        source: "¿A qué le tenés miedo?"
+        answers: ["Wovor hast du Angst?", "Vor was hast du Angst?"]
+        dims: {frage: sache}
+        errors:
+          - {answer: "Vor wem hast du Angst?", rule: "La preposición está bien, pero así preguntás por una persona, y la frase dice 'qué'."}
+          - {answer: "Was hast du Angst?", rule: "Falta la preposición: en alemán, el miedo también trae la suya."}
+        lt_ignore: "*auf was* es coloquial y se acepta; LanguageTool solo recomienda *worauf*"
+        reviewed: true
+      - id: a2u5t2-3-se-wofuer
+        type: spot-error
+        tag: a2.verbpraep.frage
+        prompt: "Mia llama a Tom desde la parada y quiere saber por qué no arranca. Tiene un error."
+        tokens: ["Wofür", "wartest", "du", "noch?"]
+        wrong: 0
+        corrections: ["Worauf", "Auf was"]
+        rule: "Pregunta por una cosa, y eso está bien; pero la preposición de adentro no es la de este verbo."
+        dims: {frage: sache}
+        reviewed: true
+      - id: a2u5t2-3-tr-thinking
+        type: translate
+        tag: a2.verbpraep
+        from: en
+        source: "I'm thinking about you. (*denken*, *du*)"
+        answers: ["Ich denke an dich.", "Ich denke gerade an dich."]
+        dims: {verb: denken}
+        errors:
+          - {answer: "Ich denke über dich.", rule: "Esa es la traducción de *about*: este verbo trae otra preposición."}
+          - {answer: "Ich denke an dir.", rule: "La preposición está bien, pero con este verbo pide el otro caso."}
+        reviewed: true
+      - id: a2u5t2-3-se-rechnung
+        type: spot-error
+        tag: a2.verbpraep
+        prompt: "Tom llega al Café Haydn y toma el control. Tiene un error."
+        tokens: ["Lauf,", "Paul!", "Ich", "kümmere", "mich", "von", "die", "Rechnung."]
+        wrong: 5
+        corrections: ["um"]
+        rule: "Esa es la traducción de 'ocuparse de': este verbo trae otra preposición."
+        dims: {verb: kümmern}
+        reviewed: true
+      # Reserva
+      - id: a2u5t2-3-se-kaffee
+        type: spot-error
+        tag: a2.verbpraep.kasus
+        reserve: true
+        prompt: "Tom no durmió en toda la noche. Tiene un error."
+        tokens: ["Ich", "träume", "schon", "den", "ganzen", "Tag", "von", "einen", "Kaffee."]
+        wrong: 7
+        corrections: ["einem"]
+        rule: "Esa preposición mantiene siempre su caso, también con un verbo, y esa forma es la del otro."
+        dims: {kase: dat}
+        reviewed: true
+      - id: a2u5t2-3-tr-regalo
+        type: translate
+        tag: a2.verbpraep
+        reserve: true
+        from: es
+        source: "Estoy contento con el regalo que me diste: \"Me alegro por el regalo.\" (*sich freuen*, *Geschenk*)"
+        answers: ["Ich freue mich über das Geschenk.", "Ich freue mich sehr über das Geschenk."]
+        dims: {verb: freuen}
+        errors:
+          - {answer: "Ich freue mich auf das Geschenk.", rule: "Esa preposición es para lo que todavía no llegó, y el regalo ya lo tenés."}
+          - {answer: "Ich freue mich für das Geschenk.", rule: "Esa preposición es para alegrarse por otra persona; el regalo no festeja."}
+        reviewed: true
+      - id: a2u5t2-3-tr-waiting
+        type: translate
+        tag: a2.verbpraep.frage
+        reserve: true
+        from: en
+        source: "What are you waiting for? (*du*)"
+        answers: ["Worauf wartest du?", "Auf was wartest du?"]
+        dims: {frage: sache}
+        errors:
+          - {answer: "Wofür wartest du?", rule: "Tradujiste *for*: la preposición de adentro tiene que ser la del verbo alemán."}
+          - {answer: "Auf wen wartest du?", rule: "La preposición está bien, pero así preguntás por una persona, y la frase dice *what*."}
+        lt_ignore: "*auf was* es coloquial y se acepta; LanguageTool solo recomienda *worauf*"
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Endlich!", context: "Sábado · 20:10 · Paul cruza la plaza corriendo, con una servilleta escrita y sin campera"}
+    field: liebe
+    generated: 4
+    exercises:
+      - id: a2u5t2-4-sit-wo
+        type: situation
+        scene: {title: "Wo ist Paul?", context: "20:00 · Lea te llama: Nora habló con ella y quiere saber qué pasa"}
+        prompt: "Completá con la preposición."
+        bubbles:
+          - {who: them, text: "Nora ist im Café Mozart. Wo ist Paul?"}
+          - {who: me, text: "Er sitzt im Café Haydn und wartet ___ sie!"}
+          - {who: them, text: "Oh nein! Ist er sehr traurig?"}
+          - {who: me, text: "Ja. Er ärgert sich ___ sein Handy, weil es zu Hause liegt."}
+        gaps:
+          - tag: a2.verbpraep
+            answers: ["auf"]
+            dims: {verb: warten}
+            errors:
+              - {answer: "für", rule: "Esa preposición viene del inglés: este verbo trae otra."}
+              - {answer: "an", rule: "Esa preposición es de otro verbo, como pensar o acordarse."}
+          - tag: a2.verbpraep
+            answers: ["über"]
+            dims: {verb: ärgern}
+            errors:
+              - {answer: "mit", rule: "Esa es la traducción del español 'enojado con': este verbo trae otra."}
+              - {answer: "auf", rule: "Esa preposición es de otro verbo, como esperar."}
+        reviewed: true
+      - id: a2u5t2-4-tf-worauf
+        type: transform
+        tag: a2.verbpraep.frage
+        source: "Tom wartet auf den Bus."
+        instruction: "Frag nach *auf den Bus*."
+        answers: ["Worauf wartet Tom?", "Auf was wartet Tom?"]
+        dims: {frage: sache}
+        errors:
+          - {answer: "Auf wen wartet Tom?", rule: "La preposición está bien, pero así preguntás por una persona."}
+          - {answer: "Was wartet Tom?", rule: "Falta la preposición del verbo: en la pregunta no desaparece."}
+        lt_ignore: "*auf was* es coloquial y se acepta; LanguageTool solo recomienda *worauf*"
+        reviewed: true
+      - id: a2u5t2-4-tf-wen
+        type: transform
+        tag: a2.verbpraep.frage
+        source: "Nora denkt an ihre Tante."
+        instruction: "Frag nach *an ihre Tante*."
+        answers: ["An wen denkt Nora?"]
+        dims: {frage: person}
+        errors:
+          - {answer: "Woran denkt Nora?", rule: "La preposición está bien, pero esa forma pregunta por una cosa."}
+          - {answer: "Wen denkt Nora?", rule: "Preguntás por una persona, y está bien; falta la preposición del verbo."}
+        reviewed: true
+      - id: a2u5t2-4-sit-tisch
+        type: situation
+        scene: {title: "Hilfe vom Freund", context: "20:25 · Paul encontró a Nora y te llama escondido en el baño del Café Mozart, con el teléfono del mozo"}
+        prompt: "Completá con el artículo definido."
+        bubbles:
+          - {who: them, text: "Leo! Ich habe zu viel über Schrauben gesprochen! Was jetzt?"}
+          - {who: me, text: "Sprich mit ihr über ___ Film von gestern!"}
+          - {who: them, text: "Gut. Und wenn der Film zu Ende ist?"}
+          - {who: me, text: "Dann frag sie nach ___ Tante mit dem Klavier!"}
+        gaps:
+          - tag: a2.verbpraep.kasus
+            answers: ["den"]
+            dims: {kase: akk}
+            errors:
+              - {answer: "dem", rule: "Acá *über* no es un lugar, es el tema: con este verbo pide el otro caso."}
+              - {answer: "der", rule: "Esa forma es la del sujeto, y acá el sujeto es Paul."}
+          - tag: a2.verbpraep.kasus
+            answers: ["der"]
+            dims: {kase: dat}
+            errors:
+              - {answer: "die", rule: "Esa preposición mantiene siempre su caso, y esa forma es la del otro."}
+              - {answer: "dem", rule: "El caso está bien, pero esa forma es del masculino y del neutro: revisá el género de *Tante*."}
+        reviewed: true
+      - id: a2u5t2-4-tf-zug
+        type: transform
+        tag: a2.verbpraep.kasus
+        source: "Das ist mein Zug."
+        instruction: "Schreib weiter: *Ich warte auf …*"
+        answers: ["Ich warte auf meinen Zug."]
+        dims: {kase: akk}
+        errors:
+          - {answer: "Ich warte auf mein Zug.", rule: "Copiaste la forma del sujeto: después de la preposición cambia el caso."}
+          - {answer: "Ich warte auf meinem Zug.", rule: "Con ese caso estás esperando arriba del tren: acá *auf* no es un lugar."}
+        reviewed: true
+      - id: a2u5t2-4-tf-interesse
+        type: transform
+        tag: a2.verbpraep
+        source: "Nora findet Musik interessant."
+        instruction: "Schreib neu mit *sich interessieren*."
+        answers: ["Nora interessiert sich für Musik."]
+        dims: {verb: interessieren}
+        errors:
+          - {answer: "Nora interessiert sich Musik.", rule: "Falta la preposición: este verbo no va sin ella."}
+          - {answer: "Nora interessiert für Musik.", rule: "La preposición está bien, pero este verbo es reflexivo: falta una pieza."}
+        reviewed: true
+      - id: a2u5t2-4-gap-erinnern
+        type: gap
+        tag: a2.verbpraep
+        context: "Nora mira a Paul y se ríe. (*sich erinnern*)"
+        text: "Erinnerst du dich ___ meinen Fuß? Er tut noch weh!"
+        answers: ["an"]
+        dims: {verb: erinnern}
+        errors:
+          - {answer: "von", rule: "Esa es la traducción de 'acordarse de': este verbo trae otra preposición."}
+          - {answer: "auf", rule: "Con esa, Paul vuelve a apoyar el piano: este verbo trae otra."}
+        reviewed: true
+      - id: a2u5t2-4-gap-worueber
+        type: gap
+        tag: a2.verbpraep.frage
+        context: "Paul no entiende de qué se ríe Nora. (*lachen über*) Completá la pregunta."
+        text: "___ lachst du? – Über deine Schuhe: einer ist braun, einer ist blau!"
+        answers: ["Worüber", "Über was"]
+        dims: {frage: sache}
+        errors:
+          - {answer: "Über wen", rule: "La preposición está bien, pero así preguntás por una persona, y son los zapatos."}
+          - {answer: "Was", rule: "Falta la preposición del verbo: en la pregunta no desaparece."}
+          - {answer: "Woüber", rule: "La idea es esa, pero chocan dos vocales: falta una letra en el medio."}
+        reviewed: true
+      # Reserva
+      - id: a2u5t2-4-sit-danach
+        type: situation
+        reserve: true
+        scene: {title: "Danach", context: "Domingo · 10:00 · Mia quiere todos los detalles; Paul todavía duerme, sonriendo"}
+        prompt: "Completá con la preposición."
+        bubbles:
+          - {who: them, text: "Und? Wie war der Abend?"}
+          - {who: me, text: "Super! Paul hat sich ___ Nora verliebt."}
+          - {who: them, text: "Oh! Und Nora?"}
+          - {who: me, text: "Sie hat heute Nacht ___ ihm geträumt. Und von einem Klavier."}
+        gaps:
+          - tag: a2.verbpraep
+            answers: ["in"]
+            dims: {verb: verlieben}
+            errors:
+              - {answer: "von", rule: "Esa es la traducción de 'enamorarse de': este verbo trae otra."}
+              - {answer: "mit", rule: "Esa preposición es de otro verbo, como hablar o encontrarse."}
+          - tag: a2.verbpraep
+            answers: ["von"]
+            dims: {verb: träumen}
+            errors:
+              - {answer: "mit", rule: "Esa es la traducción de 'soñar con': este verbo trae otra. Mirá la frase que sigue."}
+        reviewed: true
+      - id: a2u5t2-4-tf-bruder
+        type: transform
+        tag: a2.verbpraep.kasus
+        reserve: true
+        source: "Das ist ihr Bruder."
+        instruction: "Schreib weiter: *Nora telefoniert mit …*"
+        answers: ["Nora telefoniert mit ihrem Bruder."]
+        dims: {kase: dat}
+        errors:
+          - {answer: "Nora telefoniert mit ihr Bruder.", rule: "Copiaste la forma del sujeto: después de la preposición cambia el caso."}
+          - {answer: "Nora telefoniert mit ihren Bruder.", rule: "Esa preposición mantiene siempre su caso, y esa forma, en singular, es la del otro."}
+        reviewed: true
+      - id: a2u5t2-4-gap-wovon
+        type: gap
+        tag: a2.verbpraep.frage
+        reserve: true
+        context: "Nora se despierta riéndose, y su hermano pregunta. (*träumen von*) Completá la pregunta."
+        text: "___ hast du geträumt? – Von einem Klavier auf der Straße!"
+        answers: ["Wovon", "Von was"]
+        dims: {frage: sache}
+        errors:
+          - {answer: "Von wem", rule: "La preposición está bien, pero así preguntás por una persona, y es un piano."}
+          - {answer: "Worvon", rule: "La idea es esa, pero la letra del medio solo hace falta si chocan dos vocales."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Ich denke an …", context: "Domingo · 17:00 · Paul escribe la tercera carta del día; la primera era para el mozo"}
+    exercises:
+      - id: a2u5t2-5-wg-cafe
+        type: writing-guided
+        topic: a2.u5.t2
+        prompt: "Estás en un café y la otra persona no llega. Escribile un mensaje: qué hacés mientras tanto, qué te molesta y qué esperás de la noche."
+        constraints:
+          - "Entre 40 y 60 palabras."
+          - "Al menos 5 verbos con preposición distintos."
+        tips:
+          - "Para empezar: *Ich warte seit … auf dich.*"
+          - "Para no sonar tan enojado: *Ich freue mich trotzdem auf den Abend.*"
+        checklist:
+          - "Cada verbo tiene su preposición, no la del español."
+          - "El caso es el que pide cada una."
+          - "La otra persona viene corriendo."
+        model: "Hallo Nora, ich sitze im Café am Park und warte seit einer Stunde auf dich. Ich habe schon mit allen Gästen gesprochen. Ein Mann hat mir von seiner Reise erzählt. Ich ärgere mich ein bisschen über den Regen, aber ich denke an dich und freue mich auf den Abend. Hast du Angst vor mir? Dein Paul"
+        reviewed: true
+      - id: a2u5t2-5-wg-profil
+        type: writing-guided
+        topic: a2.u5.t2
+        prompt: "Buscás a alguien para practicar alemán. Escribí tu presentación y terminá con dos preguntas."
+        constraints:
+          - "Contá qué te interesa, con qué soñás y a qué le tenés miedo."
+          - "Al menos 2 preguntas con *wofür, wovon, worüber…*"
+        tips:
+          - "Para los intereses: *Ich interessiere mich für …*"
+          - "Para preguntar: *Worüber sprichst du gern?*"
+        checklist:
+          - "Usé *wo(r)-* solo para cosas."
+          - "Los verbos reflexivos llevan su pronombre."
+          - "Dan ganas de contestarme."
+        model: "Hallo! Ich heiße Leo und lerne Deutsch. Ich interessiere mich für Musik und für Filme. Seit Jahren träume ich von einer Reise nach Wien. Am Wochenende kümmere ich mich um den Hund von meinem Freund. Leider habe ich Angst vor dem Telefon, deshalb schreibe ich lieber. Wofür interessierst du dich? Worüber sprichst du gern? Dein Leo"
+        reviewed: true
+      - id: a2u5t2-5-wf-gefuehle
+        type: writing-free
+        topic: a2.u5.t2
+        prompt: "¿Qué te enoja, qué te da ganas de que llegue y en quién pensás seguido? Contá por qué, con ejemplos."
+        tips:
+          - "Explicá los motivos: *Ich ärgere mich über …, weil …*"
+          - "Contá un recuerdo: *Ich erinnere mich oft an …*"
+        checklist:
+          - "Usé al menos seis verbos con preposición."
+          - "Hay al menos una con Dativ y tres con Akkusativ."
+          - "En las subordinadas, el verbo cierra."
+        model: "Ich ärgere mich oft über den Bus, weil er nie pünktlich ist. Am Freitag freue ich mich immer auf das Wochenende. Dann telefoniere ich mit meiner Oma. Sie erinnert sich an alles und erzählt gern von früher. Wenn ich nicht schlafen kann, denke ich an ihren Garten. Manchmal träume ich auch von ihrem Kuchen. Vor ihrer Katze habe ich aber Angst!"
+        reviewed: true

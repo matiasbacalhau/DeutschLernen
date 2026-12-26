@@ -124,21 +124,25 @@
   {
    "id": "a2.u4.t1",
    "level": "A2",
+   "unit": "a2.u04",
    "title": "Subordinadas con weil, dass y wenn"
   },
   {
    "id": "a2.u4.t2",
    "level": "A2",
+   "unit": "a2.u04",
    "title": "Preguntas indirectas (ob, W-Wort), deshalb y trotzdem"
   },
   {
    "id": "a2.u5.t1",
    "level": "A2",
+   "unit": "a2.u05",
    "title": "Reflexivos"
   },
   {
    "id": "a2.u5.t2",
    "level": "A2",
+   "unit": "a2.u05",
    "title": "Verbos con preposición"
   },
   {
@@ -2046,11 +2050,219 @@
    ]
   },
   "a2.reflexiv": {
-   "title": "Reflexivos",
+   "title": "Reflexivos: qué pronombre",
    "requires": [
+    "a1.pron.personal",
     "a1.praesens.regular"
    ],
-   "orthographic": false
+   "orthographic": false,
+   "rule": "El pronombre reflexivo cambia con el sujeto, como en español: una forma para cada persona y una sola para todas las terceras y el *Sie* formal.",
+   "rule_de": "Das Reflexivpronomen passt zum Subjekt; in der 3. Person und bei *Sie* gibt es nur eine Form.",
+   "examples": [
+    {
+     "de": "Ich freue mich sehr.",
+     "es": "Me alegro mucho.",
+     "dims": {
+      "person": "ich"
+     }
+    },
+    {
+     "de": "Du beeilst dich nie.",
+     "es": "Nunca te apurás.",
+     "dims": {
+      "person": "du"
+     }
+    },
+    {
+     "de": "Mia zieht sich an.",
+     "es": "Mia se viste.",
+     "dims": {
+      "person": "er"
+     }
+    },
+    {
+     "de": "Wir ruhen uns aus.",
+     "es": "Descansamos.",
+     "dims": {
+      "person": "wir"
+     }
+    }
+   ],
+   "curiosities": [
+    "El *sich* alemán y el *se* español vienen de la misma raíz indoeuropea."
+   ]
+  },
+  "a2.reflexiv.position": {
+   "title": "Reflexivos: lugar y Perfekt",
+   "requires": [
+    "a2.reflexiv",
+    "a2.nebensatz"
+   ],
+   "orthographic": false,
+   "rule": "El pronombre reflexivo va lo más adelante posible: después del verbo conjugado o del sujeto, nunca pegado atrás del infinitivo o del participio. El Perfekt de los reflexivos lleva siempre *haben*.",
+   "rule_de": "Das Reflexivpronomen steht weit vorn, nach dem konjugierten Verb oder dem Subjekt; das Perfekt bildet man mit *haben*.",
+   "examples": [
+    {
+     "de": "Ich muss mich beeilen.",
+     "es": "Tengo que apurarme.",
+     "dims": {
+      "verb": "beeilen"
+     }
+    },
+    {
+     "de": "Heute fühle ich mich gut.",
+     "es": "Hoy me siento bien.",
+     "dims": {
+      "verb": "fühlen"
+     }
+    },
+    {
+     "de": "Tom hat sich rasiert.",
+     "es": "Tom se afeitó.",
+     "dims": {
+      "verb": "rasieren"
+     }
+    }
+   ]
+  },
+  "a2.reflexiv.dativ": {
+   "title": "Reflexivos en Dativ",
+   "requires": [
+    "a2.reflexiv",
+    "a2.pron.dativ"
+   ],
+   "orthographic": false,
+   "rule": "Si además del pronombre hay otro objeto (las manos, los dientes, una campera), ese objeto se queda con el Akkusativ y el pronombre pasa a Dativ.",
+   "rule_de": "Gibt es ein Akkusativobjekt, steht das Reflexivpronomen im Dativ.",
+   "examples": [
+    {
+     "de": "Ich wasche mir die Hände.",
+     "es": "Me lavo las manos.",
+     "dims": {
+      "person": "ich"
+     }
+    },
+    {
+     "de": "Putz dir die Zähne!",
+     "es": "¡Lavate los dientes!",
+     "dims": {
+      "person": "du"
+     }
+    },
+    {
+     "de": "Tom zieht sich eine Jacke an.",
+     "es": "Tom se pone una campera.",
+     "dims": {
+      "person": "er"
+     }
+    }
+   ]
+  },
+  "a2.verbpraep": {
+   "title": "Verbos con preposición: cuál va",
+   "requires": [
+    "a2.reflexiv"
+   ],
+   "orthographic": false,
+   "rule": "Muchos verbos traen su propia preposición. No se deduce ni se traduce: se aprende junto con el verbo.",
+   "rule_de": "Viele Verben haben eine feste Präposition: Man lernt sie zusammen mit dem Verb.",
+   "examples": [
+    {
+     "de": "Ich warte auf den Zug.",
+     "es": "Espero el tren.",
+     "dims": {
+      "verb": "warten"
+     }
+    },
+    {
+     "de": "Denkst du an mich?",
+     "es": "¿Pensás en mí?",
+     "dims": {
+      "verb": "denken"
+     }
+    },
+    {
+     "de": "Mia träumt von einer Reise.",
+     "es": "Mia sueña con un viaje.",
+     "dims": {
+      "verb": "träumen"
+     }
+    },
+    {
+     "de": "Tom interessiert sich für Musik.",
+     "es": "A Tom le interesa la música.",
+     "dims": {
+      "verb": "interessieren"
+     }
+    }
+   ]
+  },
+  "a2.verbpraep.kasus": {
+   "title": "Verbos con preposición: el caso",
+   "requires": [
+    "a2.verbpraep",
+    "a2.dativ.mask",
+    "a1.akk.mask"
+   ],
+   "orthographic": false,
+   "rule": "Las preposiciones de siempre mantienen su caso: *mit, von, nach, zu* con Dativ y *für, um* con Akkusativ. *auf, an, über*, cuando dependen del verbo y no son un lugar, van casi siempre con Akkusativ; *Angst vor*, con Dativ.",
+   "rule_de": "*mit, von, nach, zu* + Dativ; *für, um* + Akkusativ; *auf, an, über* nach festen Verben meist + Akkusativ.",
+   "examples": [
+    {
+     "de": "Wir warten auf den Kellner.",
+     "es": "Esperamos al mozo.",
+     "dims": {
+      "kase": "akk"
+     }
+    },
+    {
+     "de": "Ich spreche mit dem Kellner.",
+     "es": "Hablo con el mozo.",
+     "dims": {
+      "kase": "dat"
+     }
+    },
+    {
+     "de": "Paul hat Angst vor dem Hund.",
+     "es": "Paul le tiene miedo al perro.",
+     "dims": {
+      "kase": "dat"
+     }
+    }
+   ]
+  },
+  "a2.verbpraep.frage": {
+   "title": "worauf o auf wen",
+   "requires": [
+    "a2.verbpraep",
+    "a1.wfragen"
+   ],
+   "orthographic": false,
+   "rule": "Para preguntar por una cosa, *wo-* se une a la preposición del verbo (con una *r* en el medio si empieza con vocal). Para preguntar por una persona, la preposición va suelta delante de *wen* o *wem*.",
+   "rule_de": "Sachen: *wo(r)-* + Präposition; Personen: Präposition + *wen* / *wem*.",
+   "examples": [
+    {
+     "de": "Worauf wartest du? Auf den Bus.",
+     "es": "¿Qué esperás? El colectivo.",
+     "dims": {
+      "frage": "sache"
+     }
+    },
+    {
+     "de": "Auf wen wartest du? Auf Tom.",
+     "es": "¿A quién esperás? A Tom.",
+     "dims": {
+      "frage": "person"
+     }
+    },
+    {
+     "de": "Wovon träumst du? Von Pizza.",
+     "es": "¿Con qué soñás? Con pizza.",
+     "dims": {
+      "frage": "sache"
+     }
+    }
+   ]
   },
   "a2.komparativ": {
    "title": "Comparativo y superlativo",
@@ -2067,11 +2279,205 @@
    "orthographic": false
   },
   "a2.nebensatz": {
-   "title": "Subordinadas con weil/dass/wenn",
+   "title": "Subordinadas: el verbo al final",
    "requires": [
-    "a1.praesens.regular"
+    "a1.satz.v2",
+    "a1.konnektor.position"
    ],
-   "orthographic": false
+   "orthographic": false,
+   "rule": "Después de *weil*, *dass* y *wenn*, el verbo conjugado va al final de su parte. Si hay dos verbos, el conjugado cierra igual; los separables se juntan.",
+   "rule_de": "Nach *weil*, *dass* und *wenn* steht das konjugierte Verb am Ende des Nebensatzes.",
+   "examples": [
+    {
+     "de": "Tom bleibt im Bett, weil er krank ist.",
+     "es": "Tom se queda en la cama porque está enfermo.",
+     "dims": {
+      "konn": "weil"
+     }
+    },
+    {
+     "de": "Mia sagt, dass sie morgen kommt.",
+     "es": "Mia dice que viene mañana.",
+     "dims": {
+      "konn": "dass"
+     }
+    },
+    {
+     "de": "Ruf mich an, wenn du Hilfe brauchst!",
+     "es": "¡Llamame si necesitás ayuda!",
+     "dims": {
+      "konn": "wenn"
+     }
+    }
+   ],
+   "curiosities": [
+    "En alemán no conviene interrumpir: el verbo, que es la mitad de la noticia, llega último."
+   ]
+  },
+  "a2.nebensatz.konn": {
+   "title": "weil, dass, wenn: cuál va",
+   "requires": [
+    "a1.konnektor"
+   ],
+   "orthographic": false,
+   "rule": "Elegí el conector por lo que hace la segunda parte: dar un motivo, contar qué se dice o se piensa, o poner una condición.",
+   "rule_de": "*weil* nennt einen Grund, *dass* einen Inhalt (sagen, glauben, wissen), *wenn* eine Bedingung.",
+   "examples": [
+    {
+     "de": "Lea lernt Spanisch, weil sie Uruguay liebt.",
+     "es": "Lea estudia español porque ama Uruguay.",
+     "dims": {
+      "konn": "weil"
+     }
+    },
+    {
+     "de": "Ich weiß, dass du recht hast.",
+     "es": "Sé que tenés razón.",
+     "dims": {
+      "konn": "dass"
+     }
+    },
+    {
+     "de": "Wir essen im Garten, wenn die Sonne scheint.",
+     "es": "Comemos en el jardín si hay sol.",
+     "dims": {
+      "konn": "wenn"
+     }
+    }
+   ]
+  },
+  "a2.nebensatz.zuerst": {
+   "title": "Primero la subordinada",
+   "requires": [
+    "a2.nebensatz"
+   ],
+   "orthographic": false,
+   "rule": "Si la subordinada abre la oración, ocupa entera el primer lugar. Después de la coma viene el verbo principal, y recién ahí su sujeto.",
+   "rule_de": "Der Nebensatz steht auf Position 1; nach dem Komma folgt direkt das Verb des Hauptsatzes.",
+   "examples": [
+    {
+     "de": "Wenn es regnet, bleiben wir hier.",
+     "es": "Si llueve, nos quedamos acá.",
+     "dims": {
+      "konn": "wenn"
+     }
+    },
+    {
+     "de": "Weil Paul müde ist, geht er schlafen.",
+     "es": "Como Paul está cansado, se va a dormir.",
+     "dims": {
+      "konn": "weil"
+     }
+    },
+    {
+     "de": "Wenn ich Zeit habe, koche ich gern.",
+     "es": "Cuando tengo tiempo, me gusta cocinar.",
+     "dims": {
+      "konn": "wenn"
+     }
+    }
+   ]
+  },
+  "a2.indirekt": {
+   "title": "Preguntas indirectas: el orden",
+   "requires": [
+    "a1.wfragen",
+    "a2.nebensatz"
+   ],
+   "orthographic": false,
+   "rule": "Una pregunta metida dentro de otra frase es una subordinada: el verbo conjugado se va al final.",
+   "rule_de": "Die indirekte Frage ist ein Nebensatz: Das konjugierte Verb steht am Ende.",
+   "examples": [
+    {
+     "de": "Wissen Sie, wo der Bahnhof ist?",
+     "es": "¿Sabe dónde está la estación?",
+     "dims": {
+      "word": "wo"
+     }
+    },
+    {
+     "de": "Ich weiß nicht, wann der Bus kommt.",
+     "es": "No sé cuándo viene el colectivo.",
+     "dims": {
+      "word": "wann"
+     }
+    },
+    {
+     "de": "Mia fragt, ob du Hunger hast.",
+     "es": "Mia pregunta si tenés hambre.",
+     "dims": {
+      "word": "ob"
+     }
+    }
+   ],
+   "curiosities": [
+    "Preguntar con rodeo es la cortesía alemana básica: *Wo ist das Bad?* suena a apuro; *Wissen Sie, wo das Bad ist?*, a persona educada con el mismo apuro."
+   ]
+  },
+  "a2.indirekt.ob": {
+   "title": "ob o palabra interrogativa",
+   "requires": [
+    "a1.wfragen",
+    "a1.negation"
+   ],
+   "orthographic": false,
+   "rule": "Mirá la pregunta original: si se contesta con sí o no, entra con un conector propio; si empieza con una palabra interrogativa, esa misma palabra hace de conector.",
+   "rule_de": "Ja/Nein-Fragen werden mit *ob* eingeleitet, W-Fragen mit dem Fragewort.",
+   "examples": [
+    {
+     "de": "Ich weiß nicht, ob Tom zu Hause ist.",
+     "es": "No sé si Tom está en casa.",
+     "dims": {
+      "word": "ob"
+     }
+    },
+    {
+     "de": "Weißt du, wer das ist?",
+     "es": "¿Sabés quién es?",
+     "dims": {
+      "word": "wer"
+     }
+    },
+    {
+     "de": "Frag bitte, was das kostet!",
+     "es": "¡Preguntá cuánto cuesta, por favor!",
+     "dims": {
+      "word": "was"
+     }
+    }
+   ]
+  },
+  "a2.konnektor": {
+   "title": "deshalb y trotzdem",
+   "requires": [
+    "a1.konnektor.position"
+   ],
+   "orthographic": false,
+   "rule": "Uno trae la consecuencia esperable; el otro, lo contrario de lo esperable. Los dos ocupan el primer lugar de su oración: enseguida va el verbo y después el sujeto.",
+   "rule_de": "*deshalb* (Folge) und *trotzdem* (Gegensatz zur Erwartung) stehen auf Position 1: Danach kommt das Verb.",
+   "examples": [
+    {
+     "de": "Ich bin krank, deshalb bleibe ich im Bett.",
+     "es": "Estoy enfermo, por eso me quedo en la cama.",
+     "dims": {
+      "konn": "deshalb"
+     }
+    },
+    {
+     "de": "Es ist kalt, trotzdem schwimmt Tom im See.",
+     "es": "Hace frío; igual, Tom nada en el lago.",
+     "dims": {
+      "konn": "trotzdem"
+     }
+    },
+    {
+     "de": "Der Bus kommt nicht. Deshalb gehen wir zu Fuß.",
+     "es": "El colectivo no viene. Por eso vamos a pie.",
+     "dims": {
+      "konn": "deshalb"
+     }
+    }
+   ]
   },
   "b1.praet": {
    "title": "Präteritum y Plusquamperfekt",

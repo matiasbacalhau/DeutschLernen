@@ -199,7 +199,8 @@
        "reviewed": true,
        "words": [
         "arbeiten",
-        "Hotel"
+        "Hotel",
+        "Arbeit"
        ]
       },
       {
@@ -402,7 +403,9 @@
        "words": [
         "arbeiten",
         "tanzen",
-        "Büro"
+        "Büro",
+        "Arbeit",
+        "Café"
        ]
       }
      ]
@@ -489,7 +492,8 @@
        "reviewed": true,
        "words": [
         "Karte",
-        "spielen"
+        "spielen",
+        "Abend"
        ]
       },
       {
@@ -788,7 +792,8 @@
        "words": [
         "Nachbar",
         "spielen",
-        "Klavier"
+        "Klavier",
+        "Abend"
        ]
       },
       {
@@ -1029,7 +1034,8 @@
         "kochen",
         "tanzen",
         "Büro",
-        "Kollegin"
+        "Kollegin",
+        "Liebe"
        ]
       },
       {
@@ -1144,7 +1150,8 @@
        },
        "reviewed": true,
        "words": [
-        "fragen"
+        "fragen",
+        "Frage"
        ]
       },
       {
@@ -1248,7 +1255,8 @@
        "words": [
         "Nacht",
         "Tee",
-        "trinken"
+        "trinken",
+        "Abend"
        ]
       },
       {
@@ -1507,7 +1515,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Musik"
+        "Musik",
+        "Liebe"
        ]
       },
       {
@@ -1605,7 +1614,8 @@
         "Chile",
         "gehen",
         "Kino",
-        "Film"
+        "Film",
+        "Abend"
        ]
       },
       {
@@ -1660,7 +1670,8 @@
        "reviewed": true,
        "words": [
         "Schwester",
-        "besuchen"
+        "besuchen",
+        "Abend"
        ]
       },
       {
@@ -1825,7 +1836,8 @@
         "Kaffee",
         "trinken",
         "gehen",
-        "bleiben"
+        "bleiben",
+        "Problem"
        ]
       },
       {
@@ -2854,7 +2866,8 @@
        },
        "reviewed": true,
        "words": [
-        "Freund"
+        "Freund",
+        "Abend"
        ]
       },
       {
@@ -3048,7 +3061,9 @@
         "Bahnhof",
         "Schuh",
         "Hund",
-        "Hotel"
+        "Hotel",
+        "Tourist",
+        "Abend"
        ]
       },
       {
@@ -3501,7 +3516,8 @@
        "words": [
         "Zug",
         "Bahnhof",
-        "Schuh"
+        "Schuh",
+        "Hand"
        ]
       },
       {
@@ -3621,7 +3637,8 @@
         "Mann",
         "Freund",
         "Fahrkarte",
-        "Schuh"
+        "Schuh",
+        "Abend"
        ]
       },
       {
@@ -3676,7 +3693,8 @@
        "reviewed": true,
        "words": [
         "Freund",
-        "treffen"
+        "treffen",
+        "Fundbüro"
        ]
       },
       {

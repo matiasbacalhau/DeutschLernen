@@ -1046,7 +1046,8 @@
         "Name",
         "sein",
         "fragen",
-        "Hund"
+        "Hund",
+        "Frage"
        ]
       },
       {
@@ -1076,7 +1077,8 @@
        "words": [
         "Zimmer",
         "Frau",
-        "Berg"
+        "Berg",
+        "Liebe"
        ]
       },
       {
@@ -1132,7 +1134,8 @@
        },
        "reviewed": true,
        "words": [
-        "Küche"
+        "Küche",
+        "Hunger"
        ]
       },
       {
@@ -1269,7 +1272,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Zimmer"
+        "Zimmer",
+        "Nummer"
        ]
       },
       {
@@ -3641,7 +3645,8 @@
         "Fahrrad",
         "Techniker",
         "Mieter",
-        "gehören"
+        "gehören",
+        "Liebe"
        ]
       },
       {
@@ -3675,7 +3680,8 @@
        "reviewed": true,
        "words": [
         "Schlüssel",
-        "Nachbar"
+        "Nachbar",
+        "Problem"
        ]
       },
       {
@@ -5251,7 +5257,8 @@
         "Kaffee",
         "Kuchen",
         "Zucker",
-        "Frau"
+        "Frau",
+        "Problem"
        ]
       }
      ]
@@ -5353,7 +5360,8 @@
        "reviewed": true,
        "words": [
         "Wein",
-        "brauchen"
+        "brauchen",
+        "Abend"
        ]
       },
       {
@@ -6002,7 +6010,8 @@
        },
        "reviewed": true,
        "words": [
-        "Zucker"
+        "Zucker",
+        "Hilfe"
        ]
       },
       {
@@ -6761,7 +6770,8 @@
        "reviewed": true,
        "words": [
         "Apfel",
-        "Wurst"
+        "Wurst",
+        "Hunger"
        ]
       },
       {
@@ -7020,7 +7030,8 @@
        "words": [
         "Banane",
         "Ei",
-        "Schokolade"
+        "Schokolade",
+        "Hunger"
        ]
       },
       {

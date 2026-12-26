@@ -262,7 +262,8 @@
         "Sonne",
         "Gitarre",
         "kochen",
-        "See"
+        "See",
+        "Hunger"
        ]
       },
       {
@@ -737,7 +738,9 @@
         "konn": "denn"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "Hunger"
+       ]
       },
       {
        "id": "u6t1-2-se-weil",
@@ -1313,7 +1316,9 @@
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "Hunger"
+       ]
       },
       {
        "id": "u6t1-3-tr-but",
@@ -1733,7 +1738,8 @@
        "reviewed": true,
        "words": [
         "gehen",
-        "Baum"
+        "Baum",
+        "Hunger"
        ]
       },
       {
@@ -1890,7 +1896,8 @@
        "words": [
         "haben",
         "kochen",
-        "Nudel"
+        "Nudel",
+        "Hunger"
        ]
       },
       {
@@ -2978,7 +2985,9 @@
         "Oma",
         "Kirche",
         "Eis",
-        "Hotel"
+        "Hotel",
+        "Liebe",
+        "Abend"
        ]
       },
       {
@@ -3156,7 +3165,8 @@
        },
        "reviewed": true,
        "words": [
-        "Markt"
+        "Markt",
+        "Fuß"
        ]
       },
       {

@@ -610,7 +610,8 @@
        },
        "reviewed": true,
        "words": [
-        "Kino"
+        "Kino",
+        "Abend"
        ]
       },
       {
@@ -1683,7 +1684,8 @@
        "reviewed": true,
        "words": [
         "Herd",
-        "Wand"
+        "Wand",
+        "Haar"
        ]
       },
       {
@@ -2106,7 +2108,8 @@
         "stellen",
         "stehen",
         "legen",
-        "liegen"
+        "liegen",
+        "Stelle"
        ]
       },
       {
@@ -2334,7 +2337,8 @@
         "Buch",
         "Vase",
         "setzen",
-        "sitzen"
+        "sitzen",
+        "Café"
        ]
       }
      ]
@@ -2732,7 +2736,8 @@
        "reviewed": true,
        "words": [
         "Schrank",
-        "Glas"
+        "Glas",
+        "Stelle"
        ]
       },
       {
@@ -2849,7 +2854,8 @@
        "reviewed": true,
        "words": [
         "Kühlschrank",
-        "Milch"
+        "Milch",
+        "Stelle"
        ]
       }
      ]
@@ -2976,7 +2982,9 @@
         "sollen",
         "Kommode",
         "stellen",
-        "hängen"
+        "hängen",
+        "Stelle",
+        "Abend"
        ]
       },
       {
@@ -3005,7 +3013,8 @@
        "reviewed": true,
        "words": [
         "Tisch",
-        "Glas"
+        "Glas",
+        "Stelle"
        ]
       },
       {
@@ -3393,7 +3402,8 @@
        "words": [
         "Sofa",
         "Lampe",
-        "Flur"
+        "Flur",
+        "Stelle"
        ]
       },
       {
@@ -3421,7 +3431,8 @@
        "reviewed": true,
        "words": [
         "Tisch",
-        "Vase"
+        "Vase",
+        "Stelle"
        ]
       },
       {
@@ -3695,7 +3706,8 @@
         "Tisch",
         "Kuchen",
         "stellen",
-        "stehen"
+        "stehen",
+        "Stelle"
        ]
       },
       {
@@ -3819,7 +3831,8 @@
        "reviewed": true,
        "words": [
         "Decke",
-        "Teppich"
+        "Teppich",
+        "Fuß"
        ]
       },
       {
@@ -3882,7 +3895,8 @@
         "Tisch",
         "Teller",
         "stellen",
-        "stehen"
+        "stehen",
+        "Stelle"
        ]
       }
      ]

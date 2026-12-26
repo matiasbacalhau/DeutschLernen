@@ -9,9 +9,9 @@ Qué tiene que hacer la app: [docs/PLAN.md](docs/PLAN.md). Detalle de la iteraci
 - **Iteración 0:** cerrada y probada en el iPhone el 2026-10-30.
 - **Iteración 1:** en `main` desde el 2026-11-03 (PR #4), con arreglos y mejoras en los PR #5, #7, #8 y #9. Publicada en Pages. Ya se usó: un backup del 3/11 trae 65 respuestas y 8 fallos, y los PR #7 a #9 salen de auditarlo. **La lista de pruebas en el iPhone sigue sin hacerse** (ver "No probado").
 - **Iteración 2** (vocabulario + escucha): en `main` (PR #25). Trae SRS con `ts-fsrs`, escalera de 3 niveles por palabra, tarjetas en los grupos, dictado con TTS, situaciones en modo escucha, botón "Ahora no puedo escuchar", 🔊 al acertar e imágenes OpenMoji. **Falta probarla en el iPhone.**
-- **Iteración 3** (test de nivel y A1 u. 2–4): las unidades 2, 3 y 4 están completas en `feat/a1-unidades-2-4`, sin publicar. **El test de nivel no está empezado.**
-- **Iteración 4** (A1 completo): las unidades 5 y 6 están completas en la misma rama, sin publicar. De las unidades 7 a 12 el plan no define los temas, y con la 6 ya está cubierta la gramática que lista para A1: se decidió pasar a A2.
-- **Iteración 5** (A2, 1.ª mitad): empezada en la misma rama, sin publicar. El currículo define A2 en 7 unidades de 2 temas; **las unidades 1 a 3 están completas**, y las 4 a 7 figuran en el mapa como próximas. De la iteración no están empezados picture-story, describe ni el examen de salida de A1.
+- **Iteración 3** (test de nivel y A1 u. 2–4): las unidades 2, 3 y 4 están completas y en `main` (PR #27). **El test de nivel no está empezado.**
+- **Iteración 4** (A1 completo): las unidades 5 y 6 están completas y en `main` (PR #27). De las unidades 7 a 12 el plan no define los temas, y con la 6 ya está cubierta la gramática que lista para A1: se decidió pasar a A2.
+- **Iteración 5** (A2, 1.ª mitad): empezada; las unidades 1 a 3 están en `main` (PR #27) y las 4 y 5, sin publicar, en `feat/a2-unidad-4`. El currículo define A2 en 7 unidades de 2 temas; **las unidades 1 a 5 están completas**, y las 6 y 7 figuran en el mapa como próximas. De la iteración no están empezados picture-story, describe ni el examen de salida de A1.
 
 ## Anda
 
@@ -90,9 +90,23 @@ Iteraciones 1 y 2, comprobadas el 2026-11-08 sobre `spec/vocabulario-escucha`; i
 - Motor: en estas preposiciones el diagnóstico nombra la pregunta (*Wo?* / *Wohin?*), no la preposición; una plantilla puede fijar su `tag`.
 - Tests: 356 de JS y 33 de Python. LanguageTool sin avisos en 3413 textos.
 
+**Iteración 5, A2 unidad 4** (comprobado con tests, LanguageTool local y la app a 375×812 el 2026-12-26; no en el iPhone)
+- Contenido: 2 temas con los 5 escalones: subordinadas con *weil*, *dass* y *wenn*, y preguntas indirectas con *deshalb* y *trotzdem*. Suma 2 campos de léxico (arbeit, fundbuero) y 5 plantillas (24 huecos generados).
+- Recorrido automático: los 8 escalones cerrados respondidos bien dan 100 % y respondidos mal marcan los errores. El escalón 5 solo se abrió.
+- Las 1980 respuestas aceptadas y errores anotados de A1 u. 2 a 6 y A2 u. 1 a 4 se corrigen como corresponde.
+- Motor: generador `nebensatz`, que muestra la oración suelta y pide la subordinada; el orden de la oración suelta se corrige con su propia regla.
+- Tests: 359 de JS y 33 de Python. LanguageTool sin avisos en 3696 textos. Humo E2E (copia que espera 4 s): 291 archivos en caché, 0 errores, 0 404.
+
+**Iteración 5, A2 unidad 5** (comprobado con tests, LanguageTool local y la app a 375×812 el 2026-12-26; no en el iPhone)
+- Contenido: 2 temas con los 5 escalones: reflexivos, y verbos con preposición (cuál va, con qué caso y *worauf* / *auf wen*). Suma 2 campos de léxico (routine, liebe) y 9 plantillas.
+- Recorrido automático: los 8 escalones cerrados respondidos bien dan 100 % y respondidos mal marcan los errores. El escalón 5 solo se abrió.
+- Las 2161 respuestas aceptadas y errores anotados de A1 u. 2 a 6 y A2 u. 1 a 5 se corrigen como corresponde.
+- Motor: generador `reflexiv`, un pronombre por persona; cada pronombre equivocado dice de quién es, o que es del otro caso.
+- Tests: 362 de JS y 33 de Python. LanguageTool sin avisos en 3976 textos. Humo E2E (copia que espera 4 s): 293 archivos en caché, 0 errores, 0 404.
+
 ## No probado
 
-- **Las unidades 2 a 6 de A1 y las 1 a 3 de A2 en el iPhone, y su escritura con red.** El corrector con LLM no tiene categorías para posesivos, negación, modales, separables, imperativo, preposiciones, conectores, Perfekt, Präteritum, Dativ, Wechselpräpositionen ni verbos de posición: hasta agregarlas en `proxy/`, esos errores pueden pasar y la checklist pide revisarlos a mano.
+- **Las unidades 2 a 6 de A1 y las 1 a 5 de A2 en el iPhone, y su escritura con red.** El corrector con LLM no tiene categorías para posesivos, negación, modales, separables, imperativo, preposiciones, conectores, Perfekt, Präteritum, Dativ, Wechselpräpositionen, verbos de posición, subordinadas, preguntas indirectas, reflexivos ni verbos con preposición: hasta agregarlas en `proxy/`, esos errores pueden pasar y la checklist pide revisarlos a mano.
 - **Las palabras nuevas de esas unidades no tienen imagen.**
 
 - **Las pruebas de las iteraciones 1 y 2 en el iPhone:**
@@ -133,7 +147,7 @@ En el navegador: `python3 -m http.server 8000` y abrir `http://localhost:8000` c
 
 ## Siguiente
 
-1. Publicar `feat/a1-unidades-2-4` y probar en el iPhone lo que trae con la lista de "No probado".
-2. Agregar al Worker las categorías que faltan de A1 u. 2 a 6 y A2 u. 1 a 3 (ver "No probado"), con casos nuevos en el bench, y redesplegarlo (`cd proxy && npm run deploy`).
+1. Publicar A2 u. 4 y 5 y probar en el iPhone todo lo nuevo desde A1 u. 2, con la lista de "No probado".
+2. Agregar al Worker las categorías que faltan de A1 u. 2 a 6 y A2 u. 1 a 5 (ver "No probado"), con casos nuevos en el bench, y redesplegarlo (`cd proxy && npm run deploy`).
 3. Test de nivel, lo que falta de la iteración 3.
-4. A2 u. 4 a 7 (los temas ya están en `content-src/curriculum.yaml`) y pictogramas para las palabras nuevas. Queda para después un repaso de vocabulario de A1.
+4. A2 u. 6 y 7 (los temas ya están en `content-src/curriculum.yaml`) y pictogramas para las palabras nuevas. Queda para después un repaso de vocabulario de A1.

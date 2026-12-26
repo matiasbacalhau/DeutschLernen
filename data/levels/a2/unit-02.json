@@ -277,7 +277,8 @@
         "arbeiten",
         "Schule",
         "Pause",
-        "Kollegin"
+        "Kollegin",
+        "Arbeit"
        ]
       },
       {
@@ -1105,7 +1106,8 @@
         "Hund",
         "bekommen",
         "Party",
-        "stehen"
+        "stehen",
+        "Liebe"
        ]
       },
       {
@@ -1551,7 +1553,8 @@
        "words": [
         "Löffel",
         "Gabel",
-        "Suppe"
+        "Suppe",
+        "Hand"
        ]
       },
       {
@@ -1686,7 +1689,8 @@
        "reviewed": true,
        "words": [
         "Sofa",
-        "wohnen"
+        "wohnen",
+        "Abend"
        ]
       },
       {
@@ -2183,7 +2187,8 @@
         "helfen",
         "Post",
         "schenken",
-        "zeigen"
+        "zeigen",
+        "Hunger"
        ]
       },
       {
@@ -2274,7 +2279,8 @@
         "Bild",
         "Bruder",
         "Oma",
-        "gefallen"
+        "gefallen",
+        "Farbe"
        ]
       },
       {
@@ -3034,7 +3040,8 @@
         "Hund",
         "Party",
         "danken",
-        "gefallen"
+        "gefallen",
+        "Liebe"
        ]
       },
       {
@@ -3159,7 +3166,8 @@
        "reviewed": true,
        "words": [
         "Schwester",
-        "Schal"
+        "Schal",
+        "Liebe"
        ]
       },
       {
@@ -3315,7 +3323,8 @@
        },
        "reviewed": true,
        "words": [
-        "Hund"
+        "Hund",
+        "Hunger"
        ]
       },
       {
@@ -3772,7 +3781,8 @@
        "words": [
         "Gast",
         "lieben",
-        "Oma"
+        "Oma",
+        "Liebe"
        ]
       },
       {
@@ -3863,7 +3873,8 @@
        "words": [
         "Kaffee",
         "haben",
-        "können"
+        "können",
+        "Café"
        ]
       },
       {

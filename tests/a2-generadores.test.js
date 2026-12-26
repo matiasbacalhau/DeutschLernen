@@ -69,3 +69,68 @@ test('ans / am es un error del tema en Wechselpräpositionen', () => {
   const q = {tag: 'a2.wechsel.wohin', answers: ['Wir fahren ans Meer.']};
   assert.equal(checkWritten('k', q, 'Wir fahren am Meer.', {curriculum: {tags}, lexicon}).errorType, 'grammar-tag');
 });
+
+test('nebensatz: el verbo va al final, el separable se junta y el orden suelto es un error con su regla', () => {
+  const make = (item) => instancesOf({id: 'x', kind: 'nebensatz', tag_prefix: 'a2.nebensatz', context: 'c:', items: [item]}, lexicon)[0];
+  const weil = make({main: 'Lea geht,', konn: 'weil', subject: 'ihre Arbeit', person: 'er', verb: 'anfangen', rest: 'um sechs'});
+  assert.deepEqual([weil.context, weil.text, weil.answers], ['c: *Ihre Arbeit fängt um sechs an.*', 'Lea geht, weil ___.', ['ihre Arbeit um sechs anfängt']]);
+  const wo = make({main: 'Ich weiß nicht,', konn: 'wo', subject: 'Tom', person: 'er', verb: 'wohnen', question: true});
+  const ob = make({main: 'Mia fragt,', konn: 'ob', subject: 'Tom', person: 'er', verb: 'haben', rest: 'Zeit', question: true});
+  assert.deepEqual([wo.context, ob.context], ['c: *Wo wohnt Tom?*', 'c: *Hat Tom Zeit?*']);
+  const ctx = {curriculum: {tags}, lexicon};
+  assert.equal(checkWritten('k', ob, 'Tom Zeit hat', ctx).ok, true);
+  assert.match(checkWritten('k', ob, 'hat Tom Zeit', ctx).rule, /oración suelta/);
+  assert.match(checkWritten('k', weil, 'ihre Arbeit um sechs fängt an', ctx).rule, /prefijo/);
+});
+
+test('nebensatz: cada frase del contenido sale, sin repetir id y con su tag en el currículo', () => {
+  const tpls = templates.filter(t => t.kind === 'nebensatz');
+  assert.equal(tpls.length, 5);
+  for (const t of tpls) {
+    const all = instancesOf(t, lexicon);
+    assert.equal(all.length, t.items.length, t.id);
+    assert.ok(tags[t.tag_prefix]?.rule, t.id);
+    // Sin nada entre el sujeto y el verbo, los dos órdenes serían iguales y el hueco no practicaría nada.
+    for (const e of all) assert.ok(e.errors.every(x => x.answer !== e.answers[0]), e.id);
+  }
+});
+
+test('subordinadas: el orden y el conector son errores del tema', () => {
+  const ctx = {curriculum: {tags}, lexicon};
+  const type = (tag, ok, given) => checkWritten('k', {tag, answers: [ok]}, given, ctx).errorType;
+  assert.equal(type('a2.nebensatz', 'Tom bleibt hier, weil er müde ist.', 'Tom bleibt hier, weil er ist müde.'), 'grammar-tag');
+  assert.equal(type('a2.nebensatz.konn', 'Ich weiß, dass du kommst.', 'Ich weiß, das du kommst.'), 'grammar-tag');
+  assert.equal(type('a2.indirekt.ob', 'Ich weiß nicht, ob du kommst.', 'Ich weiß nicht, wenn du kommst.'), 'grammar-tag');
+  assert.equal(type('a2.konnektor', 'Es regnet, deshalb bleibt Tom hier.', 'Es regnet, trotzdem bleibt Tom hier.'), 'grammar-tag');
+});
+
+test('reflexiv: un pronombre por persona, separable con el prefijo al final, y cada error con su regla', () => {
+  const tpls = templates.filter(t => t.kind === 'reflexiv');
+  assert.equal(tpls.length, 5);
+  for (const t of tpls) assert.equal(instancesOf(t, lexicon).length, 6, t.id);
+  const get = (id) => instancesOf(tpls.find(t => t.id === id), lexicon);
+  assert.deepEqual(get('tpl-refl-anziehen').map(e => [e.text, e.answers[0]])[0], ['Ich ziehe ___ warm an.', 'mich']);
+  assert.deepEqual(get('tpl-refl-waschen').map(e => e.answers[0]), ['mir', 'dir', 'sich', 'uns', 'euch', 'sich']);
+  const ctx = {curriculum: {tags}, lexicon};
+  assert.match(checkWritten('k', get('tpl-refl-freuen')[0], 'sich', ctx).rule, /sujeto/);
+  assert.match(checkWritten('k', get('tpl-refl-waschen')[0], 'mich', ctx).rule, /otro caso/);
+  for (const t of tpls) for (const e of instancesOf(t, lexicon)) assert.ok(e.errors.every(x => !e.answers.includes(x.answer)), e.id);
+});
+
+test('verbos con preposición: las plantillas nombran el caso que pide el verbo, no el artículo', () => {
+  const tpls = templates.filter(t => t.id.startsWith('tpl-vp-'));
+  assert.equal(tpls.length, 4);
+  for (const t of tpls) assert.ok(instancesOf(t, lexicon).length >= 6, t.id);
+  const item = {tag: 'a2.verbpraep.kasus', dims: {gender: 'm', kase: 'akk', det: 'def'}, noun: 'Sessel', verb: 'warten auf'};
+  const {rule} = diagnose(item, 'dem', tags, lexicon);
+  assert.ok(/warten auf/.test(rule) && /Akkusativ/.test(rule) && !/\bden\b/.test(rule));
+});
+
+test('reflexivos y verbos con preposición: pronombre, orden y preposición son errores del tema', () => {
+  const ctx = {curriculum: {tags}, lexicon};
+  const type = (tag, ok, given) => checkWritten('k', {tag, answers: [ok]}, given, ctx).errorType;
+  assert.equal(type('a2.reflexiv', 'Ich muss mich beeilen.', 'Ich muss sich beeilen.'), 'grammar-tag');
+  assert.equal(type('a2.reflexiv.position', 'Ich muss mich beeilen.', 'Ich muss beeilen mich.'), 'grammar-tag');
+  assert.equal(type('a2.verbpraep', 'Ich warte auf Tom.', 'Ich warte für Tom.'), 'grammar-tag');
+  assert.equal(type('a2.verbpraep.frage', 'Worauf wartest du?', 'Wofür wartest du?'), 'grammar-tag');
+});

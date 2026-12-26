@@ -4493,5 +4493,639 @@
   "freq": 1,
   "level": "A2",
   "partizip": "gehängt"
+ },
+ {
+  "lemma": "Arbeit",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Arbeiten",
+  "es": "trabajo",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Stelle",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Stellen",
+  "es": "puesto (de trabajo)",
+  "field": "arbeit",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Chef",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Chefs",
+  "es": "jefe",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Chefin",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Chefinnen",
+  "es": "jefa",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Beruf",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Berufe",
+  "es": "profesión",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Firma",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Firmen",
+  "es": "empresa",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Gespräch",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Gespräche",
+  "es": "conversación, entrevista",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Termin",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Termine",
+  "es": "cita, turno",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Problem",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Probleme",
+  "es": "problema",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Glück",
+  "pos": "noun",
+  "article": "das",
+  "plural": null,
+  "es": "suerte, felicidad",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Hunger",
+  "pos": "noun",
+  "article": "der",
+  "plural": null,
+  "es": "hambre",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "hoffen",
+  "pos": "verb",
+  "es": "esperar (que pase algo)",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gehofft"
+ },
+ {
+  "lemma": "denken",
+  "pos": "verb",
+  "es": "pensar",
+  "field": "arbeit",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gedacht"
+ },
+ {
+  "lemma": "verdienen",
+  "pos": "verb",
+  "es": "ganar (plata)",
+  "field": "arbeit",
+  "freq": 2,
+  "level": "A2",
+  "partizip": "verdient"
+ },
+ {
+  "lemma": "verpassen",
+  "pos": "verb",
+  "es": "perder (el tren, el turno)",
+  "field": "arbeit",
+  "freq": 2,
+  "level": "A2",
+  "partizip": "verpasst"
+ },
+ {
+  "lemma": "unterschreiben",
+  "pos": "verb",
+  "es": "firmar",
+  "field": "arbeit",
+  "freq": 2,
+  "level": "A2",
+  "partizip": "unterschrieben"
+ },
+ {
+  "lemma": "klingeln",
+  "pos": "verb",
+  "es": "sonar, tocar el timbre",
+  "field": "arbeit",
+  "freq": 2,
+  "level": "A2",
+  "irregular": {
+   "ich": "klingle"
+  },
+  "partizip": "geklingelt"
+ },
+ {
+  "lemma": "Fundbüro",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Fundbüros",
+  "es": "oficina de objetos perdidos",
+  "field": "fundbuero",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Formular",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Formulare",
+  "es": "formulario",
+  "field": "fundbuero",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Unterschrift",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Unterschriften",
+  "es": "firma",
+  "field": "fundbuero",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Nummer",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Nummern",
+  "es": "número",
+  "field": "fundbuero",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Farbe",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Farben",
+  "es": "color",
+  "field": "fundbuero",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Handschuh",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Handschuhe",
+  "es": "guante",
+  "field": "fundbuero",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Frage",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Fragen",
+  "es": "pregunta",
+  "field": "fundbuero",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Antwort",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Antworten",
+  "es": "respuesta",
+  "field": "fundbuero",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Schlange",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Schlangen",
+  "es": "fila, cola; víbora",
+  "field": "fundbuero",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Tourist",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Touristen",
+  "es": "turista",
+  "field": "fundbuero",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "wissen",
+  "pos": "verb",
+  "es": "saber",
+  "field": "fundbuero",
+  "freq": 1,
+  "level": "A2",
+  "irregular": {
+   "ich": "weiß",
+   "du": "weißt",
+   "er": "weiß"
+  },
+  "partizip": "gewusst"
+ },
+ {
+  "lemma": "kennen",
+  "pos": "verb",
+  "es": "conocer",
+  "field": "fundbuero",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gekannt"
+ },
+ {
+  "lemma": "funktionieren",
+  "pos": "verb",
+  "es": "funcionar",
+  "field": "fundbuero",
+  "freq": 2,
+  "level": "A2",
+  "partizip": "funktioniert"
+ },
+ {
+  "lemma": "erklären",
+  "pos": "verb",
+  "es": "explicar",
+  "field": "fundbuero",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "erklärt"
+ },
+ {
+  "lemma": "Hand",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Hände",
+  "es": "mano",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Zahn",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Zähne",
+  "es": "diente",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Haar",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Haare",
+  "es": "pelo",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Gesicht",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Gesichter",
+  "es": "cara",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Fuß",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Füße",
+  "es": "pie",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Seife",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Seifen",
+  "es": "jabón",
+  "field": "routine",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Zahnbürste",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Zahnbürsten",
+  "es": "cepillo de dientes",
+  "field": "routine",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Parfüm",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Parfüms",
+  "es": "perfume",
+  "field": "routine",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Krawatte",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Krawatten",
+  "es": "corbata",
+  "field": "routine",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "duschen",
+  "pos": "verb",
+  "es": "ducharse (sich)",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "geduscht"
+ },
+ {
+  "lemma": "rasieren",
+  "pos": "verb",
+  "es": "afeitarse (sich)",
+  "field": "routine",
+  "freq": 2,
+  "level": "A2",
+  "partizip": "rasiert"
+ },
+ {
+  "lemma": "kämmen",
+  "pos": "verb",
+  "es": "peinarse (sich)",
+  "field": "routine",
+  "freq": 2,
+  "level": "A2",
+  "partizip": "gekämmt"
+ },
+ {
+  "lemma": "schminken",
+  "pos": "verb",
+  "es": "maquillarse (sich)",
+  "field": "routine",
+  "freq": 3,
+  "level": "A2",
+  "partizip": "geschminkt"
+ },
+ {
+  "lemma": "anziehen",
+  "pos": "verb",
+  "es": "vestirse, ponerse (sich)",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2",
+  "prefix": "an",
+  "tag": "a1.trennbar",
+  "partizip": "angezogen"
+ },
+ {
+  "lemma": "ausruhen",
+  "pos": "verb",
+  "es": "descansar (sich)",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2",
+  "prefix": "aus",
+  "tag": "a1.trennbar",
+  "partizip": "ausgeruht"
+ },
+ {
+  "lemma": "beeilen",
+  "pos": "verb",
+  "es": "apurarse (sich)",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "beeilt"
+ },
+ {
+  "lemma": "freuen",
+  "pos": "verb",
+  "es": "alegrarse (sich)",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gefreut"
+ },
+ {
+  "lemma": "fühlen",
+  "pos": "verb",
+  "es": "sentirse (sich)",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gefühlt"
+ },
+ {
+  "lemma": "langweilen",
+  "pos": "verb",
+  "es": "aburrirse (sich)",
+  "field": "routine",
+  "freq": 2,
+  "level": "A2",
+  "partizip": "gelangweilt"
+ },
+ {
+  "lemma": "entscheiden",
+  "pos": "verb",
+  "es": "decidirse (sich)",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "entschieden"
+ },
+ {
+  "lemma": "entschuldigen",
+  "pos": "verb",
+  "es": "disculparse (sich)",
+  "field": "routine",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "entschuldigt"
+ },
+ {
+  "lemma": "Liebe",
+  "pos": "noun",
+  "article": "die",
+  "plural": null,
+  "es": "amor",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Café",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Cafés",
+  "es": "café (el lugar)",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Kellner",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Kellner",
+  "es": "mozo",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Kellnerin",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Kellnerinnen",
+  "es": "moza",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Abend",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Abende",
+  "es": "noche (hasta acostarse)",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Reise",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Reisen",
+  "es": "viaje",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Hilfe",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Hilfen",
+  "es": "ayuda",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "interessieren",
+  "pos": "verb",
+  "es": "interesarse por (sich, für)",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "interessiert"
+ },
+ {
+  "lemma": "ärgern",
+  "pos": "verb",
+  "es": "enojarse por (sich, über)",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "geärgert"
+ },
+ {
+  "lemma": "kümmern",
+  "pos": "verb",
+  "es": "ocuparse de (sich, um)",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "gekümmert"
+ },
+ {
+  "lemma": "erinnern",
+  "pos": "verb",
+  "es": "acordarse de (sich, an)",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "erinnert"
+ },
+ {
+  "lemma": "verlieben",
+  "pos": "verb",
+  "es": "enamorarse de (sich, in)",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "verliebt"
+ },
+ {
+  "lemma": "telefonieren",
+  "pos": "verb",
+  "es": "hablar por teléfono (mit)",
+  "field": "liebe",
+  "freq": 1,
+  "level": "A2",
+  "partizip": "telefoniert"
  }
 ]

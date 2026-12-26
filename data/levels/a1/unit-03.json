@@ -729,7 +729,9 @@
         "neg": "nicht"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "Hilfe"
+       ]
       },
       {
        "id": "u3t1-2-ord-hier",
@@ -863,7 +865,9 @@
         "neg": "kein"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "Hunger"
+       ]
       },
       {
        "id": "u3t1-2-se-kaufen",
@@ -1008,7 +1012,10 @@
         "Auto",
         "Mantel",
         "Hund",
-        "rauchen"
+        "rauchen",
+        "Problem",
+        "Farbe",
+        "Frage"
        ]
       },
       {
@@ -1193,7 +1200,9 @@
         "neg": "nicht"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "Farbe"
+       ]
       },
       {
        "id": "u3t1-3-tr-kommen",
@@ -1251,7 +1260,8 @@
        },
        "reviewed": true,
        "words": [
-        "Euro"
+        "Euro",
+        "Problem"
        ]
       },
       {
@@ -1715,7 +1725,8 @@
        "words": [
         "Karte",
         "nehmen",
-        "Mantel"
+        "Mantel",
+        "Problem"
        ]
       },
       {
@@ -1889,7 +1900,8 @@
        "words": [
         "Geld",
         "Mann",
-        "Mütze"
+        "Mütze",
+        "Hand"
        ]
       },
       {
@@ -3200,7 +3212,9 @@
        "reviewed": true,
        "words": [
         "Schal",
-        "Oma"
+        "Oma",
+        "Problem",
+        "Liebe"
        ]
       },
       {
@@ -3259,7 +3273,8 @@
        },
        "reviewed": true,
        "words": [
-        "Gitarre"
+        "Gitarre",
+        "Hilfe"
        ]
       },
       {
@@ -3773,7 +3788,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Sohn"
+        "Sohn",
+        "Liebe"
        ]
       },
       {
