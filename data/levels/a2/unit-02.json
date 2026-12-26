@@ -1106,7 +1106,8 @@
         "Hund",
         "bekommen",
         "Party",
-        "stehen"
+        "stehen",
+        "Liebe"
        ]
       },
       {
@@ -1552,7 +1553,8 @@
        "words": [
         "Löffel",
         "Gabel",
-        "Suppe"
+        "Suppe",
+        "Hand"
        ]
       },
       {
@@ -1687,7 +1689,8 @@
        "reviewed": true,
        "words": [
         "Sofa",
-        "wohnen"
+        "wohnen",
+        "Abend"
        ]
       },
       {
@@ -3037,7 +3040,8 @@
         "Hund",
         "Party",
         "danken",
-        "gefallen"
+        "gefallen",
+        "Liebe"
        ]
       },
       {
@@ -3162,7 +3166,8 @@
        "reviewed": true,
        "words": [
         "Schwester",
-        "Schal"
+        "Schal",
+        "Liebe"
        ]
       },
       {
@@ -3776,7 +3781,8 @@
        "words": [
         "Gast",
         "lieben",
-        "Oma"
+        "Oma",
+        "Liebe"
        ]
       },
       {
@@ -3867,7 +3873,8 @@
        "words": [
         "Kaffee",
         "haben",
-        "können"
+        "können",
+        "Café"
        ]
       },
       {

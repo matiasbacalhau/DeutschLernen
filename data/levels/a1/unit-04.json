@@ -1299,7 +1299,8 @@
         "möchten",
         "wollen",
         "kochen",
-        "können"
+        "können",
+        "Abend"
        ]
       },
       {
@@ -1357,7 +1358,8 @@
        },
        "reviewed": true,
        "words": [
-        "dürfen"
+        "dürfen",
+        "telefonieren"
        ]
       },
       {
@@ -2873,7 +2875,9 @@
         "verb": "fernsehen"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "Abend"
+       ]
       },
       {
        "id": "u4t2-2-se-will",
@@ -2898,7 +2902,8 @@
        },
        "reviewed": true,
        "words": [
-        "mitkommen"
+        "mitkommen",
+        "Abend"
        ]
       },
       {
@@ -3060,7 +3065,8 @@
         "Film",
         "kochen",
         "Oma",
-        "Flughafen"
+        "Flughafen",
+        "Liebe"
        ]
       },
       {
@@ -3959,7 +3965,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Koffer"
+        "Koffer",
+        "Reise"
        ]
       },
       {

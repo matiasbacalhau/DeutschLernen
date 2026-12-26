@@ -1,0 +1,6 @@
+id: a2.u05
+level: A2
+title: "Paul verliebt sich"
+topics:
+  - {id: a2.u5.t1, file: t1-reflexiv.yaml}
+  - {id: a2.u5.t2, file: t2-verbpraep.yaml}

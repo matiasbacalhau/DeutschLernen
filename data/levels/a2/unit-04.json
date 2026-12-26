@@ -440,7 +440,8 @@
        "words": [
         "Mensch",
         "arbeiten",
-        "Arbeit"
+        "Arbeit",
+        "Liebe"
        ]
       },
       {
@@ -1051,7 +1052,8 @@
         "Chefin",
         "Gespräch",
         "Problem",
-        "Fundbüro"
+        "Fundbüro",
+        "Liebe"
        ]
       },
       {
@@ -1765,7 +1767,8 @@
        "reviewed": true,
        "words": [
         "Frau",
-        "feiern"
+        "feiern",
+        "Abend"
        ]
       },
       {
@@ -2219,7 +2222,8 @@
         "Kaffee",
         "Bus",
         "Jacke",
-        "Hunger"
+        "Hunger",
+        "Fuß"
        ]
       },
       {
@@ -2747,7 +2751,9 @@
         "word": "ob"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "Hilfe"
+       ]
       },
       {
        "id": "a2u4t2-2-se-handy",

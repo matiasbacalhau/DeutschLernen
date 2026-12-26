@@ -404,7 +404,8 @@
         "arbeiten",
         "tanzen",
         "Büro",
-        "Arbeit"
+        "Arbeit",
+        "Café"
        ]
       }
      ]
@@ -491,7 +492,8 @@
        "reviewed": true,
        "words": [
         "Karte",
-        "spielen"
+        "spielen",
+        "Abend"
        ]
       },
       {
@@ -790,7 +792,8 @@
        "words": [
         "Nachbar",
         "spielen",
-        "Klavier"
+        "Klavier",
+        "Abend"
        ]
       },
       {
@@ -1031,7 +1034,8 @@
         "kochen",
         "tanzen",
         "Büro",
-        "Kollegin"
+        "Kollegin",
+        "Liebe"
        ]
       },
       {
@@ -1251,7 +1255,8 @@
        "words": [
         "Nacht",
         "Tee",
-        "trinken"
+        "trinken",
+        "Abend"
        ]
       },
       {
@@ -1510,7 +1515,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Musik"
+        "Musik",
+        "Liebe"
        ]
       },
       {
@@ -1608,7 +1614,8 @@
         "Chile",
         "gehen",
         "Kino",
-        "Film"
+        "Film",
+        "Abend"
        ]
       },
       {
@@ -1663,7 +1670,8 @@
        "reviewed": true,
        "words": [
         "Schwester",
-        "besuchen"
+        "besuchen",
+        "Abend"
        ]
       },
       {
@@ -2858,7 +2866,8 @@
        },
        "reviewed": true,
        "words": [
-        "Freund"
+        "Freund",
+        "Abend"
        ]
       },
       {
@@ -3053,7 +3062,8 @@
         "Schuh",
         "Hund",
         "Hotel",
-        "Tourist"
+        "Tourist",
+        "Abend"
        ]
       },
       {
@@ -3506,7 +3516,8 @@
        "words": [
         "Zug",
         "Bahnhof",
-        "Schuh"
+        "Schuh",
+        "Hand"
        ]
       },
       {
@@ -3626,7 +3637,8 @@
         "Mann",
         "Freund",
         "Fahrkarte",
-        "Schuh"
+        "Schuh",
+        "Abend"
        ]
       },
       {

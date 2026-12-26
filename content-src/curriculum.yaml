@@ -21,8 +21,8 @@ topics:
   - {id: a2.u3.t2, level: A2, unit: a2.u03, title: "stellen/stehen, legen/liegen, setzen/sitzen"}
   - {id: a2.u4.t1, level: A2, unit: a2.u04, title: "Subordinadas con weil, dass y wenn"}
   - {id: a2.u4.t2, level: A2, unit: a2.u04, title: "Preguntas indirectas (ob, W-Wort), deshalb y trotzdem"}
-  - {id: a2.u5.t1, level: A2, title: "Reflexivos"}
-  - {id: a2.u5.t2, level: A2, title: "Verbos con preposición"}
+  - {id: a2.u5.t1, level: A2, unit: a2.u05, title: "Reflexivos"}
+  - {id: a2.u5.t2, level: A2, unit: a2.u05, title: "Verbos con preposición"}
   - {id: a2.u6.t1, level: A2, title: "Comparativo y superlativo"}
   - {id: a2.u6.t2, level: A2, title: "Adjetivo tras artículo"}
   - {id: a2.u7.t1, level: A2, title: "Konjunktiv II de cortesía"}
@@ -557,9 +557,68 @@ tags:
       - {de: "Die Decke liegt auf dem Bett.", es: "La manta está en la cama.", dims: {"verb": "liegen"}}
       - {de: "Das Kind sitzt auf dem Stuhl.", es: "El chico está sentado en la silla.", dims: {"verb": "sitzen"}}
   a2.reflexiv:
-    title: "Reflexivos"
-    requires: [a1.praesens.regular]
+    title: "Reflexivos: qué pronombre"
+    requires: [a1.pron.personal, a1.praesens.regular]
     orthographic: false
+    rule: "El pronombre reflexivo cambia con el sujeto, como en español: una forma para cada persona y una sola para todas las terceras y el *Sie* formal."
+    rule_de: "Das Reflexivpronomen passt zum Subjekt; in der 3. Person und bei *Sie* gibt es nur eine Form."
+    examples:
+      - {de: "Ich freue mich sehr.", es: "Me alegro mucho.", dims: {"person": "ich"}}
+      - {de: "Du beeilst dich nie.", es: "Nunca te apurás.", dims: {"person": "du"}}
+      - {de: "Mia zieht sich an.", es: "Mia se viste.", dims: {"person": "er"}}
+      - {de: "Wir ruhen uns aus.", es: "Descansamos.", dims: {"person": "wir"}}
+    curiosities: ["El *sich* alemán y el *se* español vienen de la misma raíz indoeuropea."]
+  a2.reflexiv.position:
+    title: "Reflexivos: lugar y Perfekt"
+    requires: [a2.reflexiv, a2.nebensatz]
+    orthographic: false
+    rule: "El pronombre reflexivo va lo más adelante posible: después del verbo conjugado o del sujeto, nunca pegado atrás del infinitivo o del participio. El Perfekt de los reflexivos lleva siempre *haben*."
+    rule_de: "Das Reflexivpronomen steht weit vorn, nach dem konjugierten Verb oder dem Subjekt; das Perfekt bildet man mit *haben*."
+    examples:
+      - {de: "Ich muss mich beeilen.", es: "Tengo que apurarme.", dims: {"verb": "beeilen"}}
+      - {de: "Heute fühle ich mich gut.", es: "Hoy me siento bien.", dims: {"verb": "fühlen"}}
+      - {de: "Tom hat sich rasiert.", es: "Tom se afeitó.", dims: {"verb": "rasieren"}}
+  a2.reflexiv.dativ:
+    title: "Reflexivos en Dativ"
+    requires: [a2.reflexiv, a2.pron.dativ]
+    orthographic: false
+    rule: "Si además del pronombre hay otro objeto (las manos, los dientes, una campera), ese objeto se queda con el Akkusativ y el pronombre pasa a Dativ."
+    rule_de: "Gibt es ein Akkusativobjekt, steht das Reflexivpronomen im Dativ."
+    examples:
+      - {de: "Ich wasche mir die Hände.", es: "Me lavo las manos.", dims: {"person": "ich"}}
+      - {de: "Putz dir die Zähne!", es: "¡Lavate los dientes!", dims: {"person": "du"}}
+      - {de: "Tom zieht sich eine Jacke an.", es: "Tom se pone una campera.", dims: {"person": "er"}}
+  a2.verbpraep:
+    title: "Verbos con preposición: cuál va"
+    requires: [a2.reflexiv]
+    orthographic: false
+    rule: "Muchos verbos traen su propia preposición. No se deduce ni se traduce: se aprende junto con el verbo."
+    rule_de: "Viele Verben haben eine feste Präposition: Man lernt sie zusammen mit dem Verb."
+    examples:
+      - {de: "Ich warte auf den Zug.", es: "Espero el tren.", dims: {"verb": "warten"}}
+      - {de: "Denkst du an mich?", es: "¿Pensás en mí?", dims: {"verb": "denken"}}
+      - {de: "Mia träumt von einer Reise.", es: "Mia sueña con un viaje.", dims: {"verb": "träumen"}}
+      - {de: "Tom interessiert sich für Musik.", es: "A Tom le interesa la música.", dims: {"verb": "interessieren"}}
+  a2.verbpraep.kasus:
+    title: "Verbos con preposición: el caso"
+    requires: [a2.verbpraep, a2.dativ.mask, a1.akk.mask]
+    orthographic: false
+    rule: "Las preposiciones de siempre mantienen su caso: *mit, von, nach, zu* con Dativ y *für, um* con Akkusativ. *auf, an, über*, cuando dependen del verbo y no son un lugar, van casi siempre con Akkusativ; *Angst vor*, con Dativ."
+    rule_de: "*mit, von, nach, zu* + Dativ; *für, um* + Akkusativ; *auf, an, über* nach festen Verben meist + Akkusativ."
+    examples:
+      - {de: "Wir warten auf den Kellner.", es: "Esperamos al mozo.", dims: {"kase": "akk"}}
+      - {de: "Ich spreche mit dem Kellner.", es: "Hablo con el mozo.", dims: {"kase": "dat"}}
+      - {de: "Paul hat Angst vor dem Hund.", es: "Paul le tiene miedo al perro.", dims: {"kase": "dat"}}
+  a2.verbpraep.frage:
+    title: "worauf o auf wen"
+    requires: [a2.verbpraep, a1.wfragen]
+    orthographic: false
+    rule: "Para preguntar por una cosa, *wo-* se une a la preposición del verbo (con una *r* en el medio si empieza con vocal). Para preguntar por una persona, la preposición va suelta delante de *wen* o *wem*."
+    rule_de: "Sachen: *wo(r)-* + Präposition; Personen: Präposition + *wen* / *wem*."
+    examples:
+      - {de: "Worauf wartest du? Auf den Bus.", es: "¿Qué esperás? El colectivo.", dims: {"frage": "sache"}}
+      - {de: "Auf wen wartest du? Auf Tom.", es: "¿A quién esperás? A Tom.", dims: {"frage": "person"}}
+      - {de: "Wovon träumst du? Von Pizza.", es: "¿Con qué soñás? Con pizza.", dims: {"frage": "sache"}}
   a2.komparativ:
     title: "Comparativo y superlativo"
     requires: [a1.praesens.regular]

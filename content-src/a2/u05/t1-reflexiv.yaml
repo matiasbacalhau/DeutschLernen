@@ -1,0 +1,680 @@
+# A2, unidad 5, tema 1: verbos reflexivos (pronombre por persona, lugar en la frase y Dativ con otro objeto).
+# Personajes: Paul (tiene una cita), Nora (sobrina de la señora del piano), Leo (vos), Tom, Lea, Jana, Mia, Frau Keller y Waldi.
+# Política de respuestas:
+# - El verbo reflexivo está siempre dado o fijado por la consigna.
+# - Con sujeto sustantivo en una subordinada o después del verbo, se aceptan los dos órdenes (*weil Paul sich freut* / *weil sich Paul freut*).
+# - 'Lavarse las manos' también es *meine Hände waschen*: se acepta al traducir.
+# - No se usan como error frases posibles con otro sentido (*Ich wasche dich*): el verbo o la consigna las descarta.
+# - Las reglas de error nombran la persona o el caso; nunca el pronombre que va.
+topic: a2.u5.t1
+tags: [a2.reflexiv, a2.reflexiv.position, a2.reflexiv.dativ]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Los reflexivos llevan un pronombre que cambia con el sujeto: *ich freue mich, du freust dich*."
+    - "Para todas las terceras personas y para *Sie* hay uno solo: *sich*."
+    - "El pronombre va bien adelante, lejos del infinitivo y del participio: *Ich muss mich beeilen.*"
+    - "Si hay otro objeto, el pronombre va en Dativ: *Ich wasche mir die Hände.*"
+  table:
+    head: ["", "Akkusativ", "Dativ"]
+    rows:
+      - ["ich", "*mich*", "*mir*"]
+      - ["du", "*dich*", "*dir*"]
+      - ["er, sie, es, Sie", "*sich*", "*sich*"]
+      - ["wir", "*uns*", "*uns*"]
+      - ["ihr", "*euch*", "*euch*"]
+      - ["sie (ellos)", "*sich*", "*sich*"]
+  more:
+    - "Muchos coinciden con el español: *sich freuen* (alegrarse), *sich fühlen* (sentirse), *sich beeilen* (apurarse)."
+    - "Otros no: *sich ausruhen* es descansar, sin 'me'; y *aufstehen* es levantarse, sin *mich*."
+    - "El Perfekt lleva siempre *haben*: *Ich habe mich beeilt.*"
+    - "Con el sujeto atrás del verbo, primero el pronombre sujeto y después el reflexivo: *Heute fühle ich mich gut.*"
+    - "En una subordinada va después del sujeto: *…, weil ich mich freue.*"
+    - "Muchos de estos verbos también se usan sin reflexivo, cuando la acción va a otro: *Ich wasche mich* / *Ich wasche den Hund.*"
+    - "Con varias personas, *sich* también es 'uno al otro': *Paul und Nora treffen sich.*"
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Vor dem Spiegel", context: "Sábado · 16:00 · Paul tiene una cita a las siete con Nora, la sobrina de la señora del piano; el baño es suyo desde el mediodía"}
+    exercises:
+      - id: a2u5t1-1-det-person
+        type: detective
+        tag: a2.reflexiv
+        sentences:
+          - {de: "Ich freue mich.", highlight: "mich"}
+          - {de: "Du beeilst dich.", highlight: "dich"}
+          - {de: "Paul rasiert sich.", highlight: "sich"}
+          - {de: "Wir ruhen uns aus.", highlight: "uns"}
+          - {de: "Ihr langweilt euch.", highlight: "euch"}
+          - {de: "Tom und Lea treffen sich.", highlight: "sich"}
+        rules:
+          - {text: "El pronombre cambia con el sujeto, y en la tercera persona es siempre *sich*.", correct: true}
+          - {text: "El pronombre es siempre *sich*, como el infinitivo."}
+          - {text: "El pronombre cambia con el género: *mich* para varones y *dich* para mujeres."}
+          - {text: "El pronombre depende del verbo, no del sujeto."}
+        apply:
+          - {text: "Ich dusche ___. (sich duschen)", answers: ["mich"], dims: {person: ich}}
+          - {text: "Mia beeilt ___. (sich beeilen)", answers: ["sich"], dims: {person: er}}
+          - {text: "Wir freuen ___. (sich freuen)", answers: ["uns"], dims: {person: wir}}
+        curiosities: ["En español nos alegramos, nos apuramos y nos sentimos; en alemán también. Pero descansar, que acá se hace solo, en alemán es *sich ausruhen*: hasta para eso hay que ocuparse de uno."]
+        reviewed: true
+      - id: a2u5t1-1-ch-freuen
+        type: choice
+        tag: a2.reflexiv
+        prompt: "Mia se entera de la cita y está contenta."
+        options:
+          - {text: "Ich freue mich!", correct: true}
+          - {text: "Ich freue sich!", rule: "Ese pronombre es el de la tercera persona, y acá habla Mia de sí misma."}
+          - {text: "Ich freue!", rule: "Falta una pieza: este verbo nunca va solo."}
+        dims: {person: ich}
+        reviewed: true
+      - id: a2u5t1-1-det-selbst
+        type: detective
+        tag: a2.reflexiv
+        sentences:
+          - {de: "Paul wäscht sich.", highlight: "sich"}
+          - {de: "Paul wäscht den Hund.", highlight: "den Hund"}
+          - {de: "Lea zieht sich an.", highlight: "sich"}
+          - {de: "Lea zieht das Kind an.", highlight: "das Kind"}
+        rules:
+          - {text: "Con el pronombre, la acción vuelve al sujeto; con otro objeto, va a otra persona o cosa.", correct: true}
+          - {text: "El pronombre se usa solo con personas, nunca con perros."}
+          - {text: "El pronombre hace la frase más formal."}
+        apply:
+          - {text: "Tom rasiert ___. (Tom → Tom)", answers: ["sich"], dims: {person: er}}
+          - {text: "Ich kämme ___. (ich → ich)", answers: ["mich"], dims: {person: ich}}
+        reviewed: true
+      - id: a2u5t1-1-ch-beeilen
+        type: choice
+        tag: a2.reflexiv.position
+        prompt: "Son las cinco. Paul tiene que apurarse."
+        options:
+          - {text: "Paul muss sich beeilen.", correct: true}
+          - {text: "Paul muss beeilen sich.", rule: "El pronombre no se pega atrás del infinitivo, como en *apurarse*: va más adelante."}
+          - {text: "Paul sich muss beeilen.", rule: "El pronombre le sacó el segundo lugar al verbo conjugado."}
+        dims: {verb: beeilen}
+        reviewed: true
+      - id: a2u5t1-1-det-dativ
+        type: detective
+        tag: a2.reflexiv.dativ
+        sentences:
+          - {de: "Ich wasche mich.", highlight: "mich"}
+          - {de: "Ich wasche mir die Hände.", highlight: "mir"}
+          - {de: "Du kämmst dich.", highlight: "dich"}
+          - {de: "Du kämmst dir die Haare.", highlight: "dir"}
+        rules:
+          - {text: "Si hay otro objeto, como las manos o el pelo, el pronombre pasa a Dativ.", correct: true}
+          - {text: "Con las partes del cuerpo en plural, el pronombre va en plural."}
+          - {text: "Las dos formas significan lo mismo y se pueden cambiar."}
+        apply:
+          - {text: "Ich putze ___ die Zähne. (sich putzen)", answers: ["mir"], dims: {person: ich}}
+          - {text: "Ich ziehe ___ schnell an. (sich anziehen)", answers: ["mich"], dims: {person: ich}}
+        reviewed: true
+      # Reserva
+      - id: a2u5t1-1-ch-haende
+        type: choice
+        tag: a2.reflexiv.dativ
+        reserve: true
+        prompt: "Lea va a cocinar, y antes se ocupa de las manos."
+        options:
+          - {text: "Ich wasche mir die Hände.", correct: true}
+          - {text: "Ich wasche mich die Hände.", rule: "Ya hay un objeto en Akkusativ, las manos: el pronombre va en el otro caso."}
+          - {text: "Ich wasche sich die Hände.", rule: "Ese pronombre es el de la tercera persona, y acá Lea habla de sí misma."}
+        dims: {person: ich}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Das Bad ist besetzt", context: "Sábado · 17:00 · Tom golpea la puerta del baño; adentro, Paul canta y no se apura"}
+    exercises:
+      - id: a2u5t1-2-ord-rasiert
+        type: order
+        tag: a2.reflexiv
+        prompt: "Contá qué hace Paul: se está afeitando en el baño. Empezá por *Paul*."
+        chunks: ["im Bad", "sich", "Paul", "rasiert"]
+        answers: [["Paul", "rasiert", "sich", "im Bad"]]
+        dims: {person: er}
+        reviewed: true
+      - id: a2u5t1-2-se-beeil
+        type: spot-error
+        tag: a2.reflexiv
+        prompt: "Tom le habla a la puerta. Tiene un error."
+        tokens: ["Paul,", "beeil", "sich", "bitte!"]
+        wrong: 2
+        corrections: ["dich"]
+        rule: "Tom le habla a Paul de vos, y ese pronombre es el de la tercera persona."
+        dims: {person: du}
+        reviewed: true
+      - id: a2u5t1-2-ord-heute
+        type: order
+        tag: a2.reflexiv.position
+        prompt: "Decí que hoy tenés que apurarte. Empezá por *heute*."
+        chunks: ["beeilen", "ich", "heute", "mich", "muss"]
+        answers: [["heute", "muss", "ich", "mich", "beeilen"]]
+        dims: {verb: beeilen}
+        reviewed: true
+      - id: a2u5t1-2-se-fuehle
+        type: spot-error
+        tag: a2.reflexiv
+        prompt: "Paul contesta desde adentro. Tiene un error."
+        tokens: ["Ich", "fühle", "sich", "heute", "super!"]
+        wrong: 2
+        corrections: ["mich"]
+        rule: "Paul habla de sí mismo en primera persona, y ese pronombre es el de la tercera."
+        dims: {person: ich}
+        reviewed: true
+      - id: a2u5t1-2-ch-perfekt
+        type: choice
+        tag: a2.reflexiv.position
+        prompt: "Mia se vistió en dos minutos."
+        options:
+          - {text: "Mia hat sich schnell angezogen.", correct: true}
+          - {text: "Mia ist sich schnell angezogen.", rule: "El pronombre está en su lugar, pero los reflexivos forman el Perfekt con el otro auxiliar."}
+          - {text: "Mia hat schnell angezogen sich.", rule: "El auxiliar está bien; el pronombre no se pega atrás del participio."}
+        dims: {verb: anziehen}
+        reviewed: true
+      - id: a2u5t1-2-ord-haende
+        type: order
+        tag: a2.reflexiv.dativ
+        prompt: "Contá que te estás lavando las manos. Empezá por *ich*."
+        chunks: ["die Hände", "mir", "wasche", "ich"]
+        answers: [["ich", "wasche", "mir", "die Hände"]]
+        dims: {person: ich}
+        reviewed: true
+      - id: a2u5t1-2-se-zaehne
+        type: spot-error
+        tag: a2.reflexiv.dativ
+        prompt: "Paul pide cinco minutos más. Tiene un error."
+        tokens: ["Moment,", "ich", "putze", "mich", "noch", "die", "Zähne!"]
+        wrong: 3
+        corrections: ["mir"]
+        rule: "Ya hay un objeto en Akkusativ, los dientes: el pronombre va en el otro caso."
+        dims: {person: ich}
+        reviewed: true
+      - id: a2u5t1-2-ord-lache
+        type: order
+        tag: a2.reflexiv.position
+        prompt: "Decí por qué te reís: porque estás contento. Empezá por *ich lache*."
+        chunks: ["freue", "ich lache,", "mich", "weil", "ich"]
+        answers: [["ich lache,", "weil", "ich", "mich", "freue"]]
+        dims: {verb: freuen}
+        reviewed: true
+      - id: a2u5t1-2-se-treffen
+        type: spot-error
+        tag: a2.reflexiv.position
+        prompt: "Jana quiere que le cuenten todo mañana. Tiene un error de orden."
+        tokens: ["Wann", "können", "wir", "morgen", "treffen uns?"]
+        wrong: 4
+        corrections: ["uns treffen"]
+        rule: "El pronombre no se pega atrás del infinitivo, como en *encontrarnos*: va antes."
+        dims: {verb: treffen}
+        reviewed: true
+      - id: a2u5t1-2-ord-trefft
+        type: order
+        tag: a2.reflexiv
+        prompt: "Preguntales a Tom y Lea si se encuentran hoy. Empezá por el verbo."
+        chunks: ["euch", "trefft", "heute", "ihr"]
+        answers: [["trefft", "ihr", "euch", "heute"]]
+        dims: {person: ihr}
+        reviewed: true
+      - id: a2u5t1-2-se-tomlea
+        type: spot-error
+        tag: a2.reflexiv
+        prompt: "Mia mira el reloj y la puerta. Tiene un error."
+        tokens: ["Tom", "und", "Lea", "beeilen", "euch", "auch", "nicht."]
+        wrong: 4
+        corrections: ["sich"]
+        rule: "Mia habla de ellos, no con ellos: ese pronombre es el de *ihr*."
+        dims: {person: sie}
+        reviewed: true
+      - id: a2u5t1-2-ord-ausgeruht
+        type: order
+        tag: a2.reflexiv.position
+        prompt: "Contá que ustedes descansaron bien. Empezá por *wir*."
+        chunks: ["gut", "haben", "ausgeruht", "wir", "uns"]
+        answers: [["wir", "haben", "uns", "gut", "ausgeruht"]]
+        dims: {verb: ausruhen}
+        reviewed: true
+      - id: a2u5t1-2-se-ist
+        type: spot-error
+        tag: a2.reflexiv.position
+        prompt: "Tom lleva la cuenta. Tiene un error."
+        tokens: ["Paul", "ist", "sich", "heute", "schon", "dreimal", "rasiert."]
+        wrong: 1
+        corrections: ["hat"]
+        rule: "Los reflexivos forman el Perfekt con el otro auxiliar, sin excepciones."
+        dims: {verb: rasieren}
+        reviewed: true
+      - id: a2u5t1-2-ch-keller
+        type: choice
+        tag: a2.reflexiv
+        prompt: "Frau Keller está resfriada. Le preguntás, de usted, cómo se siente."
+        options:
+          - {text: "Wie fühlen Sie sich?", correct: true}
+          - {text: "Wie fühlen Sie Ihnen?", rule: "Ese pronombre es 'a usted', no reflexivo: acá la acción vuelve al sujeto."}
+          - {text: "Wie fühlen Sie euch?", rule: "Ese pronombre es el de *ihr*, y con Frau Keller no hay tanta confianza."}
+        dims: {person: Sie}
+        reviewed: true
+      # Reserva
+      - id: a2u5t1-2-ord-haare
+        type: order
+        tag: a2.reflexiv.dativ
+        reserve: true
+        prompt: "Preguntale a Paul si se está peinando. Empezá por el verbo."
+        chunks: ["die Haare", "du", "kämmst", "dir"]
+        answers: [["kämmst", "du", "dir", "die Haare"]]
+        dims: {person: du}
+        reviewed: true
+      - id: a2u5t1-2-se-entschuldige
+        type: spot-error
+        tag: a2.reflexiv
+        reserve: true
+        prompt: "Tom y Paul hacen las paces, y Mia pregunta. Tiene un error."
+        tokens: ["Habt", "ihr", "sich", "schon", "entschuldigt?"]
+        wrong: 2
+        corrections: ["euch"]
+        rule: "Mia les habla a los dos, y ese pronombre es el de la tercera persona."
+        dims: {person: ihr}
+        reviewed: true
+      - id: a2u5t1-2-ord-langweilt
+        type: order
+        tag: a2.reflexiv.position
+        reserve: true
+        prompt: "Contá qué dice Jana de sí misma: que se aburre. Empezá por *Jana*."
+        chunks: ["sich", "sagt,", "langweilt", "dass", "Jana", "sie"]
+        answers: [["Jana", "sagt,", "dass", "sie", "sich", "langweilt"]]
+        dims: {verb: langweilen}
+        reviewed: true
+      - id: a2u5t1-2-se-jacke
+        type: spot-error
+        tag: a2.reflexiv.dativ
+        reserve: true
+        prompt: "Lea mira por la ventana y le grita a Paul. Tiene un error."
+        tokens: ["Zieh", "dich", "eine", "Jacke", "an!"]
+        wrong: 1
+        corrections: ["dir"]
+        rule: "Ya hay un objeto en Akkusativ, la campera: el pronombre va en el otro caso."
+        dims: {person: du}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Noras Problem", context: "Sábado · 17:45 · del otro lado de la ciudad, Nora le escribe a su mejor amiga con un zapato puesto"}
+    exercises:
+      - id: a2u5t1-3-read-nora
+        type: reading
+        title: "Eine Nachricht an Eva"
+        text: |
+          Liebe Eva,
+          heute Abend treffe ich mich mit Paul. Du weißt schon: der Mann mit dem Klavier! Er hat es auf meinen Fuß gestellt und sich dann zehnmal entschuldigt. Jetzt stehe ich vor dem Schrank und kann mich nicht entscheiden. Nehme ich das Kleid oder die Hose? Ich habe mich schon zweimal umgezogen. In der Hose fühle ich mich gut, aber das Kleid hat Taschen. Mein Bruder gibt mir Tipps, weil er sich langweilt. Er sagt, dass ich mich beeilen muss. Aber ich glaube, dass Paul auch zu spät kommt.
+          Deine Nora
+        questions:
+          - tag: a2.reflexiv
+            prompt: "Was kann Nora nicht?"
+            answers: ["Sie kann sich nicht entscheiden", "Nora kann sich nicht entscheiden", "Sich entscheiden"]
+            errors:
+              - {answer: "Sie kann mich nicht entscheiden", rule: "Ahora hablás de Nora, no como Nora: el pronombre cambia con el sujeto."}
+              - {answer: "Sie kann nicht entscheiden", rule: "Falta una pieza: en el mensaje, este verbo lleva pronombre."}
+            dims: {person: er}
+          - tag: a2.reflexiv
+            prompt: "Was hat Nora schon zweimal gemacht?"
+            options:
+              - {text: "Sie hat sich umgezogen.", correct: true}
+              - {text: "Sie hat mich umgezogen.", rule: "Así Nora te cambió la ropa a vos: el pronombre tiene que volver al sujeto."}
+              - {text: "Sie hat sich entschuldigt.", rule: "La forma está bien, pero eso lo hizo otro: releé el mensaje."}
+            dims: {person: er}
+          - tag: a2.reflexiv.position
+            prompt: "Warum gibt ihr Bruder Tipps?"
+            answers: ["Weil er sich langweilt", "Weil ihr Bruder sich langweilt", "Weil sich ihr Bruder langweilt", "Weil der Bruder sich langweilt", "Er langweilt sich", "Ihr Bruder langweilt sich", "Der Bruder langweilt sich", "Er gibt Tipps, weil er sich langweilt", "Ihr Bruder gibt Tipps, weil er sich langweilt"]
+            errors:
+              - {answer: "Weil er langweilt sich", rule: "Ese es el orden de una oración suelta: en la subordinada, el verbo cierra."}
+              - {answer: "Weil er langweilt", rule: "Así el hermano aburre a los demás: falta el pronombre, y el verbo cierra."}
+            dims: {verb: langweilen}
+          - tag: a2.reflexiv.position
+            prompt: "Was sagt der Bruder?"
+            options:
+              - {text: "Nora muss sich beeilen.", correct: true}
+              - {text: "Nora muss beeilen sich.", rule: "El pronombre no se pega atrás del infinitivo: va más adelante."}
+              - {text: "Paul muss sich beeilen.", rule: "El orden está bien, pero el hermano habla de otra persona: releé el mensaje."}
+            dims: {verb: beeilen}
+        reviewed: true
+      - id: a2u5t1-3-tr-encontramos
+        type: translate
+        tag: a2.reflexiv
+        from: es
+        source: "Nos encontramos hoy. (*sich treffen*)"
+        answers: ["Wir treffen uns heute.", "Heute treffen wir uns."]
+        dims: {person: wir}
+        errors:
+          - {answer: "Wir treffen sich heute.", rule: "Ese pronombre es el del infinitivo y el de la tercera persona: tiene que cambiar con el sujeto."}
+          - {answer: "Wir treffen heute.", rule: "Falta una pieza: sin pronombre no se sabe a quién encuentran."}
+        reviewed: true
+      - id: a2u5t1-3-se-setze
+        type: spot-error
+        tag: a2.reflexiv
+        prompt: "Nora sigue escribiendo. Tiene un error."
+        tokens: ["Ich", "setze", "sich", "jetzt", "aufs", "Sofa", "und", "warte."]
+        wrong: 2
+        corrections: ["mich"]
+        rule: "Nora habla de sí misma en primera persona, y ese pronombre es el de la tercera."
+        dims: {person: ich}
+        reviewed: true
+      - id: a2u5t1-3-tr-hurry
+        type: translate
+        tag: a2.reflexiv.position
+        from: en
+        source: "I have to hurry. (*sich beeilen*)"
+        answers: ["Ich muss mich beeilen."]
+        dims: {verb: beeilen}
+        errors:
+          - {answer: "Ich muss beeilen mich.", rule: "El pronombre no se pega atrás del infinitivo: va más adelante."}
+          - {answer: "Ich muss sich beeilen.", rule: "El lugar está bien, pero copiaste el pronombre del infinitivo: tiene que cambiar con el sujeto."}
+          - {answer: "Ich muss beeilen.", rule: "En inglés va solo; en alemán, este verbo lleva pronombre."}
+        reviewed: true
+      - id: a2u5t1-3-se-bruder
+        type: spot-error
+        tag: a2.reflexiv.position
+        prompt: "Eva contesta. Tiene un error de orden."
+        tokens: ["Ich", "glaube,", "dass", "Paul", "freut sich."]
+        wrong: 4
+        corrections: ["sich freut"]
+        rule: "En la subordinada el verbo cierra, y el pronombre queda antes."
+        dims: {verb: freuen}
+        reviewed: true
+      - id: a2u5t1-3-tr-manos
+        type: translate
+        tag: a2.reflexiv.dativ
+        from: es
+        source: "Me lavo las manos."
+        answers: ["Ich wasche mir die Hände.", "Ich wasche meine Hände.", "Ich wasche mir meine Hände."]
+        dims: {person: ich}
+        errors:
+          - {answer: "Ich wasche mich die Hände.", rule: "Ya hay un objeto en Akkusativ, las manos: el pronombre va en el otro caso."}
+          - {answer: "Ich wasche die Hände.", rule: "Falta decir de quién son: el español también lo dice con un pronombre."}
+        reviewed: true
+      - id: a2u5t1-3-se-haare
+        type: spot-error
+        tag: a2.reflexiv.dativ
+        prompt: "Nora se despide de Eva. Tiene un error."
+        tokens: ["Ich", "kämme", "mich", "nur", "schnell", "die", "Haare", "und", "gehe!"]
+        wrong: 2
+        corrections: ["mir"]
+        rule: "Ya hay un objeto en Akkusativ, el pelo: el pronombre va en el otro caso."
+        dims: {person: ich}
+        reviewed: true
+      - id: a2u5t1-3-tr-dressed
+        type: translate
+        tag: a2.reflexiv.position
+        from: en
+        source: "He got dressed quickly. (*sich anziehen*, Perfekt)"
+        answers: ["Er hat sich schnell angezogen."]
+        dims: {verb: anziehen}
+        errors:
+          - {answer: "Er ist sich schnell angezogen.", rule: "El pronombre está bien, pero los reflexivos forman el Perfekt con el otro auxiliar."}
+          - {answer: "Er hat schnell angezogen.", rule: "El auxiliar está bien; falta decir a quién vistió, y fue a sí mismo."}
+        reviewed: true
+      - id: a2u5t1-3-se-freust
+        type: spot-error
+        tag: a2.reflexiv
+        prompt: "Paul llama a Nora, muerto de nervios. Tiene un error."
+        tokens: ["Hallo", "Nora!", "Freust", "du", "mich", "auch", "so?"]
+        wrong: 4
+        corrections: ["dich"]
+        rule: "El sujeto es Nora, y ese pronombre es el de *ich*."
+        dims: {person: du}
+        reviewed: true
+      # Reserva
+      - id: a2u5t1-3-se-wohl
+        type: spot-error
+        tag: a2.reflexiv
+        reserve: true
+        prompt: "La tía de Nora los invita, de usted, a su casa. Tiene un error."
+        tokens: ["Bitte", "setzen", "Sie", "euch", "aufs", "Sofa!"]
+        wrong: 3
+        corrections: ["sich"]
+        rule: "La señora trata de *Sie*, y ese pronombre es el de *ihr*."
+        dims: {person: Sie}
+        reviewed: true
+      - id: a2u5t1-3-tr-siente
+        type: translate
+        tag: a2.reflexiv
+        reserve: true
+        from: es
+        source: "¿Cómo se siente usted? (*sich fühlen*)"
+        answers: ["Wie fühlen Sie sich?"]
+        dims: {person: Sie}
+        errors:
+          - {answer: "Wie fühlen sich Sie?", rule: "Con un pronombre como sujeto, primero va el sujeto y después el reflexivo."}
+          - {answer: "Wie fühlst du dich?", rule: "El reflexivo está bien, pero así tratás de vos, y la frase dice 'usted'."}
+        reviewed: true
+      - id: a2u5t1-3-tr-bored
+        type: translate
+        tag: a2.reflexiv
+        reserve: true
+        from: en
+        source: "Are you bored? (*sich langweilen*, *du*)"
+        answers: ["Langweilst du dich?"]
+        dims: {person: du}
+        errors:
+          - {answer: "Langweilst du?", rule: "Falta una pieza: así no se sabe a quién aburre."}
+          - {answer: "Langweilst du sich?", rule: "Copiaste el pronombre del infinitivo: tiene que cambiar con el sujeto."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Fast fertig", context: "Sábado · 18:30 · Paul ya tiene camisa, corbata y un zapato; el otro lo tiene Waldi"}
+    field: routine
+    generated: 4
+    exercises:
+      - id: a2u5t1-4-sit-tuer
+        type: situation
+        scene: {title: "Durch die Tür", context: "18:31 · Tom te pregunta a vos, que estás más cerca del baño"}
+        prompt: "Completá con el pronombre reflexivo."
+        bubbles:
+          - {who: them, text: "Was macht Paul so lange im Bad?"}
+          - {who: me, text: "Er rasiert ___. Schon wieder!"}
+          - {who: them, text: "Und du? Kommst du mit ins Kino?"}
+          - {who: me, text: "Ja, ich ziehe ___ gerade an."}
+        gaps:
+          - tag: a2.reflexiv
+            answers: ["sich"]
+            dims: {person: er}
+            errors:
+              - {answer: "ihn", rule: "Así Paul afeita a otro hombre: la acción tiene que volver al sujeto."}
+              - {answer: "mich", rule: "Ese pronombre es el de *ich*, y el que se afeita es Paul."}
+          - tag: a2.reflexiv
+            answers: ["mich"]
+            dims: {person: ich}
+            errors:
+              - {answer: "sich", rule: "Ese pronombre es el de la tercera persona, y ahora hablás de vos."}
+              - {answer: "mir", rule: "Esa forma es la del Dativ: haría falta otro objeto, como una campera."}
+        reviewed: true
+      - id: a2u5t1-4-tf-wir
+        type: transform
+        tag: a2.reflexiv
+        source: "Ich freue mich sehr."
+        instruction: "Schreib neu mit *wir*."
+        answers: ["Wir freuen uns sehr."]
+        dims: {person: wir}
+        errors:
+          - {answer: "Wir freuen mich sehr.", rule: "Cambió el sujeto, y el pronombre tiene que cambiar con él."}
+          - {answer: "Wir freuen sich sehr.", rule: "Ese pronombre es el de la tercera persona, y acá el sujeto es *wir*."}
+        reviewed: true
+      - id: a2u5t1-4-tf-perfekt
+        type: transform
+        tag: a2.reflexiv.position
+        source: "Nora schminkt sich."
+        instruction: "Setze den Satz ins Perfekt."
+        answers: ["Nora hat sich geschminkt."]
+        dims: {verb: schminken}
+        errors:
+          - {answer: "Nora ist sich geschminkt.", rule: "El participio está bien, pero los reflexivos forman el Perfekt con el otro auxiliar."}
+          - {answer: "Nora hat geschminkt sich.", rule: "El pronombre no se pega atrás del participio: va más adelante."}
+        reviewed: true
+      - id: a2u5t1-4-sit-nervoes
+        type: situation
+        scene: {title: "Tipps für Paul", context: "18:40 · Paul abre la puerta con espuma en una oreja"}
+        prompt: "Completá con el pronombre reflexivo."
+        bubbles:
+          - {who: them, text: "Leo, ich bin so nervös! Was mache ich jetzt?"}
+          - {who: me, text: "Wasch ___ zuerst das Gesicht!"}
+          - {who: them, text: "Und dann?"}
+          - {who: me, text: "Dann setz ___ aufs Sofa und trink ein Glas Wasser!"}
+        gaps:
+          - tag: a2.reflexiv.dativ
+            answers: ["dir"]
+            dims: {person: du}
+            errors:
+              - {answer: "dich", rule: "Ya hay un objeto en Akkusativ, la cara: el pronombre va en el otro caso."}
+              - {answer: "sich", rule: "Le hablás a Paul de vos, y ese pronombre es el de la tercera persona."}
+          - tag: a2.reflexiv.dativ
+            answers: ["dich"]
+            dims: {person: du}
+            errors:
+              - {answer: "dir", rule: "Acá no hay otro objeto: el pronombre se queda con el Akkusativ."}
+              - {answer: "sich", rule: "Le hablás a Paul de vos, y ese pronombre es el de la tercera persona."}
+        reviewed: true
+      - id: a2u5t1-4-tf-muessen
+        type: transform
+        tag: a2.reflexiv.position
+        source: "Du ruhst dich aus."
+        instruction: "Schreib neu mit *müssen*."
+        answers: ["Du musst dich ausruhen."]
+        dims: {verb: ausruhen}
+        errors:
+          - {answer: "Du musst ausruhen dich.", rule: "El pronombre no se pega atrás del infinitivo: va más adelante."}
+          - {answer: "Du musst dich ruhen aus.", rule: "El pronombre está bien; en el infinitivo, el prefijo vuelve a su casa."}
+        reviewed: true
+      - id: a2u5t1-4-tf-weil
+        type: transform
+        tag: a2.reflexiv.position
+        source: "Paul beeilt sich nicht."
+        instruction: "Schreib weiter: *Tom wartet, weil …*"
+        answers: ["Tom wartet, weil Paul sich nicht beeilt.", "Tom wartet, weil sich Paul nicht beeilt."]
+        dims: {verb: beeilen}
+        errors:
+          - {answer: "Tom wartet, weil Paul beeilt sich nicht.", rule: "Copiaste el orden de la oración suelta: en la subordinada, el verbo cierra."}
+          - {answer: "Tom wartet, weil Paul nicht sich beeilt.", rule: "El verbo está bien; el pronombre va más adelante, cerca del sujeto."}
+        reviewed: true
+      - id: a2u5t1-4-gap-haare
+        type: gap
+        tag: a2.reflexiv.dativ
+        context: "Jana le alcanza un peine a Paul. (*sich kämmen*)"
+        text: "Kämm ___ bitte noch die Haare!"
+        answers: ["dir"]
+        dims: {person: du}
+        errors:
+          - {answer: "dich", rule: "Ya hay un objeto en Akkusativ, el pelo: el pronombre va en el otro caso."}
+          - {answer: "sich", rule: "Jana le habla a Paul de vos, y ese pronombre es el de la tercera persona."}
+        reviewed: true
+      - id: a2u5t1-4-gap-entschuldigen
+        type: gap
+        tag: a2.reflexiv
+        context: "Son las siete menos cinco, y Paul le escribe a Nora. (*sich entschuldigen*)"
+        text: "Ich möchte ___ entschuldigen: Mein Hund hat meinen Schuh."
+        answers: ["mich"]
+        dims: {person: ich}
+        errors:
+          - {answer: "sich", rule: "Copiaste el pronombre del infinitivo: tiene que cambiar con el sujeto."}
+          - {answer: "mir", rule: "La persona está bien, pero esa forma es la del Dativ, y acá no hay otro objeto."}
+        reviewed: true
+      # Reserva
+      - id: a2u5t1-4-sit-keller
+        type: situation
+        reserve: true
+        scene: {title: "Auf der Treppe", context: "19:05 · pasa Paul a los saltos, con los dos zapatos; Frau Keller lo mira bajar y te mira a vos"}
+        prompt: "Completá con el pronombre reflexivo."
+        bubbles:
+          - {who: them, text: "Oh, eine Krawatte! Was macht Herr Adler heute?"}
+          - {who: me, text: "Er trifft ___ mit Nora."}
+          - {who: them, text: "Wie schön! Und was machen Sie und Tom?"}
+          - {who: me, text: "Wir ruhen ___ aus. Endlich ist das Bad frei!"}
+        gaps:
+          - tag: a2.reflexiv
+            answers: ["sich"]
+            dims: {person: er}
+            errors:
+              - {answer: "ihn", rule: "Así Paul se encuentra con otro hombre: la acción tiene que volver al sujeto."}
+          - tag: a2.reflexiv
+            answers: ["uns"]
+            dims: {person: wir}
+            errors:
+              - {answer: "sich", rule: "Ese pronombre es el de la tercera persona, y acá el sujeto es *wir*."}
+              - {answer: "euch", rule: "Ese pronombre es el de *ihr*, y acá el sujeto es *wir*."}
+        reviewed: true
+      - id: a2u5t1-4-tf-haare
+        type: transform
+        tag: a2.reflexiv.dativ
+        reserve: true
+        source: "Ich wasche mich."
+        instruction: "Schreib neu mit *die Haare*."
+        answers: ["Ich wasche mir die Haare."]
+        dims: {person: ich}
+        errors:
+          - {answer: "Ich wasche mich die Haare.", rule: "Ahora hay un objeto en Akkusativ, el pelo: el pronombre pasa al otro caso."}
+          - {answer: "Ich wasche die Haare.", rule: "Falta decir de quién es el pelo: el pronombre no desaparece."}
+        reviewed: true
+      - id: a2u5t1-4-gap-kinder
+        type: gap
+        tag: a2.reflexiv
+        reserve: true
+        context: "Lea cuida a tres chicos que vienen del jardín, llenos de barro. (*sich waschen*)"
+        text: "Kinder, wascht ___ bitte!"
+        answers: ["euch"]
+        dims: {person: ihr}
+        errors:
+          - {answer: "sich", rule: "Lea les habla a los chicos, y ese pronombre es el de la tercera persona."}
+          - {answer: "dich", rule: "Ese pronombre es para una sola persona, y los chicos son tres."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Mein Tag", context: "Domingo · 11:00 · el baño está libre, el café está listo y nadie te apura"}
+    exercises:
+      - id: a2u5t1-5-wg-morgen
+        type: writing-guided
+        topic: a2.u5.t1
+        prompt: "Un amigo se queda en tu casa una semana y comparten el baño. Contale cómo es tu mañana, para que no se choquen."
+        constraints:
+          - "Entre 40 y 60 palabras."
+          - "Al menos 4 verbos reflexivos, uno de ellos con otro objeto (las manos, los dientes)."
+        tips:
+          - "Para ordenar: *Zuerst dusche ich mich. Dann …*"
+          - "Con otro objeto: *Ich putze mir die Zähne.*"
+        checklist:
+          - "Cada pronombre coincide con su sujeto."
+          - "Con otro objeto, el pronombre está en Dativ."
+          - "Mi amigo sabe cuándo está libre el baño."
+        model: "Hallo Tom, ich stehe um sieben auf. Zuerst dusche ich mich, dann putze ich mir die Zähne. Um halb acht ziehe ich mich an und trinke Kaffee. Das Bad ist also ab halb acht frei. Ich muss mich morgens immer beeilen, weil mein Bus um acht fährt. Fühl dich wie zu Hause! Dein Leo"
+        reviewed: true
+      - id: a2u5t1-5-wg-abend
+        type: writing-guided
+        topic: a2.u5.t1
+        prompt: "Contale a una amiga cómo te preparaste para una noche importante: una cita, una fiesta o una entrevista."
+        constraints:
+          - "Al menos 4 reflexivos en Perfekt."
+          - "Una frase sobre cómo te sentías: *Ich habe mich … gefühlt.*"
+        tips:
+          - "El Perfekt lleva *haben*: *Ich habe mich dreimal umgezogen.*"
+          - "Podés explicar con *weil*: *…, weil ich mich gefreut habe.*"
+        checklist:
+          - "Todos los reflexivos llevan *haben*."
+          - "El pronombre está lejos del participio."
+          - "Mi amiga quiere saber cómo terminó."
+        model: "Liebe Mia, gestern war ich auf einer Hochzeit! Ich habe mich zwei Stunden vorbereitet. Zuerst habe ich mich rasiert, dann habe ich mir die Haare gewaschen. Ich habe mich dreimal umgezogen, weil meine Hose zu klein war. Am Ende habe ich mich beeilt und trotzdem den Bus verpasst. Aber ich habe mich super gefühlt! Dein Leo"
+        reviewed: true
+      - id: a2u5t1-5-wf-gefuehl
+        type: writing-free
+        topic: a2.u5.t1
+        prompt: "¿Cuándo te aburrís, cuándo te alegrás y cómo descansás? Contá cómo sos con ejemplos."
+        tips:
+          - "Combiná con *wenn*: *Wenn ich mich langweile, …*"
+          - "Contá también algo de otra persona, para usar *sich*."
+        checklist:
+          - "Usé al menos cinco reflexivos distintos."
+          - "Hay al menos dos sujetos distintos."
+          - "En las subordinadas, el verbo cierra."
+        model: "Ich langweile mich nie, wenn ich koche. Wenn meine Freunde kommen, freue ich mich sehr. Meine Schwester ist anders: Sie ruht sich nie aus und beeilt sich immer. Am Sonntag treffen wir uns im Park. Sie läuft, und ich setze mich auf eine Bank. Danach fühlen wir uns beide gut. Sie ist müde, und ich habe Kuchen gegessen."
+        reviewed: true

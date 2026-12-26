@@ -236,3 +236,29 @@
     - {main: "Ich weiß nicht,", konn: warum, subject: "Waldi", person: er, verb: schlafen, rest: "hier", question: true}
     - {main: "Ich weiß nicht,", konn: wie, subject: "der Computer", person: er, verb: funktionieren, question: true}
     - {main: "Ich weiß nicht,", konn: was, subject: "ich", person: ich, verb: machen, rest: "hier", question: true}
+
+# Reflexivos (`kind: reflexiv`, unidad 5): una instancia por sujeto; el verbo ya está conjugado y se pide el pronombre.
+- {id: tpl-refl-freuen, kind: reflexiv, verb: freuen, tag_prefix: a2.reflexiv,
+   context: "Vuelve el piano, y las caras lo dicen todo. (*sich freuen*)", text: "{subject} {verb} ___ sehr."}
+- {id: tpl-refl-beeilen, kind: reflexiv, verb: beeilen, tag_prefix: a2.reflexiv,
+   context: "La película empieza en cinco minutos. (*sich beeilen*)", text: "{subject} {verb} ___ überhaupt nicht."}
+- {id: tpl-refl-anziehen, kind: reflexiv, verb: anziehen, tag_prefix: a2.reflexiv,
+   context: "Diez grados bajo cero. (*sich anziehen*)", text: "{subject} {verb} ___ warm {prefix}."}
+- {id: tpl-refl-langweilen, kind: reflexiv, verb: langweilen, tag_prefix: a2.reflexiv,
+   context: "Tercera hora en el museo de los tornillos. (*sich langweilen*)", text: "{subject} {verb} ___ im Museum."}
+- {id: tpl-refl-waschen, kind: reflexiv, verb: waschen, kase: dat, tag_prefix: a2.reflexiv.dativ,
+   context: "Antes de tocar la masa de la pizza. (*sich waschen*)", text: "{subject} {verb} ___ die Hände."}
+
+# Verbos con preposición (unidad 5): artículos, con el verbo y su preposición en `verb`.
+- {id: tpl-vp-warten, tag: a2.verbpraep.kasus, tag_prefix: a2.verbpraep.kasus, det: def, kase: akk, verb: warten auf,
+   context: "Mudanza: el camión llegó, pero falta una cosa (con artículo definido).",
+   text: "Wir warten noch auf ___ {noun}.", slot: {pos: noun, fields: [moebel]}}
+- {id: tpl-vp-denken, tag: a2.verbpraep.kasus, tag_prefix: a2.verbpraep.kasus, det: def, kase: akk, verb: denken an,
+   context: "Lista mental antes de salir de viaje (con artículo definido).",
+   text: "Denk bitte an ___ {noun}!", slot: {pos: noun, fields: [kleidung]}}
+- {id: tpl-vp-traeumen, tag: a2.verbpraep.kasus, tag_prefix: a2.verbpraep.kasus, det: indef, kase: dat, verb: träumen von,
+   context: "Tom y Lea todavía comen en el piso (con artículo indefinido).",
+   text: "Lea träumt von ___ {noun}.", slot: {pos: noun, fields: [moebel], countable: true}}
+- {id: tpl-vp-angst, tag: a2.verbpraep.kasus, tag_prefix: a2.verbpraep.kasus, det: def, kase: dat, verb: Angst haben vor,
+   context: "Waldi es valiente, con una sola excepción (con artículo definido).",
+   text: "Waldi hat Angst vor ___ {noun}.", slot: {pos: noun, fields: [moebel]}}

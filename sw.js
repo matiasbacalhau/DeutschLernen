@@ -40,6 +40,7 @@ const SHELL = [
   'js/core/generators/partizip.js',
   'js/core/generators/praesens.js',
   'js/core/generators/praeteritum.js',
+  'js/core/generators/reflexiv.js',
   'js/core/generators/sein-praesens.js',
   'js/core/glossary.js',
   'js/core/inicio.js',
@@ -294,6 +295,7 @@ const SHELL = [
   'data/levels/a2/unit-02.json',
   'data/levels/a2/unit-03.json',
   'data/levels/a2/unit-04.json',
+  'data/levels/a2/unit-05.json',
 ];
 
 self.addEventListener('install', e => {

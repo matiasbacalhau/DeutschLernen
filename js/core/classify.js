@@ -31,6 +31,12 @@ const KONN = new Set([
 ]);
 const FRAGE = new Set([...KONN, 'wer', 'wen', 'wem', 'was', 'wo', 'wohin', 'woher', 'wann', 'wie', 'warum']);
 const PREFIX = new Set(['ab', 'an', 'auf', 'aus', 'ein', 'fern', 'los', 'mit', 'vor', 'weg', 'zu', 'zurück']);
+// *worauf*, *woran*, *wofür*… y la pregunta por una persona (*auf wen*).
+const FRAGE_PRAEP = new Set([
+  ...PREP, 'wen', 'wem', 'was', 'wer',
+  ...['auf', 'an', 'über', 'um', 'in', 'unter', 'aus'].map(p => 'wor' + p),
+  ...['für', 'von', 'mit', 'vor', 'nach', 'zu', 'bei', 'gegen', 'durch'].map(p => 'wo' + p),
+]);
 // Las palabras propias de un tema: si la diferencia toca una de ellas, el error es del tema.
 const OWN = {
   'a1.possessiv': POSS,
@@ -44,9 +50,11 @@ const OWN = {
   'a2.nebensatz.konn': new Set([...KONN, 'das']),
   'a2.indirekt.ob': FRAGE,
   'a2.konnektor': KONN,
+  'a2.verbpraep': PREP,
+  'a2.verbpraep.frage': FRAGE_PRAEP,
 };
 // Temas que evalúan el orden: las mismas palabras en otro orden son un error del tema.
-const ORDER = /^(a1\.(satz|modal|trennbar|negation|imperativ|konnektor|perfekt)|a2\.(perfekt|praet|nebensatz|indirekt|konnektor))/;
+const ORDER = /^(a1\.(satz|modal|trennbar|negation|imperativ|konnektor|perfekt)|a2\.(perfekt|praet|nebensatz|indirekt|konnektor|reflexiv))/;
 const PRON = new Set(['ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'mich', 'dich', 'sich', 'uns', 'euch', 'mir', 'dir', 'ihm', 'ihnen']);
 
 const SEIN = new Set(['sein', 'bin', 'bist', 'ist', 'sind', 'seid', 'war', 'warst', 'waren', 'wart']);
@@ -99,8 +107,8 @@ const sameGroup = (a, b) => a === b || (a?.startsWith('verb') && b?.startsWith('
 
 // Las familias de palabras que evalúa cada tag en DeutschLernen.
 export function tagFamilies(tag = '') {
-  if (/^a1\.(nom|akk|possessiv)/.test(tag) || /^a2\.(dativ|wechsel)/.test(tag)) return ['det'];
-  if (tag === 'a2.pron.dativ') return ['pron'];
+  if (/^a1\.(nom|akk|possessiv)/.test(tag) || /^a2\.(dativ|wechsel|verbpraep\.kasus)/.test(tag)) return ['det'];
+  if (tag === 'a2.pron.dativ' || tag.startsWith('a2.reflexiv')) return ['pron'];
   if (tag === 'a2.verb.dativ') return ['det', 'pron'];
   if (tag === 'a1.sein.praesens') return ['verb:sein'];
   if (tag === 'a1.haben.praesens') return ['verb:haben'];
