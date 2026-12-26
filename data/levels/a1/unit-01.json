@@ -686,7 +686,8 @@
        },
        "reviewed": true,
        "words": [
-        "Mann"
+        "Mann",
+        "Gitarre"
        ]
       },
       {
@@ -1044,7 +1045,8 @@
         "Uhr",
         "Name",
         "sein",
-        "fragen"
+        "fragen",
+        "Hund"
        ]
       },
       {
@@ -1073,7 +1075,8 @@
        "reviewed": true,
        "words": [
         "Zimmer",
-        "Frau"
+        "Frau",
+        "Berg"
        ]
       },
       {
@@ -2713,7 +2716,9 @@
         "Sofa",
         "Lampe",
         "Keller",
-        "Fahrrad"
+        "Fahrrad",
+        "stehen",
+        "hängen"
        ]
       }
      ]
@@ -3119,7 +3124,8 @@
        },
        "reviewed": true,
        "words": [
-        "Rucksack"
+        "Rucksack",
+        "Auto"
        ]
       },
       {
@@ -3300,7 +3306,8 @@
        },
        "reviewed": true,
        "words": [
-        "Pfanne"
+        "Pfanne",
+        "Nudel"
        ]
       },
       {
@@ -3425,7 +3432,8 @@
        "reviewed": true,
        "words": [
         "Regal",
-        "Teppich"
+        "Teppich",
+        "Auto"
        ]
       },
       {
@@ -3486,7 +3494,8 @@
        },
        "reviewed": true,
        "words": [
-        "kommen"
+        "kommen",
+        "Buch"
        ]
       },
       {
@@ -3631,7 +3640,8 @@
         "Hof",
         "Fahrrad",
         "Techniker",
-        "Mieter"
+        "Mieter",
+        "gehören"
        ]
       },
       {
@@ -3802,7 +3812,8 @@
        "reviewed": true,
        "words": [
         "Flur",
-        "Fahrrad"
+        "Fahrrad",
+        "Sohn"
        ]
       },
       {
@@ -3861,7 +3872,8 @@
        },
        "reviewed": true,
        "words": [
-        "Keller"
+        "Keller",
+        "Party"
        ]
       },
       {
@@ -4139,7 +4151,8 @@
         "Messer",
         "Topf",
         "Herd",
-        "Spüle"
+        "Spüle",
+        "Nudel"
        ]
       },
       {
@@ -4251,7 +4264,8 @@
         "Tasse",
         "Kaffeemaschine",
         "Kaffee",
-        "Tee"
+        "Tee",
+        "Idee"
        ]
       },
       {
@@ -5434,7 +5448,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Mann"
+        "Mann",
+        "Hund"
        ]
       },
       {
@@ -5899,7 +5914,8 @@
        },
        "reviewed": true,
        "words": [
-        "Katze"
+        "Katze",
+        "Hund"
        ]
       },
       {
@@ -6848,7 +6864,9 @@
        ],
        "reviewed": true,
        "words": [
-        "Wein"
+        "Wein",
+        "Geburtstag",
+        "Kerze"
        ]
       },
       {

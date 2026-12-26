@@ -66,7 +66,7 @@ export default async function grupo(el, { store, content, params }) {
         now, rng: Math.random, templates: C.templates, lexicon: C.lexicon, otherExercises: candidates, curriculum: C.curriculum, preferLemmas,
       });
       if (stepDef.field) {
-        fresh.glossary = pickGlossary(C.lexicon, words, { field: stepDef.field, level: 'A1', hide: topic.hides ?? [], rng: Math.random });
+        fresh.glossary = pickGlossary(C.lexicon, words, { field: stepDef.field, level: unit.level, hide: topic.hides ?? [], rng: Math.random });
       }
       // Las palabras del glosario entran a la SRS en nivel 1 (spec §5.1); las que ya están no se tocan.
       const srs = fresh.glossary ? addWords(state.srs, fresh.glossary.map(w => w.lemma), now) : undefined;

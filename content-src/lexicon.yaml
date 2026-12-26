@@ -169,37 +169,271 @@
 - {lemma: Mieter, pos: noun, article: der, plural: Mieter, es: "inquilino", field: personen, freq: 3, level: A1}
 - {lemma: Katze, pos: noun, article: die, plural: Katzen, es: "gato, gata", field: tiere, freq: 2, level: A1, image: 1F408}
 - {lemma: Kätzchen, pos: noun, article: das, plural: Kätzchen, es: "gatito", field: tiere, freq: 3, level: A1, image: 1F431}
-- {lemma: sein, pos: verb, es: "ser, estar", field: hostel, freq: 1, level: A1, irregular: {ich: bin, du: bist, er: ist, wir: sind, ihr: seid, sie: sind}}
-- {lemma: haben, pos: verb, es: "tener", field: hostel, freq: 1, level: A1, irregular: {du: hast, er: hat}}
+- {lemma: sein, pos: verb, es: "ser, estar", field: hostel, freq: 1, level: A1, irregular: {ich: bin, du: bist, er: ist, wir: sind, ihr: seid, sie: sind}, partizip: gewesen, praet: war}
+- {lemma: haben, pos: verb, es: "tener", field: hostel, freq: 1, level: A1, irregular: {du: hast, er: hat}, partizip: gehabt, praet: hatte}
 - {lemma: möchten, pos: verb, es: "querer (cortés), me gustaría", field: hostel, freq: 1, level: A1, irregular: {er: möchte, ich: möchte}}
 - {lemma: brauchen, pos: verb, es: "necesitar", field: einkaufen, freq: 1, level: A1}
-- {lemma: wohnen, pos: verb, es: "vivir, residir", field: laender, freq: 1, level: A1, image: 1F3E0}
-- {lemma: kommen, pos: verb, es: "venir, ser de", field: laender, freq: 1, level: A1, image: 1F686}
+- {lemma: wohnen, pos: verb, es: "vivir, residir", field: laender, freq: 1, level: A1, image: 1F3E0, partizip: gewohnt}
+- {lemma: kommen, pos: verb, es: "venir, ser de", field: laender, freq: 1, level: A1, image: 1F686, partizip: gekommen}
 - {lemma: heißen, pos: verb, es: "llamarse", field: personen, freq: 1, level: A1, image: 1F4DB}
-- {lemma: arbeiten, pos: verb, es: "trabajar", field: personen, freq: 1, level: A1, image: 1F4BC}
-- {lemma: lernen, pos: verb, es: "aprender, estudiar", field: personen, freq: 1, level: A1, image: 1F4DA}
-- {lemma: sprechen, pos: verb, es: "hablar", field: personen, freq: 1, level: A1, irregular: {du: sprichst, er: spricht}, image: DL-SPRECHEN}
-- {lemma: essen, pos: verb, es: "comer", field: essen, freq: 1, level: A1, irregular: {du: isst, er: isst}, image: 1F60B}
-- {lemma: trinken, pos: verb, es: "tomar, beber", field: getraenke, freq: 1, level: A1, image: 1F964}
-- {lemma: kaufen, pos: verb, es: "comprar", field: einkaufen, freq: 1, level: A1, image: 1F6CD}
-- {lemma: nehmen, pos: verb, es: "llevar, tomar", field: einkaufen, freq: 2, level: A1, irregular: {du: nimmst, er: nimmt}, image: 1F961}
-- {lemma: machen, pos: verb, es: "hacer", field: wohnung, freq: 1, level: A1, image: 1F528}
-- {lemma: gehen, pos: verb, es: "ir", field: wohnung, freq: 1, level: A1, image: 1F6B6}
-- {lemma: suchen, pos: verb, es: "buscar", field: wohnung, freq: 2, level: A1, image: 1F50D}
-- {lemma: bezahlen, pos: verb, es: "pagar", field: hostel, freq: 2, level: A1, image: 1F4B8}
+- {lemma: arbeiten, pos: verb, es: "trabajar", field: personen, freq: 1, level: A1, image: 1F4BC, partizip: gearbeitet}
+- {lemma: lernen, pos: verb, es: "aprender, estudiar", field: personen, freq: 1, level: A1, image: 1F4DA, partizip: gelernt}
+- {lemma: sprechen, pos: verb, es: "hablar", field: personen, freq: 1, level: A1, irregular: {du: sprichst, er: spricht}, image: DL-SPRECHEN, partizip: gesprochen}
+- {lemma: essen, pos: verb, es: "comer", field: essen, freq: 1, level: A1, irregular: {du: isst, er: isst}, image: 1F60B, partizip: gegessen}
+- {lemma: trinken, pos: verb, es: "tomar, beber", field: getraenke, freq: 1, level: A1, image: 1F964, partizip: getrunken}
+- {lemma: kaufen, pos: verb, es: "comprar", field: einkaufen, freq: 1, level: A1, image: 1F6CD, partizip: gekauft}
+- {lemma: nehmen, pos: verb, es: "llevar, tomar", field: einkaufen, freq: 2, level: A1, irregular: {du: nimmst, er: nimmt}, image: 1F961, partizip: genommen}
+- {lemma: machen, pos: verb, es: "hacer", field: wohnung, freq: 1, level: A1, image: 1F528, partizip: gemacht}
+- {lemma: gehen, pos: verb, es: "ir", field: wohnung, freq: 1, level: A1, image: 1F6B6, partizip: gegangen}
+- {lemma: suchen, pos: verb, es: "buscar", field: wohnung, freq: 2, level: A1, image: 1F50D, partizip: gesucht}
+- {lemma: bezahlen, pos: verb, es: "pagar", field: hostel, freq: 2, level: A1, image: 1F4B8, partizip: bezahlt}
 
 # Léxico para Lieder (canciones)
 - {lemma: Sonne, pos: noun, article: die, plural: Sonnen, es: "sol", field: lieder, freq: 1, level: A1, image: "2600"}
 - {lemma: Stern, pos: noun, article: der, plural: Sterne, es: "estrella", field: lieder, freq: 2, level: A1, image: 2B50}
 - {lemma: Lust, pos: noun, article: die, plural: null, es: "ganas", field: lieder, freq: 2, level: A1, image: "2728"}
 - {lemma: scheinen, pos: verb, es: "brillar, parecer", field: lieder, freq: 2, level: A1, image: 1F31F}
-- {lemma: fragen, pos: verb, es: "preguntar", field: lieder, freq: 1, level: A1, image: DL-FRAGEN}
-- {lemma: sagen, pos: verb, es: "decir", field: lieder, freq: 1, level: A1, image: 1F4AC}
-- {lemma: wollen, pos: verb, es: "querer", field: lieder, freq: 1, level: A1, irregular: {ich: will, du: willst, er: will}}
-- {lemma: hören, pos: verb, es: "escuchar, oír", field: lieder, freq: 1, level: A1, image: DL-HOEREN}
-- {lemma: sehen, pos: verb, es: "ver", field: lieder, freq: 1, level: A1, irregular: {du: siehst, er: sieht}, image: 1F440}
-- {lemma: verstehen, pos: verb, es: "entender", field: lieder, freq: 1, level: A1, image: 1F4A1}
+- {lemma: fragen, pos: verb, es: "preguntar", field: lieder, freq: 1, level: A1, image: DL-FRAGEN, partizip: gefragt}
+- {lemma: sagen, pos: verb, es: "decir", field: lieder, freq: 1, level: A1, image: 1F4AC, partizip: gesagt}
+- {lemma: wollen, pos: verb, es: "querer", field: lieder, freq: 1, level: A1, irregular: {ich: will, du: willst, er: will}, tag: a1.modal, praet: wollte}
+- {lemma: hören, pos: verb, es: "escuchar, oír", field: lieder, freq: 1, level: A1, image: DL-HOEREN, partizip: gehört}
+- {lemma: sehen, pos: verb, es: "ver", field: lieder, freq: 1, level: A1, irregular: {du: siehst, er: sieht}, image: 1F440, partizip: gesehen}
+- {lemma: verstehen, pos: verb, es: "entender", field: lieder, freq: 1, level: A1, image: 1F4A1, partizip: verstanden}
 - {lemma: zählen, pos: verb, es: "contar", field: lieder, freq: 2, level: A1, image: 1F522}
-- {lemma: schwimmen, pos: verb, es: "nadar", field: lieder, freq: 2, level: A1, image: 1F3CA}
+- {lemma: schwimmen, pos: verb, es: "nadar", field: lieder, freq: 2, level: A1, image: 1F3CA, partizip: geschwommen}
 - {lemma: frieren, pos: verb, es: "tener frío, congelarse", field: lieder, freq: 3, level: A1, image: 1F976}
-- {lemma: schlafen, pos: verb, es: "dormir", field: lieder, freq: 1, level: A1, irregular: {du: schläfst, er: schläft}, image: 1F634}
+- {lemma: schlafen, pos: verb, es: "dormir", field: lieder, freq: 1, level: A1, irregular: {du: schläfst, er: schläft}, image: 1F634, partizip: geschlafen}
+
+# Unidades 2 a 4. Sin `image` (todavía no hay pictograma). `prefix`: verbo separable, con `irregular` sin el prefijo.
+# `tag`: el tag que cuenta en la tarjeta de nivel 3 cuando no es el del presente.
+# Unidad 2, tema 1 (freizeit) y tema 2 (unterwegs)
+- {lemma: Kurs, pos: noun, article: der, plural: Kurse, es: "curso", field: freizeit, freq: 1, level: A1}
+- {lemma: Kino, pos: noun, article: das, plural: Kinos, es: "cine", field: freizeit, freq: 1, level: A1}
+- {lemma: Film, pos: noun, article: der, plural: Filme, es: "película", field: freizeit, freq: 1, level: A1}
+- {lemma: Buch, pos: noun, article: das, plural: Bücher, es: "libro", field: freizeit, freq: 1, level: A1}
+- {lemma: Musik, pos: noun, article: die, plural: null, es: "música", field: freizeit, freq: 1, level: A1}
+- {lemma: Gitarre, pos: noun, article: die, plural: Gitarren, es: "guitarra", field: freizeit, freq: 3, level: A1}
+- {lemma: Park, pos: noun, article: der, plural: Parks, es: "parque", field: freizeit, freq: 2, level: A1}
+- {lemma: Spiel, pos: noun, article: das, plural: Spiele, es: "juego, partido", field: freizeit, freq: 2, level: A1}
+- {lemma: spielen, pos: verb, es: "jugar, tocar (un instrumento)", field: freizeit, freq: 1, level: A1, partizip: gespielt}
+- {lemma: kochen, pos: verb, es: "cocinar", field: freizeit, freq: 1, level: A1, partizip: gekocht}
+- {lemma: tanzen, pos: verb, es: "bailar", field: freizeit, freq: 2, level: A1, partizip: getanzt}
+- {lemma: reisen, pos: verb, es: "viajar", field: freizeit, freq: 2, level: A1, partizip: gereist}
+- {lemma: besuchen, pos: verb, es: "visitar", field: freizeit, freq: 2, level: A1, partizip: besucht}
+- {lemma: lieben, pos: verb, es: "amar, encantar", field: freizeit, freq: 2, level: A1, partizip: geliebt}
+- {lemma: Zug, pos: noun, article: der, plural: Züge, es: "tren", field: unterwegs, freq: 1, level: A1}
+- {lemma: Bus, pos: noun, article: der, plural: Busse, es: "colectivo", field: unterwegs, freq: 1, level: A1}
+- {lemma: Auto, pos: noun, article: das, plural: Autos, es: "auto", field: unterwegs, freq: 1, level: A1}
+- {lemma: Bahnhof, pos: noun, article: der, plural: Bahnhöfe, es: "estación de tren", field: unterwegs, freq: 1, level: A1}
+- {lemma: Fahrkarte, pos: noun, article: die, plural: Fahrkarten, es: "pasaje, boleto", field: unterwegs, freq: 2, level: A1}
+- {lemma: Haltestelle, pos: noun, article: die, plural: Haltestellen, es: "parada", field: unterwegs, freq: 2, level: A1}
+- {lemma: Platz, pos: noun, article: der, plural: Plätze, es: "lugar, asiento", field: unterwegs, freq: 2, level: A1}
+- {lemma: fahren, pos: verb, es: "ir (en vehículo), viajar", field: unterwegs, freq: 1, level: A1, irregular: {du: fährst, er: fährt}, partizip: gefahren}
+- {lemma: laufen, pos: verb, es: "caminar, correr", field: unterwegs, freq: 2, level: A1, irregular: {du: läufst, er: läuft}, partizip: gelaufen}
+- {lemma: lesen, pos: verb, es: "leer", field: unterwegs, freq: 1, level: A1, irregular: {du: liest, er: liest}, partizip: gelesen}
+- {lemma: helfen, pos: verb, es: "ayudar", field: unterwegs, freq: 1, level: A1, irregular: {du: hilfst, er: hilft}, partizip: geholfen}
+- {lemma: vergessen, pos: verb, es: "olvidar", field: unterwegs, freq: 2, level: A1, irregular: {du: vergisst, er: vergisst}, partizip: vergessen}
+- {lemma: tragen, pos: verb, es: "llevar (cargar o puesto)", field: unterwegs, freq: 2, level: A1, irregular: {du: trägst, er: trägt}, partizip: getragen}
+- {lemma: treffen, pos: verb, es: "encontrarse con", field: unterwegs, freq: 2, level: A1, irregular: {du: triffst, er: trifft}, partizip: getroffen}
+- {lemma: geben, pos: verb, es: "dar", field: unterwegs, freq: 1, level: A1, irregular: {du: gibst, er: gibt}, partizip: gegeben}
+# Unidad 3, tema 1 (kleidung) y tema 2 (familie)
+- {lemma: Jacke, pos: noun, article: die, plural: Jacken, es: "campera", field: kleidung, freq: 1, level: A1}
+- {lemma: Hose, pos: noun, article: die, plural: Hosen, es: "pantalón", field: kleidung, freq: 1, level: A1}
+- {lemma: Hemd, pos: noun, article: das, plural: Hemden, es: "camisa", field: kleidung, freq: 2, level: A1}
+- {lemma: Pullover, pos: noun, article: der, plural: Pullover, es: "pulóver", field: kleidung, freq: 2, level: A1}
+- {lemma: Schuh, pos: noun, article: der, plural: Schuhe, es: "zapato", field: kleidung, freq: 1, level: A1}
+- {lemma: Mantel, pos: noun, article: der, plural: Mäntel, es: "abrigo", field: kleidung, freq: 2, level: A1}
+- {lemma: Kleid, pos: noun, article: das, plural: Kleider, es: "vestido", field: kleidung, freq: 2, level: A1}
+- {lemma: Rock, pos: noun, article: der, plural: Röcke, es: "pollera", field: kleidung, freq: 3, level: A1}
+- {lemma: Mütze, pos: noun, article: die, plural: Mützen, es: "gorro", field: kleidung, freq: 3, level: A1}
+- {lemma: Schal, pos: noun, article: der, plural: Schals, es: "bufanda", field: kleidung, freq: 3, level: A1}
+- {lemma: Brille, pos: noun, article: die, plural: Brillen, es: "anteojos", field: kleidung, freq: 2, level: A1}
+- {lemma: kosten, pos: verb, es: "costar", field: kleidung, freq: 1, level: A1}
+- {lemma: passen, pos: verb, es: "quedar bien (de talle)", field: kleidung, freq: 2, level: A1}
+- {lemma: verkaufen, pos: verb, es: "vender", field: kleidung, freq: 2, level: A1, partizip: verkauft}
+- {lemma: Mutter, pos: noun, article: die, plural: Mütter, es: "madre", field: familie, freq: 1, level: A1}
+- {lemma: Vater, pos: noun, article: der, plural: Väter, es: "padre", field: familie, freq: 1, level: A1}
+- {lemma: Sohn, pos: noun, article: der, plural: Söhne, es: "hijo", field: familie, freq: 1, level: A1}
+- {lemma: Tochter, pos: noun, article: die, plural: Töchter, es: "hija", field: familie, freq: 1, level: A1}
+- {lemma: Oma, pos: noun, article: die, plural: Omas, es: "abuela", field: familie, freq: 1, level: A1}
+- {lemma: Opa, pos: noun, article: der, plural: Opas, es: "abuelo", field: familie, freq: 1, level: A1}
+- {lemma: Onkel, pos: noun, article: der, plural: Onkel, es: "tío", field: familie, freq: 2, level: A1}
+- {lemma: Tante, pos: noun, article: die, plural: Tanten, es: "tía", field: familie, freq: 2, level: A1}
+- {lemma: Cousin, pos: noun, article: der, plural: Cousins, es: "primo", field: familie, freq: 3, level: A1}
+- {lemma: Cousine, pos: noun, article: die, plural: Cousinen, es: "prima", field: familie, freq: 3, level: A1}
+- {lemma: Foto, pos: noun, article: das, plural: Fotos, es: "foto", field: familie, freq: 1, level: A1}
+- {lemma: Hund, pos: noun, article: der, plural: Hunde, es: "perro", field: familie, freq: 1, level: A1}
+- {lemma: Baby, pos: noun, article: das, plural: Babys, es: "bebé", field: familie, freq: 2, level: A1}
+- {lemma: heiraten, pos: verb, es: "casarse", field: familie, freq: 3, level: A1, partizip: geheiratet}
+# Unidad 4, tema 1 (gesundheit) y tema 2 (tagesablauf)
+- {lemma: Kopf, pos: noun, article: der, plural: Köpfe, es: "cabeza", field: gesundheit, freq: 1, level: A1}
+- {lemma: Bauch, pos: noun, article: der, plural: Bäuche, es: "panza", field: gesundheit, freq: 2, level: A1}
+- {lemma: Hals, pos: noun, article: der, plural: Hälse, es: "garganta, cuello", field: gesundheit, freq: 2, level: A1}
+- {lemma: Rücken, pos: noun, article: der, plural: Rücken, es: "espalda", field: gesundheit, freq: 2, level: A1}
+- {lemma: Bein, pos: noun, article: das, plural: Beine, es: "pierna", field: gesundheit, freq: 2, level: A1}
+- {lemma: Tablette, pos: noun, article: die, plural: Tabletten, es: "pastilla", field: gesundheit, freq: 2, level: A1}
+- {lemma: Apotheke, pos: noun, article: die, plural: Apotheken, es: "farmacia", field: gesundheit, freq: 1, level: A1}
+- {lemma: Praxis, pos: noun, article: die, plural: Praxen, es: "consultorio", field: gesundheit, freq: 2, level: A1}
+- {lemma: Rezept, pos: noun, article: das, plural: Rezepte, es: "receta", field: gesundheit, freq: 2, level: A1}
+- {lemma: können, pos: verb, es: "poder, saber (hacer algo)", field: gesundheit, freq: 1, level: A1, irregular: {ich: kann, du: kannst, er: kann}, tag: a1.modal, praet: konnte}
+- {lemma: müssen, pos: verb, es: "tener que", field: gesundheit, freq: 1, level: A1, irregular: {ich: muss, du: musst, er: muss, ihr: müsst}, tag: a1.modal, praet: musste}
+- {lemma: dürfen, pos: verb, es: "poder (tener permiso)", field: gesundheit, freq: 1, level: A1, irregular: {ich: darf, du: darfst, er: darf}, tag: a1.modal, praet: durfte}
+- {lemma: bleiben, pos: verb, es: "quedarse", field: gesundheit, freq: 1, level: A1, partizip: geblieben}
+- {lemma: rauchen, pos: verb, es: "fumar", field: gesundheit, freq: 2, level: A1, partizip: geraucht}
+- {lemma: Wecker, pos: noun, article: der, plural: Wecker, es: "despertador", field: tagesablauf, freq: 2, level: A1}
+- {lemma: Computer, pos: noun, article: der, plural: Computer, es: "computadora", field: tagesablauf, freq: 1, level: A1}
+- {lemma: Fernseher, pos: noun, article: der, plural: Fernseher, es: "televisor", field: tagesablauf, freq: 2, level: A1}
+- {lemma: Büro, pos: noun, article: das, plural: Büros, es: "oficina", field: tagesablauf, freq: 1, level: A1}
+- {lemma: aufstehen, pos: verb, es: "levantarse", field: tagesablauf, freq: 1, level: A1, prefix: auf, tag: a1.trennbar, partizip: aufgestanden}
+- {lemma: anrufen, pos: verb, es: "llamar por teléfono", field: tagesablauf, freq: 1, level: A1, prefix: an, tag: a1.trennbar, partizip: angerufen}
+- {lemma: einkaufen, pos: verb, es: "hacer las compras", field: tagesablauf, freq: 1, level: A1, prefix: ein, tag: a1.trennbar, partizip: eingekauft}
+- {lemma: aufräumen, pos: verb, es: "ordenar", field: tagesablauf, freq: 2, level: A1, prefix: auf, tag: a1.trennbar, partizip: aufgeräumt}
+- {lemma: anfangen, pos: verb, es: "empezar", field: tagesablauf, freq: 1, level: A1, irregular: {du: fängst, er: fängt}, prefix: an, tag: a1.trennbar, partizip: angefangen}
+- {lemma: mitkommen, pos: verb, es: "venir con alguien", field: tagesablauf, freq: 1, level: A1, prefix: mit, tag: a1.trennbar, partizip: mitgekommen}
+- {lemma: fernsehen, pos: verb, es: "mirar tele", field: tagesablauf, freq: 2, level: A1, irregular: {du: siehst, er: sieht}, prefix: fern, tag: a1.trennbar, partizip: ferngesehen}
+- {lemma: abholen, pos: verb, es: "pasar a buscar", field: tagesablauf, freq: 2, level: A1, prefix: ab, tag: a1.trennbar, partizip: abgeholt}
+- {lemma: ankommen, pos: verb, es: "llegar", field: tagesablauf, freq: 2, level: A1, prefix: an, tag: a1.trennbar, partizip: angekommen}
+- {lemma: zumachen, pos: verb, es: "cerrar", field: tagesablauf, freq: 2, level: A1, prefix: zu, tag: a1.trennbar, partizip: zugemacht}
+# Unidad 5, tema 1 (anweisungen) y tema 2 (stadt)
+- {lemma: warten, pos: verb, es: "esperar", field: anweisungen, freq: 1, level: A1, partizip: gewartet}
+- {lemma: öffnen, pos: verb, es: "abrir", field: anweisungen, freq: 1, level: A1, partizip: geöffnet}
+- {lemma: schneiden, pos: verb, es: "cortar", field: anweisungen, freq: 2, level: A1, partizip: geschnitten}
+- {lemma: waschen, pos: verb, es: "lavar", field: anweisungen, freq: 1, level: A1, irregular: {du: wäschst, er: wäscht}, partizip: gewaschen}
+- {lemma: probieren, pos: verb, es: "probar", field: anweisungen, freq: 2, level: A1, partizip: probiert}
+- {lemma: holen, pos: verb, es: "traer, buscar", field: anweisungen, freq: 2, level: A1, partizip: geholt}
+- {lemma: putzen, pos: verb, es: "limpiar", field: anweisungen, freq: 2, level: A1, partizip: geputzt}
+- {lemma: Paprika, pos: noun, article: die, plural: Paprikas, es: "morrón", field: anweisungen, freq: 2, level: A1}
+- {lemma: Knoblauch, pos: noun, article: der, plural: null, es: "ajo", field: anweisungen, freq: 2, level: A1}
+- {lemma: Nudel, pos: noun, article: die, plural: Nudeln, es: "fideo", field: anweisungen, freq: 2, level: A1}
+- {lemma: Pfeffer, pos: noun, article: der, plural: null, es: "pimienta", field: anweisungen, freq: 2, level: A1}
+- {lemma: Feuer, pos: noun, article: das, plural: Feuer, es: "fuego", field: anweisungen, freq: 2, level: A1}
+- {lemma: Deckel, pos: noun, article: der, plural: Deckel, es: "tapa", field: anweisungen, freq: 3, level: A1}
+- {lemma: Straße, pos: noun, article: die, plural: Straßen, es: "calle", field: stadt, freq: 1, level: A1}
+- {lemma: Schule, pos: noun, article: die, plural: Schulen, es: "escuela", field: stadt, freq: 1, level: A1}
+- {lemma: Post, pos: noun, article: die, plural: null, es: "correo", field: stadt, freq: 2, level: A1}
+- {lemma: Bank, pos: noun, article: die, plural: Banken, es: "banco", field: stadt, freq: 1, level: A1}
+- {lemma: Museum, pos: noun, article: das, plural: Museen, es: "museo", field: stadt, freq: 1, level: A1}
+- {lemma: Kirche, pos: noun, article: die, plural: Kirchen, es: "iglesia", field: stadt, freq: 2, level: A1}
+- {lemma: Rathaus, pos: noun, article: das, plural: Rathäuser, es: "municipalidad", field: stadt, freq: 2, level: A1}
+- {lemma: Brücke, pos: noun, article: die, plural: Brücken, es: "puente", field: stadt, freq: 2, level: A1}
+- {lemma: Ampel, pos: noun, article: die, plural: Ampeln, es: "semáforo", field: stadt, freq: 2, level: A1}
+- {lemma: U-Bahn, pos: noun, article: die, plural: U-Bahnen, es: "subte", field: stadt, freq: 1, level: A1}
+- {lemma: Flughafen, pos: noun, article: der, plural: Flughäfen, es: "aeropuerto", field: stadt, freq: 1, level: A1}
+- {lemma: Krankenhaus, pos: noun, article: das, plural: Krankenhäuser, es: "hospital", field: stadt, freq: 2, level: A1}
+- {lemma: Restaurant, pos: noun, article: das, plural: Restaurants, es: "restaurante", field: stadt, freq: 1, level: A1}
+- {lemma: Turm, pos: noun, article: der, plural: Türme, es: "torre", field: stadt, freq: 2, level: A1}
+# Unidad 6, tema 1 (wetter) y tema 2 (urlaub)
+- {lemma: Regen, pos: noun, article: der, plural: null, es: "lluvia", field: wetter, freq: 1, level: A1}
+- {lemma: Schnee, pos: noun, article: der, plural: null, es: "nieve", field: wetter, freq: 1, level: A1}
+- {lemma: Wind, pos: noun, article: der, plural: Winde, es: "viento", field: wetter, freq: 2, level: A1}
+- {lemma: Wolke, pos: noun, article: die, plural: Wolken, es: "nube", field: wetter, freq: 2, level: A1}
+- {lemma: Himmel, pos: noun, article: der, plural: null, es: "cielo", field: wetter, freq: 2, level: A1}
+- {lemma: Regenschirm, pos: noun, article: der, plural: Regenschirme, es: "paraguas", field: wetter, freq: 2, level: A1}
+- {lemma: See, pos: noun, article: der, plural: Seen, es: "lago", field: wetter, freq: 1, level: A1}
+- {lemma: Wald, pos: noun, article: der, plural: Wälder, es: "bosque", field: wetter, freq: 2, level: A1}
+- {lemma: Zelt, pos: noun, article: das, plural: Zelte, es: "carpa", field: wetter, freq: 2, level: A1}
+- {lemma: Stiefel, pos: noun, article: der, plural: Stiefel, es: "bota", field: wetter, freq: 2, level: A1}
+- {lemma: Eis, pos: noun, article: das, plural: null, es: "helado, hielo", field: wetter, freq: 1, level: A1}
+- {lemma: Baum, pos: noun, article: der, plural: Bäume, es: "árbol", field: wetter, freq: 1, level: A1}
+- {lemma: Meer, pos: noun, article: das, plural: Meere, es: "mar", field: urlaub, freq: 1, level: A1}
+- {lemma: Strand, pos: noun, article: der, plural: Strände, es: "playa", field: urlaub, freq: 1, level: A1}
+- {lemma: Berg, pos: noun, article: der, plural: Berge, es: "montaña", field: urlaub, freq: 1, level: A1}
+- {lemma: Insel, pos: noun, article: die, plural: Inseln, es: "isla", field: urlaub, freq: 2, level: A1}
+- {lemma: Flugzeug, pos: noun, article: das, plural: Flugzeuge, es: "avión", field: urlaub, freq: 2, level: A1}
+- {lemma: Hotel, pos: noun, article: das, plural: Hotels, es: "hotel", field: urlaub, freq: 1, level: A1}
+- {lemma: Postkarte, pos: noun, article: die, plural: Postkarten, es: "postal", field: urlaub, freq: 2, level: A1}
+- {lemma: Schiff, pos: noun, article: das, plural: Schiffe, es: "barco", field: urlaub, freq: 2, level: A1}
+- {lemma: Kamera, pos: noun, article: die, plural: Kameras, es: "cámara", field: urlaub, freq: 2, level: A1}
+- {lemma: Konzert, pos: noun, article: das, plural: Konzerte, es: "concierto, recital", field: urlaub, freq: 2, level: A1}
+- {lemma: fliegen, pos: verb, es: "volar, ir en avión", field: urlaub, freq: 1, level: A1, partizip: geflogen}
+- {lemma: schreiben, pos: verb, es: "escribir", field: urlaub, freq: 1, level: A1, partizip: geschrieben}
+- {lemma: finden, pos: verb, es: "encontrar", field: urlaub, freq: 1, level: A1, partizip: gefunden}
+- {lemma: fotografieren, pos: verb, es: "sacar fotos", field: urlaub, freq: 3, level: A1, partizip: fotografiert}
+- {lemma: lachen, pos: verb, es: "reírse", field: urlaub, freq: 1, level: A1, partizip: gelacht}
+# A2, unidad 1, tema 1 (fest) y tema 2 (kindheit)
+- {lemma: einladen, pos: verb, es: "invitar", field: fest, freq: 1, level: A2, irregular: {du: lädst, er: lädt}, prefix: ein, tag: a1.trennbar, partizip: eingeladen}
+- {lemma: mitbringen, pos: verb, es: "traer (con uno)", field: fest, freq: 1, level: A2, prefix: mit, tag: a1.trennbar, partizip: mitgebracht}
+- {lemma: einschlafen, pos: verb, es: "dormirse", field: fest, freq: 2, level: A2, irregular: {du: schläfst, er: schläft}, prefix: ein, tag: a1.trennbar, partizip: eingeschlafen}
+- {lemma: feiern, pos: verb, es: "festejar", field: fest, freq: 1, level: A2, partizip: gefeiert}
+- {lemma: passieren, pos: verb, es: "pasar, ocurrir", field: fest, freq: 1, level: A2, partizip: passiert}
+- {lemma: erzählen, pos: verb, es: "contar (algo)", field: fest, freq: 1, level: A2, partizip: erzählt}
+- {lemma: bekommen, pos: verb, es: "recibir", field: fest, freq: 1, level: A2, partizip: bekommen}
+- {lemma: verlieren, pos: verb, es: "perder", field: fest, freq: 1, level: A2, partizip: verloren}
+- {lemma: beginnen, pos: verb, es: "comenzar", field: fest, freq: 1, level: A2, partizip: begonnen}
+- {lemma: werden, pos: verb, es: "volverse, hacerse", field: fest, freq: 1, level: A2, irregular: {du: wirst, er: wird}, partizip: geworden}
+- {lemma: Party, pos: noun, article: die, plural: Partys, es: "fiesta", field: fest, freq: 1, level: A2}
+- {lemma: Geschenk, pos: noun, article: das, plural: Geschenke, es: "regalo", field: fest, freq: 1, level: A2}
+- {lemma: Einladung, pos: noun, article: die, plural: Einladungen, es: "invitación", field: fest, freq: 1, level: A2}
+- {lemma: Geburtstag, pos: noun, article: der, plural: Geburtstage, es: "cumpleaños", field: fest, freq: 1, level: A2}
+- {lemma: Kerze, pos: noun, article: die, plural: Kerzen, es: "vela", field: fest, freq: 2, level: A2}
+- {lemma: Überraschung, pos: noun, article: die, plural: Überraschungen, es: "sorpresa", field: fest, freq: 2, level: A2}
+- {lemma: Nachricht, pos: noun, article: die, plural: Nachrichten, es: "mensaje, noticia", field: fest, freq: 1, level: A2}
+- {lemma: Lärm, pos: noun, article: der, plural: null, es: "ruido", field: fest, freq: 2, level: A2}
+- {lemma: sollen, pos: verb, es: "deber, tener que (por encargo)", field: kindheit, freq: 1, level: A2, irregular: {ich: soll, er: soll}, tag: a1.modal, praet: sollte}
+- {lemma: träumen, pos: verb, es: "soñar", field: kindheit, freq: 2, level: A2, partizip: geträumt}
+- {lemma: glauben, pos: verb, es: "creer", field: kindheit, freq: 1, level: A2, partizip: geglaubt}
+- {lemma: Klasse, pos: noun, article: die, plural: Klassen, es: "curso, clase (del colegio)", field: kindheit, freq: 1, level: A2}
+- {lemma: Pause, pos: noun, article: die, plural: Pausen, es: "recreo, pausa", field: kindheit, freq: 1, level: A2}
+- {lemma: Hausaufgabe, pos: noun, article: die, plural: Hausaufgaben, es: "tarea", field: kindheit, freq: 1, level: A2}
+- {lemma: Zeugnis, pos: noun, article: das, plural: Zeugnisse, es: "boletín de notas", field: kindheit, freq: 2, level: A2}
+- {lemma: Fach, pos: noun, article: das, plural: Fächer, es: "materia", field: kindheit, freq: 2, level: A2}
+- {lemma: Sport, pos: noun, article: der, plural: null, es: "deporte", field: kindheit, freq: 1, level: A2}
+- {lemma: Angst, pos: noun, article: die, plural: Ängste, es: "miedo", field: kindheit, freq: 1, level: A2}
+- {lemma: Traum, pos: noun, article: der, plural: Träume, es: "sueño", field: kindheit, freq: 2, level: A2}
+- {lemma: Dorf, pos: noun, article: das, plural: Dörfer, es: "pueblo", field: kindheit, freq: 1, level: A2}
+- {lemma: Puppe, pos: noun, article: die, plural: Puppen, es: "muñeca", field: kindheit, freq: 3, level: A2}
+# A2, unidad 2, tema 1 (umzug) y tema 2 (geschenke)
+- {lemma: umziehen, pos: verb, es: "mudarse", field: umzug, freq: 1, level: A2, prefix: um, tag: a1.trennbar, partizip: umgezogen}
+- {lemma: reparieren, pos: verb, es: "arreglar", field: umzug, freq: 2, level: A2, partizip: repariert}
+- {lemma: packen, pos: verb, es: "empacar", field: umzug, freq: 2, level: A2, partizip: gepackt}
+- {lemma: Kiste, pos: noun, article: die, plural: Kisten, es: "cajón, caja", field: umzug, freq: 2, level: A2}
+- {lemma: Hammer, pos: noun, article: der, plural: Hämmer, es: "martillo", field: umzug, freq: 2, level: A2}
+- {lemma: Leiter, pos: noun, article: die, plural: Leitern, es: "escalera (de mano)", field: umzug, freq: 2, level: A2}
+- {lemma: Werkzeug, pos: noun, article: das, plural: Werkzeuge, es: "herramienta", field: umzug, freq: 2, level: A2}
+- {lemma: Schraube, pos: noun, article: die, plural: Schrauben, es: "tornillo", field: umzug, freq: 3, level: A2}
+- {lemma: Eimer, pos: noun, article: der, plural: Eimer, es: "balde", field: umzug, freq: 2, level: A2}
+- {lemma: Paket, pos: noun, article: das, plural: Pakete, es: "paquete, encomienda", field: umzug, freq: 1, level: A2}
+- {lemma: Miete, pos: noun, article: die, plural: Mieten, es: "alquiler", field: umzug, freq: 1, level: A2}
+- {lemma: Vertrag, pos: noun, article: der, plural: Verträge, es: "contrato", field: umzug, freq: 2, level: A2}
+- {lemma: Kollegin, pos: noun, article: die, plural: Kolleginnen, es: "colega (mujer)", field: umzug, freq: 1, level: A2}
+- {lemma: danken, pos: verb, es: "agradecer", field: geschenke, freq: 1, level: A2, partizip: gedankt}
+- {lemma: gefallen, pos: verb, es: "gustar", field: geschenke, freq: 1, level: A2, irregular: {du: gefällst, er: gefällt}, partizip: gefallen}
+- {lemma: gehören, pos: verb, es: "pertenecer, ser de", field: geschenke, freq: 1, level: A2, partizip: gehört}
+- {lemma: schmecken, pos: verb, es: "tener rico sabor", field: geschenke, freq: 1, level: A2, partizip: geschmeckt}
+- {lemma: gratulieren, pos: verb, es: "felicitar", field: geschenke, freq: 2, level: A2, partizip: gratuliert}
+- {lemma: schenken, pos: verb, es: "regalar", field: geschenke, freq: 1, level: A2, partizip: geschenkt}
+- {lemma: zeigen, pos: verb, es: "mostrar", field: geschenke, freq: 1, level: A2, partizip: gezeigt}
+- {lemma: antworten, pos: verb, es: "contestar", field: geschenke, freq: 1, level: A2, partizip: geantwortet}
+- {lemma: Blume, pos: noun, article: die, plural: Blumen, es: "flor", field: geschenke, freq: 1, level: A2}
+- {lemma: Ring, pos: noun, article: der, plural: Ringe, es: "anillo", field: geschenke, freq: 2, level: A2}
+- {lemma: Kette, pos: noun, article: die, plural: Ketten, es: "collar, cadena", field: geschenke, freq: 2, level: A2}
+- {lemma: Gutschein, pos: noun, article: der, plural: Gutscheine, es: "vale, cupón", field: geschenke, freq: 2, level: A2}
+- {lemma: Idee, pos: noun, article: die, plural: Ideen, es: "idea", field: geschenke, freq: 1, level: A2}
+- {lemma: Papier, pos: noun, article: das, plural: Papiere, es: "papel", field: geschenke, freq: 1, level: A2}
+- {lemma: Spielzeug, pos: noun, article: das, plural: Spielzeuge, es: "juguete", field: geschenke, freq: 2, level: A2}
+# A2, unidad 3, tema 1 (moebel: todo admite "hinter" y "neben") y tema 2 (ordnung)
+- {lemma: Sessel, pos: noun, article: der, plural: Sessel, es: "sillón", field: moebel, freq: 1, level: A2}
+- {lemma: Kommode, pos: noun, article: die, plural: Kommoden, es: "cómoda", field: moebel, freq: 2, level: A2}
+- {lemma: Vorhang, pos: noun, article: der, plural: Vorhänge, es: "cortina", field: moebel, freq: 2, level: A2}
+- {lemma: Papierkorb, pos: noun, article: der, plural: Papierkörbe, es: "papelero", field: moebel, freq: 2, level: A2}
+- {lemma: Hocker, pos: noun, article: der, plural: Hocker, es: "banquito", field: moebel, freq: 3, level: A2}
+- {lemma: Klavier, pos: noun, article: das, plural: Klaviere, es: "piano", field: moebel, freq: 2, level: A2}
+- {lemma: Vase, pos: noun, article: die, plural: Vasen, es: "florero", field: moebel, freq: 2, level: A2}
+- {lemma: Truhe, pos: noun, article: die, plural: Truhen, es: "baúl", field: moebel, freq: 3, level: A2}
+- {lemma: Aquarium, pos: noun, article: das, plural: Aquarien, es: "pecera", field: moebel, freq: 3, level: A2}
+- {lemma: Bücherregal, pos: noun, article: das, plural: Bücherregale, es: "biblioteca (mueble)", field: moebel, freq: 2, level: A2}
+- {lemma: springen, pos: verb, es: "saltar", field: moebel, freq: 2, level: A2, partizip: gesprungen}
+- {lemma: fallen, pos: verb, es: "caerse", field: moebel, freq: 1, level: A2, irregular: {du: fällst, er: fällt}, partizip: gefallen}
+- {lemma: Wand, pos: noun, article: die, plural: Wände, es: "pared", field: ordnung, freq: 1, level: A2}
+- {lemma: Boden, pos: noun, article: der, plural: Böden, es: "piso, suelo", field: ordnung, freq: 1, level: A2}
+- {lemma: Ecke, pos: noun, article: die, plural: Ecken, es: "rincón, esquina", field: ordnung, freq: 1, level: A2}
+- {lemma: Schublade, pos: noun, article: die, plural: Schubladen, es: "cajón (de un mueble)", field: ordnung, freq: 2, level: A2}
+- {lemma: Nagel, pos: noun, article: der, plural: Nägel, es: "clavo", field: ordnung, freq: 2, level: A2}
+- {lemma: Kabel, pos: noun, article: das, plural: Kabel, es: "cable", field: ordnung, freq: 2, level: A2}
+- {lemma: stellen, pos: verb, es: "poner (parado)", field: ordnung, freq: 1, level: A2, partizip: gestellt}
+- {lemma: stehen, pos: verb, es: "estar (parado)", field: ordnung, freq: 1, level: A2, partizip: gestanden}
+- {lemma: legen, pos: verb, es: "poner (acostado)", field: ordnung, freq: 1, level: A2, partizip: gelegt}
+- {lemma: liegen, pos: verb, es: "estar (acostado)", field: ordnung, freq: 1, level: A2, partizip: gelegen}
+- {lemma: setzen, pos: verb, es: "sentar, poner (sentado)", field: ordnung, freq: 1, level: A2, partizip: gesetzt}
+- {lemma: sitzen, pos: verb, es: "estar sentado", field: ordnung, freq: 1, level: A2, partizip: gesessen}
+- {lemma: hängen, pos: verb, es: "colgar; estar colgado", field: ordnung, freq: 1, level: A2, partizip: gehängt}

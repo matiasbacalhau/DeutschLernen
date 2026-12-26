@@ -3,24 +3,30 @@ topics:
   - {id: a1.u1.t1, level: A1, unit: a1.u01, title: "Personalpronomen + sein + W-Fragen"}
   - {id: a1.u1.t2, level: A1, unit: a1.u01, title: "Artikel und Genus (Nominativ)"}
   - {id: a1.u1.t3, level: A1, unit: a1.u01, title: "Akkusativ con haben, möchten y brauchen"}
-  - {id: a1.u2.t1, level: A1, title: "Präsens regular y V2"}
-  - {id: a1.u2.t2, level: A1, title: "Präsens irregular (e→i, a→ä)"}
-  - {id: a1.u3.t1, level: A1, title: "Pregunta sí/no, nicht y kein"}
-  - {id: a1.u3.t2, level: A1, title: "Posesivos"}
-  - {id: a1.u4.t1, level: A1, title: "Modales: können, müssen, wollen, dürfen"}
-  - {id: a1.u4.t2, level: A1, title: "Verbos separables"}
-  - {id: a1.u5.t1, level: A1, title: "Imperativ"}
-  - {id: a1.u5.t2, level: A1, title: "Preposiciones de tiempo y lugar"}
-  - {id: a1.u6.t1, level: A1, title: "Conectores und/aber/oder/denn"}
-  - {id: a1.u6.t2, level: A1, title: "Perfekt de verbos frecuentes (introducción)"}
-  - {id: a2.t1, level: A2, title: "Perfekt completo"}
-  - {id: a2.t2, level: A2, title: "Präteritum de sein, haben y modales"}
-  - {id: a2.t3, level: A2, title: "Dativ"}
-  - {id: a2.t4, level: A2, title: "Preposiciones con Akk/Dat"}
-  - {id: a2.t5, level: A2, title: "Reflexivos"}
-  - {id: a2.t6, level: A2, title: "Comparativo y superlativo"}
-  - {id: a2.t7, level: A2, title: "Adjetivo tras artículo"}
-  - {id: a2.t8, level: A2, title: "Subordinadas con weil/dass/wenn"}
+  - {id: a1.u2.t1, level: A1, unit: a1.u02, title: "Präsens regular y V2"}
+  - {id: a1.u2.t2, level: A1, unit: a1.u02, title: "Präsens irregular (e→i, a→ä)"}
+  - {id: a1.u3.t1, level: A1, unit: a1.u03, title: "Pregunta sí/no, nicht y kein"}
+  - {id: a1.u3.t2, level: A1, unit: a1.u03, title: "Posesivos"}
+  - {id: a1.u4.t1, level: A1, unit: a1.u04, title: "Modales: können, müssen, wollen, dürfen"}
+  - {id: a1.u4.t2, level: A1, unit: a1.u04, title: "Verbos separables"}
+  - {id: a1.u5.t1, level: A1, unit: a1.u05, title: "Imperativ"}
+  - {id: a1.u5.t2, level: A1, unit: a1.u05, title: "Preposiciones de tiempo y lugar"}
+  - {id: a1.u6.t1, level: A1, unit: a1.u06, title: "Conectores und/aber/oder/denn"}
+  - {id: a1.u6.t2, level: A1, unit: a1.u06, title: "Perfekt de verbos frecuentes (introducción)"}
+  - {id: a2.u1.t1, level: A2, unit: a2.u01, title: "Perfekt completo"}
+  - {id: a2.u1.t2, level: A2, unit: a2.u01, title: "Präteritum de sein, haben y modales"}
+  - {id: a2.u2.t1, level: A2, unit: a2.u02, title: "Dativ: artículos y preposiciones"}
+  - {id: a2.u2.t2, level: A2, unit: a2.u02, title: "Dativ: pronombres y verbos"}
+  - {id: a2.u3.t1, level: A2, unit: a2.u03, title: "Wechselpräpositionen: dónde y adónde"}
+  - {id: a2.u3.t2, level: A2, unit: a2.u03, title: "stellen/stehen, legen/liegen, setzen/sitzen"}
+  - {id: a2.u4.t1, level: A2, title: "Subordinadas con weil, dass y wenn"}
+  - {id: a2.u4.t2, level: A2, title: "Preguntas indirectas (ob, W-Wort), deshalb y trotzdem"}
+  - {id: a2.u5.t1, level: A2, title: "Reflexivos"}
+  - {id: a2.u5.t2, level: A2, title: "Verbos con preposición"}
+  - {id: a2.u6.t1, level: A2, title: "Comparativo y superlativo"}
+  - {id: a2.u6.t2, level: A2, title: "Adjetivo tras artículo"}
+  - {id: a2.u7.t1, level: A2, title: "Konjunktiv II de cortesía"}
+  - {id: a2.u7.t2, level: A2, title: "werden, man/jemand/etwas/nichts y genitivo -s"}
   - {id: b1.t1, level: B1, title: "Präteritum y Plusquamperfekt"}
   - {id: b1.t2, level: B1, title: "Konjunktiv II"}
   - {id: b1.t3, level: B1, title: "Passiv"}
@@ -183,57 +189,373 @@ tags:
       - {de: "Wir sind in Berlin geblieben.", es: "Nos quedamos en Berlín.", dims: {"aux": "sein"}}
       - {de: "Ich habe gut geschlafen.", es: "Dormí bien.", dims: {"aux": "haben"}}
   a1.praesens.regular:
-    title: "Presente regular y V2"
+    title: "Presente regular"
     requires: [a1.pron.personal]
     orthographic: false
+    rule: "En presente, el verbo regular conserva la raíz del infinitivo y cambia solo la terminación, según quién es el sujeto."
+    rule_de: "Im Präsens bleibt der Verbstamm gleich; nur die Endung wechselt je nach Subjekt."
+    examples:
+      - {de: "Ich lerne Deutsch.", es: "Aprendo alemán.", dims: {"person": "ich"}}
+      - {de: "Du wohnst in Leipzig.", es: "Vivís en Leipzig.", dims: {"person": "du"}}
+      - {de: "Jana trinkt Tee.", es: "Jana toma té.", dims: {"person": "er"}}
+      - {de: "Wir kochen heute.", es: "Hoy cocinamos nosotros.", dims: {"person": "wir"}}
+      - {de: "Ihr spielt Karten.", es: "Ustedes juegan a las cartas.", dims: {"person": "ihr"}}
+    curiosities: ["La *-st* de *du* también existió en inglés: *thou singest* es primo de *du singst*."]
+  a1.satz.v2:
+    title: "Verbo en segunda posición"
+    requires: [a1.praesens.regular]
+    orthographic: false
+    rule: "En la oración afirmativa el verbo conjugado ocupa el segundo lugar: si empezás con otra cosa, el sujeto pasa atrás del verbo."
+    rule_de: "Im Aussagesatz steht das konjugierte Verb auf Position 2, auch wenn der Satz nicht mit dem Subjekt beginnt."
+    examples:
+      - {de: "Ich koche heute.", es: "Hoy cocino yo.", dims: {"first": "subjekt"}}
+      - {de: "Am Montag arbeitet Jana.", es: "El lunes trabaja Jana.", dims: {"first": "zeit"}}
+      - {de: "In Leipzig wohnt Paul.", es: "En Leipzig vive Paul.", dims: {"first": "ort"}}
+      - {de: "Kaffee trinkt Leo immer.", es: "Café, Leo toma siempre.", dims: {"first": "objekt"}}
+    curiosities: ["El inglés también tuvo el verbo en segundo lugar. Quedan restos, como *Never have I seen…*"]
   a1.praesens.irregular:
     title: "Presente irregular"
     requires: [a1.praesens.regular]
     orthographic: false
+    umlaut: true
+    rule: "Algunos verbos cambian la vocal de la raíz, pero solo con *du* y con *er/sie/es*; el resto de las personas conserva la del infinitivo."
+    rule_de: "Einige Verben wechseln den Stammvokal, aber nur bei *du* und *er/sie/es*."
+    examples:
+      - {de: "Du schläfst zu lange.", es: "Dormís demasiado.", dims: {"person": "du", "verb": "schlafen"}}
+      - {de: "Paul vergisst alles.", es: "Paul se olvida de todo.", dims: {"person": "er", "verb": "vergessen"}}
+      - {de: "Ihr helft immer.", es: "Ustedes siempre ayudan.", dims: {"person": "ihr", "verb": "helfen"}}
+      - {de: "Ich sehe den Bus.", es: "Veo el colectivo.", dims: {"person": "ich", "verb": "sehen"}}
+      - {de: "Wir tragen die Koffer.", es: "Llevamos las valijas.", dims: {"person": "wir", "verb": "tragen"}}
+    curiosities: ["El español hace algo parecido: *dormir → duermo, duermes, duerme*, pero *dormimos*. También ahí cambia la vocal solo en algunas personas."]
   a1.satz.ja-nein:
-    title: "Pregunta sí/no, nicht y kein"
+    title: "Pregunta sí/no"
     requires: [a1.praesens.regular]
     orthographic: false
+    rule: "En la pregunta de sí o no, el verbo conjugado abre la oración y el sujeto va justo después."
+    rule_de: "In der Ja-Nein-Frage steht das konjugierte Verb am Anfang, danach kommt das Subjekt."
+    examples:
+      - {de: "Kommst du aus Chile?", es: "¿Sos de Chile?", dims: {"person": "du"}}
+      - {de: "Arbeitet Jana heute?", es: "¿Jana trabaja hoy?", dims: {"person": "er"}}
+      - {de: "Sucht ihr etwas?", es: "¿Buscan algo?", dims: {"person": "ihr"}}
+      - {de: "Bezahlen wir zusammen?", es: "¿Pagamos juntos?", dims: {"person": "wir"}}
+    curiosities: ["El inglés de Shakespeare también preguntaba así: *Know you the man?* El *do* auxiliar se impuso después."]
+  a1.negation:
+    title: "nicht y kein"
+    requires: [a1.praesens.regular]
+    orthographic: false
+    rule: "Un sustantivo sin artículo o con artículo indefinido se niega con el artículo negativo; el verbo, un adjetivo o un sustantivo con artículo definido se niegan con el adverbio."
+    rule_de: "Nomen ohne Artikel oder mit unbestimmtem Artikel verneint man mit dem Negativartikel, alles andere mit dem Adverb."
+    examples:
+      - {de: "Die Jacke ist nicht teuer.", es: "La campera no es cara.", dims: {"neg": "nicht"}}
+      - {de: "Ich kaufe die Schuhe nicht.", es: "No compro los zapatos.", dims: {"neg": "nicht"}}
+      - {de: "Ich habe kein Geld.", es: "No tengo plata.", dims: {"neg": "kein"}}
+      - {de: "Das ist keine Jacke.", es: "Eso no es una campera.", dims: {"neg": "kein"}}
+    curiosities: ["*nicht* viene de una expresión que quería decir 'ni una cosa', igual que el inglés *not*."]
   a1.possessiv:
-    title: "Posesivos"
+    title: "Posesivos: de quién"
     requires: [a1.nom.mask]
     orthographic: false
+    rule: "El posesivo se elige según quién es el dueño; *er* y *sie* (ella) tienen cada uno el suyo, donde el español usa *su* para los dos."
+    rule_de: "Das Possessivpronomen richtet sich nach der Person, der etwas gehört."
+    examples:
+      - {de: "Das ist mein Bruder.", es: "Es mi hermano.", dims: {"owner": "ich"}}
+      - {de: "Ist das dein Hund?", es: "¿Es tu perro?", dims: {"owner": "du"}}
+      - {de: "Paul sucht seinen Schlüssel.", es: "Paul busca su llave.", dims: {"owner": "er"}}
+      - {de: "Jana liebt ihre Oma.", es: "Jana quiere a su abuela.", dims: {"owner": "sie"}}
+      - {de: "Unser Haus ist alt.", es: "Nuestra casa es vieja.", dims: {"owner": "wir"}}
+    curiosities: ["El inglés distingue igual que el alemán: *his* para él y *her* para ella. El español *su* no dice nada."]
+  a1.possessiv.endung:
+    title: "Posesivos: la terminación"
+    requires: [a1.akk.mask]
+    orthographic: false
+    rule: "La terminación del posesivo depende del sustantivo que acompaña (género, número y caso), no del dueño: se declina igual que *kein*."
+    rule_de: "Die Endung des Possessivpronomens richtet sich nach dem Nomen, das folgt, genau wie bei *kein*."
+    examples:
+      - {de: "Mein Onkel wohnt in Berlin.", es: "Mi tío vive en Berlín.", dims: {"gender": "m", "kase": "nom"}}
+      - {de: "Ich besuche meinen Onkel.", es: "Visito a mi tío.", dims: {"gender": "m", "kase": "akk"}}
+      - {de: "Deine Tante ist lustig.", es: "Tu tía es graciosa.", dims: {"gender": "f", "kase": "nom"}}
+      - {de: "Wir suchen unser Auto.", es: "Buscamos nuestro auto.", dims: {"gender": "n", "kase": "akk"}}
+      - {de: "Seine Kinder sind laut.", es: "Sus hijos son ruidosos.", dims: {"gender": "pl", "kase": "nom"}}
   a1.modal:
-    title: "Modales"
+    title: "Modales: la forma"
     requires: [a1.praesens.regular]
     orthographic: false
+    umlaut: true
+    rule: "Los verbos modales son irregulares: *ich* y *er/sie/es* comparten la misma forma, sin terminación, y casi todos cambian la vocal en singular."
+    rule_de: "Modalverben haben bei *ich* und *er/sie/es* dieselbe Form ohne Endung; im Singular wechselt meist der Vokal."
+    examples:
+      - {de: "Ich muss heute arbeiten.", es: "Hoy tengo que trabajar.", dims: {"person": "ich", "verb": "müssen"}}
+      - {de: "Kannst du kommen?", es: "¿Podés venir?", dims: {"person": "du", "verb": "können"}}
+      - {de: "Paul will schlafen.", es: "Paul quiere dormir.", dims: {"person": "er", "verb": "wollen"}}
+      - {de: "Wir dürfen hier parken.", es: "Podemos estacionar acá.", dims: {"person": "wir", "verb": "dürfen"}}
+    curiosities: ["El inglés hace lo mismo: *he can*, *he must*, sin la *-s* de *he works*. Son los mismos verbos."]
+  a1.modal.klammer:
+    title: "Modales: el infinitivo al final"
+    requires: [a1.satz.v2]
+    orthographic: false
+    rule: "Con un modal, el modal conjugado ocupa el lugar del verbo y el otro verbo va en infinitivo, sin *zu*, al final de la oración."
+    rule_de: "Das Modalverb steht auf der Verbposition, das zweite Verb steht im Infinitiv am Satzende."
+    examples:
+      - {de: "Ich muss heute Tabletten nehmen.", es: "Hoy tengo que tomar pastillas.", dims: {"verb": "müssen"}}
+      - {de: "Heute kann Jana nicht arbeiten.", es: "Hoy Jana no puede trabajar.", dims: {"verb": "können"}}
+      - {de: "Paul will im Bett bleiben.", es: "Paul quiere quedarse en la cama.", dims: {"verb": "wollen"}}
+      - {de: "Hier darf man nicht rauchen.", es: "Acá no se puede fumar.", dims: {"verb": "dürfen"}}
   a1.trennbar:
     title: "Verbos separables"
-    requires: [a1.praesens.regular]
+    requires: [a1.satz.v2]
     orthographic: false
+    umlaut: true
+    rule: "En presente, el verbo separable se parte: la raíz conjugada ocupa el lugar del verbo y el prefijo va al final de la oración. En infinitivo va todo junto."
+    rule_de: "Trennbare Verben teilen sich im Präsens: Der konjugierte Teil steht auf der Verbposition, das Präfix am Satzende."
+    examples:
+      - {de: "Ich stehe um sieben auf.", es: "Me levanto a las siete.", dims: {"verb": "aufstehen"}}
+      - {de: "Jana ruft ihre Mutter an.", es: "Jana llama a su mamá.", dims: {"verb": "anrufen"}}
+      - {de: "Der Film fängt um acht an.", es: "La película empieza a las ocho.", dims: {"verb": "anfangen"}}
+      - {de: "Kommst du heute mit?", es: "¿Venís con nosotros hoy?", dims: {"verb": "mitkommen"}}
+      - {de: "Paul räumt nie die Küche auf.", es: "Paul nunca ordena la cocina.", dims: {"verb": "aufräumen"}}
+    curiosities: ["El inglés también tiene verbos con piezas sueltas: *get up*, *call up*, *turn it off*."]
   a1.imperativ:
-    title: "Imperativ"
+    title: "Imperativo"
     requires: [a1.praesens.regular]
     orthographic: false
+    umlaut: true
+    rule: "El imperativo abre la oración y tiene tres formas: a una persona de confianza se le habla con la raíz sola, a varias con la forma de *ihr* sin pronombre, y de usted con el infinitivo más *Sie*."
+    rule_de: "Der Imperativ steht am Satzanfang und hat drei Formen: für *du* den Stamm, für *ihr* die ihr-Form ohne Pronomen, für *Sie* den Infinitiv plus *Sie*."
+    examples:
+      - {de: "Komm schnell!", es: "¡Vení rápido!", dims: {"person": "du", "verb": "kommen"}}
+      - {de: "Wartet hier!", es: "¡Esperen acá!", dims: {"person": "ihr", "verb": "warten"}}
+      - {de: "Gehen Sie nach links!", es: "¡Vaya a la izquierda!", dims: {"person": "Sie", "verb": "gehen"}}
+      - {de: "Lies den Text!", es: "¡Leé el texto!", dims: {"person": "du", "verb": "lesen"}}
+      - {de: "Trinkt mehr Wasser!", es: "¡Tomen más agua!", dims: {"person": "ihr", "verb": "trinken"}}
+    curiosities: ["El inglés resolvió esto con una sola forma: *Come!* vale para uno, para varios y para el rey."]
   a1.praep:
-    title: "Preposiciones de tiempo y lugar"
+    title: "Preposiciones de tiempo"
     requires: [a1.nom.mask]
     orthographic: false
+    rule: "Cada unidad de tiempo tiene su preposición: una para la hora exacta, otra para los días y las partes del día, y otra para los meses y las estaciones."
+    rule_de: "Uhrzeit, Tag und Monat haben je eine eigene Präposition."
+    examples:
+      - {de: "Der Kurs beginnt um neun Uhr.", es: "El curso empieza a las nueve.", dims: {"praep": "um"}}
+      - {de: "Am Montag arbeite ich.", es: "El lunes trabajo.", dims: {"praep": "am"}}
+      - {de: "Im Juli ist es warm.", es: "En julio hace calor.", dims: {"praep": "im"}}
+      - {de: "Ich lerne von zwei bis vier.", es: "Estudio de dos a cuatro.", dims: {"praep": "von"}}
+  a1.praep.ort:
+    title: "Preposiciones de lugar"
+    requires: [a1.praep]
+    orthographic: false
+    rule: "La preposición de lugar depende de la pregunta: dónde estás, adónde vas o de dónde venís; y también de si es una ciudad, un edificio o una persona."
+    rule_de: "Die Präposition hängt von der Frage ab: *Wo?*, *Wohin?* oder *Woher?*"
+    examples:
+      - {de: "Ich fahre nach Hamburg.", es: "Viajo a Hamburgo.", dims: {"praep": "nach"}}
+      - {de: "Mia wohnt in Leipzig.", es: "Mia vive en Leipzig.", dims: {"praep": "in"}}
+      - {de: "Wir gehen zum Markt.", es: "Vamos al mercado.", dims: {"praep": "zu"}}
+      - {de: "Tom kommt aus Kanada.", es: "Tom es de Canadá.", dims: {"praep": "aus"}}
+      - {de: "Heute bin ich bei Jana.", es: "Hoy estoy en lo de Jana.", dims: {"praep": "bei"}}
   a1.konnektor:
-    title: "und/aber/oder/denn"
+    title: "Conectores: cuál va"
     requires: [a1.praesens.regular]
     orthographic: false
+    rule: "Elegí el conector por la relación entre las dos ideas: suma, contraste, alternativa o motivo."
+    rule_de: "Der Konnektor zeigt die Beziehung: Addition, Gegensatz, Alternative oder Grund."
+    examples:
+      - {de: "Mia kocht und Paul singt.", es: "Mia cocina y Paul canta.", dims: {"konn": "und"}}
+      - {de: "Ich bin müde, aber ich lerne noch.", es: "Estoy cansado, pero sigo estudiando.", dims: {"konn": "aber"}}
+      - {de: "Trinkst du Tee oder Kaffee?", es: "¿Tomás té o café?", dims: {"konn": "oder"}}
+      - {de: "Jana bleibt hier, denn sie ist krank.", es: "Jana se queda acá, porque está enferma.", dims: {"konn": "denn"}}
+  a1.konnektor.position:
+    title: "Conectores: el orden no cambia"
+    requires: [a1.satz.v2]
+    orthographic: false
+    rule: "*und*, *aber*, *oder* y *denn* no ocupan lugar: después del conector la oración empieza de cero, con algo en el primer lugar y el verbo en el segundo."
+    rule_de: "*und*, *aber*, *oder* und *denn* stehen auf Position 0: Danach folgt ein normaler Hauptsatz."
+    examples:
+      - {de: "Es ist spät, und ich gehe schlafen.", es: "Es tarde y me voy a dormir.", dims: {"konn": "und"}}
+      - {de: "Tom kommt, aber er bleibt nicht lange.", es: "Tom viene, pero no se queda mucho.", dims: {"konn": "aber"}}
+      - {de: "Wir essen drinnen, denn es ist kalt.", es: "Comemos adentro, porque hace frío.", dims: {"konn": "denn"}}
+    curiosities: ["Los alemanes lo llaman *Position null*: el conector está, pero no se cuenta."]
+  a1.perfekt:
+    title: "Perfekt: el participio"
+    requires: [a1.praesens.regular]
+    orthographic: false
+    rule: "El participio cierra la oración. Los regulares llevan *ge-* y *-t*; los irregulares, *ge-* y *-en*, a veces con otra vocal; los que empiezan con *be-* o *ver-* no llevan *ge-*."
+    rule_de: "Das Partizip II steht am Satzende: *ge-…-t* oder *ge-…-en*; Verben mit *be-* und *ver-* haben kein *ge-*."
+    examples:
+      - {de: "Ich habe Musik gehört.", es: "Escuché música.", dims: {"verb": "hören"}}
+      - {de: "Jana hat zwei Kaffee getrunken.", es: "Jana tomó dos cafés.", dims: {"verb": "trinken"}}
+      - {de: "Wir haben Oma Gerda besucht.", es: "Visitamos a Oma Gerda.", dims: {"verb": "besuchen"}}
+      - {de: "Hast du gut geschlafen?", es: "¿Dormiste bien?", dims: {"verb": "schlafen"}}
+  a1.perfekt.aux:
+    title: "Perfekt: haben o sein"
+    requires: [a1.sein.praesens, a1.praesens.irregular]
+    orthographic: false
+    rule: "Casi todos los verbos forman el *Perfekt* con *haben*. Van con *sein* los que te llevan de un lugar a otro o cambian tu estado, más *sein* y *bleiben*."
+    rule_de: "Die meisten Verben bilden das Perfekt mit *haben*; Verben der Bewegung oder Veränderung sowie *sein* und *bleiben* mit *sein*."
+    examples:
+      - {de: "Wir sind nach Rom geflogen.", es: "Volamos a Roma.", dims: {"verb": "fliegen"}}
+      - {de: "Ich habe einen Film gesehen.", es: "Vi una película.", dims: {"verb": "sehen"}}
+      - {de: "Mia ist zu Hause geblieben.", es: "Mia se quedó en casa.", dims: {"verb": "bleiben"}}
+      - {de: "Tom hat viel gearbeitet.", es: "Tom trabajó mucho.", dims: {"verb": "arbeiten"}}
+    curiosities: ["El inglés antiguo hacía lo mismo; queda en frases como *He is risen*."]
   a2.perfekt:
-    title: "Perfekt completo"
-    requires: [a1.praesens.regular]
+    title: "Perfekt de los separables"
+    requires: [a1.perfekt, a1.trennbar]
     orthographic: false
+    rule: "En los separables, *ge-* no va adelante: se mete entre el prefijo y el resto, y todo se escribe junto."
+    rule_de: "Bei trennbaren Verben steht *ge* zwischen Präfix und Stamm, und alles ist ein Wort."
+    examples:
+      - {de: "Wir haben die Fenster aufgemacht.", es: "Abrimos las ventanas.", dims: {"verb": "aufmachen"}}
+      - {de: "Mia hat ihre Tante abgeholt.", es: "Mia pasó a buscar a su tía.", dims: {"verb": "abholen"}}
+      - {de: "Der Film hat schon angefangen.", es: "La película ya empezó.", dims: {"verb": "anfangen"}}
+      - {de: "Tom hat gestern ferngesehen.", es: "Ayer Tom miró tele.", dims: {"verb": "fernsehen"}}
+  a2.perfekt.ohne-ge:
+    title: "Perfekt sin ge-"
+    requires: [a1.perfekt]
+    orthographic: false
+    rule: "No llevan *ge-* los verbos con prefijo inseparable (*be-, ge-, er-, ver-, ent-, zer-*) ni los que terminan en *-ieren*."
+    rule_de: "Kein *ge-* bei untrennbaren Präfixen (*be-, ge-, er-, ver-, ent-, zer-*) und bei Verben auf *-ieren*."
+    examples:
+      - {de: "Ich habe die Regel verstanden.", es: "Entendí la regla.", dims: {"verb": "verstehen"}}
+      - {de: "Wir haben den Kuchen probiert.", es: "Probamos la torta.", dims: {"verb": "probieren"}}
+      - {de: "Oma hat uns alles erzählt.", es: "La abuela nos contó todo.", dims: {"verb": "erzählen"}}
+      - {de: "Tom hat die Rechnung bezahlt.", es: "Tom pagó la cuenta.", dims: {"verb": "bezahlen"}}
+    curiosities: ["*studieren*, *telefonieren*, *fotografieren*: los verbos en *-ieren* llegaron del francés y del latín, y nunca aceptaron el *ge-*."]
+  a2.perfekt.sein:
+    title: "Perfekt con sein: cambios de estado"
+    requires: [a1.perfekt.aux]
+    orthographic: false
+    rule: "También van con *sein* los verbos que te cambian de estado, aunque no te muevas: despertarse, dormirse, volverse algo, y además *passieren*."
+    rule_de: "Auch Verben der Zustandsveränderung und *passieren* bilden das Perfekt mit *sein*."
+    examples:
+      - {de: "Ich bin um sieben aufgestanden.", es: "Me levanté a las siete.", dims: {"verb": "aufstehen"}}
+      - {de: "Das Baby ist endlich eingeschlafen.", es: "El bebé por fin se durmió.", dims: {"verb": "einschlafen"}}
+      - {de: "Was ist hier passiert?", es: "¿Qué pasó acá?", dims: {"verb": "passieren"}}
+      - {de: "Mein Bruder ist Lehrer geworden.", es: "Mi hermano se hizo docente.", dims: {"verb": "werden"}}
   a2.praet:
-    title: "Präteritum de sein, haben y modales"
-    requires: [a1.praesens.regular]
+    title: "Präteritum: war y hatte"
+    requires: [a1.sein.praesens, a1.perfekt]
     orthographic: false
-  a2.dativ:
-    title: "Dativ"
-    requires: [a1.praesens.regular]
+    rule: "Para *sein* y *haben* en pasado, hasta en la charla se usa el Präteritum: una sola palabra. *ich* y *er/sie/es* tienen la misma forma, sin *-t*."
+    rule_de: "*sein* und *haben* stehen in der Vergangenheit meist im Präteritum; *ich* und *er/sie/es* haben dieselbe Form."
+    examples:
+      - {de: "Ich war gestern im Kino.", es: "Ayer estuve en el cine.", dims: {"person": "ich", "verb": "sein"}}
+      - {de: "Wir hatten keine Zeit.", es: "No teníamos tiempo.", dims: {"person": "wir", "verb": "haben"}}
+      - {de: "Warst du schon in Wien?", es: "¿Ya estuviste en Viena?", dims: {"person": "du", "verb": "sein"}}
+      - {de: "Hattet ihr Hunger?", es: "¿Tenían hambre?", dims: {"person": "ihr", "verb": "haben"}}
+      - {de: "Mia war müde.", es: "Mia estaba cansada.", dims: {"person": "er", "verb": "sein"}}
+    curiosities: ["*ich war* es primo de *I was* y *were*: la *s* y la *r* se turnaron en las dos lenguas."]
+  a2.praet.modal:
+    title: "Präteritum de los modales"
+    requires: [a1.modal, a2.praet]
     orthographic: false
-  a2.praep:
-    title: "Preposiciones con Akk/Dat"
-    requires: [a1.praesens.regular]
+    umlaut: true
+    rule: "Los modales forman el pasado con la raíz sin diéresis más *-te* y la terminación de la persona. El otro verbo sigue en infinitivo, al final."
+    rule_de: "Modalverben im Präteritum: Stamm ohne Umlaut + *-te* + Endung; der Infinitiv bleibt am Satzende."
+    examples:
+      - {de: "Ich konnte nicht schlafen.", es: "No podía dormir.", dims: {"person": "ich", "verb": "können"}}
+      - {de: "Ihr musstet lange warten.", es: "Tuvieron que esperar mucho.", dims: {"person": "ihr", "verb": "müssen"}}
+      - {de: "Tom wollte Pilot werden.", es: "Tom quería ser piloto.", dims: {"person": "er", "verb": "wollen"}}
+      - {de: "Wir durften nicht fernsehen.", es: "No nos dejaban mirar tele.", dims: {"person": "wir", "verb": "dürfen"}}
+      - {de: "Du solltest zu Hause bleiben.", es: "Tenías que quedarte en casa.", dims: {"person": "du", "verb": "sollen"}}
+  a2.dativ.mask:
+    title: "Dativ masculino"
+    requires: [a1.akk.mask, a1.perfekt]
     orthographic: false
+    rule: "Después de *aus, bei, mit, nach, seit, von, zu* va Dativ. El artículo masculino termina en *-m*."
+    rule_de: "Nach *aus, bei, mit, nach, seit, von, zu* steht der Dativ. Maskulinum: Endung *-m*."
+    examples:
+      - {de: "Ich fahre mit dem Zug.", es: "Voy en tren.", dims: {"kase": "dat", "gender": "m"}}
+      - {de: "Sie wohnt bei einem Freund.", es: "Vive en lo de un amigo.", dims: {"kase": "dat", "gender": "m"}}
+  a2.dativ.fem:
+    title: "Dativ femenino"
+    requires: [a1.akk.fem, a1.perfekt]
+    orthographic: false
+    rule: "En Dativ el artículo femenino termina en *-r*. Se parece al masculino de Nominativ, pero no lo es: mirá la preposición."
+    rule_de: "Dativ Femininum: Endung *-r*."
+    examples:
+      - {de: "Er kommt aus der Küche.", es: "Viene de la cocina.", dims: {"kase": "dat", "gender": "f"}}
+      - {de: "Ich spreche mit einer Kollegin.", es: "Hablo con una colega.", dims: {"kase": "dat", "gender": "f"}}
+  a2.dativ.neut:
+    title: "Dativ neutro"
+    requires: [a1.akk.neut, a1.perfekt]
+    orthographic: false
+    rule: "En Dativ el neutro es igual al masculino: el artículo termina en *-m*."
+    rule_de: "Dativ Neutrum: Endung *-m* wie beim Maskulinum."
+    examples:
+      - {de: "Wir fahren mit dem Auto.", es: "Vamos en auto.", dims: {"kase": "dat", "gender": "n"}}
+      - {de: "Er kommt aus einem Dorf.", es: "Viene de un pueblo.", dims: {"kase": "dat", "gender": "n"}}
+  a2.dativ.plural:
+    title: "Dativ plural"
+    requires: [a1.akk.plural, a1.perfekt]
+    orthographic: false
+    rule: "En Dativ plural todo termina en *-n*: el artículo y también el sustantivo, salvo que su plural ya termine en *-n* o en *-s*."
+    rule_de: "Dativ Plural: Artikel und Nomen enden auf *-n* (außer Plural auf *-s*)."
+    examples:
+      - {de: "Ich spiele mit den Kindern.", es: "Juego con los chicos.", dims: {"kase": "dat", "gender": "pl"}}
+      - {de: "Sie wohnt bei ihren Eltern.", es: "Vive con sus padres.", dims: {"kase": "dat", "gender": "pl"}}
+  a2.pron.dativ:
+    title: "Pronombres en Dativ"
+    requires: [a2.dativ.mask, a2.dativ.fem]
+    orthographic: false
+    rule: "Los pronombres de Dativ contestan *¿a quién?*. Los de tercera persona copian la última letra del artículo: masculino y neutro en *-m*, femenino en *-r*."
+    rule_de: "Die Dativpronomen antworten auf *Wem?*"
+    examples:
+      - {de: "Kannst du mir helfen?", es: "¿Me podés ayudar?", dims: {"person": "ich"}}
+      - {de: "Ich gebe dir den Schlüssel.", es: "Te doy la llave.", dims: {"person": "du"}}
+      - {de: "Wir schenken ihm ein Buch.", es: "Le regalamos un libro (a él).", dims: {"person": "er"}}
+      - {de: "Zeigst du uns die Fotos?", es: "¿Nos mostrás las fotos?", dims: {"person": "wir"}}
+      - {de: "Ich glaube euch nicht.", es: "No les creo (a ustedes).", dims: {"person": "ihr"}}
+  a2.verb.dativ:
+    title: "Verbos con Dativ"
+    requires: [a2.dativ.mask, a2.dativ.fem]
+    orthographic: false
+    rule: "Algunos verbos piden Dativ y nada más: ayudar, agradecer, gustar, pertenecer, tener rico sabor, contestar y felicitar. Con dar, regalar o mostrar, la persona va en Dativ y la cosa en Akkusativ."
+    rule_de: "*helfen, danken, gefallen, gehören, schmecken, antworten, gratulieren* stehen mit Dativ. Bei *geben, schenken, zeigen*: Person im Dativ, Sache im Akkusativ."
+    examples:
+      - {de: "Die Tasche gehört der Lehrerin.", es: "El bolso es de la profesora.", dims: {"verb": "gehören"}}
+      - {de: "Ich helfe meinem Bruder.", es: "Ayudo a mi hermano.", dims: {"verb": "helfen"}}
+      - {de: "Der Film gefällt den Kindern.", es: "La película les gusta a los chicos.", dims: {"verb": "gefallen"}}
+      - {de: "Mia zeigt dem Gast das Zimmer.", es: "Mia le muestra la habitación al huésped.", dims: {"verb": "zeigen"}}
+    curiosities: ["*Das gefällt mir* funciona como *eso me gusta*: el español y el alemán ponen a la persona en el mismo lugar. El inglés, con *I like it*, no."]
+  a2.wechsel.wo:
+    title: "Preposiciones de lugar: dónde (Dativ)"
+    requires: [a2.dativ.mask, a2.dativ.fem]
+    orthographic: false
+    rule: "*in, an, auf, unter, über, vor, hinter, neben, zwischen* cambian de caso según la pregunta. Si la frase contesta *Wo?* (dónde está o pasa algo), va Dativ."
+    rule_de: "Auf die Frage *Wo?* steht nach Wechselpräpositionen der Dativ."
+    examples:
+      - {de: "Die Katze schläft unter dem Tisch.", es: "La gata duerme debajo de la mesa.", dims: {"gender": "m"}}
+      - {de: "Wir essen in der Küche.", es: "Comemos en la cocina.", dims: {"gender": "f"}}
+      - {de: "Das Kind spielt vor dem Haus.", es: "El chico juega delante de la casa.", dims: {"gender": "n"}}
+  a2.wechsel.wohin:
+    title: "Preposiciones de lugar: adónde (Akkusativ)"
+    requires: [a2.wechsel.wo, a1.akk.mask, a1.akk.fem]
+    orthographic: false
+    rule: "Con esas mismas nueve preposiciones, si la frase contesta *Wohin?* (algo o alguien cambia de lugar y termina ahí), va Akkusativ."
+    rule_de: "Auf die Frage *Wohin?* steht nach Wechselpräpositionen der Akkusativ."
+    examples:
+      - {de: "Der Schlüssel ist unter den Tisch gefallen.", es: "La llave se cayó debajo de la mesa.", dims: {"gender": "m"}}
+      - {de: "Bring die Teller in die Küche!", es: "¡Llevá los platos a la cocina!", dims: {"gender": "f"}}
+      - {de: "Wir gehen heute ins Kino.", es: "Hoy vamos al cine.", dims: {"gender": "n"}}
+  a2.position.aktion:
+    title: "Poner: stellen, legen, setzen, hängen"
+    requires: [a2.wechsel.wohin]
+    orthographic: false
+    rule: "Para decir que alguien pone algo en un lugar, el alemán elige el verbo según cómo queda: parado, acostado, sentado o colgado. Son verbos regulares y el lugar va en Akkusativ."
+    rule_de: "*stellen, legen, setzen, hängen*: regelmäßige Verben, Ort im Akkusativ (*Wohin?*)."
+    examples:
+      - {de: "Ich stelle die Flasche auf den Tisch.", es: "Pongo la botella en la mesa.", dims: {"verb": "stellen"}}
+      - {de: "Sie legt die Decke auf das Bett.", es: "Pone la manta en la cama.", dims: {"verb": "legen"}}
+      - {de: "Er setzt das Kind auf den Stuhl.", es: "Sienta al chico en la silla.", dims: {"verb": "setzen"}}
+  a2.position.zustand:
+    title: "Estar: stehen, liegen, sitzen, hängen"
+    requires: [a2.wechsel.wo]
+    orthographic: false
+    rule: "Para decir dónde está algo, el verbo cuenta en qué posición está: parado, acostado, sentado o colgado. Nadie mueve nada y el lugar va en Dativ."
+    rule_de: "*stehen, liegen, sitzen, hängen*: Position, Ort im Dativ (*Wo?*)."
+    examples:
+      - {de: "Die Flasche steht auf dem Tisch.", es: "La botella está en la mesa.", dims: {"verb": "stehen"}}
+      - {de: "Die Decke liegt auf dem Bett.", es: "La manta está en la cama.", dims: {"verb": "liegen"}}
+      - {de: "Das Kind sitzt auf dem Stuhl.", es: "El chico está sentado en la silla.", dims: {"verb": "sitzen"}}
   a2.reflexiv:
     title: "Reflexivos"
     requires: [a1.praesens.regular]

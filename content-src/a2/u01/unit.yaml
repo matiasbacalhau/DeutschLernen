@@ -1,0 +1,6 @@
+id: a2.u01
+level: A2
+title: "Was ist passiert?"
+topics:
+  - {id: a2.u1.t1, file: t1-perfekt.yaml}
+  - {id: a2.u1.t2, file: t2-praeteritum.yaml}

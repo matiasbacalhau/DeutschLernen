@@ -1,5 +1,5 @@
 import { matchAnswer } from '../normalize.js';
-import { result, tagInfo } from './common.js';
+import { matchOpts, result, tagInfo } from './common.js';
 
 export async function check(ex, {index, text}, ctx) {
   const info = tagInfo(ctx, ex.tag);
@@ -12,6 +12,6 @@ export async function check(ex, {index, text}, ctx) {
       rule_de: rule_de ? `Dieses Wort ist richtig. ${rule_de}` : null,
     })];
   }
-  const ok = matchAnswer(text ?? '', ex.corrections, {orthographic: !!info.orthographic});
+  const ok = matchAnswer(text ?? '', ex.corrections, matchOpts(ctx, info));
   return [result(ex.id, ex.tag, ok.ok, {rule, rule_de, notice: ok.notice})];
 }

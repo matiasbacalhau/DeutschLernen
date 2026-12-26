@@ -1,0 +1,809 @@
+# Unidad 3, tema 2: posesivos (Nominativ y Akkusativ).
+# Personajes: la familia de Jana: Oma Gerda (cumple 80), Onkel Bernd (canta), Tante Silke (fotografía todo), la prima Lotte
+# y su bebé Emil, y el perro Waldi. Leo (vos) y Paul van de invitados.
+# Política de respuestas:
+# - Dos dimensiones: a1.possessiv es de quién (la raíz) y a1.possessiv.endung, la terminación (género, número y caso del
+#   sustantivo que sigue). Cada hueco lleva el tag de lo que su contexto pone a prueba.
+# - El dueño está siempre dicho en la frase o en la consigna, así la raíz es una sola.
+# - *euer* pierde una *e* al recibir terminación (*eure*); *unsre* y *euere* son variantes admitidas y se aceptan.
+# - Solo Nominativ y Akkusativ: el Dativ (*mit meiner Oma*) es de A2.
+# - Las reglas de error nombran el dueño o la terminación equivocada; nunca la forma que va ni el género preguntado.
+topic: a1.u3.t2
+tags: [a1.possessiv, a1.possessiv.endung]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Un posesivo alemán contesta dos preguntas a la vez. La raíz dice de quién es: *mein* (mío), *dein* (tuyo), *sein* (de él), *ihr* (de ella)…"
+    - "La terminación mira para el otro lado, a la cosa: *mein Opa*, *meine Oma*. Son las mismas terminaciones que *ein* y *kein*, así que ya las sabés."
+    - "Lo nuevo para un hispanohablante: *su* se divide. Si el dueño es él, *sein*: *Paul und seine Oma*. Si es ella, *ihr*: *Jana und ihre Oma*."
+    - "En *Akkusativ* cambia solo el masculino, como siempre: *Das ist mein Onkel*, pero *Ich besuche meinen Onkel*."
+    - "*Ihr* con mayúscula es 'de usted': *Ist das Ihr Hund?*"
+  table:
+    head: ["Dueño", "der Hund", "die Oma", "das Foto", "die Fotos"]
+    rows:
+      - ["ich", "mein", "meine", "mein", "meine"]
+      - ["du", "dein", "deine", "dein", "deine"]
+      - ["er · es", "sein", "seine", "sein", "seine"]
+      - ["sie (ella)", "ihr", "ihre", "ihr", "ihre"]
+      - ["wir", "unser", "unsere", "unser", "unsere"]
+      - ["ihr", "euer", "eure", "euer", "eure"]
+      - ["sie (ellos) · Sie", "ihr · Ihr", "ihre · Ihre", "ihr · Ihr", "ihre · Ihre"]
+      - ["Akkusativ", "+ *en*: meinen, ihren…", "igual", "igual", "igual"]
+  more:
+    - "El inglés ya hizo el trabajo: *his* es *sein*, *her* es *ihr*. Cuando dudes, pasá por el inglés: 'Jana y su abuela' → *Jana and her grandma* → *ihre Oma*."
+    - "Pero el inglés no tiene la segunda mitad. *her dog*, *her grandma*, *her photos*: siempre *her*. El alemán agrega la terminación según la cosa: *ihr Hund*, *ihre Oma*, *ihre Fotos*."
+    - "La trampa mental: en *ihre Oma*, la *-e* no está porque Jana sea mujer. Está porque *Oma* es femenino. Paul también dice *seine Oma*. La raíz mira al dueño; la terminación, a la cosa. Nunca se cruzan."
+    - "*ihr* trabaja demasiado: es 'ustedes' (*ihr kommt*), 'de ella' (*ihr Hund*), 'de ellos' (*ihr Hund*) y, con mayúscula, 'de usted'. El contexto resuelve: si atrás viene un sustantivo, es posesivo."
+    - "*unser* y *euer* terminan en *-er* de nacimiento: esa *-er* no es una terminación. Por eso *unser Hund* no lleva nada agregado y *unsere Oma* suma la *-e*. *euer* además se traga una *e* para no trabarse: *eure Oma*."
+    - "Con nombres propios hay un atajo parecido al inglés: *Janas Oma*, *Pauls Hund*. Una *-s* pegada, sin apóstrofo."
+    - "La familia en alemán es prolija: *Großmutter* y *Großvater* son 'madre grande' y 'padre grande', como *grandmother*. *Schwiegermutter* es la suegra, y *Geschwister* junta hermanos y hermanas en una sola palabra."
+    - "*Eltern* (padres) viene de *älter* (mayor): son, literalmente, 'los más viejos'. No tiene singular de uso diario: para uno solo, *mein Vater* o *meine Mutter*."
+
+steps:
+  # ───────────────────────────── Escalón 1 ─────────────────────────────
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Omas Fotoalbum", context: "Sábado · 15:00 · Oma Gerda cumple 80, y antes de la torta hay que ver el álbum. Entero."}
+    exercises:
+      - id: u3t2-1-det-owner
+        type: detective
+        tag: a1.possessiv
+        sentences:
+          - {de: "Das ist Jana, und das ist ihr Hund.", highlight: "ihr"}
+          - {de: "Das ist Bernd, und das ist sein Auto.", highlight: "sein"}
+          - {de: "Hier bin ich, und das ist mein Fahrrad.", highlight: "mein"}
+          - {de: "Lotte liebt ihr Kleid.", highlight: "ihr"}
+          - {de: "Opa sucht wieder sein Buch.", highlight: "sein"}
+          - {de: "Bist du das? Ist das dein Hund?", highlight: "dein"}
+        rules:
+          - {text: "La palabra cambia según quién es el dueño: uno es para él y otro para ella.", correct: true}
+          - {text: "La palabra cambia según si la cosa es un animal o un objeto."}
+          - {text: "*sein* se usa para cosas propias y *ihr* para cosas prestadas."}
+          - {text: "*sein* e *ihr* son sinónimos, como *su* en español."}
+        apply:
+          - {text: "Silke hat eine Kamera. Das ist ___ Kamera.", answers: ["ihre"], dims: {owner: sie}}
+          - {text: "Bernd hat einen Hut. Das ist ___ Hut.", answers: ["sein"], dims: {owner: er}}
+          - {text: "Ich habe eine Tasse. Das ist ___ Tasse.", answers: ["meine"], dims: {owner: ich}}
+        curiosities: ["El posesivo *sein* y el verbo *sein* se escriben igual y no tienen nada que ver: uno es pariente del *su* español, y el otro, de *ser*."]
+        reviewed: true
+
+      - id: u3t2-1-ch-ihre
+        type: choice
+        tag: a1.possessiv
+        prompt: "En la foto está Jana de chica con la abuela. Contáselo a Paul: 'Es Jana con su abuela, y ella adora a su abuela'."
+        options:
+          - {text: "Jana liebt ihre Oma.", correct: true}
+          - {text: "Jana liebt seine Oma.", rule: "Ese posesivo es el de un dueño varón: acá la abuela es de Jana."}
+          - {text: "Jana liebt deine Oma.", rule: "Ese posesivo es 'tu': acá la abuela es de Jana, no de Paul."}
+        dims: {owner: sie}
+        reviewed: true
+
+      - id: u3t2-1-det-endung
+        type: detective
+        tag: a1.possessiv.endung
+        sentences:
+          - {de: "Das ist mein Opa.", highlight: "mein"}
+          - {de: "Das ist meine Oma.", highlight: "meine"}
+          - {de: "Das ist mein altes Haus.", highlight: "mein"}
+          - {de: "Und das sind meine Kinder.", highlight: "meine"}
+          - {de: "Hier besuche ich meinen Bruder.", highlight: "meinen"}
+          - {de: "Hier besuche ich meine Schwester.", highlight: "meine"}
+        rules:
+          - {text: "La terminación depende del sustantivo que sigue (género, número y si es sujeto u objeto), igual que con *kein*.", correct: true}
+          - {text: "La terminación depende de si el dueño es hombre o mujer."}
+          - {text: "La terminación depende de cuánta gente hay en la foto."}
+        apply:
+          - {text: "Oma, ist das ___ Tochter? (du)", answers: ["deine"], dims: {gender: f, kase: nom}}
+          - {text: "Bernd wäscht ___ Hund. (er)", answers: ["seinen"], dims: {gender: m, kase: akk}}
+          - {text: "Hier ist ___ Vater, 1961. (ich)", answers: ["mein"], dims: {gender: m, kase: nom}}
+        reviewed: true
+
+      - id: u3t2-1-ch-hund
+        type: choice
+        tag: a1.possessiv.endung
+        prompt: "Waldi está debajo de la mesa. Oma Gerda te lo presenta: es de ella."
+        options:
+          - {text: "Das ist mein Hund.", correct: true}
+          - {text: "Das ist meinen Hund.", rule: "*sein* no tiene objeto directo: lo que va con *sein* queda en *Nominativ*, también con un posesivo."}
+          - {text: "Das ist meine Hund.", rule: "La terminación mira al sustantivo que sigue: que la dueña sea una señora no cuenta."}
+        dims: {gender: m, kase: nom}
+        reviewed: true
+
+      - id: u3t2-1-ch-unser
+        type: choice
+        tag: a1.possessiv
+        prompt: "Foto de una casa rosa. Oma Gerda y Opa vivían ahí, los dos. ¿Cómo dice 'nuestra casa'?"
+        options:
+          - {text: "Das ist unser Haus.", correct: true}
+          - {text: "Das ist euer Haus.", rule: "Ese posesivo es 'de ustedes': ella habla de lo que es de los dos, *wir*."}
+          - {text: "Das ist ihr Haus.", rule: "Ese posesivo es 'de ella' o 'de ellos': ella habla de lo que es de los dos, *wir*."}
+        dims: {owner: wir}
+        reviewed: true
+
+      # Reserva
+      - id: u3t2-1-det-plural
+        type: detective
+        tag: a1.possessiv
+        reserve: true
+        sentences:
+          - {de: "Wir haben ein Boot. Unser Boot ist klein.", highlight: "Unser"}
+          - {de: "Ihr habt ein Haus. Euer Haus ist schön.", highlight: "Euer"}
+          - {de: "Lotte und Tim haben ein Baby. Ihr Baby heißt Emil.", highlight: "Ihr"}
+          - {de: "Frau Kern, ist das Ihr Schal?", highlight: "Ihr"}
+        rules:
+          - {text: "Cada persona del plural tiene su posesivo; el de 'ellos' y el de 'usted' suenan igual y los distingue la mayúscula.", correct: true}
+          - {text: "En plural hay un solo posesivo para todos los dueños."}
+          - {text: "El posesivo cambia según si la cosa es grande o chica."}
+        apply:
+          - {text: "Wir haben einen Garten. ___ Garten ist im Hof.", answers: ["Unser", "Der", "Dieser"], dims: {owner: wir}}
+          - {text: "Ihr habt ein Auto. Ist das ___ Auto?", answers: ["euer"], dims: {owner: ihr}}
+          - {text: "Tim und Lotte haben eine Katze. Das ist ___ Katze.", answers: ["ihre"], dims: {owner: sie_pl}}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 2 ─────────────────────────────
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Kaffee und Kuchen", context: "Sábado · 16:10 · catorce personas, once sillas y Tante Silke dirige la foto grupal desde una escalera"}
+    exercises:
+      - id: u3t2-2-se-bernd
+        type: spot-error
+        tag: a1.possessiv
+        prompt: "Paul te resume quién es quién. Tiene un error."
+        tokens: ["Bernd", "singt", "gern.", "Ihre", "Lieder", "sind", "sehr", "lang."]
+        wrong: 3
+        corrections: ["Seine", "Die"]
+        rule: "Las canciones son de Bernd: el posesivo que está es el de una dueña mujer."
+        dims: {owner: er}
+        reviewed: true
+
+      - id: u3t2-2-ord-oma
+        type: order
+        tag: a1.possessiv
+        prompt: "Alguien pregunta de quién es la torta. Señalá: es la torta de ella."
+        chunks: ["Kuchen", "das", "ihr", "ist"]
+        answers: [["das", "ist", "ihr", "Kuchen"], ["ihr", "Kuchen", "ist", "das"]]
+        dims: {owner: sie}
+        reviewed: true
+
+      - id: u3t2-2-se-meine
+        type: spot-error
+        tag: a1.possessiv.endung
+        prompt: "Jana presenta a su familia. Tiene un error."
+        tokens: ["Das", "sind", "meine", "Tante", "Silke", "und", "meine", "Onkel", "Bernd."]
+        wrong: 6
+        corrections: ["mein"]
+        rule: "La terminación mira al sustantivo que sigue, y *Onkel* no es del mismo género que *Tante*."
+        dims: {gender: m, kase: nom}
+        reviewed: true
+
+      - id: u3t2-2-ch-seine
+        type: choice
+        tag: a1.possessiv.endung
+        prompt: "Bernd no encuentra los anteojos (los tiene en la cabeza). ¿Qué frase está bien?"
+        options:
+          - {text: "Bernd sucht seine Brille.", correct: true}
+          - {text: "Bernd sucht sein Brille.", rule: "El dueño está bien, pero la terminación mira al sustantivo que sigue: revisá el género de *Brille*."}
+          - {text: "Bernd sucht seinen Brille.", rule: "Esa terminación es la del objeto masculino: revisá el género de *Brille*."}
+        dims: {gender: f, kase: akk}
+        reviewed: true
+
+      - id: u3t2-2-ord-hund
+        type: order
+        tag: a1.possessiv.endung
+        prompt: "Waldi se escapó con una salchicha. Contá quién lo busca, empezando por *Oma*."
+        chunks: ["ihren", "Hund", "Oma", "sucht"]
+        answers: [["Oma", "sucht", "ihren", "Hund"]]
+        dims: {gender: m, kase: akk}
+        reviewed: true
+
+      - id: u3t2-2-se-akk
+        type: spot-error
+        tag: a1.possessiv.endung
+        prompt: "Tante Silke, desde la escalera. Tiene un error."
+        tokens: ["Leo,", "nimm", "bitte", "dein", "Teller", "weg!"]
+        wrong: 3
+        corrections: ["deinen", "den"]
+        rule: "El plato es el objeto directo: en *Akkusativ* el masculino cambia, también con un posesivo."
+        dims: {gender: m, kase: akk}
+        reviewed: true
+
+      - id: u3t2-2-ord-unser
+        type: order
+        tag: a1.possessiv
+        prompt: "Decile a Oma Gerda cuál es el regalo de ustedes."
+        chunks: ["unser", "das", "Geschenk", "ist"]
+        answers: [["das", "ist", "unser", "Geschenk"], ["unser", "Geschenk", "ist", "das"]]
+        dims: {owner: wir}
+        curiosities: ["*das Geschenk* es el regalo. *das Gift*, en cambio, es veneno: el inglés *gift* te puede arruinar un cumpleaños."]
+        reviewed: true
+
+      - id: u3t2-2-se-lotte
+        type: spot-error
+        tag: a1.possessiv
+        prompt: "Paul, sobre la prima de Jana. Tiene un error."
+        tokens: ["Lotte", "ist", "müde.", "Sein", "Baby", "schläft", "nie."]
+        wrong: 3
+        corrections: ["Ihr", "Das"]
+        rule: "El bebé es de Lotte: el posesivo que está es el de un dueño varón."
+        dims: {owner: sie}
+        reviewed: true
+
+      - id: u3t2-2-ch-euer
+        type: choice
+        tag: a1.possessiv
+        prompt: "Oma Gerda les pregunta a vos y a Paul por el departamento: '¿Es grande el departamento de ustedes?'"
+        options:
+          - {text: "Ist eure Wohnung groß?", correct: true}
+          - {text: "Ist ihre Wohnung groß?", rule: "Así pregunta por el departamento de ella o de ellos: a ustedes les habla en confianza, de *ihr*."}
+          - {text: "Ist deine Wohnung groß?", rule: "Ese posesivo es para un solo dueño: acá les habla a los dos."}
+        dims: {owner: ihr}
+        reviewed: true
+
+      - id: u3t2-2-se-kinder
+        type: spot-error
+        tag: a1.possessiv.endung
+        prompt: "Bernd, orgulloso. Tiene un error."
+        tokens: ["Mein", "Kinder", "wohnen", "in", "Kanada", "und", "rufen", "nie", "an."]
+        wrong: 0
+        corrections: ["Meine", "Unsere"]
+        rule: "*Kinder* es plural (el singular es *das Kind*): el posesivo lleva la terminación del plural."
+        dims: {gender: pl, kase: nom}
+        reviewed: true
+
+      - id: u3t2-2-ord-foto
+        type: order
+        tag: a1.possessiv.endung
+        prompt: "Silke pide la cámara. Preguntale si busca su cámara (de usted)."
+        chunks: ["Ihre", "suchen", "Kamera", "Sie"]
+        answers: [["suchen", "Sie", "Ihre", "Kamera"]]
+        dims: {gender: f, kase: akk}
+        reviewed: true
+
+      - id: u3t2-2-se-oma-paul
+        type: spot-error
+        tag: a1.possessiv
+        prompt: "Oma Gerda le escribe una nota a Paul. Tiene un error."
+        tokens: ["Lieber", "Paul,", "hier", "ist", "ein", "Stück", "Kuchen", "für", "seinen", "Vater."]
+        wrong: 8
+        corrections: ["deinen"]
+        rule: "Oma Gerda le habla a Paul de *du*, y el padre es de Paul: ese posesivo es el de un tercero."
+        dims: {owner: du}
+        reviewed: true
+
+      - id: u3t2-2-ord-kinder
+        type: order
+        tag: a1.possessiv
+        prompt: "Contá qué hacen los hijos de Bernd. Empezá por *seine*."
+        chunks: ["in Kanada", "seine", "wohnen", "Kinder"]
+        answers: [["seine", "Kinder", "wohnen", "in Kanada"]]
+        dims: {owner: er}
+        reviewed: true
+
+      - id: u3t2-2-ch-vater
+        type: choice
+        tag: a1.possessiv.endung
+        prompt: "Jana espera a su papá en la puerta. ¿Qué frase está bien?"
+        options:
+          - {text: "Jana sieht ihren Vater.", correct: true}
+          - {text: "Jana sieht ihr Vater.", rule: "La dueña está bien, pero el papá es el objeto directo: en *Akkusativ* el masculino cambia."}
+          - {text: "Jana sieht ihre Vater.", rule: "Que Jana sea mujer no cuenta para la terminación: mira al sustantivo que sigue."}
+        dims: {gender: m, kase: akk}
+        reviewed: true
+
+      # Reserva
+      - id: u3t2-2-ord-mutter
+        type: order
+        tag: a1.possessiv
+        reserve: true
+        prompt: "Presentá a la mamá de Bernd (es Oma Gerda)."
+        chunks: ["Mutter", "seine", "das", "ist"]
+        answers: [["das", "ist", "seine", "Mutter"], ["seine", "Mutter", "ist", "das"]]
+        dims: {owner: er}
+        reviewed: true
+
+      - id: u3t2-2-ord-schluessel
+        type: order
+        tag: a1.possessiv.endung
+        reserve: true
+        prompt: "Paul revisa los bolsillos. Decí qué busca, empezando por él."
+        chunks: ["seinen", "Paul", "Schlüssel", "sucht"]
+        answers: [["Paul", "sucht", "seinen", "Schlüssel"]]
+        dims: {gender: m, kase: akk}
+        reviewed: true
+
+      - id: u3t2-2-se-emil
+        type: spot-error
+        tag: a1.possessiv.endung
+        reserve: true
+        prompt: "Lotte, a las cinco de la tarde. Tiene un error."
+        tokens: ["Mein", "Tochter?", "Nein,", "Emil", "ist", "ein", "Junge!"]
+        wrong: 0
+        corrections: ["Meine", "Eine"]
+        rule: "La terminación mira al sustantivo que sigue: *Tochter* no es masculino ni neutro."
+        dims: {gender: f, kase: nom}
+        reviewed: true
+
+      - id: u3t2-2-se-silke
+        type: spot-error
+        tag: a1.possessiv
+        reserve: true
+        prompt: "Paul mira las fotos de la fiesta. Tiene un error."
+        tokens: ["Tante", "Silke", "ist", "super.", "Seine", "Fotos", "sind", "toll!"]
+        wrong: 4
+        corrections: ["Ihre", "Die"]
+        rule: "Las fotos son de Silke: el posesivo que está es el de un dueño varón."
+        dims: {owner: sie}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 3 ─────────────────────────────
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Ein Brief von Oma Gerda", context: "Una semana después · llegó un sobre con estampilla, letra gótica y olor a lavanda"}
+    exercises:
+      - id: u3t2-3-read-brief
+        type: reading
+        title: "Danke für alles!"
+        text: |
+          Lieber Leo, lieber Paul,
+          vielen Dank für euer Geschenk! Die Lampe ist wunderbar. Jetzt lese ich abends im Bett, und mein Hund schläft neben mir. Bernd hat ein neues Hobby: Er lernt Gitarre. Seine Frau ist nicht glücklich, und ihre Nachbarn auch nicht. Lotte und ihr Baby besuchen mich jede Woche. Paul, dein Schal ist noch hier! Er liegt auf dem Sofa, und Waldi liebt ihn. Leo, was macht deine Familie in Argentinien? Kommt bald wieder!
+          Eure Oma Gerda
+        questions:
+          - tag: a1.possessiv
+            prompt: "Wer ist nicht glücklich?"
+            options:
+              - {text: "Bernds Frau und ihre Nachbarn.", correct: true}
+              - {text: "Bernds Frau und seine Kinder.", rule: "La carta no habla de los hijos de Bernd: releé la oración de la guitarra."}
+              - {text: "Lotte und ihr Baby.", rule: "La carta dice otra cosa de Lotte: buscá a quién le molesta la guitarra."}
+            dims: {owner: sie}
+          - tag: a1.possessiv
+            prompt: "Wer besucht Oma Gerda jede Woche?"
+            answers: ["Lotte und ihr Baby", "Lotte und das Baby", "Lotte und Emil", "Lotte mit ihrem Baby", "Lotte mit dem Baby", "Lotte und ihr Baby besuchen sie", "Lotte und ihr Baby besuchen Oma Gerda", "Lotte und ihr Baby besuchen sie jede Woche", "Lotte und ihr Baby besuchen Oma Gerda jede Woche", "Lotte", "Lotte besucht sie", "Lotte besucht Oma Gerda"]
+            errors:
+              - {answer: "Lotte und sein Baby", rule: "El bebé es de Lotte: ese posesivo es el de un dueño varón."}
+              - {answer: "Lotte und ihre Baby", rule: "La dueña está bien; la terminación mira al sustantivo, y *Baby* no es femenino."}
+            dims: {owner: sie}
+          - tag: a1.possessiv.endung
+            prompt: "Was findet Waldi gut?"
+            options:
+              - {text: "Pauls Schal. Er liebt seinen Schal.", correct: true}
+              - {text: "Pauls Schal. Er liebt sein Schal.", rule: "La bufanda es el objeto directo: en *Akkusativ* el masculino cambia, también con un posesivo."}
+              - {text: "Omas Lampe. Er liebt ihre Lampe.", rule: "La frase está bien, pero la carta dice otra cosa: buscá qué hay sobre el sofá."}
+            dims: {gender: m, kase: akk}
+          - tag: a1.possessiv
+            prompt: "Was lernt Bernd?"
+            answers: ["Gitarre", "Er lernt Gitarre", "Bernd lernt Gitarre", "Gitarre lernt er", "Gitarre spielen", "Er lernt Gitarre spielen", "Bernd lernt Gitarre spielen"]
+            dims: {owner: er}
+        reviewed: true
+
+      - id: u3t2-3-tr-jana
+        type: translate
+        tag: a1.possessiv
+        from: es
+        source: "Jana busca a su hermano."
+        answers: ["Jana sucht ihren Bruder.", "Ihren Bruder sucht Jana."]
+        dims: {owner: sie}
+        errors:
+          - {answer: "Jana sucht seinen Bruder.", rule: "El hermano es de Jana: ese posesivo es el de un dueño varón."}
+          - {answer: "Jana sucht ihr Bruder.", rule: "La dueña está bien; el hermano es el objeto directo, y en *Akkusativ* el masculino cambia."}
+          - {answer: "Jana sucht ihre Bruder.", rule: "La dueña está bien; que sea mujer no cuenta para la terminación, que mira a *Bruder*."}
+        reviewed: true
+
+      - id: u3t2-3-se-paul
+        type: spot-error
+        tag: a1.possessiv.endung
+        prompt: "Paul le contesta a Oma Gerda. Tiene un error."
+        tokens: ["Liebe", "Oma", "Gerda,", "Waldi", "hat", "mein", "Schal?", "Kein", "Problem!"]
+        wrong: 5
+        corrections: ["meinen", "den"]
+        rule: "La bufanda es lo que Waldi tiene, el objeto directo: en *Akkusativ* el masculino cambia."
+        dims: {gender: m, kase: akk}
+        reviewed: true
+
+      - id: u3t2-3-tr-his
+        type: translate
+        tag: a1.possessiv
+        from: en
+        source: "His wife is nice."
+        answers: ["Seine Frau ist nett.", "Seine Frau ist sympathisch.", "Seine Frau ist freundlich.", "Seine Ehefrau ist nett."]
+        dims: {owner: er}
+        errors:
+          - {answer: "Ihre Frau ist nett.", rule: "Eso es *her wife* (o *your wife*, de usted): el dueño acá es él."}
+          - {answer: "Sein Frau ist nett.", rule: "El dueño está bien; la terminación mira al sustantivo: revisá el género de *Frau*."}
+        reviewed: true
+
+      - id: u3t2-3-se-bernd
+        type: spot-error
+        tag: a1.possessiv
+        prompt: "Tante Silke, en el grupo familiar. Tiene un error."
+        tokens: ["Hilfe!", "Bernd", "spielt", "seit", "drei", "Stunden", "ihre", "Gitarre."]
+        wrong: 6
+        corrections: ["seine", "die"]
+        rule: "La guitarra es de Bernd: el posesivo que está es el de una dueña mujer."
+        dims: {owner: er}
+        reviewed: true
+
+      - id: u3t2-3-tr-eltern
+        type: translate
+        tag: a1.possessiv.endung
+        from: es
+        source: "Mis padres viven en Argentina."
+        answers: ["Meine Eltern wohnen in Argentinien.", "Meine Eltern leben in Argentinien.", "In Argentinien wohnen meine Eltern.", "In Argentinien leben meine Eltern."]
+        dims: {gender: pl, kase: nom}
+        errors:
+          - {answer: "Mein Eltern wohnen in Argentinien.", rule: "*Eltern* es plural: el posesivo lleva la terminación del plural."}
+          - {answer: "Meinen Eltern wohnen in Argentinien.", rule: "*Eltern* es el sujeto y es plural: esa terminación es la del objeto masculino."}
+          - {answer: "Meine Väter wohnen in Argentinien.", rule: "Eso son 'mis papás', varones los dos. Para madre y padre hay una palabra aparte."}
+        reviewed: true
+
+      - id: u3t2-3-se-nachbarn
+        type: spot-error
+        tag: a1.possessiv.endung
+        prompt: "Carta de los vecinos de Bernd. Tiene un error."
+        tokens: ["Lieber", "Herr", "Kern,", "Ihr", "Musik", "ist", "sehr", "laut."]
+        wrong: 3
+        corrections: ["Ihre", "Die"]
+        rule: "El dueño está bien (usted), pero la terminación mira al sustantivo: revisá el género de *Musik*."
+        dims: {gender: f, kase: nom}
+        reviewed: true
+
+      - id: u3t2-3-tr-hund
+        type: translate
+        tag: a1.possessiv
+        from: es
+        source: "¿Es tu perro?"
+        answers: ["Ist das dein Hund?", "Ist es dein Hund?", "Ist dies dein Hund?", "Ist das hier dein Hund?"]
+        dims: {owner: du}
+        errors:
+          - {answer: "Ist dein Hund?", rule: "En alemán el sujeto no se omite: falta la palabra que señala al perro."}
+          - {answer: "Ist das deinen Hund?", rule: "*sein* no tiene objeto directo: con *sein* el posesivo queda en *Nominativ*."}
+          - {answer: "Ist das sein Hund?", rule: "Eso pregunta si es de él: el dueño acá es la persona a la que le hablás."}
+        reviewed: true
+
+      - id: u3t2-3-se-lotte
+        type: spot-error
+        tag: a1.possessiv
+        prompt: "Jana te cuenta novedades. Tiene un error."
+        tokens: ["Lotte", "und", "Tim", "heiraten!", "Unsere", "Hochzeit", "ist", "im", "Mai."]
+        wrong: 4
+        corrections: ["Ihre", "Die"]
+        rule: "Los que se casan son Lotte y Tim: ese posesivo es el de *wir*, y la boda no es de Jana."
+        dims: {owner: sie_pl}
+        reviewed: true
+
+      # Reserva
+      - id: u3t2-3-se-leo
+        type: spot-error
+        tag: a1.possessiv.endung
+        reserve: true
+        prompt: "Tu respuesta a la carta. Tiene un error."
+        tokens: ["Meine", "Familie", "ist", "gesund.", "Mein", "Schwester", "hat", "jetzt", "ein", "Baby!"]
+        wrong: 4
+        corrections: ["Meine"]
+        rule: "La terminación mira al sustantivo que sigue: revisá el género de *Schwester*."
+        dims: {gender: f, kase: nom}
+        reviewed: true
+
+      - id: u3t2-3-se-euer
+        type: spot-error
+        tag: a1.possessiv
+        reserve: true
+        prompt: "Oma Gerda en el teléfono nuevo, a vos y a Paul. Tiene un error."
+        tokens: ["Hallo", "Jungs!", "Kommt", "ihr", "am", "Sonntag?", "Bringt", "bitte", "seine", "Schuhe", "mit,", "wir", "tanzen!"]
+        wrong: 8
+        corrections: ["eure", "euere"]
+        rule: "Los zapatos son de ustedes dos: ese posesivo es el de un dueño varón que no está en la charla."
+        dims: {owner: ihr}
+        reviewed: true
+
+      - id: u3t2-3-tr-our
+        type: translate
+        tag: a1.possessiv
+        reserve: true
+        from: en
+        source: "Our house is small."
+        answers: ["Unser Haus ist klein.", "Klein ist unser Haus."]
+        dims: {owner: wir}
+        errors:
+          - {answer: "Unsere Haus ist klein.", rule: "El dueño está bien; la terminación mira al sustantivo: revisá el género de *Haus*."}
+          - {answer: "Euer Haus ist klein.", rule: "Eso es la casa de ustedes: el dueño acá es *wir*."}
+        reviewed: true
+
+      - id: u3t2-3-tr-tochter
+        type: translate
+        tag: a1.possessiv.endung
+        reserve: true
+        from: es
+        source: "Él visita a su hija."
+        answers: ["Er besucht seine Tochter.", "Seine Tochter besucht er."]
+        dims: {gender: f, kase: akk}
+        errors:
+          - {answer: "Er besucht ihre Tochter.", rule: "Así sería la hija de ella: el dueño (el padre) es él."}
+          - {answer: "Er besucht seinen Tochter.", rule: "Esa terminación es la del objeto masculino: revisá el género de *Tochter*."}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 4 ─────────────────────────────
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Das Familienfoto", context: "Domingo · 17:00 · la boda de Lotte: Silke tiene un megáfono y treinta personas que no se quedan quietas"}
+    field: familie
+    exercises:
+      - id: u3t2-4-sit-foto
+        type: situation
+        scene: {title: "Vor der Kirche", context: "17:05 · una señora con sombrero gigante te pregunta quién es quién"}
+        prompt: "Completá con posesivos: el auto es de Bernd, y el perro, de Oma Gerda."
+        bubbles:
+          - {who: them, text: "Wer ist denn der Mann im roten Auto?"}
+          - {who: me, text: "Das ist Bernd. Er liebt ___ Auto."}
+          - {who: them, text: "Und der Hund auf dem Kuchen?"}
+          - {who: me, text: "Oh nein! Oma Gerda, wo ist Oma Gerda? Das ist ___ Hund!"}
+        gaps:
+          - tag: a1.possessiv
+            answers: ["sein"]
+            dims: {owner: er}
+            errors:
+              - {answer: "ihr", rule: "El auto es de Bernd: ese posesivo es el de una dueña mujer (o de varios)."}
+              - {answer: "seinen", rule: "El dueño está bien; la terminación mira al sustantivo, y *Auto* no es masculino."}
+              - {answer: "seine", rule: "El dueño está bien; la terminación mira al sustantivo: revisá el género de *Auto*."}
+          - tag: a1.possessiv
+            answers: ["ihr"]
+            dims: {owner: sie}
+            errors:
+              - {answer: "sein", rule: "El perro es de Oma Gerda: ese posesivo es el de un dueño varón."}
+              - {answer: "ihre", rule: "La dueña está bien; que sea mujer no cuenta para la terminación, que mira a *Hund*."}
+              - {answer: "ihren", rule: "La dueña está bien; con *sein* no hay objeto directo, así que queda en *Nominativ*."}
+        reviewed: true
+
+      - id: u3t2-4-tf-oma
+        type: transform
+        tag: a1.possessiv.endung
+        source: "Das ist mein Opa."
+        instruction: "Ersetze *Opa* durch *Oma*."
+        answers: ["Das ist meine Oma.", "Meine Oma ist das."]
+        dims: {gender: f, kase: nom}
+        errors:
+          - {answer: "Das ist mein Oma.", rule: "Cambió el sustantivo: la terminación tiene que mirar al nuevo."}
+        reviewed: true
+
+      - id: u3t2-4-tf-paul
+        type: transform
+        tag: a1.possessiv
+        source: "Ich suche meine Jacke."
+        instruction: "Jetzt mit *Paul* (es ist Pauls Jacke)."
+        answers: ["Paul sucht seine Jacke.", "Seine Jacke sucht Paul."]
+        dims: {owner: er}
+        errors:
+          - {answer: "Paul sucht meine Jacke.", rule: "Cambió el dueño: la campera es de Paul, y el posesivo tiene que decirlo."}
+          - {answer: "Paul sucht ihre Jacke.", rule: "Ese posesivo es el de una dueña mujer: la campera es de Paul."}
+          - {answer: "Paul sucht sein Jacke.", rule: "El dueño está bien; la terminación mira al sustantivo: revisá el género de *Jacke*."}
+        reviewed: true
+
+      - id: u3t2-4-sit-silke
+        type: situation
+        scene: {title: "Das Gruppenfoto", context: "17:20 · Silke con el megáfono, y vos y Paul en la última fila"}
+        prompt: "Completá con los posesivos: las cosas son de quien habla o de quien escucha."
+        bubbles:
+          - {who: them, text: "Leo! Ich sehe dich nicht. Wo ist dein Kopf?"}
+          - {who: me, text: "Hier! Paul, ich sehe nichts. Bitte nimm ___ Hut weg!"}
+          - {who: them, text: "Und wo sind deine Eltern, Leo?"}
+          - {who: me, text: "In Argentinien. Aber ___ Mutter möchte alle Fotos!"}
+        gaps:
+          - tag: a1.possessiv.endung
+            answers: ["deinen", "den"]
+            dims: {gender: m, kase: akk}
+            errors:
+              - {answer: "dein", rule: "El dueño está bien; el sombrero es el objeto directo, y en *Akkusativ* el masculino cambia."}
+              - {answer: "deine", rule: "El dueño está bien; la terminación mira al sustantivo, y *Hut* no es femenino."}
+          - tag: a1.possessiv
+            answers: ["meine"]
+            dims: {owner: ich}
+            errors:
+              - {answer: "mein", rule: "El dueño está bien; la terminación mira al sustantivo: revisá el género de *Mutter*."}
+              - {answer: "deine", rule: "Eso es 'tu mamá': hablás de la tuya."}
+              - {answer: "ihre", rule: "Eso es 'su mamá' (de ella): hablás de la tuya."}
+        reviewed: true
+
+      - id: u3t2-4-tf-akk
+        type: transform
+        tag: a1.possessiv.endung
+        source: "Das ist mein Sohn."
+        instruction: "Beginne mit *Ich liebe…*."
+        answers: ["Ich liebe meinen Sohn."]
+        dims: {gender: m, kase: akk}
+        errors:
+          - {answer: "Ich liebe mein Sohn.", rule: "Ahora el hijo es el objeto directo: en *Akkusativ* el masculino cambia, también con un posesivo."}
+        reviewed: true
+
+      - id: u3t2-4-gap-unser
+        type: gap
+        tag: a1.possessiv
+        context: "Vos y Paul trajeron una planta. Señalala en la mesa de regalos: es de ustedes dos."
+        text: "Die Pflanze da ist ___ Geschenk!"
+        answers: ["unser"]
+        dims: {owner: wir}
+        errors:
+          - {answer: "euer", rule: "Ese posesivo es 'de ustedes': hablás del regalo de Paul y tuyo, *wir*."}
+          - {answer: "unsere", rule: "El dueño está bien; la terminación mira a *Geschenk*, no a *Pflanze*."}
+          - {answer: "mein", rule: "Ese posesivo es solo tuyo: el regalo es también de Paul."}
+        reviewed: true
+
+      - id: u3t2-4-tf-lotte
+        type: transform
+        tag: a1.possessiv
+        source: "Tim tanzt, und seine Schuhe sind kaputt."
+        instruction: "Ersetze *Tim* durch *Lotte*."
+        answers: ["Lotte tanzt, und ihre Schuhe sind kaputt.", "Lotte tanzt und ihre Schuhe sind kaputt."]
+        dims: {owner: sie}
+        errors:
+          - {answer: "Lotte tanzt, und seine Schuhe sind kaputt.", rule: "Cambió la dueña de los zapatos: ese posesivo es el de un dueño varón."}
+        reviewed: true
+
+      - id: u3t2-4-sit-baby
+        type: situation
+        scene: {title: "Am Buffet", context: "18:00 · Lotte y Tim, los novios, con ojeras históricas"}
+        prompt: "Completá con posesivos: hablás del bebé de ellos y de la casa de ustedes, los invitados."
+        bubbles:
+          - {who: them, text: "Danke fürs Kommen, ihr zwei!"}
+          - {who: me, text: "Alles Gute! Wo ist denn ___ Baby?"}
+          - {who: them, text: "Emil schläft. Endlich!"}
+          - {who: me, text: "Kommt bald nach Leipzig! ___ Wohnung ist klein, aber wir haben ein Sofa."}
+        gaps:
+          - tag: a1.possessiv
+            answers: ["euer", "das"]
+            dims: {owner: ihr}
+            errors:
+              - {answer: "ihr", rule: "Hablás con los padres, no de ellos: el dueño es *ihr* (ustedes), que tiene su propio posesivo."}
+              - {answer: "dein", rule: "Ese posesivo es para un solo dueño: les hablás a los dos."}
+              - {answer: "eure", rule: "Los dueños están bien; la terminación mira al sustantivo, y *Baby* no es femenino."}
+          - tag: a1.possessiv
+            answers: ["Unsere", "Unsre"]
+            dims: {owner: wir}
+            errors:
+              - {answer: "Unser", rule: "Los dueños están bien; la terminación mira al sustantivo: revisá el género de *Wohnung*."}
+              - {answer: "Eure", rule: "Eso es la casa de ellos: hablás de la de ustedes, *wir*."}
+        reviewed: true
+
+      - id: u3t2-4-gap-tante
+        type: gap
+        tag: a1.possessiv.endung
+        context: "Jana no ve a Silke por ningún lado. (Completá con *mein-*.)"
+        text: "Leo, siehst du ___ Tante?"
+        answers: ["meine"]
+        dims: {gender: f, kase: akk}
+        errors:
+          - {answer: "meinen", rule: "Esa terminación es la del objeto masculino: revisá el género de *Tante*."}
+          - {answer: "mein", rule: "Falta la terminación: mirá el sustantivo que sigue y su género."}
+        reviewed: true
+
+      - id: u3t2-4-tf-plural
+        type: transform
+        tag: a1.possessiv.endung
+        source: "Mein Cousin wohnt in Bonn."
+        instruction: "Jetzt im Plural: *Cousins*."
+        answers: ["Meine Cousins wohnen in Bonn.", "In Bonn wohnen meine Cousins."]
+        dims: {gender: pl, kase: nom}
+        errors:
+          - {answer: "Mein Cousins wohnen in Bonn.", rule: "Ahora son varios: el posesivo lleva la terminación del plural."}
+          - {answer: "Meine Cousins wohnt in Bonn.", rule: "El posesivo está bien; el sujeto es plural y el verbo también tiene que ir en plural."}
+        reviewed: true
+
+      - id: u3t2-4-gap-ihren
+        type: gap
+        tag: a1.possessiv
+        context: "Silke bajó de la escalera y le falta algo: la cartera, que es de ella."
+        text: "Silke sucht ___ Tasche."
+        answers: ["ihre", "die"]
+        dims: {owner: sie}
+        errors:
+          - {answer: "seine", rule: "La cartera es de Silke: ese posesivo es el de un dueño varón."}
+          - {answer: "ihren", rule: "La dueña está bien; esa terminación es la del objeto masculino: revisá el género de *Tasche*."}
+          - {answer: "ihr", rule: "La dueña está bien; falta la terminación: mirá el género de *Tasche*."}
+        reviewed: true
+
+      # Reserva
+      - id: u3t2-4-sit-schal
+        type: situation
+        reserve: true
+        scene: {title: "An der Garderobe", context: "23:30 · quedan dos abrigos, una bufanda y Bernd cantando"}
+        prompt: "Completá con posesivos. A la señora del sombrero la tratás de usted."
+        bubbles:
+          - {who: them, text: "Junger Mann, ich suche etwas."}
+          - {who: me, text: "Ist das hier ___ Mantel?"}
+          - {who: them, text: "Nein, der ist von Bernd."}
+          - {who: me, text: "Stimmt. Er vergisst immer ___ Mantel."}
+        gaps:
+          - tag: a1.possessiv
+            answers: ["Ihr"]
+            dims: {owner: Sie}
+            errors:
+              - {answer: "dein", rule: "A la señora la tratás de usted: ese posesivo es el de *du*."}
+              - {answer: "Ihren", rule: "La dueña está bien; con *sein* no hay objeto directo, así que queda en *Nominativ*."}
+              - {answer: "sein", rule: "Eso pregunta si es de él: la dueña es la señora a la que le hablás."}
+          - tag: a1.possessiv.endung
+            answers: ["seinen", "den"]
+            dims: {gender: m, kase: akk}
+            errors:
+              - {answer: "sein", rule: "El dueño está bien; el abrigo es el objeto directo, y en *Akkusativ* el masculino cambia."}
+              - {answer: "ihren", rule: "El abrigo es de Bernd: ese posesivo es el de una dueña mujer (o de varios)."}
+        reviewed: true
+
+      - id: u3t2-4-tf-du
+        type: transform
+        tag: a1.possessiv
+        reserve: true
+        source: "Mein Bruder ist lustig."
+        instruction: "Jetzt mit *du* statt *ich*: Es ist nicht mein Bruder."
+        answers: ["Dein Bruder ist lustig.", "Lustig ist dein Bruder."]
+        dims: {owner: du}
+        errors:
+          - {answer: "Sein Bruder ist lustig.", rule: "Ese posesivo es el de él: el hermano es de la persona a la que le hablás."}
+          - {answer: "Deine Bruder ist lustig.", rule: "El dueño está bien; la terminación mira al sustantivo, y *Bruder* no es femenino."}
+        reviewed: true
+
+      - id: u3t2-4-gap-ihre
+        type: gap
+        tag: a1.possessiv
+        reserve: true
+        context: "Lotte y Tim no aparecen en la pista. Están con la abuela de ellos."
+        text: "Lotte und Tim tanzen nicht. Sie suchen ___ Oma."
+        answers: ["ihre"]
+        dims: {owner: sie_pl}
+        errors:
+          - {answer: "seine", rule: "Ese posesivo es el de un solo dueño varón: acá los dueños son dos."}
+          - {answer: "unsere", rule: "Ese posesivo es el de *wir*: hablás de Lotte y Tim, no de vos."}
+          - {answer: "eure", rule: "Ese posesivo es para la gente a la que le hablás: Lotte y Tim no están en la charla."}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 5 ─────────────────────────────
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Post für Oma Gerda", context: "Lunes · 20:00 · Oma Gerda quiere saber todo de tu familia, y contesta más rápido que un chat"}
+    exercises:
+      - id: u3t2-5-wg-familie
+        type: writing-guided
+        topic: a1.u3.t2
+        prompt: "Contestale la carta a Oma Gerda y presentale a tu familia (real o inventada)."
+        constraints:
+          - "Al menos 3 parientes con *mein/meine*."
+          - "Contá algo de uno de ellos con *sein* y de una de ellas con *ihr* (su trabajo, su perro, su casa…)."
+          - "Entre 4 y 6 oraciones."
+        tips:
+          - "La raíz mira al dueño y la terminación a la cosa: *meine Schwester und ihr Hund*."
+          - "Si el pariente es el objeto directo y es masculino, *-en*: *Ich besuche meinen Vater.*"
+        checklist:
+          - "En cada *sein* o *ihr* miré quién es el dueño: él o ella."
+          - "Revisé la terminación de cada posesivo con el género de la palabra que sigue."
+          - "Oma Gerda puede dibujar el árbol genealógico."
+        model: "Liebe Oma Gerda, meine Familie wohnt in Argentinien. Mein Vater heißt Jorge und liebt sein Auto. Meine Mutter arbeitet viel, und ihre Freundinnen sind sehr lustig. Meine Schwester hat ein Baby. Ihr Sohn ist drei Monate alt. Viele Grüße aus Leipzig von Leo"
+        reviewed: true
+
+      - id: u3t2-5-wg-foto
+        type: writing-guided
+        topic: a1.u3.t2
+        prompt: "Silke mandó la foto de la boda. Escribile a Mia, que no estuvo, quién es quién."
+        constraints:
+          - "Al menos 4 personas (o perros) de la foto, cada una con un posesivo distinto o con otro dueño."
+          - "Al menos un posesivo en *Akkusativ* masculino."
+        tips:
+          - "Para relacionar a la gente: *Das ist Bernd, und das ist seine Frau.*"
+          - "Verbos que piden objeto directo: *suchen*, *lieben*, *haben*, *besuchen*, *vergessen*."
+        checklist:
+          - "Se entiende quién es de quién."
+          - "Usé *sein* para él e *ihr* para ella o para ellos."
+          - "El masculino en *Akkusativ* lleva *-en*."
+        model: "Hallo Mia! Links ist Bernd, und das ist seine Frau Silke. Sie hat immer ihre Kamera dabei. In der Mitte sind Lotte und Tim, und das ist ihr Baby Emil. Rechts sucht Oma Gerda ihren Hund. Und wer ist der Mann ohne Schuhe? Das ist unser Paul!"
+        reviewed: true
+
+      - id: u3t2-5-wf-besuch
+        type: writing-free
+        topic: a1.u3.t2
+        prompt: "Un amigo de tu familia viene a visitarte a Leipzig. Avisales a Jana y a Paul en el grupo: quién es, cómo es, qué trae y qué necesitan preparar."
+        tips:
+          - "Podés mezclar dueños: *mein Freund*, *sein Koffer*, *unser Sofa*, *euer Bad*."
+          - "Las cosas prácticas también cuentan: la cama, la llave, la toalla."
+        checklist:
+          - "Hay al menos tres dueños distintos."
+          - "Revisé la terminación de cada posesivo."
+          - "Jana y Paul saben qué va a pasar."
+        model: "Hallo ihr zwei! Am Freitag kommt mein Freund Diego. Er ist sehr nett, aber sein Koffer ist riesig. Er braucht unser Sofa. Paul, brauchst du deinen Wecker? Diego hat keinen. Und Jana, seine Schwester kommt vielleicht auch. Sie bringt ihre Gitarre mit. Ist das okay für euch?"
+        reviewed: true

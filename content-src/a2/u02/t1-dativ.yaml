@@ -1,0 +1,683 @@
+# A2, unidad 2, tema 1: Dativ de los artículos y posesivos, después de aus, bei, mit, nach, seit, von, zu.
+# Personajes: Tom y Lea (se mudan juntos), Leo (vos), Paul (trajo un solo guante), Jana, Mia, Herr Krause (el dueño) y Waldi.
+# Política de respuestas:
+# - Se aceptan las contracciones y la forma entera (*zum* / *zu dem*, *vom* / *von dem*, *beim* / *bei dem*) donde caben.
+# - La consigna fija el artículo: definido, indefinido o posesivo.
+# - Las reglas de error nombran el caso o el género de lo que se escribió; nunca la forma que va.
+# - Las preposiciones con dos casos (*in, an, auf…*) son la unidad 3: acá aparecen solo en las lecturas o como chunks.
+topic: a2.u2.t1
+tags: [a2.dativ.mask, a2.dativ.fem, a2.dativ.neut, a2.dativ.plural]
+arbitrary: false
+hides: [article]
+ficha:
+  short:
+    - "Siete preposiciones piden siempre Dativ: *aus, bei, mit, nach, seit, von, zu*. No importa si hay movimiento o no."
+    - "El artículo cambia: masculino y neutro terminan en *-m*, femenino en *-r*, plural en *-n*."
+    - "En plural, el sustantivo también suma una *-n*: *die Kinder → mit den Kindern*."
+    - "*kein* y los posesivos usan las mismas terminaciones: *mit meinem Bruder, mit meiner Schwester*."
+    - "Contracciones: *zu dem = zum*, *zu der = zur*, *von dem = vom*, *bei dem = beim*."
+  table:
+    head: ["", "Nominativ", "Akkusativ", "Dativ"]
+    rows:
+      - ["masculino", "der, ein", "den, einen", "de*m*, eine*m*"]
+      - ["femenino", "die, eine", "die, eine", "de*r*, eine*r*"]
+      - ["neutro", "das, ein", "das, ein", "de*m*, eine*m*"]
+      - ["plural", "die, —", "die, —", "de*n* … *-n*"]
+  more:
+    - "Ya usabas Dativ sin saberlo: *mit dem Bus*, *zum Bahnhof*, *am Montag*, *im Mai*. Ahora sabés de dónde sale esa *m*."
+    - "*der* en Dativ es femenino: *mit der Frau*. La palabra ya la conocés; cambió de trabajo."
+    - "Los plurales en *-s* no suman nada: *mit den Autos*. Los que ya terminan en *-n*, tampoco: *mit den Frauen*."
+    - "Con *seit*, el alemán usa presente: *Ich wohne seit einem Jahr hier.* Todavía vivo acá, así que no hay pasado."
+    - "*nach* tiene dos trabajos: 'a' con ciudades (*nach Berlin*) y 'después de' (*nach dem Essen*)."
+    - "*von* también marca de quién es algo: *das Auto von meinem Bruder*."
+    - "*bei* no es solo casa ajena: *bei der Arbeit* es 'en el trabajo', y *beim Essen*, 'mientras comés'."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Alles muss raus", context: "Sábado · 8:00 · Tom y Lea se mudan a tres cuadras; tienen 42 cajas y ninguna dice qué hay adentro"}
+    exercises:
+      - id: a2u2t1-1-det-mn
+        type: detective
+        tag: a2.dativ.mask
+        sentences:
+          - {de: "Der Schrank ist schwer. Was machen wir mit dem Schrank?", highlight: "dem"}
+          - {de: "Der Herd ist alt. Was machen wir mit dem Herd?", highlight: "dem"}
+          - {de: "Das Sofa ist groß. Was machen wir mit dem Sofa?", highlight: "dem"}
+          - {de: "Das Bett ist kaputt. Was machen wir mit dem Bett?", highlight: "dem"}
+          - {de: "Die Lampe ist neu. Was machen wir mit der Lampe?", highlight: "der"}
+          - {de: "Die Kiste ist leer. Was machen wir mit der Kiste?", highlight: "der"}
+        rules:
+          - {text: "Después de *mit*, masculino y neutro comparten artículo, y el femenino tiene otro.", correct: true}
+          - {text: "Después de *mit*, el artículo no cambia."}
+          - {text: "Después de *mit*, todos llevan el mismo artículo."}
+          - {text: "Después de *mit*, el artículo depende de si la cosa es grande."}
+        apply:
+          - {text: "Was machen wir mit ___ Tisch?", answers: ["dem"], dims: {gender: m, kase: dat, det: def}}
+          - {text: "Was machen wir mit ___ Regal?", answers: ["dem"], dims: {gender: n, kase: dat, det: def}}
+          - {text: "Was machen wir mit ___ Pflanze?", answers: ["der"], dims: {gender: f, kase: dat, det: def}}
+        curiosities: ["El inglés guarda un resto del Dativ en *him* y *whom*: la misma *m*, mil años después."]
+        reviewed: true
+      - id: a2u2t1-1-ch-schwester
+        type: choice
+        tag: a2.dativ.fem
+        prompt: "Lea habla por teléfono con su hermana."
+        options:
+          - {text: "Lea spricht mit ihrer Schwester.", correct: true}
+          - {text: "Lea spricht mit ihre Schwester.", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+          - {text: "Lea spricht mit ihrem Schwester.", rule: "El caso está bien, pero esa terminación es del masculino y del neutro."}
+        dims: {gender: f, kase: dat, det: poss}
+        reviewed: true
+      - id: a2u2t1-1-det-praep
+        type: detective
+        tag: a2.dativ.fem
+        sentences:
+          - {de: "Paul kommt aus der Küche.", highlight: "aus"}
+          - {de: "Jana ist bei der Nachbarin.", highlight: "bei"}
+          - {de: "Nach der Pause arbeiten wir weiter.", highlight: "Nach"}
+          - {de: "Tom arbeitet seit einer Stunde.", highlight: "seit"}
+          - {de: "Der Schlüssel ist von der Kollegin.", highlight: "von"}
+          - {de: "Mia fährt zu einer Freundin.", highlight: "zu"}
+        rules:
+          - {text: "*aus, bei, nach, seit, von* y *zu* piden Dativ siempre, con o sin movimiento.", correct: true}
+          - {text: "Piden Dativ solo cuando hay movimiento."}
+          - {text: "Piden Dativ solo con personas."}
+        apply:
+          - {text: "Lea kommt gerade aus ___ Schule.", answers: ["der"], dims: {gender: f, kase: dat, det: def}}
+          - {text: "Wir wohnen seit ___ Woche hier. (ein-)", answers: ["einer"], dims: {gender: f, kase: dat, det: indef}}
+        reviewed: true
+      - id: a2u2t1-1-ch-plural
+        type: choice
+        tag: a2.dativ.plural
+        prompt: "Mia entretiene a los chicos de los vecinos mientras los demás cargan."
+        options:
+          - {text: "Mia spielt mit den Kindern.", correct: true}
+          - {text: "Mia spielt mit den Kinder.", rule: "El artículo está bien; en este caso, el plural del sustantivo también suma algo."}
+          - {text: "Mia spielt mit die Kinder.", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+        dims: {gender: pl, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-1-ch-auto
+        type: choice
+        tag: a2.dativ.neut
+        prompt: "El camión no arrancó. ¿Con qué se mudan?"
+        options:
+          - {text: "Wir fahren mit einem Auto.", correct: true}
+          - {text: "Wir fahren mit ein Auto.", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+          - {text: "Wir fahren mit einer Auto.", rule: "El caso está bien, pero esa terminación es del femenino: revisá el género de *Auto*."}
+        dims: {gender: n, kase: dat, det: indef}
+        reviewed: true
+      - id: a2u2t1-1-det-plural
+        type: detective
+        tag: a2.dativ.plural
+        reserve: true
+        sentences:
+          - {de: "Die Freunde helfen. Wir essen mit den Freunden.", highlight: "Freunden"}
+          - {de: "Die Stühle sind alt. Was machen wir mit den Stühlen?", highlight: "Stühlen"}
+          - {de: "Die Lampen sind neu. Was machen wir mit den Lampen?", highlight: "Lampen"}
+          - {de: "Die Sofas sind groß. Was machen wir mit den Sofas?", highlight: "Sofas"}
+        rules:
+          - {text: "En Dativ plural el sustantivo suma *-n*, salvo que ya termine en *-n* o en *-s*.", correct: true}
+          - {text: "En Dativ plural el sustantivo nunca cambia."}
+          - {text: "En Dativ plural todos los sustantivos terminan en *-s*."}
+        apply:
+          - {text: "Was machen wir mit ___ Büchern?", answers: ["den"], dims: {gender: pl, kase: dat, det: def}}
+          - {text: "Was machen wir mit den ___? (die Tische)", answers: ["Tischen"], dims: {gender: pl, kase: dat, det: def}}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Kiste 17", context: "Sábado · 10:00 · Paul carga la caja más liviana desde hace una hora y se queja de la espalda"}
+    exercises:
+      - id: a2u2t1-2-ord-bruder
+        type: order
+        tag: a2.dativ.mask
+        prompt: "Contá con quién viene Tom. Empezá por *Tom*."
+        chunks: ["Bruder", "mit", "kommt", "seinem", "Tom"]
+        answers: [["Tom", "kommt", "mit", "seinem", "Bruder"]]
+        dims: {gender: m, kase: dat, det: poss}
+        reviewed: true
+      - id: a2u2t1-2-se-kueche
+        type: spot-error
+        tag: a2.dativ.fem
+        prompt: "Paul grita desde el pasillo. Tiene un error."
+        tokens: ["Ich", "komme", "gerade", "aus", "die", "Küche!"]
+        wrong: 4
+        corrections: ["der"]
+        rule: "Esa forma es Nominativ o Akkusativ, y *aus* pide otro caso."
+        dims: {gender: f, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-2-ord-pause
+        type: order
+        tag: a2.dativ.fem
+        prompt: "Contá qué hacen después del recreo: tomar café. Empezá por *nach*."
+        chunks: ["der Pause", "Kaffee", "trinken", "nach", "wir"]
+        answers: [["nach", "der Pause", "trinken", "wir", "Kaffee"]]
+        dims: {gender: f, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-2-ch-hammer
+        type: choice
+        tag: a2.dativ.mask
+        prompt: "Paul intenta abrir una caja. ¿Con qué?"
+        options:
+          - {text: "Paul öffnet die Kiste mit dem Hammer.", correct: true}
+          - {text: "Paul öffnet die Kiste mit den Hammer.", rule: "Esa forma, en singular, es Akkusativ: la que abre es la caja, y el martillo depende de *mit*."}
+          - {text: "Paul öffnet die Kiste mit der Hammer.", rule: "Esa forma es Nominativ masculino o Dativ femenino: *Hammer* es masculino, y *mit* no pide Nominativ."}
+        dims: {gender: m, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-2-se-freund
+        type: spot-error
+        tag: a2.dativ.mask
+        prompt: "Lea explica de dónde salió el auto. Tiene un error."
+        tokens: ["Das", "Auto", "ist", "von", "einen", "Freund."]
+        wrong: 4
+        corrections: ["einem"]
+        rule: "Esa forma es Akkusativ, y *von* pide otro caso."
+        dims: {gender: m, kase: dat, det: indef}
+        reviewed: true
+      - id: a2u2t1-2-ord-jahr
+        type: order
+        tag: a2.dativ.neut
+        prompt: "Contá hace cuánto vive Lea acá: un año. Empezá por ella."
+        chunks: ["seit", "wohnt", "hier", "einem Jahr", "Lea"]
+        answers: [["Lea", "wohnt", "seit", "einem Jahr", "hier"], ["Lea", "wohnt", "hier", "seit", "einem Jahr"]]
+        dims: {gender: n, kase: dat, det: indef}
+        reviewed: true
+      - id: a2u2t1-2-se-kinder
+        type: spot-error
+        tag: a2.dativ.plural
+        prompt: "Mia da el parte. Tiene un error."
+        tokens: ["Ich", "gehe", "mit", "den", "Kinder", "zum", "Park."]
+        wrong: 4
+        corrections: ["Kindern"]
+        rule: "El artículo está bien; en este caso, el plural del sustantivo también suma algo."
+        dims: {gender: pl, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-2-ord-arzt
+        type: order
+        tag: a2.dativ.mask
+        prompt: "La espalda de Paul empeora. Contá adónde tiene que ir. Empezá por *Paul*."
+        chunks: ["Arzt", "Paul", "gehen", "zum", "muss"]
+        answers: [["Paul", "muss", "zum", "Arzt", "gehen"]]
+        dims: {gender: m, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-2-ch-nachbarin
+        type: choice
+        tag: a2.dativ.fem
+        prompt: "¿Dónde está Waldi? En lo de la vecina."
+        options:
+          - {text: "Waldi ist bei der Nachbarin.", correct: true}
+          - {text: "Waldi ist bei die Nachbarin.", rule: "Esa forma es Nominativ o Akkusativ, y *bei* pide otro caso."}
+          - {text: "Waldi ist beim Nachbarin.", rule: "El caso está bien, pero esa contracción es del masculino y del neutro."}
+        dims: {gender: f, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-2-se-fahrrad
+        type: spot-error
+        tag: a2.dativ.neut
+        prompt: "Jana avisa por mensaje. Tiene un error."
+        tokens: ["Ich", "komme", "mit", "das", "Fahrrad."]
+        wrong: 3
+        corrections: ["dem"]
+        rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."
+        dims: {gender: n, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-2-ord-eltern
+        type: order
+        tag: a2.dativ.plural
+        prompt: "Contá de quién es el sofá: de los padres de Tom. Empezá por *das Sofa*."
+        chunks: ["seinen", "das Sofa", "von", "Eltern", "ist"]
+        answers: [["das Sofa", "ist", "von", "seinen", "Eltern"]]
+        dims: {gender: pl, kase: dat, det: poss}
+        reviewed: true
+      - id: a2u2t1-2-se-schwester
+        type: spot-error
+        tag: a2.dativ.fem
+        prompt: "Lea presenta a los ayudantes. Tiene un error."
+        tokens: ["Das", "sind", "Freunde", "von", "meinem", "Schwester."]
+        wrong: 4
+        corrections: ["meiner"]
+        rule: "El caso está bien, pero esa terminación es del masculino y del neutro: *Schwester* es femenino."
+        dims: {gender: f, kase: dat, det: poss}
+        reviewed: true
+      - id: a2u2t1-2-ord-stunde
+        type: order
+        tag: a2.dativ.fem
+        prompt: "Contá hace cuánto busca Tom el martillo. Empezá por *Tom*."
+        chunks: ["einer Stunde", "sucht", "den Hammer", "Tom", "seit"]
+        answers: [["Tom", "sucht", "seit", "einer Stunde", "den Hammer"], ["Tom", "sucht", "den Hammer", "seit", "einer Stunde"]]
+        dims: {gender: f, kase: dat, det: indef}
+        reviewed: true
+      - id: a2u2t1-2-se-nachessen
+        type: spot-error
+        tag: a2.dativ.neut
+        prompt: "Paul propone. Tiene un error."
+        tokens: ["Nach", "der", "Frühstück", "machen", "wir", "eine", "Pause."]
+        wrong: 1
+        corrections: ["dem"]
+        rule: "El caso puede estar bien, pero esa forma es del femenino: revisá el género de *Frühstück*."
+        dims: {gender: n, kase: dat, det: def}
+        reviewed: true
+      # Reserva
+      - id: a2u2t1-2-ord-kein
+        type: order
+        tag: a2.dativ.mask
+        reserve: true
+        prompt: "Contá que Paul no habla con ningún técnico. Empezá por *Paul*."
+        chunks: ["mit", "Paul", "Techniker", "keinem", "spricht"]
+        answers: [["Paul", "spricht", "mit", "keinem", "Techniker"]]
+        dims: {gender: m, kase: dat, det: kein}
+        reviewed: true
+      - id: a2u2t1-2-se-ubahn
+        type: spot-error
+        tag: a2.dativ.fem
+        reserve: true
+        prompt: "Tom calcula cómo llegar. Tiene un error."
+        tokens: ["Fahren", "wir", "mit", "dem", "U-Bahn?"]
+        wrong: 3
+        corrections: ["der"]
+        rule: "El caso está bien, pero esa forma es del masculino y del neutro: revisá el género de *U-Bahn*."
+        dims: {gender: f, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-2-ord-haus
+        type: order
+        tag: a2.dativ.neut
+        reserve: true
+        prompt: "Contá de dónde sale Waldi corriendo: de la casa. Empezá por *Waldi*."
+        chunks: ["dem Haus", "Waldi", "aus", "läuft"]
+        answers: [["Waldi", "läuft", "aus", "dem Haus"]]
+        dims: {gender: n, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-2-se-freunde
+        type: spot-error
+        tag: a2.dativ.plural
+        reserve: true
+        prompt: "Lea agradece. Tiene un error."
+        tokens: ["Mit", "die", "Freunden", "geht", "alles", "schneller!"]
+        wrong: 1
+        corrections: ["den"]
+        rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."
+        dims: {gender: pl, kase: dat, det: def}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Die neue Wohnung", context: "Sábado · 15:00 · Herr Krause dejó una carta pegada en la puerta nueva; la carta es más larga que el contrato"}
+    exercises:
+      - id: a2u2t1-3-read-krause
+        type: reading
+        title: "Willkommen!"
+        text: |
+          Liebe Mieter,
+          herzlich willkommen! Den Schlüssel bekommen Sie von der Nachbarin im ersten Stock. Sie ist seit einem Monat meine Frau. Bitte sprechen Sie nach dem Umzug mit dem Hausmeister. Er kommt immer am Montag mit seinem Hund. Der Müll kommt jeden Dienstag aus dem Keller raus. Bitte keine Partys nach zehn Uhr! Mit den Fahrrädern bitte nicht in den Flur. Der Aufzug ist seit einer Woche kaputt. Das tut mir leid.
+          Viele Grüße von Ihrem Vermieter
+          Herr Krause
+        questions:
+          - tag: a2.dativ.fem
+            prompt: "Von wem bekommen Tom und Lea den Schlüssel?"
+            answers: ["Von der Nachbarin", "Von der Nachbarin im ersten Stock", "Sie bekommen den Schlüssel von der Nachbarin", "Von Frau Krause", "Von seiner Frau", "Von der Frau von Herrn Krause", "Sie bekommen ihn von der Nachbarin", "Tom und Lea bekommen den Schlüssel von der Nachbarin"]
+            errors:
+              - {answer: "Von die Nachbarin", rule: "Esa forma es Nominativ o Akkusativ, y *von* pide otro caso."}
+              - {answer: "Von dem Nachbarin", rule: "El caso está bien, pero esa forma es del masculino y del neutro."}
+            dims: {gender: f, kase: dat, det: def}
+          - tag: a2.dativ.mask
+            prompt: "Mit wem kommt der Hausmeister?"
+            options:
+              - {text: "Mit seinem Hund.", correct: true}
+              - {text: "Mit seinen Hund.", rule: "Esa forma, en singular, es Akkusativ, y *mit* pide otro caso."}
+              - {text: "Mit seiner Frau.", rule: "La forma está bien, pero la carta nombra otra compañía."}
+            dims: {gender: m, kase: dat, det: poss}
+          - tag: a2.dativ.fem
+            prompt: "Seit wann ist der Aufzug kaputt?"
+            answers: ["Seit einer Woche", "Er ist seit einer Woche kaputt", "Der Aufzug ist seit einer Woche kaputt"]
+            errors:
+              - {answer: "Seit eine Woche", rule: "Esa forma es Nominativ o Akkusativ, y *seit* pide otro caso."}
+              - {answer: "Seit einem Woche", rule: "El caso está bien, pero esa terminación es del masculino y del neutro: *Woche* es femenino."}
+              - {answer: "Seit einem Monat", rule: "La forma está bien, pero eso es lo que lleva casado Herr Krause."}
+            dims: {gender: f, kase: dat, det: indef}
+          - tag: a2.dativ.plural
+            prompt: "Was ist im Flur verboten?"
+            options:
+              - {text: "Man darf dort nicht mit den Fahrrädern stehen.", correct: true}
+              - {text: "Man darf dort nicht mit die Fahrräder stehen.", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+              - {text: "Man darf dort nicht mit den Hunden spielen.", rule: "La forma está bien, pero la carta no prohíbe eso: releé el final."}
+            dims: {gender: pl, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-3-tr-hermano
+        type: translate
+        tag: a2.dativ.mask
+        from: es
+        source: "Vivo con mi hermano."
+        answers: ["Ich wohne mit meinem Bruder zusammen.", "Ich wohne mit meinem Bruder.", "Ich wohne bei meinem Bruder.", "Ich lebe mit meinem Bruder.", "Ich lebe mit meinem Bruder zusammen."]
+        dims: {gender: m, kase: dat, det: poss}
+        errors:
+          - {answer: "Ich wohne mit meinen Bruder.", rule: "Esa forma, en singular, es Akkusativ, y *mit* pide otro caso."}
+          - {answer: "Ich wohne mit mein Bruder.", rule: "Esa forma es Nominativ, y *mit* pide otro caso."}
+          - {answer: "Ich wohne mit meiner Bruder.", rule: "El caso está bien, pero esa terminación es del femenino."}
+        reviewed: true
+      - id: a2u2t1-3-se-lea
+        type: spot-error
+        tag: a2.dativ.fem
+        prompt: "Lea le escribe a su mamá. Tiene un error."
+        tokens: ["Wir", "haben", "den", "Schlüssel", "von", "eine", "Frau", "bekommen."]
+        wrong: 5
+        corrections: ["einer"]
+        rule: "Esa forma es Nominativ o Akkusativ, y *von* pide otro caso."
+        dims: {gender: f, kase: dat, det: indef}
+        reviewed: true
+      - id: a2u2t1-3-tr-month
+        type: translate
+        tag: a2.dativ.mask
+        from: en
+        source: "I have been learning German for a month."
+        answers: ["Ich lerne seit einem Monat Deutsch.", "Seit einem Monat lerne ich Deutsch.", "Ich lerne Deutsch seit einem Monat."]
+        dims: {gender: m, kase: dat, det: indef}
+        errors:
+          - {answer: "Ich habe seit einem Monat Deutsch gelernt.", rule: "El caso está bien, pero la acción sigue: con *seit*, el alemán usa presente."}
+          - {answer: "Ich lerne seit einen Monat Deutsch.", rule: "Esa forma es Akkusativ, y *seit* pide otro caso."}
+          - {answer: "Ich lerne für einen Monat Deutsch.", rule: "El *for* del inglés engaña: para algo que empezó antes y sigue, la preposición es otra."}
+        reviewed: true
+      - id: a2u2t1-3-se-hausmeister
+        type: spot-error
+        tag: a2.dativ.mask
+        prompt: "Tom deja una nota. Tiene un error."
+        tokens: ["Lea,", "ich", "bin", "bei", "den", "Hausmeister.", "Bis", "gleich!"]
+        wrong: 4
+        corrections: ["dem"]
+        rule: "Esa forma, en singular, es Akkusativ, y *bei* pide otro caso."
+        dims: {gender: m, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-3-tr-desayuno
+        type: translate
+        tag: a2.dativ.neut
+        from: es
+        source: "Después del desayuno vamos a casa."
+        answers: ["Nach dem Frühstück gehen wir nach Hause.", "Wir gehen nach dem Frühstück nach Hause.", "Nach dem Frühstück fahren wir nach Hause.", "Wir fahren nach dem Frühstück nach Hause."]
+        dims: {gender: n, kase: dat, det: def}
+        errors:
+          - {answer: "Nach der Frühstück gehen wir nach Hause.", rule: "El caso está bien, pero esa forma es del femenino: revisá el género de *Frühstück*."}
+          - {answer: "Nach das Frühstück gehen wir nach Hause.", rule: "Esa forma es Nominativ o Akkusativ, y *nach* pide otro caso."}
+          - {answer: "Nach dem Frühstück wir gehen nach Hause.", rule: "El caso está bien; el momento ya ocupa el primer lugar, y el verbo va segundo."}
+        reviewed: true
+      - id: a2u2t1-3-se-auto
+        type: spot-error
+        tag: a2.dativ.neut
+        prompt: "Paul pide ayuda por mensaje. Tiene un error."
+        tokens: ["Kommt", "bitte", "mit", "eure", "Auto!", "Meine", "Kiste", "ist", "zu", "schwer."]
+        wrong: 3
+        corrections: ["eurem"]
+        rule: "Esa forma es del femenino o del plural, y no de este caso: mirá *mit* y el género de *Auto*."
+        dims: {gender: n, kase: dat, det: poss}
+        reviewed: true
+      - id: a2u2t1-3-tr-parents
+        type: translate
+        tag: a2.dativ.plural
+        from: en
+        source: "The table is from my parents."
+        answers: ["Der Tisch ist von meinen Eltern.", "Der Tisch kommt von meinen Eltern.", "Den Tisch habe ich von meinen Eltern."]
+        dims: {gender: pl, kase: dat, det: poss}
+        errors:
+          - {answer: "Der Tisch ist von meine Eltern.", rule: "Esa forma es Nominativ o Akkusativ, y *von* pide otro caso."}
+          - {answer: "Der Tisch ist aus meinen Eltern.", rule: "El caso está bien, pero esa preposición diría que está hecho de tus padres."}
+        reviewed: true
+      - id: a2u2t1-3-se-nachbarn
+        type: spot-error
+        tag: a2.dativ.plural
+        prompt: "Lea, a la noche. Tiene un error."
+        tokens: ["Heute", "essen", "wir", "Pizza", "mit", "allen", "Freunde."]
+        wrong: 6
+        corrections: ["Freunden"]
+        rule: "Lo anterior está bien; en este caso, el plural del sustantivo también suma algo."
+        dims: {gender: pl, kase: dat, det: def}
+        reviewed: true
+      # Reserva
+      - id: a2u2t1-3-se-zur
+        type: spot-error
+        tag: a2.dativ.fem
+        reserve: true
+        prompt: "Mia avisa. Tiene un error."
+        tokens: ["Ich", "gehe", "kurz", "zum", "Apotheke.", "Paul", "braucht", "Tabletten."]
+        wrong: 3
+        corrections: ["zur"]
+        rule: "Esa contracción es del masculino y del neutro: revisá el género de *Apotheke*."
+        dims: {gender: f, kase: dat, det: def}
+        reviewed: true
+      - id: a2u2t1-3-tr-amiga
+        type: translate
+        tag: a2.dativ.fem
+        reserve: true
+        from: es
+        source: "Estoy en lo de una amiga."
+        answers: ["Ich bin bei einer Freundin."]
+        dims: {gender: f, kase: dat, det: indef}
+        errors:
+          - {answer: "Ich bin bei eine Freundin.", rule: "Esa forma es Nominativ o Akkusativ, y *bei* pide otro caso."}
+          - {answer: "Ich bin zu einer Freundin.", rule: "El caso está bien, pero esa preposición contesta 'adónde': vos ya estás ahí."}
+        reviewed: true
+      - id: a2u2t1-3-tr-village
+        type: translate
+        tag: a2.dativ.neut
+        reserve: true
+        from: en
+        source: "She comes from a small village. (Leave out *small*.)"
+        answers: ["Sie kommt aus einem Dorf.", "Sie ist aus einem Dorf.", "Sie stammt aus einem Dorf."]
+        dims: {gender: n, kase: dat, det: indef}
+        errors:
+          - {answer: "Sie kommt aus ein Dorf.", rule: "Esa forma es Nominativ o Akkusativ, y *aus* pide otro caso."}
+          - {answer: "Sie kommt von einem Dorf.", rule: "El caso está bien, pero el origen de una persona lleva otra preposición."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Pizza auf dem Boden", context: "Sábado · 20:00 · ya está todo adentro, menos las sillas; nadie sabe en qué caja están los cubiertos"}
+    field: umzug
+    generated: 4
+    exercises:
+      - id: a2u2t1-4-sit-pizza
+        type: situation
+        scene: {title: "Ohne Besteck", context: "20:05 · Paul mira la pizza; la pizza mira a Paul"}
+        prompt: "Completá con el artículo definido."
+        bubbles:
+          - {who: them, text: "Wo sind die Gabeln?"}
+          - {who: me, text: "Keine Ahnung. Iss die Pizza mit ___ Hand!"}
+          - {who: them, text: "Und die Suppe?"}
+          - {who: me, text: "Die Suppe isst du bitte mit ___ Löffel!"}
+        gaps:
+          - tag: a2.dativ.fem
+            answers: ["der"]
+            dims: {gender: f, kase: dat, det: def}
+            errors:
+              - {answer: "die", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+              - {answer: "dem", rule: "El caso está bien, pero esa forma es del masculino y del neutro: revisá el género de *Hand*."}
+          - tag: a2.dativ.mask
+            answers: ["dem"]
+            dims: {gender: m, kase: dat, det: def}
+            errors:
+              - {answer: "den", rule: "Esa forma, en singular, es Akkusativ, y *mit* pide otro caso."}
+              - {answer: "der", rule: "Esa forma es Nominativ masculino o Dativ femenino: *Löffel* es masculino, y *mit* no pide Nominativ."}
+        reviewed: true
+      - id: a2u2t1-4-tf-schwester
+        type: transform
+        tag: a2.dativ.fem
+        source: "Ich spreche mit dem Vermieter."
+        instruction: "Ersetze *Vermieter* durch *Nachbarin*."
+        answers: ["Ich spreche mit der Nachbarin."]
+        dims: {gender: f, kase: dat, det: def}
+        errors:
+          - {answer: "Ich spreche mit dem Nachbarin.", rule: "Cambió el género: esa forma es del masculino y del neutro."}
+          - {answer: "Ich spreche mit die Nachbarin.", rule: "El género está bien, pero esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+        reviewed: true
+      - id: a2u2t1-4-tf-von
+        type: transform
+        tag: a2.dativ.mask
+        source: "Mein Bruder hat ein Auto."
+        instruction: "Schreib neu: *Das ist das Auto von …*"
+        answers: ["Das ist das Auto von meinem Bruder."]
+        dims: {gender: m, kase: dat, det: poss}
+        errors:
+          - {answer: "Das ist das Auto von mein Bruder.", rule: "Ahí ya no es el sujeto: *von* pide otro caso."}
+          - {answer: "Das ist das Auto von meinen Bruder.", rule: "Esa forma, en singular, es Akkusativ, y *von* pide otro caso."}
+        reviewed: true
+      - id: a2u2t1-4-sit-nachbarin
+        type: situation
+        scene: {title: "Es klingelt", context: "21:00 · la vecina, Frau Krause, trae pan y sal: así se recibe acá a los nuevos"}
+        prompt: "Completá con *ein-* y con *mein-* en la forma que corresponde."
+        bubbles:
+          - {who: them, text: "Guten Abend! Wohnen Sie auch hier?"}
+          - {who: me, text: "Nein, ich helfe nur. Ich bin mit ___ Taxi gekommen."}
+          - {who: them, text: "Und wer hat das Sofa so schnell getragen?"}
+          - {who: me, text: "Das war ich, mit ___ Freunden zusammen!"}
+        gaps:
+          - tag: a2.dativ.neut
+            answers: ["einem"]
+            dims: {gender: n, kase: dat, det: indef}
+            errors:
+              - {answer: "ein", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+              - {answer: "einer", rule: "El caso está bien, pero esa terminación es del femenino: revisá el género de *Taxi*."}
+          - tag: a2.dativ.plural
+            answers: ["meinen"]
+            dims: {gender: pl, kase: dat, det: poss}
+            errors:
+              - {answer: "meine", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+              - {answer: "meinem", rule: "El caso está bien, pero esa terminación es del singular: son varios."}
+        reviewed: true
+      - id: a2u2t1-4-tf-plural
+        type: transform
+        tag: a2.dativ.plural
+        source: "Mia spielt mit dem Kind."
+        instruction: "Setze *Kind* in den Plural."
+        answers: ["Mia spielt mit den Kindern."]
+        dims: {gender: pl, kase: dat, det: def}
+        errors:
+          - {answer: "Mia spielt mit den Kinder.", rule: "El artículo está bien; en este caso, el plural del sustantivo también suma algo."}
+          - {answer: "Mia spielt mit die Kinder.", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+        reviewed: true
+      - id: a2u2t1-4-gap-werkzeug
+        type: gap
+        tag: a2.dativ.neut
+        context: "Tom encontró por fin sus herramientas, y son de su papá. Completá con *sein-*."
+        text: "Tom arbeitet am liebsten mit ___ Werkzeug."
+        answers: ["seinem"]
+        dims: {gender: n, kase: dat, det: poss}
+        errors:
+          - {answer: "sein", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+          - {answer: "seinen", rule: "Esa terminación es del Akkusativ masculino o del Dativ plural: *Werkzeug* es neutro y singular."}
+        reviewed: true
+      - id: a2u2t1-4-tf-seit
+        type: transform
+        tag: a2.dativ.mask
+        source: "Tom und Lea wohnen seit einer Woche hier."
+        instruction: "Ersetze *Woche* durch *Tag*."
+        answers: ["Tom und Lea wohnen seit einem Tag hier."]
+        dims: {gender: m, kase: dat, det: indef}
+        errors:
+          - {answer: "Tom und Lea wohnen seit einer Tag hier.", rule: "Cambió el género: esa terminación es del femenino."}
+          - {answer: "Tom und Lea wohnen seit einen Tag hier.", rule: "Esa forma es Akkusativ, y *seit* pide otro caso."}
+        reviewed: true
+      - id: a2u2t1-4-gap-kein
+        type: gap
+        tag: a2.dativ.fem
+        context: "Paul probó todas las llaves en la puerta del sótano. Completá con *kein-*."
+        text: "Die Tür öffnet sich mit ___ Karte und keinem Schlüssel."
+        answers: ["keiner"]
+        dims: {gender: f, kase: dat, det: kein}
+        errors:
+          - {answer: "keine", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+          - {answer: "keinem", rule: "El caso está bien, pero esa terminación es del masculino y del neutro: revisá el género de *Karte*."}
+        reviewed: true
+      # Reserva
+      - id: a2u2t1-4-sit-waldi
+        type: situation
+        reserve: true
+        scene: {title: "Wo ist Waldi?", context: "21:30 · falta un perro y sobra una puerta abierta"}
+        prompt: "Completá con el artículo definido."
+        bubbles:
+          - {who: them, text: "Waldi ist weg! Wo war er zuletzt?"}
+          - {who: me, text: "Er ist mit ___ Kindern im Hof."}
+          - {who: them, text: "Und wer hat meine Pizza gegessen?"}
+          - {who: me, text: "Frag Waldi! Er kommt gerade aus ___ Küche."}
+        gaps:
+          - tag: a2.dativ.plural
+            answers: ["den"]
+            dims: {gender: pl, kase: dat, det: def}
+            errors:
+              - {answer: "die", rule: "Esa forma es Nominativ o Akkusativ, y *mit* pide otro caso."}
+              - {answer: "dem", rule: "El caso está bien, pero esa forma es del singular: *Kindern* es plural."}
+          - tag: a2.dativ.fem
+            answers: ["der"]
+            dims: {gender: f, kase: dat, det: def}
+            errors:
+              - {answer: "die", rule: "Esa forma es Nominativ o Akkusativ, y *aus* pide otro caso."}
+              - {answer: "dem", rule: "El caso está bien, pero esa forma es del masculino y del neutro: revisá el género de *Küche*."}
+        reviewed: true
+      - id: a2u2t1-4-tf-zu
+        type: transform
+        tag: a2.dativ.neut
+        reserve: true
+        source: "Wir gehen zur Post."
+        instruction: "Ersetze *Post* durch *Museum*."
+        answers: ["Wir gehen zum Museum.", "Wir gehen zu dem Museum."]
+        dims: {gender: n, kase: dat, det: def}
+        errors:
+          - {answer: "Wir gehen zur Museum.", rule: "Cambió el género: esa contracción es del femenino."}
+        reviewed: true
+      - id: a2u2t1-4-gap-freund
+        type: gap
+        tag: a2.dativ.mask
+        reserve: true
+        context: "Lea explica de quién es el camión que al final sí arrancó. Completá con *ein-*."
+        text: "Der Wagen ist von ___ Freund."
+        answers: ["einem"]
+        dims: {gender: m, kase: dat, det: indef}
+        errors:
+          - {answer: "einen", rule: "Esa forma es Akkusativ, y *von* pide otro caso."}
+          - {answer: "ein", rule: "Esa forma es Nominativ, y *von* pide otro caso."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Post aus der neuen Wohnung", context: "Domingo · 11:00 · hay wifi, hay una silla y hay cosas para contar"}
+    exercises:
+      - id: a2u2t1-5-wg-hilfe
+        type: writing-guided
+        topic: a2.u2.t1
+        prompt: "Te mudás el mes que viene. Escribiles a tus amigos: pediles ayuda y explicales el plan del día."
+        constraints:
+          - "Entre 50 y 70 palabras."
+          - "Al menos 5 preposiciones con Dativ, 4 de ellas distintas."
+        tips:
+          - "Para el plan: *nach dem Frühstück, mit dem Auto von …, bei einem Freund*."
+          - "Para pedir: *Könnt ihr mitkommen? / Bringt bitte … mit!*"
+        checklist:
+          - "Después de *mit, von, bei, nach, seit, zu, aus*, revisé cada artículo."
+          - "Los plurales tienen su *-n*."
+          - "Mis amigos saben qué traer y a qué hora."
+        model: "Hallo ihr Lieben! Im März ziehe ich um. Könnt ihr mitkommen? Wir treffen uns um neun bei meiner Schwester. Nach dem Frühstück fahren wir mit dem Auto von einem Freund zur neuen Wohnung. Bringt bitte einen Hammer mit! Am Abend gibt es Pizza mit allen Nachbarn. Viele Grüße von Leo"
+        reviewed: true
+      - id: a2u2t1-5-wg-vermieter
+        type: writing-guided
+        topic: a2.u2.t1
+        prompt: "En la casa nueva algo no anda. Escribile a Herr Krause: qué pasa, desde cuándo y qué necesitás."
+        constraints:
+          - "De *Sie*, entre 40 y 60 palabras."
+          - "Usá *seit*, *mit* y *von* o *bei*."
+        tips:
+          - "Para el problema: *Es gibt ein Problem mit der Heizung.*"
+          - "Con *seit*, el verbo va en presente."
+        checklist:
+          - "Después de cada preposición revisé el género."
+          - "Dije desde cuándo pasa."
+          - "Hay un saludo formal y una firma."
+        model: "Sehr geehrter Herr Krause, es gibt ein Problem mit der Heizung. Seit einer Woche ist es in meinem Zimmer sehr kalt. Ich habe schon mit dem Hausmeister gesprochen, aber er hat kein Werkzeug. Können Sie bitte einen Techniker schicken? Ich bin am Freitag nach der Arbeit zu Hause. Mit freundlichen Grüßen Leo"
+        reviewed: true
+      - id: a2u2t1-5-wf-wohnen
+        type: writing-free
+        topic: a2.u2.t1
+        prompt: "Contá con quién vivís o viviste, desde cuándo, y de quién son las cosas de tu casa."
+        tips:
+          - "Para las cosas heredadas: *Der Tisch ist von meiner Oma.*"
+          - "Alterná el comienzo: *Mit meinem Bruder … / Seit einem Jahr … / Von meinen Eltern …*"
+        checklist:
+          - "Usé al menos cuatro preposiciones con Dativ."
+          - "Hay masculinos, femeninos y un plural."
+          - "Se puede imaginar la casa."
+        model: "Seit einem Jahr wohne ich mit einer Freundin und zwei Katzen zusammen. Unsere Möbel sind sehr verschieden. Der Tisch ist von meiner Oma und das Sofa ist von den Nachbarn. Die Lampe habe ich bei einem Freund im Keller gefunden. Nach der Arbeit sitzen wir oft in der Küche und kochen mit dem alten Herd. Ich bin dort sehr gern."
+        reviewed: true

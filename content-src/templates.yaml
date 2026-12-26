@@ -42,7 +42,7 @@
 - {id: tpl-nom-hier, tag_prefix: a1.nom, det: def, kase: nom, verb: sein, card_only: true,
    context: "Mirando un libro de imágenes con un nene, le señalás cada cosa (con artículo definido).",
    text: "Schau mal, hier ist ___ {noun}!",
-   slot: {pos: noun, fields: [einkaufen, essen, gerichte, getraenke, hostel, kueche, laender, personen, tiere, vorrat, wohnung]}}
+   slot: {pos: noun, fields: [anweisungen, einkaufen, essen, familie, fest, freizeit, gerichte, geschenke, gesundheit, getraenke, hostel, kindheit, kleidung, kueche, laender, personen, stadt, tagesablauf, tiere, umzug, unterwegs, urlaub, vorrat, wetter, wohnung]}}
 
 # sein en presente (tema 1). {subject} va al comienzo; el resto de la frase no puede depender de la persona.
 - {id: tpl-sein-muede, kind: sein, tag_prefix: a1.sein.praesens,
@@ -57,3 +57,130 @@
 - {id: tpl-sein-gleich, kind: sein, tag_prefix: a1.sein.praesens,
    context: "Alguien sale un momento del hostel y avisa que vuelve enseguida.",
    text: "{subject} ___ gleich wieder da."}
+
+# Verbos en presente (`kind: praesens`, unidades 2 y 4): "plantilla × sujeto". El contexto nombra el infinitivo: sin él, el hueco
+# admitiría otros verbos. El resto de la frase no puede depender de la persona.
+- {id: tpl-praes-kochen, kind: praesens, verb: kochen, tag_prefix: a1.praesens.regular,
+   context: "Turnos de cocina en la casa: alguien se ofrece para hoy. (Verb: *kochen*)",
+   text: "{subject} ___ heute für alle."}
+- {id: tpl-praes-lernen, kind: praesens, verb: lernen, tag_prefix: a1.praesens.regular,
+   context: "Ronda en el curso: desde cuándo estudia cada uno. (Verb: *lernen*)",
+   text: "{subject} ___ seit zwei Monaten Deutsch."}
+- {id: tpl-praes-tanzen, kind: praesens, verb: tanzen, tag_prefix: a1.praesens.regular,
+   context: "Fiesta en el patio, 1:00. Jana filma todo. (Verb: *tanzen*)",
+   text: "{subject} ___ wirklich gut!"}
+- {id: tpl-praes-arbeiten, kind: praesens, verb: arbeiten, tag_prefix: a1.praesens.regular,
+   context: "Armando el plan del sábado: no todos están libres. (Verb: *arbeiten*)",
+   text: "{subject} ___ auch am Samstag."}
+- {id: tpl-praes-fahren, kind: praesens, verb: fahren, tag_prefix: a1.praesens.irregular,
+   context: "Quién va cómo al lago. (Verb: *fahren*)",
+   text: "{subject} ___ mit dem Fahrrad zum See."}
+- {id: tpl-praes-lesen, kind: praesens, verb: lesen, tag_prefix: a1.praesens.irregular,
+   context: "En el tren, sin señal. (Verb: *lesen*)",
+   text: "{subject} ___ ein Buch über Berlin."}
+- {id: tpl-praes-vergessen, kind: praesens, verb: vergessen, tag_prefix: a1.praesens.irregular,
+   context: "La casa y las llaves, un clásico. (Verb: *vergessen*)",
+   text: "{subject} ___ immer den Schlüssel."}
+- {id: tpl-praes-schlafen, kind: praesens, verb: schlafen, tag_prefix: a1.praesens.irregular,
+   context: "Domingo sin despertador. (Verb: *schlafen*)",
+   text: "{subject} ___ am Sonntag bis elf."}
+- {id: tpl-praes-muessen, kind: praesens, verb: müssen, tag_prefix: a1.modal,
+   context: "Sala de espera: quién tiene que esperar. (Verb: *müssen*)",
+   text: "{subject} ___ noch zehn Minuten warten."}
+- {id: tpl-praes-koennen, kind: praesens, verb: können, tag_prefix: a1.modal,
+   context: "Media casa está resfriada. (Verb: *können*)",
+   text: "{subject} ___ heute nicht kommen."}
+- {id: tpl-praes-duerfen, kind: praesens, verb: dürfen, tag_prefix: a1.modal,
+   context: "La médica fue clara con el deporte. (Verb: *dürfen*)",
+   text: "{subject} ___ eine Woche keinen Sport machen."}
+- {id: tpl-praes-wollen, kind: praesens, verb: wollen, tag_prefix: a1.modal,
+   context: "Con fiebre, nadie tiene grandes planes. (Verb: *wollen*)",
+   text: "{subject} ___ heute nur schlafen."}
+
+# Imperativo (`kind: imperativ`, unidad 5): "plantilla × destinatario" (Paul, Paul und Mia, Frau Sommer).
+- {id: tpl-imp-oeffnen, kind: imperativ, verb: öffnen, tag_prefix: a1.imperativ,
+   context: "Hay humo en la cocina. (Verb: *öffnen*)", text: "{address}, ___ bitte das Fenster!"}
+- {id: tpl-imp-warten, kind: imperativ, verb: warten, tag_prefix: a1.imperativ,
+   context: "El semáforo está en rojo. (Verb: *warten*)", text: "{address}, ___ bitte kurz!"}
+- {id: tpl-imp-kommen, kind: imperativ, verb: kommen, tag_prefix: a1.imperativ,
+   context: "La comida está lista. (Verb: *kommen*)", text: "{address}, ___ bitte zu Tisch!"}
+- {id: tpl-imp-nehmen, kind: imperativ, verb: nehmen, tag_prefix: a1.imperativ,
+   context: "Sobró media torta. (Verb: *nehmen*)", text: "{address}, ___ noch ein Stück Kuchen!"}
+- {id: tpl-imp-lesen, kind: imperativ, verb: lesen, tag_prefix: a1.imperativ,
+   context: "Nadie entiende la receta. (Verb: *lesen*)", text: "{address}, ___ bitte das Rezept!"}
+- {id: tpl-imp-fahren, kind: imperativ, verb: fahren, tag_prefix: a1.imperativ,
+   context: "Llueve y la calle está mojada. (Verb: *fahren*)", text: "{address}, ___ bitte langsam!"}
+
+# Auxiliar del Perfekt (unidad 6): mismos generadores de *sein* y de presente; la frase fija el auxiliar.
+- {id: tpl-aux-gegangen, kind: sein, tag_prefix: a1.perfekt.aux,
+   context: "Después de la fiesta: quién se fue cuándo. (Perfekt)", text: "{subject} ___ um elf nach Hause gegangen."}
+- {id: tpl-aux-gefahren, kind: sein, tag_prefix: a1.perfekt.aux,
+   context: "Fotos del verano. (Perfekt)", text: "{subject} ___ im Sommer ans Meer gefahren."}
+- {id: tpl-aux-geblieben, kind: sein, tag_prefix: a1.perfekt.aux,
+   context: "Llovió todo el domingo. (Perfekt)", text: "{subject} ___ am Sonntag zu Hause geblieben."}
+- {id: tpl-aux-gegessen, kind: praesens, verb: haben, tag_prefix: a1.perfekt.aux,
+   context: "La caja está vacía y hay que explicarlo. (Perfekt)", text: "{subject} ___ die ganze Pizza gegessen."}
+- {id: tpl-aux-gekauft, kind: praesens, verb: haben, tag_prefix: a1.perfekt.aux,
+   context: "Vuelta de las vacaciones, valija llena. (Perfekt)", text: "{subject} ___ zehn Postkarten gekauft."}
+- {id: tpl-aux-geschlafen, kind: praesens, verb: haben, tag_prefix: a1.perfekt.aux,
+   context: "Desayuno en el camping, después de la tormenta. (Perfekt)", text: "{subject} ___ im Zelt schlecht geschlafen."}
+
+# A2. Participios (`kind: partizip`): una instancia por frase; `tag` dice qué regla practica cada una.
+- id: tpl-partizip-party
+  kind: partizip
+  tag_prefix: a2.perfekt
+  context: "El día después de la fiesta, cada uno cuenta su parte."
+  items:
+    - {verb: aufräumen, text: "Mia hat schon die Küche ___."}
+    - {verb: abholen, text: "Ich habe Oma am Bahnhof ___."}
+    - {verb: einladen, text: "Paul hat das ganze Haus ___."}
+    - {verb: mitbringen, text: "Tom hat seine Gitarre ___."}
+    - {verb: anrufen, text: "Die Nachbarin hat dreimal ___."}
+    - {verb: einkaufen, text: "Lea hat am Freitag ___."}
+    - {verb: zumachen, text: "Niemand hat die Tür ___."}
+    - {verb: anfangen, text: "Die Musik hat um neun ___."}
+    - {verb: bezahlen, text: "Jana hat die Pizza ___.", tag: a2.perfekt.ohne-ge}
+    - {verb: bekommen, text: "Mia hat viele Geschenke ___.", tag: a2.perfekt.ohne-ge}
+    - {verb: verlieren, text: "Tom hat seinen Schlüssel ___.", tag: a2.perfekt.ohne-ge}
+    - {verb: vergessen, text: "Ich habe die Kerzen ___.", tag: a2.perfekt.ohne-ge}
+    - {verb: probieren, text: "Alle haben den Salat ___.", tag: a2.perfekt.ohne-ge}
+    - {verb: erzählen, text: "Opa hat drei Witze ___.", tag: a2.perfekt.ohne-ge}
+    - {verb: einschlafen, text: "Paul ist auf dem Sofa ___.", tag: a2.perfekt.sein}
+    - {verb: aufstehen, text: "Ich bin erst um zwölf ___.", tag: a2.perfekt.sein}
+
+# Präteritum (`kind: praet`): "plantilla × sujeto", como el presente.
+- {id: tpl-praet-sein, kind: praet, verb: sein, tag_prefix: a2.praet,
+   context: "Frau Sommer pregunta por las ausencias de la semana pasada. (Verb: *sein*, Präteritum)", text: "{subject} ___ am Montag krank."}
+- {id: tpl-praet-haben, kind: praet, verb: haben, tag_prefix: a2.praet,
+   context: "Nadie hizo la tarea, y todos tienen la misma excusa. (Verb: *haben*, Präteritum)", text: "{subject} ___ gestern keine Zeit."}
+- {id: tpl-praet-koennen, kind: praet, verb: können, tag_prefix: a2.praet.modal,
+   context: "Obra en la calle desde las cinco de la mañana. (Verb: *können*, Präteritum)", text: "{subject} ___ heute Nacht nicht schlafen."}
+- {id: tpl-praet-muessen, kind: praet, verb: müssen, tag_prefix: a2.praet.modal,
+   context: "Por qué hubo tan poca gente en el lago. (Verb: *müssen*, Präteritum)", text: "{subject} ___ am Samstag arbeiten."}
+- {id: tpl-praet-duerfen, kind: praet, verb: dürfen, tag_prefix: a2.praet.modal,
+   context: "Infancias comparadas: las reglas de cada casa. (Verb: *dürfen*, Präteritum)", text: "{subject} ___ früher keine Cola trinken."}
+- {id: tpl-praet-wollen, kind: praet, verb: wollen, tag_prefix: a2.praet.modal,
+   context: "El plan era sensato; después sonó la música. (Verb: *wollen*, Präteritum)", text: "{subject} ___ eigentlich früh schlafen gehen."}
+
+# Dativ (unidad 2). `verb` es la palabra que pide el caso: acá, una preposición.
+- {id: tpl-dat-mit-def, tag_prefix: a2.dativ, det: def, kase: dat, verb: mit,
+   context: "Vaciando la cocina antes de la mudanza, Jana señala cosa por cosa (con artículo definido).",
+   text: "Was machen wir mit ___ {noun}?", slot: {pos: noun, fields: [kueche]}}
+- {id: tpl-dat-mit-indef, tag_prefix: a2.dativ, det: indef, kase: dat, verb: mit,
+   context: "Un testigo describe a alguien y recuerda un solo detalle (con artículo indefinido).",
+   text: "Ich habe einen Mann mit ___ {noun} gesehen.", slot: {pos: noun, fields: [kleidung], countable: true}}
+- {id: tpl-dat-von-def, tag_prefix: a2.dativ, det: def, kase: dat, verb: von,
+   context: "En el bar, Paul busca un culpable (con artículo definido, sin contraer).",
+   text: "Von ___ {noun} hier bekomme ich Kopfschmerzen.", slot: {pos: noun, fields: [getraenke]}}
+- {id: tpl-wo-hinter-def, tag: a2.wechsel.wo, tag_prefix: a2.wechsel.wo, det: def, kase: dat, verb: hinter,
+   context: "La gata no aparece, pero se la oye roncar (con artículo definido).",
+   text: "Luna schläft hinter ___ {noun}.", slot: {pos: noun, fields: [moebel]}}
+- {id: tpl-wo-neben-indef, tag: a2.wechsel.wo, tag_prefix: a2.wechsel.wo, det: indef, kase: dat, verb: neben,
+   context: "Descripción de una foto borrosa (con artículo indefinido).",
+   text: "Auf dem Foto wartet Waldi neben ___ {noun}.", slot: {pos: noun, fields: [moebel], countable: true}}
+- {id: tpl-wohin-hinter-def, tag: a2.wechsel.wohin, tag_prefix: a2.wechsel.wohin, det: def, kase: akk, verb: hinter,
+   context: "Partido de fútbol en el living, y la pelota ya no está (con artículo definido).",
+   text: "Der Ball ist hinter ___ {noun} gefallen.", slot: {pos: noun, fields: [moebel]}}
+- {id: tpl-wohin-neben-indef, tag: a2.wechsel.wohin, tag_prefix: a2.wechsel.wohin, det: indef, kase: akk, verb: neben,
+   context: "En el mercado de pulgas se le cayó algo a Paul (con artículo indefinido).",
+   text: "Mein Handy ist neben ___ {noun} gefallen!", slot: {pos: noun, fields: [moebel], countable: true}}

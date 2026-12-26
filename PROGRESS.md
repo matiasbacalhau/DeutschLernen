@@ -8,12 +8,14 @@ Qué tiene que hacer la app: [docs/PLAN.md](docs/PLAN.md). Detalle de la iteraci
 
 - **Iteración 0:** cerrada y probada en el iPhone el 2026-10-30.
 - **Iteración 1:** en `main` desde el 2026-11-03 (PR #4), con arreglos y mejoras en los PR #5, #7, #8 y #9. Publicada en Pages. Ya se usó: un backup del 3/11 trae 65 respuestas y 8 fallos, y los PR #7 a #9 salen de auditarlo. **La lista de pruebas en el iPhone sigue sin hacerse** (ver "No probado").
-- **Iteración 2** (vocabulario + escucha): implementada en `spec/vocabulario-escucha` (SRS con `ts-fsrs`, escalera de 3 niveles por palabra, tarjetas en los grupos, dictado con TTS, situaciones en modo escucha, botón "Ahora no puedo escuchar", 🔊 al acertar e imágenes OpenMoji). **Falta publicar en `main` y probar en el iPhone.**
-- **Iteración 3** (test de nivel y A1 u. 2–4): no empezada.
+- **Iteración 2** (vocabulario + escucha): en `main` (PR #25). Trae SRS con `ts-fsrs`, escalera de 3 niveles por palabra, tarjetas en los grupos, dictado con TTS, situaciones en modo escucha, botón "Ahora no puedo escuchar", 🔊 al acertar e imágenes OpenMoji. **Falta probarla en el iPhone.**
+- **Iteración 3** (test de nivel y A1 u. 2–4): las unidades 2, 3 y 4 están completas en `feat/a1-unidades-2-4`, sin publicar. **El test de nivel no está empezado.**
+- **Iteración 4** (A1 completo): las unidades 5 y 6 están completas en la misma rama, sin publicar. De las unidades 7 a 12 el plan no define los temas, y con la 6 ya está cubierta la gramática que lista para A1: se decidió pasar a A2.
+- **Iteración 5** (A2, 1.ª mitad): empezada en la misma rama, sin publicar. El currículo define A2 en 7 unidades de 2 temas; **las unidades 1 a 3 están completas**, y las 4 a 7 figuran en el mapa como próximas. De la iteración no están empezados picture-story, describe ni el examen de salida de A1.
 
 ## Anda
 
-Comprobado el 2026-11-08 sobre `spec/vocabulario-escucha`.
+Iteraciones 1 y 2, comprobadas el 2026-11-08 sobre `spec/vocabulario-escucha`; iteración 3, el 2026-12-25 sobre `feat/a1-unidades-2-4`.
 
 **Iteración 0** (probado en el iPhone el 2026-10-30)
 - La app se instala desde el ícono y el almacenamiento es persistente.
@@ -47,7 +49,51 @@ Comprobado el 2026-11-08 sobre `spec/vocabulario-escucha`.
 - Tests: 290 de JS, 31 de Python, humo E2E headless (`node tools/e2e_smoke.mjs`, 146 archivos en caché del SW, 0 errores y 0 404) y `tools/check.sh` en verde.
 - Tests: 226 de JS y 27 de Python pasan en local (2026-11-07). La CI de `main` (con LanguageTool sobre los 827 textos en alemán del contenido) dio verde el 2026-11-04.
 
+**Iteración 3, unidades 2 a 4** (comprobado con tests, LanguageTool local y la app a 375×812; no en el iPhone)
+- Contenido: 6 temas con los 5 escalones. Unidad 2: presente regular y V2, presente irregular. Unidad 3: pregunta sí/no con *nicht* y *kein*, posesivos. Unidad 4: modales, verbos separables. Suma 6 campos de léxico y 12 plantillas de verbos (72 huecos generados).
+- Recorrido automático en el navegador: los 24 escalones cerrados respondidos bien dan 100 %; 5 respondidos mal marcan los errores. El escalón 5 (escritura) solo se abrió: no se mandó ningún texto a corregir.
+- Las 715 respuestas aceptadas y errores anotados de las unidades 2 a 4 se corrigen como corresponde.
+- Motor:
+  - al terminar una unidad, el inicio y el fin de grupo sugieren la siguiente;
+  - generador de verbos en presente × persona, y verbos separables en `morph.js` (`prefix`);
+  - posesivos, negación, prefijos y orden de palabras cuentan como error del tema (`classify.js`);
+  - en irregulares, modales y separables (`umlaut: true` en el currículo), la diéresis del verbo se exige: *fahrt* por *fährt* ya no pasa. Se siguen aceptando *faehrt* y *Tur* por *Tür*.
+- Tests: 343 de JS y 33 de Python. LanguageTool sin avisos en 1945 textos.
+- Humo E2E: `tools/e2e_smoke.mjs` sin cambios falla de forma intermitente en la Mac ("Inspected target navigated or closed"): la app se recarga sola cuando el Service Worker toma el control por primera vez, y a veces eso corta la prueba. Una copia que espera 4 s antes de evaluar da ok (281 archivos en caché, 0 errores, 0 404). Con Node 20 hace falta `CHROME_BIN` y `node --experimental-websocket`.
+
+**Iteración 4, unidades 5 y 6** (comprobado con tests, LanguageTool local y la app a 375×812 el 2026-12-25; no en el iPhone)
+- Contenido: 4 temas con los 5 escalones. Unidad 5: imperativo, preposiciones de tiempo y lugar. Unidad 6: *und/aber/oder/denn*, Perfekt de verbos frecuentes. Suma 4 campos de léxico (anweisungen, stadt, wetter, urlaub) y 12 plantillas (54 huecos generados).
+- Recorrido automático en el navegador: los 16 escalones cerrados respondidos bien dan 100 % y respondidos mal marcan los errores. El escalón 5 solo se abrió.
+- Las 1157 respuestas aceptadas y errores anotados de las unidades 2 a 6 se corrigen como corresponde.
+- Motor:
+  - generador de imperativo × destinatario (*du*, *ihr*, *Sie*), con un diagnóstico que dice a quién le habla la forma escrita (`generators/imperativ.js`, `imperative` en `morph.js`);
+  - participios en el léxico (`partizip`);
+  - una coma de más o de menos se acepta con aviso, en todas las unidades (`normalize.js`);
+  - preposiciones, conectores y orden del Perfekt cuentan como error del tema (`classify.js`).
+- Tests: 348 de JS y 33 de Python. LanguageTool sin avisos en 2546 textos.
+
+**Iteración 5, A2 unidades 1 y 2** (comprobado con tests, LanguageTool local y la app a 375×812 el 2026-12-25; no en el iPhone)
+- Contenido: 4 temas con los 5 escalones. Unidad 1: Perfekt completo (separables, sin *ge-*, cambios de estado con *sein*), Präteritum de *sein*, *haben* y modales. Unidad 2: Dativ de artículos y posesivos con preposiciones, pronombres y verbos con Dativ. Suma 4 campos de léxico (fest, kindheit, umzug, geschenke) y 10 plantillas (89 huecos generados).
+- Recorrido automático en el navegador: los 16 escalones cerrados respondidos bien dan 100 % y respondidos mal marcan los errores. El escalón 5 solo se abrió.
+- Las 1558 respuestas aceptadas y errores anotados de A1 u. 2 a 6 y A2 u. 1 y 2 se corrigen como corresponde.
+- Motor:
+  - Dativ en los artículos y Präteritum en `morph.js`; generadores de participios y de Präteritum × persona;
+  - el diagnóstico nombra el Dativ y avisa si se escribió el presente en lugar del pasado;
+  - *konnte* y *könnte* no se confunden: la diéresis se exige;
+  - el mapa agrupa los temas por nivel.
+- Tests: 354 de JS y 33 de Python. LanguageTool sin avisos en 3143 textos. Humo E2E (copia que espera 4 s): 288 archivos en caché, 0 errores, 0 404.
+
+**Iteración 5, A2 unidad 3** (comprobado con tests, LanguageTool local y la app a 375×812 el 2026-12-25; no en el iPhone)
+- Contenido: 2 temas con los 5 escalones: Wechselpräpositionen (dónde y adónde) y *stellen/stehen*, *legen/liegen*, *setzen/sitzen*, *hängen*. Suma 2 campos de léxico (moebel, ordnung) y 4 plantillas (40 huecos generados).
+- Recorrido automático: los 8 escalones cerrados respondidos bien dan 100 % y respondidos mal marcan los errores. El escalón 5 solo se abrió.
+- Las 1759 respuestas aceptadas y errores anotados de A1 u. 2 a 6 y A2 u. 1 a 3 se corrigen como corresponde.
+- Motor: en estas preposiciones el diagnóstico nombra la pregunta (*Wo?* / *Wohin?*), no la preposición; una plantilla puede fijar su `tag`.
+- Tests: 356 de JS y 33 de Python. LanguageTool sin avisos en 3413 textos.
+
 ## No probado
+
+- **Las unidades 2 a 6 de A1 y las 1 a 3 de A2 en el iPhone, y su escritura con red.** El corrector con LLM no tiene categorías para posesivos, negación, modales, separables, imperativo, preposiciones, conectores, Perfekt, Präteritum, Dativ, Wechselpräpositionen ni verbos de posición: hasta agregarlas en `proxy/`, esos errores pueden pasar y la checklist pide revisarlos a mano.
+- **Las palabras nuevas de esas unidades no tienen imagen.**
 
 - **Las pruebas de las iteraciones 1 y 2 en el iPhone:**
   - recorrer un grupo entero, respondiendo bien y mal;
@@ -87,5 +133,7 @@ En el navegador: `python3 -m http.server 8000` y abrir `http://localhost:8000` c
 
 ## Siguiente
 
-1. Mergear `spec/vocabulario-escucha` a `main`, redesplegar el Worker (`cd proxy && npm run deploy` para habilitar `localhost:8000`) y probar las iteraciones 1 y 2 en el iPhone con la lista de "No probado".
-2. Después, empezar la iteración 3 (test de nivel y A1 u. 2–4) con brainstorming.
+1. Publicar `feat/a1-unidades-2-4` y probar en el iPhone lo que trae con la lista de "No probado".
+2. Agregar al Worker las categorías que faltan de A1 u. 2 a 6 y A2 u. 1 a 3 (ver "No probado"), con casos nuevos en el bench, y redesplegarlo (`cd proxy && npm run deploy`).
+3. Test de nivel, lo que falta de la iteración 3.
+4. A2 u. 4 a 7 (los temas ya están en `content-src/curriculum.yaml`) y pictogramas para las palabras nuevas. Queda para después un repaso de vocabulario de A1.

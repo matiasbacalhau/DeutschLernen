@@ -1,0 +1,725 @@
+# A2, unidad 2, tema 2: pronombres en Dativ y verbos con Dativ (helfen, danken, gefallen, gehören…; geben, schenken, zeigen).
+# Personajes: Tom y Lea (inauguran la casa), Leo (vos), Paul, Jana, Mia, Oma Hilde, Frau Sommer y Herr Krause.
+# Política de respuestas:
+# - Con dos objetos se acepta el orden Dativ + Akkusativ, y también el objeto adelantado.
+# - A quién se refiere el pronombre está siempre dicho en la consigna o en la oración anterior.
+# - *gefallen* tiene como sujeto la cosa: los errores nombran esa inversión.
+# - Las reglas de error dicen el caso o la persona de lo escrito; nunca el pronombre que va.
+topic: a2.u2.t2
+tags: [a2.pron.dativ, a2.verb.dativ]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "El Dativ contesta *¿a quién?* (*Wem?*). Con pronombres: *mir, dir, ihm, ihr, uns, euch, ihnen*, y de usted *Ihnen*."
+    - "Hay verbos que piden Dativ y nada más: *helfen, danken, gefallen, gehören, schmecken, antworten, gratulieren*."
+    - "Con *geben, schenken, zeigen*, la persona va en Dativ y la cosa en Akkusativ: *Ich schenke meiner Oma einen Ring.*"
+    - "*Das gefällt mir* funciona como *eso me gusta*: el sujeto es la cosa. Si son varias, el verbo va en plural: *Die Blumen gefallen mir.*"
+  table:
+    head: ["Nominativ", "Akkusativ", "Dativ"]
+    rows:
+      - ["ich", "mich", "*mir*"]
+      - ["du", "dich", "*dir*"]
+      - ["er, es", "ihn, es", "*ihm*"]
+      - ["sie", "sie", "*ihr*"]
+      - ["wir", "uns", "*uns*"]
+      - ["ihr", "euch", "*euch*"]
+      - ["sie, Sie", "sie, Sie", "*ihnen, Ihnen*"]
+  more:
+    - "La tercera persona copia al artículo: *dem → ihm*, *der → ihr*. Si te sabés uno, tenés el otro."
+    - "*ihr* trabaja de tres cosas: 'ustedes' (*ihr kommt*), 'su' (*ihr Buch*) y 'a ella' (*ich helfe ihr*). El contexto lo resuelve."
+    - "En español, *ayudar* lleva *a* y nadie se pregunta por qué: *la ayudo* o *le ayudo* se discute hace siglos. En alemán no hay discusión: Dativ."
+    - "*Danke* sale de *danken*: *Ich danke dir* es la versión larga."
+    - "Con dos sustantivos, primero la persona: *Ich gebe dem Kind einen Ball.* Con un pronombre también: *Ich gebe ihm einen Ball.*"
+    - "*Wie geht es dir?* también es Dativ: '¿cómo te va a vos?'. Y se contesta *Mir geht es gut*."
+    - "*Mir ist kalt* es 'tengo frío'. *Ich bin kalt* habla de tu temperatura, o de tu corazón."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Geschenke für die Wohnung", context: "Viernes · 18:00 · mañana inauguran la casa Tom y Lea, y nadie compró nada todavía"}
+    exercises:
+      - id: a2u2t2-1-det-pron
+        type: detective
+        tag: a2.pron.dativ
+        sentences:
+          - {de: "Ich habe Hunger. Kochst du mir eine Suppe?", highlight: "mir"}
+          - {de: "Du bist müde. Ich mache dir einen Kaffee.", highlight: "dir"}
+          - {de: "Tom braucht einen Topf. Wir schenken ihm einen Topf.", highlight: "ihm"}
+          - {de: "Lea mag Pflanzen. Wir schenken ihr eine Pflanze.", highlight: "ihr"}
+          - {de: "Tom und Lea sind neu hier. Wir zeigen ihnen die Stadt.", highlight: "ihnen"}
+        rules:
+          - {text: "Esos pronombres dicen a quién le toca la cosa: quién la recibe.", correct: true}
+          - {text: "Esos pronombres dicen quién hace la acción."}
+          - {text: "Esos pronombres dicen de quién es la cosa."}
+          - {text: "Esos pronombres reemplazan a la cosa regalada."}
+        apply:
+          - {text: "Paul hat Durst. Ich gebe ___ ein Glas Wasser.", answers: ["ihm"], dims: {person: er}}
+          - {text: "Mia sucht die Post. Ich zeige ___ den Weg.", answers: ["ihr"], dims: {person: sie}}
+          - {text: "Ich verstehe das nicht. Kannst du ___ helfen?", answers: ["mir"], dims: {person: ich}}
+        curiosities: ["El pan y la sal son el regalo clásico para una casa nueva. La idea es que nunca falten."]
+        reviewed: true
+      - id: a2u2t2-1-ch-helfen
+        type: choice
+        tag: a2.verb.dativ
+        prompt: "Mia ayuda a la vecina con las bolsas."
+        options:
+          - {text: "Mia hilft der Nachbarin.", correct: true}
+          - {text: "Mia hilft die Nachbarin.", rule: "Esa forma es Akkusativ, y este verbo no lo pide, aunque en español sea un objeto directo."}
+          - {text: "Mia hilft zu der Nachbarin.", rule: "La *a* del español engaña: en alemán el caso alcanza, sin preposición."}
+        dims: {verb: helfen, gender: f}
+        reviewed: true
+      - id: a2u2t2-1-det-gefallen
+        type: detective
+        tag: a2.verb.dativ
+        sentences:
+          - {de: "Der Teppich gefällt mir.", highlight: "gefällt"}
+          - {de: "Das Haus gefällt meinen Eltern.", highlight: "gefällt"}
+          - {de: "Die Stühle gefallen mir nicht.", highlight: "gefallen"}
+          - {de: "Die Bilder gefallen meiner Oma.", highlight: "gefallen"}
+        rules:
+          - {text: "El verbo concuerda con la cosa que gusta; la persona va en Dativ.", correct: true}
+          - {text: "El verbo concuerda con la persona a la que le gusta."}
+          - {text: "El verbo no cambia nunca."}
+        apply:
+          - {text: "Die Lampen ___ mir sehr. (gefallen)", answers: ["gefallen"], dims: {verb: gefallen}}
+          - {text: "Die Farbe ___ meinem Bruder. (gefallen)", answers: ["gefällt"], dims: {verb: gefallen}}
+        reviewed: true
+      - id: a2u2t2-1-ch-gehoeren
+        type: choice
+        tag: a2.verb.dativ
+        prompt: "Hay una bufanda en el sofá. Es de Jana."
+        options:
+          - {text: "Der Schal gehört ihr.", correct: true}
+          - {text: "Der Schal gehört sie.", rule: "Ese pronombre es Nominativ o Akkusativ, y este verbo pide otro caso."}
+          - {text: "Der Schal gehört ihm.", rule: "El caso está bien, pero ese pronombre es del masculino y del neutro."}
+        dims: {verb: gehören, person: sie}
+        reviewed: true
+      - id: a2u2t2-1-ch-schenken
+        type: choice
+        tag: a2.verb.dativ
+        prompt: "Jana ya decidió: una olla para Tom."
+        options:
+          - {text: "Jana schenkt Tom einen Topf.", correct: true}
+          - {text: "Jana schenkt Tom einem Topf.", rule: "La persona va en Dativ, pero la cosa regalada no."}
+          - {text: "Jana schenkt für Tom einen Topf.", rule: "Con este verbo la persona no lleva preposición: el caso ya dice que es para ella."}
+        dims: {verb: schenken}
+        reviewed: true
+      - id: a2u2t2-1-det-zwei
+        type: detective
+        tag: a2.verb.dativ
+        reserve: true
+        sentences:
+          - {de: "Ich gebe dem Kind einen Apfel.", highlight: "dem Kind"}
+          - {de: "Oma schenkt der Tochter einen Ring.", highlight: "der Tochter"}
+          - {de: "Wir zeigen den Gästen die Wohnung.", highlight: "den Gästen"}
+        rules:
+          - {text: "Con dos objetos, la persona va en Dativ y la cosa en Akkusativ.", correct: true}
+          - {text: "Con dos objetos, los dos van en Dativ."}
+          - {text: "Con dos objetos, el que va primero es siempre el Akkusativ."}
+        apply:
+          - {text: "Paul gibt ___ Hund ein Stück Wurst. (der)", answers: ["dem"], dims: {verb: geben, gender: m}}
+          - {text: "Ich zeige meiner Mutter ___ Garten. (der)", answers: ["den"], dims: {verb: zeigen, gender: m}}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Im Kaufhaus", context: "Viernes · 19:15 · la tienda cierra en cuarenta y cinco minutos; Paul mira parrillas eléctricas"}
+    exercises:
+      - id: a2u2t2-2-ord-gefallen
+        type: order
+        tag: a2.verb.dativ
+        prompt: "Preguntale a Mia si le gusta la lámpara."
+        chunks: ["die Lampe", "dir", "gefällt"]
+        answers: [["gefällt", "dir", "die Lampe"]]
+        dims: {verb: gefallen, person: du}
+        reviewed: true
+      - id: a2u2t2-2-se-mich
+        type: spot-error
+        tag: a2.pron.dativ
+        prompt: "Paul no puede con la caja. Tiene un error."
+        tokens: ["Kannst", "du", "mich", "bitte", "helfen?"]
+        wrong: 2
+        corrections: ["mir"]
+        rule: "Ese pronombre es Akkusativ, y *helfen* pide otro caso."
+        dims: {person: ich, verb: helfen}
+        reviewed: true
+      - id: a2u2t2-2-ord-schenken
+        type: order
+        tag: a2.verb.dativ
+        prompt: "Contá qué le regalan a Lea: una planta. Empezá por *wir*."
+        chunks: ["eine Pflanze", "schenken", "Lea", "wir"]
+        answers: [["wir", "schenken", "Lea", "eine Pflanze"]]
+        dims: {verb: schenken}
+        reviewed: true
+      - id: a2u2t2-2-ch-stuehle
+        type: choice
+        tag: a2.verb.dativ
+        prompt: "A Paul le encantan unas sillas con forma de mano."
+        options:
+          - {text: "Die Stühle gefallen mir!", correct: true}
+          - {text: "Die Stühle gefällt mir!", rule: "El sujeto es la cosa, y acá son varias."}
+          - {text: "Ich gefalle die Stühle!", rule: "Eso dice que vos les gustás a las sillas (y ni siquiera en el caso correcto)."}
+        dims: {verb: gefallen, person: ich}
+        reviewed: true
+      - id: a2u2t2-2-se-verkaeufer
+        type: spot-error
+        tag: a2.verb.dativ
+        prompt: "Mia cuenta lo que pasa. Tiene un error."
+        tokens: ["Paul", "dankt", "den", "Verkäufer."]
+        wrong: 2
+        corrections: ["dem"]
+        rule: "Esa forma, en singular, es Akkusativ, y *danken* pide otro caso."
+        dims: {verb: danken, gender: m}
+        reviewed: true
+      - id: a2u2t2-2-ord-zeigen
+        type: order
+        tag: a2.pron.dativ
+        prompt: "Pedile al vendedor, de usted, que les muestre las tazas."
+        chunks: ["die Tassen", "uns", "Sie", "bitte", "zeigen"]
+        answers: [["zeigen", "Sie", "uns", "bitte", "die Tassen"], ["bitte", "zeigen", "Sie", "uns", "die Tassen"]]
+        dims: {person: wir, verb: zeigen}
+        reviewed: true
+      - id: a2u2t2-2-se-ihn
+        type: spot-error
+        tag: a2.pron.dativ
+        prompt: "Jana piensa en Tom. Tiene un error."
+        tokens: ["Tom", "kocht", "gern.", "Ich", "schenke", "ihn", "ein", "Messer."]
+        wrong: 5
+        corrections: ["ihm"]
+        rule: "Ese pronombre es Akkusativ: acá Tom no es el regalo, es quien lo recibe."
+        dims: {person: er, verb: schenken}
+        reviewed: true
+      - id: a2u2t2-2-ord-gehoeren
+        type: order
+        tag: a2.verb.dativ
+        prompt: "Alguien se olvidó un paraguas. Preguntá de quién es. Empezá por *wem*."
+        chunks: ["der Regenschirm", "gehört", "wem"]
+        answers: [["wem", "gehört", "der Regenschirm"]]
+        dims: {verb: gehören}
+        reviewed: true
+      - id: a2u2t2-2-ch-euch
+        type: choice
+        tag: a2.pron.dativ
+        prompt: "El vendedor les habla a los tres con confianza: los ayuda con gusto."
+        options:
+          - {text: "Ich helfe euch gern!", correct: true}
+          - {text: "Ich helfe ihr gern!", rule: "Ese pronombre es 'a ella': parecido a 'ustedes', pero en otro caso."}
+          - {text: "Ich helfe ihnen gern!", rule: "Ese pronombre es 'a ellos', y el vendedor les habla a ustedes."}
+        dims: {person: ihr, verb: helfen}
+        reviewed: true
+      - id: a2u2t2-2-se-gefallt
+        type: spot-error
+        tag: a2.verb.dativ
+        prompt: "Mia mira unas flores de plástico. Tiene un error."
+        tokens: ["Die", "Blumen", "gefällt", "mir", "gar", "nicht."]
+        wrong: 2
+        corrections: ["gefallen"]
+        rule: "El sujeto es la cosa, y acá son varias."
+        dims: {verb: gefallen}
+        reviewed: true
+      - id: a2u2t2-2-ord-geht
+        type: order
+        tag: a2.pron.dativ
+        prompt: "El vendedor le pregunta a Paul cómo está, de usted."
+        chunks: ["es", "wie", "Ihnen", "geht"]
+        answers: [["wie", "geht", "es", "Ihnen"]]
+        dims: {person: Sie, verb: gehen}
+        reviewed: true
+      - id: a2u2t2-2-se-mutter
+        type: spot-error
+        tag: a2.verb.dativ
+        prompt: "Paul llama a casa desde la tienda. Tiene un error."
+        tokens: ["Mama,", "schmeckt", "Papa", "die", "Suppe?", "Und", "gefällt", "die", "Katze", "ihr", "Korb?"]
+        wrong: 7
+        corrections: ["der"]
+        rule: "La que siente el gusto es la gata: con *gefallen*, quien siente no va en Nominativ ni en Akkusativ."
+        dims: {verb: gefallen, gender: f}
+        reviewed: true
+      - id: a2u2t2-2-ord-antworten
+        type: order
+        tag: a2.pron.dativ
+        prompt: "Tom no contesta los mensajes de Jana. Contalo empezando por *er*; *ihr* es Jana."
+        chunks: ["nicht", "antwortet", "ihr", "er"]
+        answers: [["er", "antwortet", "ihr", "nicht"]]
+        dims: {person: sie, verb: antworten}
+        reviewed: true
+      - id: a2u2t2-2-se-dich
+        type: spot-error
+        tag: a2.pron.dativ
+        prompt: "Jana, en la caja. Tiene un error."
+        tokens: ["Paul,", "ich", "gebe", "dich", "das", "Geld", "morgen."]
+        wrong: 3
+        corrections: ["dir"]
+        rule: "Ese pronombre es Akkusativ: lo que Jana da es la plata, y Paul la recibe."
+        dims: {person: du, verb: geben}
+        reviewed: true
+      # Reserva
+      - id: a2u2t2-2-ord-gratulieren
+        type: order
+        tag: a2.verb.dativ
+        reserve: true
+        prompt: "Contá que felicitan a los amigos. Empezá por *wir*."
+        chunks: ["Freunden", "wir", "unseren", "gratulieren"]
+        answers: [["wir", "gratulieren", "unseren", "Freunden"]]
+        dims: {verb: gratulieren, gender: pl}
+        reviewed: true
+      - id: a2u2t2-2-se-sie
+        type: spot-error
+        tag: a2.pron.dativ
+        reserve: true
+        prompt: "Mia habla de Lea. Tiene un error."
+        tokens: ["Lea", "hat", "Geburtstag.", "Was", "schenken", "wir", "sie?"]
+        wrong: 6
+        corrections: ["ihr"]
+        rule: "Ese pronombre es Nominativ o Akkusativ: Lea no es el regalo, es quien lo recibe."
+        dims: {person: sie, verb: schenken}
+        reviewed: true
+      - id: a2u2t2-2-ord-schmecken
+        type: order
+        tag: a2.verb.dativ
+        reserve: true
+        prompt: "Preguntales a Tom y a Lea si les gusta la torta (el sabor)."
+        chunks: ["der Kuchen", "schmeckt", "euch"]
+        answers: [["schmeckt", "euch", "der Kuchen"]]
+        dims: {verb: schmecken, person: ihr}
+        reviewed: true
+      - id: a2u2t2-2-se-kind
+        type: spot-error
+        tag: a2.verb.dativ
+        reserve: true
+        prompt: "Mia ve una escena en la caja. Tiene un error."
+        tokens: ["Die", "Frau", "gibt", "das", "Kind", "einen", "Ballon."]
+        wrong: 3
+        corrections: ["dem"]
+        rule: "Así parece que regalan al chico: quien recibe no va en Akkusativ."
+        dims: {verb: geben, gender: n}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Danke!", context: "Domingo · 12:00 · Lea manda un mail de agradecimiento a todos; Tom agregó una posdata sin avisar"}
+    exercises:
+      - id: a2u2t2-3-read-mail
+        type: reading
+        title: "Unsere Party"
+        text: |
+          Liebe Freunde,
+          wir danken euch! Die Party hat uns sehr gefallen. Der Topf von Jana ist super, Tom hat mir heute schon Suppe gekocht. Mia, deine Pflanze gefällt uns auch. Paul, was ist das? Tom glaubt, es ist eine Lampe. Bitte erklär uns das! Herr Krause hat uns Brot und Salz geschenkt. Der blaue Schal gehört Frau Sommer, oder? Leo, kannst du ihr den Schal am Montag geben?
+          Eure Lea
+          PS: Der Kuchen hat dem Hund besser geschmeckt als mir. Tom
+        questions:
+          - tag: a2.verb.dativ
+            prompt: "Wem gehört der Schal?"
+            answers: ["Frau Sommer", "Der Schal gehört Frau Sommer", "Er gehört Frau Sommer", "Der blaue Schal gehört Frau Sommer"]
+            errors:
+              - {answer: "Zu Frau Sommer", rule: "Con este verbo la persona no lleva preposición: el caso alcanza."}
+            dims: {verb: gehören}
+          - tag: a2.pron.dativ
+            prompt: "Was hat Tom für Lea gemacht?"
+            options:
+              - {text: "Er hat ihr Suppe gekocht.", correct: true}
+              - {text: "Er hat sie Suppe gekocht.", rule: "Ese pronombre es Akkusativ: así parece que Lea terminó en la olla."}
+              - {text: "Er hat ihr einen Topf geschenkt.", rule: "La forma está bien, pero la olla la regaló otra persona: releé el mail."}
+            dims: {person: sie, verb: kochen}
+          - tag: a2.verb.dativ
+            prompt: "Was hat Herr Krause Tom und Lea geschenkt?"
+            answers: ["Brot und Salz", "Er hat ihnen Brot und Salz geschenkt", "Herr Krause hat ihnen Brot und Salz geschenkt", "Salz und Brot", "Er hat Tom und Lea Brot und Salz geschenkt"]
+            errors:
+              - {answer: "Er hat sie Brot und Salz geschenkt", rule: "Ese pronombre es Akkusativ: Tom y Lea no son el regalo, son quienes lo reciben."}
+            dims: {verb: schenken}
+          - tag: a2.verb.dativ
+            prompt: "Wem hat der Kuchen gut geschmeckt?"
+            options:
+              - {text: "Dem Hund.", correct: true}
+              - {text: "Den Hund.", rule: "Esa forma, en singular, es Akkusativ, y la pregunta es *Wem?*"}
+              - {text: "Dem Vermieter.", rule: "La forma está bien, pero Herr Krause no aparece en la posdata."}
+            dims: {verb: schmecken, gender: m}
+        reviewed: true
+      - id: a2u2t2-3-tr-gusta
+        type: translate
+        tag: a2.verb.dativ
+        from: es
+        source: "Me gusta tu casa. (*gefallen*, *Wohnung*)"
+        answers: ["Deine Wohnung gefällt mir.", "Mir gefällt deine Wohnung.", "Deine Wohnung gefällt mir gut.", "Mir gefällt deine Wohnung gut."]
+        dims: {verb: gefallen, person: ich}
+        errors:
+          - {answer: "Ich gefalle deine Wohnung.", rule: "Ahí el que gusta sos vos: el sujeto tiene que ser la casa, como en español."}
+          - {answer: "Deine Wohnung gefällt mich.", rule: "Ese pronombre es Akkusativ, y *gefallen* pide otro caso."}
+        reviewed: true
+      - id: a2u2t2-3-se-paul
+        type: spot-error
+        tag: a2.pron.dativ
+        prompt: "Paul contesta el mail. Tiene un error."
+        tokens: ["Hallo", "ihr", "zwei,", "ich", "erkläre", "ihr", "alles:", "Es", "ist", "ein", "Grill!"]
+        wrong: 5
+        corrections: ["euch"]
+        rule: "Ese pronombre, como objeto, es 'a ella': Paul les habla a dos."
+        dims: {person: ihr, verb: erklären}
+        reviewed: true
+      - id: a2u2t2-3-tr-give
+        type: translate
+        tag: a2.pron.dativ
+        from: en
+        source: "I gave him the key. (Perfekt)"
+        answers: ["Ich habe ihm den Schlüssel gegeben.", "Ich hab ihm den Schlüssel gegeben.", "Den Schlüssel habe ich ihm gegeben.", "Ihm habe ich den Schlüssel gegeben."]
+        dims: {person: er, verb: geben}
+        errors:
+          - {answer: "Ich habe ihn den Schlüssel gegeben.", rule: "Ese pronombre es Akkusativ, y ese lugar ya lo ocupa la llave."}
+          - {answer: "Ich habe zu ihm den Schlüssel gegeben.", rule: "Con este verbo la persona no lleva preposición: el caso alcanza."}
+          - {answer: "Ich habe ihm dem Schlüssel gegeben.", rule: "El pronombre está bien; la cosa que se da no va en Dativ."}
+        reviewed: true
+      - id: a2u2t2-3-se-sommer
+        type: spot-error
+        tag: a2.verb.dativ
+        prompt: "Frau Sommer escribe. Tiene un error."
+        tokens: ["Liebe", "Lea,", "der", "Schal", "gehört", "meine", "Schwester!"]
+        wrong: 5
+        corrections: ["meiner"]
+        rule: "Esa forma es Nominativ o Akkusativ, y *gehören* pide otro caso."
+        dims: {verb: gehören, gender: f}
+        reviewed: true
+      - id: a2u2t2-3-tr-ayudas
+        type: translate
+        tag: a2.verb.dativ
+        from: es
+        source: "¿Ayudás a tu hermano?"
+        answers: ["Hilfst du deinem Bruder?", "Hilfst du deinem Bruder gerade?"]
+        dims: {verb: helfen, gender: m}
+        errors:
+          - {answer: "Hilfst du deinen Bruder?", rule: "Esa forma, en singular, es Akkusativ, y *helfen* pide otro caso."}
+          - {answer: "Hilfst du zu deinem Bruder?", rule: "La *a* del español engaña: en alemán el caso alcanza, sin preposición."}
+        reviewed: true
+      - id: a2u2t2-3-se-mia
+        type: spot-error
+        tag: a2.pron.dativ
+        prompt: "Mia pregunta por el lunes. Tiene un error."
+        tokens: ["Leo,", "hast", "du", "Frau", "Sommer", "gesehen?", "Hast", "du", "sie", "den", "Schal", "gegeben?"]
+        wrong: 8
+        corrections: ["ihr"]
+        rule: "Ese pronombre es Akkusativ, y ese lugar ya lo ocupa la bufanda: Frau Sommer es quien la recibe."
+        dims: {person: sie, verb: geben}
+        reviewed: true
+      - id: a2u2t2-3-tr-thank
+        type: translate
+        tag: a2.pron.dativ
+        from: en
+        source: "I thank you. (to a friend, *danken*)"
+        answers: ["Ich danke dir."]
+        dims: {person: du, verb: danken}
+        errors:
+          - {answer: "Ich danke dich.", rule: "Ese pronombre es Akkusativ, y *danken* pide otro caso."}
+          - {answer: "Ich danke Ihnen.", rule: "El caso está bien, pero así le hablás de usted."}
+          - {answer: "Ich danke zu dir.", rule: "Con este verbo la persona no lleva preposición: el caso alcanza."}
+        reviewed: true
+      - id: a2u2t2-3-se-oma
+        type: spot-error
+        tag: a2.verb.dativ
+        prompt: "Oma Hilde también opina. Tiene un error."
+        tokens: ["Paul,", "dein", "Grill", "gefällt", "die", "Nachbarn", "nicht!"]
+        wrong: 4
+        corrections: ["den"]
+        rule: "Esa forma es Nominativ o Akkusativ, y con *gefallen* las personas van en otro caso."
+        dims: {verb: gefallen, gender: pl}
+        reviewed: true
+      # Reserva
+      - id: a2u2t2-3-se-tom
+        type: spot-error
+        tag: a2.pron.dativ
+        reserve: true
+        prompt: "Tom se defiende. Tiene un error."
+        tokens: ["Der", "Hund", "hatte", "Hunger.", "Ich", "habe", "er", "nur", "ein", "Stück", "gegeben."]
+        wrong: 6
+        corrections: ["ihm"]
+        rule: "Ese pronombre es Nominativ: el que da es Tom, y el perro recibe."
+        dims: {person: er, verb: geben}
+        reviewed: true
+      - id: a2u2t2-3-tr-duele
+        type: translate
+        tag: a2.pron.dativ
+        reserve: true
+        from: es
+        source: "¿Cómo les va? (a dos amigos)"
+        answers: ["Wie geht es euch?", "Wie geht's euch?", "Wie geht es euch beiden?"]
+        dims: {person: ihr, verb: gehen}
+        errors:
+          - {answer: "Wie geht es ihr?", rule: "Ese pronombre, en Dativ, es 'a ella'."}
+          - {answer: "Wie geht es Ihnen?", rule: "Así preguntás de usted, y son dos amigos."}
+          - {answer: "Wie geht ihr?", rule: "Eso pregunta de qué manera caminan."}
+        reviewed: true
+      - id: a2u2t2-3-tr-show
+        type: translate
+        tag: a2.verb.dativ
+        reserve: true
+        from: en
+        source: "Jana shows the children a picture."
+        answers: ["Jana zeigt den Kindern ein Bild.", "Jana zeigt den Kindern ein Foto.", "Den Kindern zeigt Jana ein Bild."]
+        dims: {verb: zeigen, gender: pl}
+        errors:
+          - {answer: "Jana zeigt die Kinder ein Bild.", rule: "Esa forma es Nominativ o Akkusativ: quienes miran la foto van en otro caso."}
+          - {answer: "Jana zeigt den Kinder ein Bild.", rule: "El artículo está bien; en Dativ, el plural del sustantivo también suma algo."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Omas Geburtstag", context: "Miércoles · 17:00 · Oma Hilde cumple 80 el sábado y ya avisó que no quiere nada, así que quiere algo"}
+    field: geschenke
+    exercises:
+      - id: a2u2t2-4-sit-idee
+        type: situation
+        scene: {title: "Die Idee", context: "17:05 · Paul propone una moto"}
+        prompt: "Completá con el pronombre: en los dos huecos se habla de Oma Hilde."
+        bubbles:
+          - {who: them, text: "Was schenken wir Oma?"}
+          - {who: me, text: "Wir können ___ einen Gutschein schenken."}
+          - {who: them, text: "Langweilig! Oma mag Motorräder."}
+          - {who: me, text: "Ein Motorrad gefällt ___ bestimmt, aber sie hat keinen Führerschein."}
+        gaps:
+          - tag: a2.pron.dativ
+            answers: ["ihr"]
+            dims: {person: sie, verb: schenken}
+            errors:
+              - {answer: "sie", rule: "Ese pronombre es Nominativ o Akkusativ: Oma no es el regalo, es quien lo recibe."}
+              - {answer: "ihm", rule: "El caso está bien, pero ese pronombre es del masculino y del neutro."}
+          - tag: a2.pron.dativ
+            answers: ["ihr"]
+            dims: {person: sie, verb: gefallen}
+            errors:
+              - {answer: "sie", rule: "Ese pronombre es Nominativ o Akkusativ, y *gefallen* pide otro caso."}
+              - {answer: "ihnen", rule: "Ese pronombre es 'a ellos': Oma es una sola."}
+        reviewed: true
+      - id: a2u2t2-4-tf-pron
+        type: transform
+        tag: a2.pron.dativ
+        source: "Ich helfe dem Mann."
+        instruction: "Ersetze *dem Mann* durch ein Pronomen."
+        answers: ["Ich helfe ihm."]
+        dims: {person: er, verb: helfen}
+        errors:
+          - {answer: "Ich helfe ihn.", rule: "Ese pronombre es Akkusativ, y *helfen* pide otro caso."}
+          - {answer: "Ich helfe ihr.", rule: "El caso está bien, pero ese pronombre es del femenino."}
+        reviewed: true
+      - id: a2u2t2-4-tf-plural
+        type: transform
+        tag: a2.verb.dativ
+        source: "Das Bild gefällt mir."
+        instruction: "Setze *Bild* in den Plural."
+        answers: ["Die Bilder gefallen mir."]
+        dims: {verb: gefallen}
+        errors:
+          - {answer: "Die Bilder gefällt mir.", rule: "El sujeto es la cosa, y ahora son varias."}
+          - {answer: "Die Bilder gefalle mir.", rule: "Esa forma es la de *ich*, y el sujeto son los cuadros."}
+        reviewed: true
+      - id: a2u2t2-4-sit-laden
+        type: situation
+        scene: {title: "Im Blumenladen", context: "Viernes · 16:00 · la florista tiene paciencia y tijeras"}
+        prompt: "Completá con el pronombre: primero la florista a vos, de usted; después vos."
+        bubbles:
+          - {who: them, text: "Guten Tag! Kann ich ___ helfen?"}
+          - {who: me, text: "Ja, ich suche Blumen für meine Oma."}
+          - {who: them, text: "Rosen sind immer schön. Möchten Sie die roten sehen?"}
+          - {who: me, text: "Gern! Zeigen Sie ___ bitte auch die gelben."}
+        gaps:
+          - tag: a2.pron.dativ
+            answers: ["Ihnen"]
+            dims: {person: Sie, verb: helfen}
+            errors:
+              - {answer: "Sie", rule: "Ese pronombre es Nominativ o Akkusativ, y *helfen* pide otro caso."}
+              - {answer: "dir", rule: "El caso está bien, pero la florista te trata de usted."}
+          - tag: a2.pron.dativ
+            answers: ["mir"]
+            dims: {person: ich, verb: zeigen}
+            errors:
+              - {answer: "mich", rule: "Ese pronombre es Akkusativ: vos no sos lo que se muestra, sos quien mira."}
+              - {answer: "ich", rule: "Ese pronombre es Nominativ: la que muestra es la florista."}
+        reviewed: true
+      - id: a2u2t2-4-tf-schenken
+        type: transform
+        tag: a2.verb.dativ
+        source: "Der Ring ist für meine Mutter."
+        instruction: "Schreib neu: *Ich schenke …*"
+        answers: ["Ich schenke meiner Mutter den Ring.", "Ich schenke den Ring meiner Mutter."]
+        dims: {verb: schenken, gender: f}
+        errors:
+          - {answer: "Ich schenke meine Mutter den Ring.", rule: "Así parece que regalás a tu mamá: quien recibe no va en Akkusativ."}
+          - {answer: "Ich schenke meiner Mutter der Ring.", rule: "La persona está bien; el anillo ya no es el sujeto."}
+        reviewed: true
+      - id: a2u2t2-4-gap-gehoert
+        type: gap
+        tag: a2.verb.dativ
+        context: "Paul encontró una llave en la torta. (Verb: *gehören*)"
+        text: "Wem ___ dieser Schlüssel?"
+        answers: ["gehört"]
+        dims: {verb: gehören}
+        errors:
+          - {answer: "gehören", rule: "El sujeto es la llave, y es una sola."}
+          - {answer: "gehörst", rule: "Esa forma es la de *du*: el sujeto es la llave, no la persona."}
+        reviewed: true
+      - id: a2u2t2-4-sit-party
+        type: situation
+        scene: {title: "Achtzig!", context: "Sábado · 15:00 · ochenta velas; el detector de humo participa"}
+        prompt: "Completá con el artículo definido y con el pronombre (Oma y Opa)."
+        bubbles:
+          - {who: them, text: "Schmeckt ___ Kindern der Kuchen?"}
+          - {who: me, text: "Ja, sehr! Oma, das ist für dich und Opa."}
+          - {who: them, text: "Zwei Karten für ein Konzert! Vielen Dank!"}
+          - {who: me, text: "Mia, schau! Das Geschenk gefällt ___."}
+        gaps:
+          - tag: a2.verb.dativ
+            answers: ["den"]
+            dims: {verb: schmecken, gender: pl}
+            errors:
+              - {answer: "die", rule: "Esa forma es Nominativ o Akkusativ, y con *schmecken* las personas van en otro caso."}
+              - {answer: "dem", rule: "El caso está bien, pero esa forma es del singular: *Kindern* es plural."}
+          - tag: a2.pron.dativ
+            answers: ["ihnen"]
+            dims: {person: sie, verb: gefallen}
+            errors:
+              - {answer: "sie", rule: "Ese pronombre es Nominativ o Akkusativ, y *gefallen* pide otro caso."}
+              - {answer: "ihr", rule: "El caso está bien, pero ese pronombre es 'a ella', y son dos."}
+              - {answer: "euch", rule: "Ese pronombre es 'a ustedes', y le hablás a Mia de Oma y Opa."}
+        reviewed: true
+      - id: a2u2t2-4-tf-danken
+        type: transform
+        tag: a2.verb.dativ
+        source: "Oma sagt: Danke, liebe Gäste!"
+        instruction: "Schreib neu: *Oma dankt …* (mit Artikel)"
+        answers: ["Oma dankt den Gästen.", "Oma dankt den lieben Gästen."]
+        dims: {verb: danken, gender: pl}
+        errors:
+          - {answer: "Oma dankt die Gäste.", rule: "Esa forma es Nominativ o Akkusativ, y *danken* pide otro caso."}
+          - {answer: "Oma dankt den Gäste.", rule: "El artículo está bien; en Dativ, el plural del sustantivo también suma algo."}
+        reviewed: true
+      - id: a2u2t2-4-tf-du
+        type: transform
+        tag: a2.pron.dativ
+        source: "Kannst du mir helfen?"
+        instruction: "Ersetze *mir* durch das Pronomen für *Tom und Lea*."
+        answers: ["Kannst du ihnen helfen?"]
+        dims: {person: sie, verb: helfen}
+        errors:
+          - {answer: "Kannst du sie helfen?", rule: "Ese pronombre es Nominativ o Akkusativ, y *helfen* pide otro caso."}
+          - {answer: "Kannst du euch helfen?", rule: "El caso puede estar bien, pero ese pronombre es 'a ustedes', y se habla de otros dos."}
+        reviewed: true
+      - id: a2u2t2-4-gap-freund
+        type: gap
+        tag: a2.verb.dativ
+        context: "Mia cuenta para quién es la carta que escribe. Completá con *ihr-*."
+        text: "Mia antwortet ___ Freund in Spanien."
+        answers: ["ihrem"]
+        dims: {verb: antworten, gender: m}
+        errors:
+          - {answer: "ihren", rule: "Esa forma, en singular, es Akkusativ, y *antworten* pide otro caso."}
+          - {answer: "ihr", rule: "Esa forma es Nominativ: la que contesta es Mia."}
+        reviewed: true
+      - id: a2u2t2-4-gap-uns
+        type: gap
+        tag: a2.pron.dativ
+        context: "Jana y vos esperan el café hace media hora. Le hablás al mozo."
+        text: "Entschuldigung, wir haben Durst! Können Sie ___ bitte zwei Kaffee bringen?"
+        answers: ["uns"]
+        dims: {person: wir, verb: bringen}
+        errors:
+          - {answer: "wir", rule: "Ese pronombre es Nominativ: el que trae es el mozo."}
+          - {answer: "unser", rule: "Eso es el posesivo: acá hace falta un pronombre personal."}
+          - {answer: "mir", rule: "El caso está bien, pero con sed están los dos."}
+        reviewed: true
+      # Reserva
+      - id: a2u2t2-4-sit-danach
+        type: situation
+        reserve: true
+        scene: {title: "Nach der Feier", context: "19:00 · quedan platos, globos y un tío dormido"}
+        prompt: "Completá con el pronombre: primero Oma a vos; después vos sobre el tío."
+        bubbles:
+          - {who: them, text: "Leo, du bist ein Schatz. Ich danke ___!"}
+          - {who: me, text: "Gern, Oma! War es schön?"}
+          - {who: them, text: "Sehr. Aber was ist mit Onkel Bernd?"}
+          - {who: me, text: "Er schläft. Ich gebe ___ eine Decke."}
+        gaps:
+          - tag: a2.pron.dativ
+            answers: ["dir"]
+            dims: {person: du, verb: danken}
+            errors:
+              - {answer: "dich", rule: "Ese pronombre es Akkusativ, y *danken* pide otro caso."}
+              - {answer: "euch", rule: "El caso está bien, pero Oma te habla solo a vos."}
+          - tag: a2.pron.dativ
+            answers: ["ihm"]
+            dims: {person: er, verb: geben}
+            errors:
+              - {answer: "ihn", rule: "Ese pronombre es Akkusativ, y ese lugar ya lo ocupa la manta."}
+              - {answer: "ihr", rule: "El caso está bien, pero ese pronombre es del femenino."}
+        reviewed: true
+      - id: a2u2t2-4-tf-gehoeren
+        type: transform
+        tag: a2.verb.dativ
+        reserve: true
+        source: "Das ist das Fahrrad von meinem Vater."
+        instruction: "Schreib neu mit *gehören*: *Das Fahrrad …*"
+        answers: ["Das Fahrrad gehört meinem Vater."]
+        dims: {verb: gehören, gender: m}
+        errors:
+          - {answer: "Das Fahrrad gehört meinen Vater.", rule: "Esa forma, en singular, es Akkusativ, y *gehören* pide otro caso."}
+          - {answer: "Das Fahrrad gehört von meinem Vater.", rule: "Con este verbo la persona no lleva preposición: el caso alcanza."}
+        reviewed: true
+      - id: a2u2t2-4-gap-schmecken
+        type: gap
+        tag: a2.verb.dativ
+        reserve: true
+        context: "Paul cocinó papas para todos y quiere saber. (Verb: *schmecken*)"
+        text: "Und? ___ euch die Kartoffeln?"
+        answers: ["Schmecken"]
+        dims: {verb: schmecken}
+        errors:
+          - {answer: "Schmeckt", rule: "El sujeto son las papas, y son varias; *euch* no es el sujeto."}
+          - {answer: "Schmeckst", rule: "Esa forma es la de *du*: el sujeto es la comida."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Dankeskarten", context: "Domingo · 17:00 · Oma Hilde compró veinte tarjetas y te mira"}
+    exercises:
+      - id: a2u2t2-5-wg-danke
+        type: writing-guided
+        topic: a2.u2.t2
+        prompt: "Cumpliste años y recibiste tres regalos. Escribí una tarjeta de agradecimiento para todos."
+        constraints:
+          - "Entre 40 y 60 palabras."
+          - "Usá *danken*, *gefallen* y *schenken*."
+        tips:
+          - "Para agradecer: *Ich danke euch für …* + Akkusativ."
+          - "Si gustan varias cosas, *gefallen* va en plural."
+        checklist:
+          - "Con *danken* y *gefallen*, la persona está en Dativ."
+          - "En cada regalo, la persona está en Dativ y la cosa en Akkusativ."
+          - "Cada uno sabe que su regalo me gustó (o lo cree)."
+        model: "Liebe Freunde, ich danke euch für den schönen Abend! Jana, du hast mir ein Kochbuch geschenkt, es gefällt mir sehr. Paul, die Socken gefallen mir auch. Mia, dein Kuchen hat allen Gästen geschmeckt. Kommt bald wieder! Ich koche euch dann etwas Neues. Euer Leo"
+        reviewed: true
+      - id: a2u2t2-5-wg-geschenk
+        type: writing-guided
+        topic: a2.u2.t2
+        prompt: "Un amigo cumple 30 y hay que elegir un regalo entre todos. Escribile al grupo con dos ideas y tu voto."
+        constraints:
+          - "Al menos cuatro pronombres en Dativ."
+          - "Explicá por qué con *denn*."
+        tips:
+          - "Para proponer: *Wir können ihm … schenken.*"
+          - "Para opinar: *Die Idee gefällt mir, denn …*"
+        checklist:
+          - "Revisé si cada pronombre es quien recibe o lo que se da."
+          - "Después de *denn*, el verbo va segundo."
+          - "El grupo puede contestar con un sí o un no."
+        model: "Hallo zusammen! Max wird dreißig. Was schenken wir ihm? Ich habe zwei Ideen: Wir können ihm einen Kochkurs schenken, denn er kocht gern. Oder wir geben ihm einen Gutschein für ein Konzert. Der Kurs gefällt mir besser. Was gefällt euch? Schreibt mir bitte bis Freitag! Euer Leo"
+        reviewed: true
+      - id: a2u2t2-5-wf-menschen
+        type: writing-free
+        topic: a2.u2.t2
+        prompt: "Escribí sobre alguien importante para vos: en qué te ayudó, qué le regalaste, qué le gusta y qué le agradecés."
+        tips:
+          - "Variá los verbos: *helfen, schenken, zeigen, gefallen, danken, gehören*."
+          - "No repitas el nombre: usá *er/ihm* o *sie/ihr*."
+        checklist:
+          - "Usé al menos cuatro verbos distintos con Dativ."
+          - "El pronombre coincide con la persona de la que hablo."
+          - "Esa persona sonreiría al leerlo."
+        model: "Meine Tante Rosa hat mir immer geholfen. Als Kind hat sie mir das Kochen gezeigt. Ihr gefallen alte Filme und laute Musik. Zum Geburtstag habe ich ihr eine Lampe geschenkt, aber die Lampe gehört jetzt ihrer Katze. Ich rufe sie jeden Sonntag an und erzähle ihr alles. Ich danke ihr für die Geduld und für die Suppe."
+        reviewed: true

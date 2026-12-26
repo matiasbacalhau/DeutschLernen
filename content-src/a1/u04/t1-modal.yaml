@@ -1,0 +1,758 @@
+# Unidad 4, tema 1: verbos modales (forma y marco del infinitivo al final).
+# Personajes: Paul (tiene un resfrío y dictó su testamento), Leo (vos, lo acompañás), Jana, Mia, Frau Doktor Brandt (la médica)
+# y Herr Nowak (el recepcionista, que lleva la agenda con mano de hierro).
+# Política de respuestas:
+# - Se enseñan können, müssen, dürfen y wollen; *möchte-* se acepta donde diría lo mismo, y *sollen* no se pide.
+# - El modal se nombra en infinitivo (contexto o consigna) porque *können*, *dürfen* y *müssen* suelen caber en el mismo hueco.
+# - a1.modal evalúa la forma; a1.modal.klammer, que el otro verbo vaya en infinitivo y al final.
+# - *nicht müssen* es 'no hace falta' y *nicht dürfen* es 'está prohibido': el contexto decide y las reglas lo dicen.
+# - Las reglas de error dicen de quién es la forma escrita o qué pieza está fuera de lugar; nunca la forma que va.
+topic: a1.u4.t1
+tags: [a1.modal, a1.modal.klammer]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Un verbo modal dice si algo se puede, se debe o se quiere: *können* (poder, saber hacer), *müssen* (tener que), *dürfen* (tener permiso), *wollen* (querer)."
+    - "La forma: *ich* y *er/sie/es* son iguales y no llevan terminación. *Ich muss, er muss.* Nada de *-e* ni de *-t*."
+    - "Casi todos cambian la vocal en singular y la recuperan en plural: *ich kann, wir können*; *ich will, wir wollen*."
+    - "El orden: el modal va donde iría el verbo, y el otro verbo se va al final, en infinitivo. *Ich **muss** heute im Bett **bleiben**.*"
+    - "Cuidado con el *no*: *Du musst nicht kommen* es 'no hace falta que vengas'. Para prohibir está *dürfen*: *Du darfst nicht kommen*."
+  table:
+    head: ["Persona", "können", "müssen", "dürfen", "wollen"]
+    rows:
+      - ["ich", "k*a*nn", "m*u*ss", "d*a*rf", "w*i*ll"]
+      - ["du", "k*a*nnst", "m*u*sst", "d*a*rfst", "w*i*llst"]
+      - ["er · sie · es", "k*a*nn", "m*u*ss", "d*a*rf", "w*i*ll"]
+      - ["wir", "können", "müssen", "dürfen", "wollen"]
+      - ["ihr", "könnt", "müsst", "dürft", "wollt"]
+      - ["sie · Sie", "können", "müssen", "dürfen", "wollen"]
+  more:
+    - "Es el mismo invento del inglés: *he can*, *he must*, *he will* no llevan la *-s* de *he works*. El alemán tampoco pone la *-t*: *er kann*, *er muss*, *er will*. Son literalmente los mismos verbos."
+    - "Falso amigo de manual: *ich will* no es *I will*. Es *I want*. *Ich will schlafen* quiere decir 'quiero dormir', no 'voy a dormir'."
+    - "El marco: el modal y el infinitivo abrazan todo lo demás. *Ich muss **heute um neun mit Paul zum Arzt** gehen.* Los alemanes lo llaman *Satzklammer*, el paréntesis de la oración. Hay que escuchar hasta el final para saber qué tenés que hacer."
+    - "El infinitivo va solo, sin nada que lo una. En español decís *tengo **que** ir* y en inglés *I want **to** go*. En alemán no va ni *zu* ni nada: *Ich muss gehen*, *Ich will gehen*."
+    - "*können* cubre dos verbos del español: poder (*Ich kann heute nicht*) y saber hacer algo (*Ich kann schwimmen*). Hasta con idiomas y sin segundo verbo: *Ich kann Deutsch*."
+    - "Para pedir, *ich will* suena a nene de cuatro años. En la panadería o en el consultorio se usa *ich möchte*: *Ich möchte einen Termin, bitte.*"
+    - "En una pregunta de sí o no, el modal pasa al primer lugar y el infinitivo se queda al final: *Kann ich morgen kommen?*"
+    - "Los carteles usan *man* ('se', la gente en general) con la forma de *er*: *Hier darf man nicht rauchen*."
+
+steps:
+  # ───────────────────────────── Escalón 1 ─────────────────────────────
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Paul ist krank", context: "Lunes · 8:05 · Paul tiene 37,2 y le está dejando la bicicleta a Mia en herencia"}
+    exercises:
+      - id: u4t1-1-det-form
+        type: detective
+        tag: a1.modal
+        sentences:
+          - {de: "Ich kann nicht aufstehen!", highlight: "kann"}
+          - {de: "Paul kann heute nicht arbeiten.", highlight: "kann"}
+          - {de: "Ich muss jetzt schlafen.", highlight: "muss"}
+          - {de: "Er muss viel Tee trinken.", highlight: "muss"}
+          - {de: "Wir müssen leise sein.", highlight: "müssen"}
+          - {de: "Könnt ihr mir helfen?", highlight: "Könnt"}
+        rules:
+          - {text: "*ich* y *er* tienen la misma forma, sin terminación, y la vocal del singular es distinta de la del plural.", correct: true}
+          - {text: "Cada persona tiene una forma distinta, con las terminaciones de siempre."}
+          - {text: "La vocal cambia solo con *du* y *er*, como en *fahren*."}
+          - {text: "El verbo no cambia nunca: es igual con todas las personas."}
+        apply:
+          - {text: "Mia ___ sehr gut kochen. (können)", answers: ["kann"], dims: {person: er, verb: können}}
+          - {text: "Ich ___ zur Apotheke gehen. (müssen)", answers: ["muss"], dims: {person: ich, verb: müssen}}
+          - {text: "Tom und Lea ___ heute nicht kommen. (können)", answers: ["können"], dims: {person: sie, verb: können}}
+        curiosities: ["Los alemanes tienen una palabra para esto: *Männergrippe*, 'gripe de hombre'. Es un resfrío común con efectos especiales."]
+        reviewed: true
+
+      - id: u4t1-1-ch-will
+        type: choice
+        tag: a1.modal
+        prompt: "Jana pregunta qué quiere Paul. Quiere sopa, y la quiere ya."
+        options:
+          - {text: "Er will eine Suppe essen.", correct: true}
+          - {text: "Er willt eine Suppe essen.", rule: "Los modales no llevan terminación con *er/sie/es*."}
+          - {text: "Er wollen eine Suppe essen.", rule: "Esa forma es la del plural: Paul es uno solo, aunque se queje por tres."}
+        dims: {person: er, verb: wollen}
+        reviewed: true
+
+      - id: u4t1-1-det-klammer
+        type: detective
+        tag: a1.modal.klammer
+        sentences:
+          - {de: "Paul muss heute zum Arzt gehen.", highlight: "gehen"}
+          - {de: "Heute kann er keinen Kaffee trinken.", highlight: "trinken"}
+          - {de: "Er will den ganzen Tag im Bett bleiben.", highlight: "bleiben"}
+          - {de: "Kannst du bitte die Praxis finden?", highlight: "finden"}
+          - {de: "Hier darf man nicht rauchen.", highlight: "rauchen"}
+        rules:
+          - {text: "Con un modal, el otro verbo va al final de la oración y en infinitivo.", correct: true}
+          - {text: "Con un modal, el otro verbo va pegado atrás, como en español."}
+          - {text: "Con un modal, los dos verbos se conjugan."}
+          - {text: "El otro verbo va al final solo en las preguntas."}
+        apply:
+          - {text: "Ordená, empezando por *wir*: *müssen · einen Tee · wir · kochen*", answers: ["Wir müssen einen Tee kochen."], dims: {verb: müssen}}
+          - {text: "Ordená, empezando por *Paul*: *heute · schlafen · Paul · will*", answers: ["Paul will heute schlafen."], dims: {verb: wollen}}
+        reviewed: true
+
+      - id: u4t1-1-ch-termin
+        type: choice
+        tag: a1.modal.klammer
+        prompt: "Llamás al consultorio. Decí que Paul tiene que ir a la médica hoy."
+        options:
+          - {text: "Paul muss heute zur Ärztin gehen.", correct: true}
+          - {text: "Paul muss gehen heute zur Ärztin.", rule: "El infinitivo no va pegado al modal: cierra la oración."}
+          - {text: "Paul muss heute zur Ärztin geht.", rule: "Se conjuga un solo verbo, el modal: el otro queda en infinitivo."}
+        dims: {verb: müssen}
+        reviewed: true
+
+      - id: u4t1-1-ch-nicht
+        type: choice
+        tag: a1.modal
+        prompt: "Mia ofrece quedarse a cuidarlo, pero no hace falta: es un resfrío. ¿Qué le decís?"
+        options:
+          - {text: "Du musst nicht bleiben.", correct: true}
+          - {text: "Du darfst nicht bleiben.", rule: "Eso es una prohibición: la estás echando. Acá solo no hace falta."}
+          - {text: "Du kannst nicht bleiben.", rule: "Eso dice que le es imposible quedarse. Acá solo no hace falta."}
+        dims: {person: du, verb: müssen}
+        reviewed: true
+
+      # Reserva
+      - id: u4t1-1-det-duerfen
+        type: detective
+        tag: a1.modal
+        reserve: true
+        sentences:
+          - {de: "Hier darf man parken.", highlight: "darf"}
+          - {de: "Du darfst keinen Kaffee trinken.", highlight: "darfst"}
+          - {de: "Dürfen wir hereinkommen?", highlight: "Dürfen"}
+          - {de: "Ich kann gut schwimmen.", highlight: "kann"}
+          - {de: "Kannst du Klavier spielen?", highlight: "Kannst"}
+        rules:
+          - {text: "*dürfen* habla de permiso; *können*, de capacidad.", correct: true}
+          - {text: "*dürfen* es para personas y *können* para cosas."}
+          - {text: "*dürfen* es la forma negativa de *können*."}
+        apply:
+          - {text: "___ ich hier rauchen? (dürfen)", answers: ["Darf"], dims: {person: ich, verb: dürfen}}
+          - {text: "Jana ___ vier Sprachen sprechen. (können)", answers: ["kann"], dims: {person: er, verb: können}}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 2 ─────────────────────────────
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Im Wartezimmer", context: "Lunes · 9:40 · once personas, una planta de plástico y una revista de 2014"}
+    exercises:
+      - id: u4t1-2-ord-warten
+        type: order
+        tag: a1.modal.klammer
+        prompt: "Contale a Jana lo que pasa: tienen que esperar una hora. Empezá por *wir*."
+        chunks: ["warten", "eine Stunde", "wir", "müssen"]
+        answers: [["wir", "müssen", "eine Stunde", "warten"]]
+        dims: {verb: müssen}
+        reviewed: true
+
+      - id: u4t1-2-se-kannt
+        type: spot-error
+        tag: a1.modal
+        prompt: "Paul, con voz de ultratumba. Tiene un error."
+        tokens: ["Leo,", "mein", "Hals", "tut", "weh.", "Ich", "kanne", "nicht", "sprechen."]
+        wrong: 6
+        corrections: ["kann"]
+        rule: "Los modales no llevan terminación con *ich*."
+        dims: {person: ich, verb: können}
+        reviewed: true
+
+      - id: u4t1-2-ch-karte
+        type: choice
+        tag: a1.modal.klammer
+        prompt: "Herr Nowak pide la credencial del seguro. ¿Qué frase está bien armada?"
+        options:
+          - {text: "Kann ich bitte Ihre Karte sehen?", correct: true}
+          - {text: "Kann ich sehen bitte Ihre Karte?", rule: "El infinitivo no va pegado al sujeto: cierra la oración."}
+          - {text: "Kann ich bitte Ihre Karte zu sehen?", rule: "Con un modal el infinitivo va solo, sin esa palabra adelante."}
+        dims: {verb: können}
+        reviewed: true
+
+      - id: u4t1-2-se-klammer
+        type: spot-error
+        tag: a1.modal.klammer
+        prompt: "La señora de al lado cuenta su caso. Tiene un error."
+        tokens: ["Ich", "muss", "jeden", "Tag", "drei", "Tabletten", "nehme."]
+        wrong: 6
+        corrections: ["nehmen"]
+        rule: "Se conjuga un solo verbo, el modal: el del final no se conjuga."
+        dims: {verb: müssen}
+        reviewed: true
+
+      - id: u4t1-2-ord-rauchen
+        type: order
+        tag: a1.modal.klammer
+        prompt: "Leé el cartel de la puerta: acá no se puede fumar. Empezá por *hier*."
+        chunks: ["man", "nicht", "darf", "rauchen", "hier"]
+        answers: [["hier", "darf", "man", "nicht", "rauchen"]]
+        dims: {verb: dürfen}
+        reviewed: true
+
+      - id: u4t1-2-se-muesst
+        type: spot-error
+        tag: a1.modal
+        prompt: "Herr Nowak, sin levantar la vista. Tiene un error."
+        tokens: ["Sie", "muss", "noch", "ein", "bisschen", "warten,", "Herr", "Adler."]
+        wrong: 1
+        corrections: ["müssen"]
+        rule: "Con *Sie* de usted, el verbo va en la forma del plural."
+        dims: {person: Sie, verb: müssen}
+        reviewed: true
+
+      - id: u4t1-2-ord-wollen
+        type: order
+        tag: a1.modal.klammer
+        prompt: "Hay un nene al lado. Preguntale si quiere leer la revista."
+        chunks: ["lesen", "willst", "die Zeitschrift", "du"]
+        answers: [["willst", "du", "die Zeitschrift", "lesen"]]
+        dims: {verb: wollen}
+        reviewed: true
+
+      - id: u4t1-2-ch-ihr
+        type: choice
+        tag: a1.modal
+        prompt: "Jana llama. Quiere saber si vos y Paul pueden hablar ahora."
+        options:
+          - {text: "Könnt ihr jetzt sprechen?", correct: true}
+          - {text: "Kannt ihr jetzt sprechen?", rule: "La terminación está bien, pero la vocal del singular no pasa al plural."}
+          - {text: "Können ihr jetzt sprechen?", rule: "Esa forma es la de *wir* y *sie*; con *ihr* la terminación es otra."}
+        dims: {person: ihr, verb: können}
+        reviewed: true
+
+      - id: u4t1-2-se-will
+        type: spot-error
+        tag: a1.modal
+        prompt: "Paul quiere irse. Tiene un error."
+        tokens: ["Ich", "wolle", "nach", "Hause", "gehen!"]
+        wrong: 1
+        corrections: ["will", "möchte", "muss"]
+        rule: "*wollen* cambia la vocal en singular, y con *ich* no lleva terminación."
+        dims: {person: ich, verb: wollen}
+        reviewed: true
+
+      - id: u4t1-2-ord-heute
+        type: order
+        tag: a1.modal.klammer
+        prompt: "Escribile al jefe de Paul: hoy él no puede trabajar. Empezá por *heute*."
+        chunks: ["Paul", "nicht", "kann", "arbeiten", "heute"]
+        answers: [["heute", "kann", "Paul", "nicht", "arbeiten"]]
+        dims: {verb: können}
+        reviewed: true
+
+      - id: u4t1-2-se-zu
+        type: spot-error
+        tag: a1.modal.klammer
+        prompt: "Un señor con la pierna enyesada. Tiene un error."
+        tokens: ["Ich", "darf", "vier", "Wochen", "nicht", "zu tanzen."]
+        wrong: 5
+        corrections: ["tanzen"]
+        rule: "Con un modal el infinitivo va solo, sin nada adelante."
+        dims: {verb: dürfen}
+        curiosities: ["*Hals- und Beinbruch!* ('que te quiebres el cuello y la pierna') es como se desea suerte en alemán. En esta sala, mejor no."]
+        reviewed: true
+
+      - id: u4t1-2-ord-fenster
+        type: order
+        tag: a1.modal.klammer
+        prompt: "Pedí permiso para abrir la ventana."
+        chunks: ["ich", "öffnen", "darf", "das Fenster"]
+        answers: [["darf", "ich", "das Fenster", "öffnen"]]
+        dims: {verb: dürfen}
+        reviewed: true
+
+      - id: u4t1-2-se-du
+        type: spot-error
+        tag: a1.modal
+        prompt: "Mia, por mensaje. Tiene un error."
+        tokens: ["Paul,", "du", "muss", "viel", "Wasser", "trinken!"]
+        wrong: 2
+        corrections: ["musst"]
+        rule: "Esa forma es la de *ich* y *er/sie/es*: *du* sí lleva terminación."
+        dims: {person: du, verb: müssen}
+        reviewed: true
+
+      - id: u4t1-2-ch-darf
+        type: choice
+        tag: a1.modal
+        prompt: "Paul saca un café de la máquina. El cartel dice: prohibido tomar café en la sala. ¿Qué le decís?"
+        options:
+          - {text: "Du darfst hier keinen Kaffee trinken.", correct: true}
+          - {text: "Du musst hier keinen Kaffee trinken.", rule: "Eso dice que no hace falta, y el cartel lo prohíbe."}
+          - {text: "Du dürfst hier keinen Kaffee trinken.", rule: "La terminación está bien, pero la vocal del plural no va en singular."}
+        dims: {person: du, verb: dürfen}
+        reviewed: true
+
+      # Reserva
+      - id: u4t1-2-ord-apotheke
+        type: order
+        tag: a1.modal.klammer
+        reserve: true
+        prompt: "Preguntale a Herr Nowak si pueden ir a la farmacia ahora."
+        chunks: ["zur Apotheke", "können", "jetzt", "gehen", "wir"]
+        answers: [["können", "wir", "jetzt", "zur Apotheke", "gehen"]]
+        dims: {verb: können}
+        reviewed: true
+
+      - id: u4t1-2-ord-schlafen
+        type: order
+        tag: a1.modal.klammer
+        reserve: true
+        prompt: "El nene se aburrió. Contá qué quiere, empezando por *das Kind*."
+        chunks: ["schlafen", "das Kind", "nicht", "will"]
+        answers: [["das Kind", "will", "nicht", "schlafen"]]
+        dims: {verb: wollen}
+        reviewed: true
+
+      - id: u4t1-2-se-koennt
+        type: spot-error
+        tag: a1.modal
+        reserve: true
+        prompt: "Herr Nowak, a ustedes dos y con confianza repentina. Tiene un error."
+        tokens: ["Jungs,", "ihr", "können", "jetzt", "kommen."]
+        wrong: 2
+        corrections: ["könnt", "dürft", "müsst"]
+        rule: "Esa forma es la de *wir* y *sie*; con *ihr* la terminación es otra."
+        dims: {person: ihr, verb: können}
+        reviewed: true
+
+      - id: u4t1-2-se-inf
+        type: spot-error
+        tag: a1.modal.klammer
+        reserve: true
+        prompt: "La señora de al lado, otra vez. Tiene un error."
+        tokens: ["Mein", "Mann", "will", "nie", "zum", "Arzt", "geht."]
+        wrong: 6
+        corrections: ["gehen"]
+        rule: "Se conjuga un solo verbo, el modal: el del final no se conjuga."
+        dims: {verb: wollen}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 3 ─────────────────────────────
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Die Diagnose", context: "Lunes · 11:10 · Frau Doktor Brandt escribe, Paul contiene la respiración"}
+    exercises:
+      - id: u4t1-3-read-regeln
+        type: reading
+        title: "Für Paul Adler: Ihr Plan für die Woche"
+        text: |
+          Lieber Herr Adler,
+          Sie haben eine Erkältung. Sie müssen nicht ins Krankenhaus gehen, und Sie müssen auch kein Testament schreiben. Sie müssen drei Tage im Bett bleiben und viel trinken: Wasser oder Tee. Kaffee dürfen Sie erst am Donnerstag wieder trinken. Sie dürfen lesen und Musik hören, aber Sie dürfen keinen Sport machen. Am Freitag können Sie wieder arbeiten. Die Tabletten können Sie in der Apotheke kaufen. Wollen Sie noch etwas wissen? Dann können Sie mich anrufen, aber bitte nicht nachts!
+          Dr. Brandt
+        questions:
+          - tag: a1.modal
+            prompt: "Muss Paul ins Krankenhaus gehen?"
+            options:
+              - {text: "Nein, er muss nicht ins Krankenhaus gehen.", correct: true}
+              - {text: "Nein, er darf nicht ins Krankenhaus gehen.", rule: "Eso sería una prohibición: la médica solo dice que no hace falta."}
+              - {text: "Ja, er muss drei Tage dort bleiben.", rule: "Los tres días son en otro lugar: releé la tercera oración."}
+            dims: {person: er, verb: müssen}
+          - tag: a1.modal.klammer
+            prompt: "Was darf Paul nicht machen?"
+            answers: ["Sport", "Sport machen", "Keinen Sport", "Er darf keinen Sport machen", "Paul darf keinen Sport machen", "Er darf nicht Sport machen", "Keinen Sport machen"]
+            errors:
+              - {answer: "Er darf machen keinen Sport", rule: "El infinitivo no va pegado al modal: cierra la oración."}
+              - {answer: "Er darf kein Sport machen", rule: "El orden está bien; *Sport* es masculino y acá es el objeto directo."}
+            dims: {verb: dürfen}
+          - tag: a1.modal
+            prompt: "Wann kann Paul wieder arbeiten?"
+            answers: ["Am Freitag", "Freitag", "Er kann am Freitag wieder arbeiten", "Am Freitag kann er wieder arbeiten", "Paul kann am Freitag wieder arbeiten", "Am Freitag kann Paul wieder arbeiten", "Ab Freitag", "Er kann am Freitag arbeiten", "Am Freitag kann er arbeiten"]
+            errors:
+              - {answer: "Er könnt am Freitag wieder arbeiten", rule: "Con *er* los modales no llevan terminación, y la vocal es la del singular."}
+            dims: {person: er, verb: können}
+          - tag: a1.modal.klammer
+            prompt: "Wo kann Paul die Tabletten kaufen?"
+            options:
+              - {text: "Er kann sie in der Apotheke kaufen.", correct: true}
+              - {text: "Er kann kaufen sie in der Apotheke.", rule: "El infinitivo no va pegado al modal: cierra la oración."}
+              - {text: "Er kann sie in der Praxis kaufen.", rule: "La frase está bien armada, pero la nota nombra otro lugar."}
+            dims: {verb: können}
+        reviewed: true
+
+      - id: u4t1-3-tr-bleiben
+        type: translate
+        tag: a1.modal.klammer
+        from: es
+        source: "Tengo que quedarme en la cama."
+        answers: ["Ich muss im Bett bleiben."]
+        dims: {verb: müssen}
+        errors:
+          - {answer: "Ich muss bleiben im Bett.", rule: "El infinitivo no va pegado al modal: cierra la oración."}
+          - {answer: "Ich muss im Bett zu bleiben.", rule: "Con un modal el infinitivo va solo, sin nada adelante."}
+          - {answer: "Ich muss im Bett bleibe.", rule: "Se conjuga un solo verbo, el modal: el del final no se conjuga."}
+          - {answer: "Ich musse im Bett bleiben.", rule: "Los modales no llevan terminación con *ich*."}
+        reviewed: true
+
+      - id: u4t1-3-se-paul
+        type: spot-error
+        tag: a1.modal
+        prompt: "Paul le resume el diagnóstico a Jana. Tiene un error."
+        tokens: ["Es", "ist", "sehr", "ernst,", "Jana.", "Ich", "dürfe", "keinen", "Kaffee", "trinken."]
+        wrong: 6
+        corrections: ["darf"]
+        rule: "*dürfen* cambia la vocal en singular, y con *ich* no lleva terminación."
+        dims: {person: ich, verb: dürfen}
+        reviewed: true
+
+      - id: u4t1-3-tr-swim
+        type: translate
+        tag: a1.modal
+        from: en
+        source: "She can swim."
+        answers: ["Sie kann schwimmen."]
+        dims: {person: er, verb: können}
+        errors:
+          - {answer: "Sie kannt schwimmen.", rule: "Los modales no llevan terminación con *er/sie/es*, igual que en inglés."}
+          - {answer: "Sie können schwimmen.", rule: "Eso es 'ellos' o 'usted': acá es ella sola, y la vocal del plural no va."}
+          - {answer: "Sie weiß schwimmen.", rule: "Saber hacer algo no se dice con *wissen*: es cosa del modal de capacidad."}
+        reviewed: true
+
+      - id: u4t1-3-se-apotheke
+        type: spot-error
+        tag: a1.modal.klammer
+        prompt: "En la farmacia. Tiene un error."
+        tokens: ["Guten", "Tag!", "Mein", "Freund", "muss", "diese", "Tabletten", "nimmt."]
+        wrong: 7
+        corrections: ["nehmen"]
+        rule: "Se conjuga un solo verbo, el modal: el del final no se conjuga."
+        dims: {verb: müssen}
+        reviewed: true
+
+      - id: u4t1-3-tr-want
+        type: translate
+        tag: a1.modal
+        from: en
+        source: "Paul wants to sleep."
+        answers: ["Paul will schlafen.", "Paul möchte schlafen."]
+        dims: {person: er, verb: wollen}
+        errors:
+          - {answer: "Paul will zu schlafen.", rule: "El *to* del inglés no se traduce: con un modal el infinitivo va solo."}
+          - {answer: "Paul willt schlafen.", rule: "Los modales no llevan terminación con *er/sie/es*."}
+          - {answer: "Paul wollt schlafen.", rule: "Esa forma es la de *ihr*: Paul es uno solo."}
+        reviewed: true
+
+      - id: u4t1-3-se-mia
+        type: spot-error
+        tag: a1.modal
+        prompt: "Mia ofrece ayuda. Tiene un error."
+        tokens: ["Tom", "und", "ich", "kann", "heute", "Abend", "eine", "Suppe", "kochen."]
+        wrong: 3
+        corrections: ["können", "wollen", "möchten"]
+        rule: "Son dos (*Tom und ich* es *wir*): el verbo va en plural."
+        dims: {person: wir, verb: können}
+        reviewed: true
+
+      - id: u4t1-3-tr-puedo
+        type: translate
+        tag: a1.modal.klammer
+        from: es
+        source: "¿Puedo abrir la ventana? (pedís permiso)"
+        answers: ["Darf ich das Fenster öffnen?", "Kann ich das Fenster öffnen?", "Darf ich das Fenster aufmachen?", "Kann ich das Fenster aufmachen?"]
+        dims: {verb: dürfen}
+        errors:
+          - {answer: "Darf ich öffnen das Fenster?", rule: "El infinitivo no va pegado al sujeto: cierra la oración."}
+          - {answer: "Dürfe ich das Fenster öffnen?", rule: "*dürfen* cambia la vocal en singular, y con *ich* no lleva terminación."}
+        reviewed: true
+
+      - id: u4t1-3-se-schild
+        type: spot-error
+        tag: a1.modal
+        prompt: "Cartel escrito a mano en la sala de espera. Tiene un error."
+        tokens: ["Hier", "dürfen", "man", "nicht", "telefonieren."]
+        wrong: 1
+        corrections: ["darf", "kann"]
+        rule: "*man* va con la forma de *er/sie/es*, no con la del plural."
+        dims: {person: er, verb: dürfen}
+        reviewed: true
+
+      # Reserva
+      - id: u4t1-3-se-wollen
+        type: spot-error
+        tag: a1.modal
+        reserve: true
+        prompt: "Jana, desde el trabajo. Tiene un error."
+        tokens: ["Was", "wollst", "du", "heute", "essen,", "Paul?"]
+        wrong: 1
+        corrections: ["willst", "möchtest"]
+        rule: "La terminación está bien, pero *wollen* cambia la vocal en singular."
+        dims: {person: du, verb: wollen}
+        reviewed: true
+
+      - id: u4t1-3-se-suppe
+        type: spot-error
+        tag: a1.modal.klammer
+        reserve: true
+        prompt: "Paul mejora. Tiene un error."
+        tokens: ["Ich", "kann", "wieder", "Suppe", "esse!"]
+        wrong: 4
+        corrections: ["essen"]
+        rule: "Se conjuga un solo verbo, el modal: el del final no se conjuga."
+        dims: {verb: können}
+        reviewed: true
+
+      - id: u4t1-3-tr-trabajar
+        type: translate
+        tag: a1.modal.klammer
+        reserve: true
+        from: es
+        source: "Hoy tenemos que trabajar."
+        answers: ["Heute müssen wir arbeiten.", "Wir müssen heute arbeiten."]
+        dims: {verb: müssen}
+        errors:
+          - {answer: "Heute wir müssen arbeiten.", rule: "*Heute* ya ocupa el primer lugar: el modal va segundo y el sujeto después."}
+          - {answer: "Wir müssen arbeiten heute.", rule: "El infinitivo cierra la oración: el momento va antes."}
+        reviewed: true
+
+      - id: u4t1-3-tr-german
+        type: translate
+        tag: a1.modal
+        reserve: true
+        from: en
+        source: "Can you speak German? (informal, one person)"
+        answers: ["Kannst du Deutsch sprechen?", "Kannst du Deutsch?", "Sprichst du Deutsch?"]
+        dims: {person: du, verb: können}
+        errors:
+          - {answer: "Kann du Deutsch sprechen?", rule: "Esa forma es la de *ich* y *er/sie/es*: *du* sí lleva terminación."}
+          - {answer: "Kannst du sprechen Deutsch?", rule: "El infinitivo cierra la oración: el idioma va antes."}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 4 ─────────────────────────────
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Drei Tage im Bett", context: "Martes · 10:00 · Paul tiene una campanita y no tiene miedo de usarla"}
+    field: gesundheit
+    generated: 4
+    exercises:
+      - id: u4t1-4-sit-termin
+        type: situation
+        scene: {title: "Am Telefon mit der Praxis", context: "10:05 · Paul quiere otra consulta, y te toca llamar a vos"}
+        prompt: "Completá con *können* y con *müssen*."
+        bubbles:
+          - {who: them, text: "Praxis Dr. Brandt, Nowak, guten Tag."}
+          - {who: me, text: "Guten Tag! ___ mein Freund heute noch einmal kommen?"}
+          - {who: them, text: "Herr Adler? Schon wieder? Was hat er denn?"}
+          - {who: me, text: "Nichts Neues. Aber er sagt, er stirbt. ___ wir lange warten?"}
+        gaps:
+          - tag: a1.modal
+            answers: ["Kann"]
+            dims: {person: er, verb: können}
+            errors:
+              - {answer: "Kannt", rule: "Los modales no llevan terminación con *er/sie/es*."}
+              - {answer: "Können", rule: "Esa forma es la del plural: *mein Freund* es uno solo."}
+              - {answer: "Darf", rule: "La forma es buena, pero es de otro modal: la consigna pide *können*."}
+          - tag: a1.modal
+            answers: ["Müssen"]
+            dims: {person: wir, verb: müssen}
+            errors:
+              - {answer: "Muss", rule: "Esa forma es la del singular: el sujeto es *wir*."}
+              - {answer: "Mussen", rule: "La terminación está bien, pero la vocal del singular no pasa al plural."}
+        reviewed: true
+
+      - id: u4t1-4-tf-muessen
+        type: transform
+        tag: a1.modal.klammer
+        source: "Paul trinkt viel Tee."
+        instruction: "Benutze *müssen*."
+        answers: ["Paul muss viel Tee trinken.", "Viel Tee muss Paul trinken."]
+        dims: {verb: müssen}
+        errors:
+          - {answer: "Paul muss trinken viel Tee.", rule: "El infinitivo no va pegado al modal: cierra la oración."}
+          - {answer: "Paul muss viel Tee trinkt.", rule: "Se conjuga un solo verbo, el modal: el del final no se conjuga."}
+          - {answer: "Paul müssen viel Tee trinken.", rule: "El orden está bien, pero esa forma del modal es la del plural."}
+        reviewed: true
+
+      - id: u4t1-4-tf-koennen
+        type: transform
+        tag: a1.modal.klammer
+        source: "Ich schlafe nicht."
+        instruction: "Benutze *können*."
+        answers: ["Ich kann nicht schlafen.", "Schlafen kann ich nicht."]
+        dims: {verb: können}
+        errors:
+          - {answer: "Ich kann schlafen nicht.", rule: "El infinitivo cierra la oración: la negación va antes."}
+          - {answer: "Ich kann nicht schlafe.", rule: "Se conjuga un solo verbo, el modal: el del final no se conjuga."}
+        reviewed: true
+
+      - id: u4t1-4-sit-paul
+        type: situation
+        scene: {title: "Die Glocke", context: "11:30 · la campanita suena por novena vez"}
+        prompt: "Completá con *wollen* y con *dürfen*."
+        bubbles:
+          - {who: them, text: "Leo! Leo! Leo!"}
+          - {who: me, text: "Was ___ du jetzt schon wieder?"}
+          - {who: them, text: "Einen Espresso. Einen kleinen!"}
+          - {who: me, text: "Nein! Du ___ erst am Donnerstag Kaffee trinken."}
+        gaps:
+          - tag: a1.modal
+            answers: ["willst"]
+            dims: {person: du, verb: wollen}
+            errors:
+              - {answer: "wollst", rule: "La terminación está bien, pero *wollen* cambia la vocal en singular."}
+              - {answer: "will", rule: "Esa forma es la de *ich* y *er/sie/es*: *du* sí lleva terminación."}
+          - tag: a1.modal
+            answers: ["darfst"]
+            dims: {person: du, verb: dürfen}
+            errors:
+              - {answer: "dürfst", rule: "La terminación está bien, pero la vocal del plural no va en singular."}
+              - {answer: "darf", rule: "Esa forma es la de *ich* y *er/sie/es*: *du* sí lleva terminación."}
+        reviewed: true
+
+      - id: u4t1-4-tf-duerfen
+        type: transform
+        tag: a1.modal.klammer
+        source: "Ihr macht keinen Sport."
+        instruction: "Benutze *dürfen*."
+        answers: ["Ihr dürft keinen Sport machen."]
+        dims: {verb: dürfen}
+        errors:
+          - {answer: "Ihr dürft machen keinen Sport.", rule: "El infinitivo no va pegado al modal: cierra la oración."}
+          - {answer: "Ihr darft keinen Sport machen.", rule: "El orden está bien, pero la vocal del singular no pasa al plural."}
+          - {answer: "Ihr dürft keinen Sport macht.", rule: "Se conjuga un solo verbo, el modal: el del final no se conjuga."}
+        reviewed: true
+
+      - id: u4t1-4-tf-wollen
+        type: transform
+        tag: a1.modal.klammer
+        source: "Mia kocht heute eine Suppe."
+        instruction: "Benutze *wollen*."
+        answers: ["Mia will heute eine Suppe kochen.", "Heute will Mia eine Suppe kochen.", "Eine Suppe will Mia heute kochen."]
+        dims: {verb: wollen}
+        errors:
+          - {answer: "Mia will heute kochen eine Suppe.", rule: "El infinitivo cierra la oración: la sopa va antes."}
+          - {answer: "Mia will heute eine Suppe kocht.", rule: "Se conjuga un solo verbo, el modal: el del final no se conjuga."}
+        reviewed: true
+
+      - id: u4t1-4-gap-ihr
+        type: gap
+        tag: a1.modal
+        context: "Jana y Mia hacen ruido en la cocina. (Verb: *müssen*)"
+        text: "Ihr ___ leise sein, Paul schläft endlich."
+        answers: ["müsst"]
+        dims: {person: ihr, verb: müssen}
+        errors:
+          - {answer: "müssen", rule: "Esa forma es la de *wir* y *sie*; con *ihr* la terminación es otra."}
+          - {answer: "musst", rule: "Esa forma es la de *du*: les hablás a las dos, y la vocal del singular no va."}
+        reviewed: true
+
+      - id: u4t1-4-tf-frage
+        type: transform
+        tag: a1.modal.klammer
+        source: "Du kannst mir helfen."
+        instruction: "Mach eine Ja-Nein-Frage."
+        answers: ["Kannst du mir helfen?"]
+        dims: {verb: können}
+        errors:
+          - {answer: "Kannst du helfen mir?", rule: "El infinitivo cierra también la pregunta: lo demás va antes."}
+          - {answer: "Helfen du mir kannst?", rule: "En la pregunta de sí o no el que abre es el verbo conjugado, el modal."}
+        reviewed: true
+
+      # Reserva
+      - id: u4t1-4-sit-apotheke
+        type: situation
+        reserve: true
+        scene: {title: "In der Apotheke", context: "Miércoles · 17:15 · Paul mandó una lista de catorce cosas"}
+        prompt: "Completá con *müssen* y con *können*."
+        bubbles:
+          - {who: them, text: "Guten Tag! Hier sind die Tabletten."}
+          - {who: me, text: "Danke. Wie oft ___ mein Freund die Tabletten nehmen?"}
+          - {who: them, text: "Dreimal am Tag. Und Schokolade ist keine Medizin."}
+          - {who: me, text: "Ich weiß. ___ ich mit Karte bezahlen?"}
+        gaps:
+          - tag: a1.modal
+            answers: ["muss"]
+            dims: {person: er, verb: müssen}
+            errors:
+              - {answer: "musst", rule: "Esa forma es la de *du*: con *er/sie/es* los modales no llevan terminación."}
+              - {answer: "müssen", rule: "Esa forma es la del plural: *mein Freund* es uno solo."}
+          - tag: a1.modal
+            answers: ["Kann"]
+            dims: {person: ich, verb: können}
+            errors:
+              - {answer: "Kanne", rule: "Los modales no llevan terminación con *ich*."}
+              - {answer: "Können", rule: "Esa forma es la del plural: el sujeto es *ich*."}
+        reviewed: true
+
+      - id: u4t1-4-tf-wir
+        type: transform
+        tag: a1.modal.klammer
+        reserve: true
+        source: "Wir gehen am Freitag ins Kino."
+        instruction: "Benutze *können*."
+        answers: ["Wir können am Freitag ins Kino gehen.", "Am Freitag können wir ins Kino gehen."]
+        dims: {verb: können}
+        errors:
+          - {answer: "Wir können gehen am Freitag ins Kino.", rule: "El infinitivo no va pegado al modal: cierra la oración."}
+          - {answer: "Wir kannen am Freitag ins Kino gehen.", rule: "El orden está bien, pero la vocal del singular no pasa al plural."}
+        reviewed: true
+
+      - id: u4t1-4-gap-sie
+        type: gap
+        tag: a1.modal
+        reserve: true
+        context: "Tom y Lea llaman desde el parque. (Verb: *wollen*)"
+        text: "Tom und Lea ___ Paul besuchen, aber er schläft."
+        answers: ["wollen"]
+        dims: {person: sie, verb: wollen}
+        errors:
+          - {answer: "will", rule: "Esa forma es la del singular: el sujeto son dos."}
+          - {answer: "wollt", rule: "Esa forma es la de *ihr*: hablás de Tom y Lea, no con ellos."}
+        reviewed: true
+
+  # ───────────────────────────── Escalón 5 ─────────────────────────────
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Gute Besserung!", context: "Miércoles · 21:00 · Paul ya canta en la ducha; la campanita desapareció misteriosamente"}
+    exercises:
+      - id: u4t1-5-wg-absage
+        type: writing-guided
+        topic: a1.u4.t1
+        prompt: "Hoy el enfermo sos vos. Escribile a tu profe, Frau Sommer, para avisar que no podés ir a clase."
+        constraints:
+          - "Usá *können* y *müssen* al menos una vez cada uno."
+          - "Al menos una pregunta con un modal."
+          - "Tratala de *Sie*."
+        tips:
+          - "*Ich kann heute nicht…* para lo que no podés, *Ich muss…* para lo que te mandaron."
+          - "Podés preguntar por la tarea: *Können Sie mir … schicken?*"
+        checklist:
+          - "En cada oración con modal, el otro verbo está al final y en infinitivo."
+          - "*ich* con modal va sin terminación."
+          - "Saludé, me despedí y usé *Sie*."
+        model: "Liebe Frau Sommer, ich bin krank und kann heute nicht kommen. Ich muss zwei Tage im Bett bleiben. Können Sie mir bitte die Hausaufgaben schicken? Am Donnerstag kann ich wieder kommen. Vielen Dank und viele Grüße, Leo"
+        reviewed: true
+
+      - id: u4t1-5-wg-regeln
+        type: writing-guided
+        topic: a1.u4.t1
+        prompt: "Paul se recuperó, pero la casa necesita reglas. Escribí el cartel para la heladera."
+        constraints:
+          - "Al menos 5 reglas."
+          - "Usá *dürfen* con *nicht* o *kein* para prohibir y *müssen* para obligar."
+        tips:
+          - "Podés usar *man*, *wir* o el nombre de alguien: *Paul darf nachts nicht singen.*"
+          - "'No hace falta' es *nicht müssen*: sirve para una regla generosa."
+        checklist:
+          - "Cada regla cierra con un infinitivo."
+          - "Lo prohibido usa *dürfen*, no *müssen*."
+          - "Alguien nuevo en la casa sabría qué hacer."
+        model: "Unsere Regeln! 1. Man darf in der Küche nicht rauchen. 2. Wir müssen am Samstag putzen. 3. Paul darf nachts nicht singen. 4. Man muss leise sein: Jana schläft lange. 5. Gäste dürfen auf dem Sofa schlafen. 6. Am Sonntag muss man nichts machen!"
+        reviewed: true
+
+      - id: u4t1-5-wf-woche
+        type: writing-free
+        topic: a1.u4.t1
+        prompt: "Nina, tu compañera de intercambio, quiere verte esta semana. Contale qué tenés que hacer, qué querés hacer y cuándo podés."
+        tips:
+          - "*Am Montag muss ich…*: si empezás por el día, el modal va segundo y vos después."
+          - "Proponé algo con una pregunta: *Können wir…? Willst du…?*"
+        checklist:
+          - "Usé al menos tres modales distintos."
+          - "Los infinitivos están al final."
+          - "Nina sabe qué día y para qué."
+        model: "Hallo Nina! Diese Woche ist voll. Am Montag muss ich lange arbeiten, und am Dienstag will ich Deutsch lernen. Am Mittwoch kann ich leider auch nicht. Aber am Donnerstag kann ich! Willst du ins Kino gehen? Wir können auch zusammen kochen. Paul darf nicht mitkommen, er singt immer."
+        reviewed: true

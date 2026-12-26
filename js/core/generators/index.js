@@ -1,5 +1,16 @@
 // Instancias de una plantilla según su generador (`kind`); sin `kind`, la plantilla es de artículos.
 import { instances as articuloCaso } from './articulo-caso.js';
+import { instances as imperativ } from './imperativ.js';
+import { instances as partizip } from './partizip.js';
+import { instances as praeteritum } from './praeteritum.js';
+import { instances as praesens } from './praesens.js';
 import { instances as seinPraesens } from './sein-praesens.js';
 
-export const instancesOf = (template, lexicon) => (template.kind === 'sein' ? seinPraesens(template) : articuloCaso(template, lexicon));
+export const instancesOf = (template, lexicon) => {
+  if (template.kind === 'sein') return seinPraesens(template);
+  if (template.kind === 'praesens') return praesens(template, lexicon);
+  if (template.kind === 'partizip') return partizip(template, lexicon);
+  if (template.kind === 'praet') return praeteritum(template, lexicon);
+  if (template.kind === 'imperativ') return imperativ(template, lexicon);
+  return articuloCaso(template, lexicon);
+};

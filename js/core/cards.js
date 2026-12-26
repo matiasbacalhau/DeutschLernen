@@ -63,9 +63,9 @@ const SUBJECTS = {ich: 'Ich', du: 'Du', er: 'Er', wir: 'Wir', ihr: 'Ihr', sie: '
 const PERSONS = Object.keys(SUBJECTS);
 
 // Verbo: forma conjugada en contexto (spec §4). *sein* cuenta para a1.sein.praesens; en los demás, la persona con
-// forma irregular cuenta para a1.praesens.irregular.
+// forma irregular cuenta para a1.praesens.irregular. Un verbo con `tag` en el léxico (modales, separables) cuenta para ese.
 function verbGap(word, usable, rng) {
-  const tagOf = (p) => (word.lemma === 'sein' ? 'a1.sein.praesens'
+  const tagOf = (p) => word.tag ?? (word.lemma === 'sein' ? 'a1.sein.praesens'
     : word.irregular?.[p] !== undefined ? 'a1.praesens.irregular' : 'a1.praesens.regular');
   const persons = PERSONS.filter((p) => usable(tagOf(p)));
   if (!persons.length) return null;
@@ -112,7 +112,7 @@ export function pickCards(srs, {now, rng, lexicon, templates, topic, groupExerci
     if (out.some((c) => c.type === 'dictation' && c.lemmas.includes(lemma))) continue;
     const entry = srs[lemma];
     let rung = entry.rung;
-    if (rung === 3 && word.pos === 'verb' && !tagUnlocked('a1.praesens.regular', mastery, curriculum)) rung = 2;
+    if (rung === 3 && word.pos === 'verb' && !tagUnlocked(word.tag ?? 'a1.praesens.regular', mastery, curriculum)) rung = 2;
     let ex = null;
     if (rung === 3 && audio && entry.listenUnlocked?.[3] && rng() < 0.5) {
       const reveals = revealing([...groupExercises, ...out]);

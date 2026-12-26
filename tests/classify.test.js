@@ -87,3 +87,12 @@ test('revisión con IA: contexto del ítem, veredicto correcto acepta, gramátic
   const nfdRes = applyVerdict(ex, nfdPrev, { verdict: 'accent', quote: 'schön' }, ctx);
   assert.deepEqual(nfdRes.wrong, [{ offset: 8, length: 5 }]);
 });
+
+test('unidades 3 y 4: posesivos, negación, separables y orden son errores del tema', () => {
+  assert.equal(type('Jana liebt seine Oma.', ['Jana liebt ihre Oma.'], 'a1.possessiv'), 'grammar-tag');
+  assert.equal(type('Ich habe nicht Zeit.', ['Ich habe keine Zeit.'], 'a1.negation'), 'grammar-tag');
+  assert.equal(type('Ich rufe meine Mutter.', ['Ich rufe meine Mutter an.'], 'a1.trennbar'), 'grammar-tag');
+  assert.equal(type('Ich aufstehe um acht.', ['Ich stehe um acht auf.'], 'a1.trennbar'), 'grammar-tag');
+  assert.equal(type('Ich muss bleiben im Bett.', ['Ich muss im Bett bleiben.'], 'a1.modal.klammer'), 'grammar-tag');
+  assert.equal(type('Du kommst heute?', ['Kommst du heute?'], 'a1.satz.ja-nein'), 'grammar-tag');
+});
