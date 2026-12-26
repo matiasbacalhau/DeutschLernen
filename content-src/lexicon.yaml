@@ -437,3 +437,35 @@
 - {lemma: setzen, pos: verb, es: "sentar, poner (sentado)", field: ordnung, freq: 1, level: A2, partizip: gesetzt}
 - {lemma: sitzen, pos: verb, es: "estar sentado", field: ordnung, freq: 1, level: A2, partizip: gesessen}
 - {lemma: hängen, pos: verb, es: "colgar; estar colgado", field: ordnung, freq: 1, level: A2, partizip: gehängt}
+# A2, unidad 4, tema 1 (arbeit) y tema 2 (fundbuero)
+- {lemma: Arbeit, pos: noun, article: die, plural: Arbeiten, es: "trabajo", field: arbeit, freq: 1, level: A2}
+- {lemma: Stelle, pos: noun, article: die, plural: Stellen, es: "puesto (de trabajo)", field: arbeit, freq: 2, level: A2}
+- {lemma: Chef, pos: noun, article: der, plural: Chefs, es: "jefe", field: arbeit, freq: 1, level: A2}
+- {lemma: Chefin, pos: noun, article: die, plural: Chefinnen, es: "jefa", field: arbeit, freq: 1, level: A2}
+- {lemma: Beruf, pos: noun, article: der, plural: Berufe, es: "profesión", field: arbeit, freq: 1, level: A2}
+- {lemma: Firma, pos: noun, article: die, plural: Firmen, es: "empresa", field: arbeit, freq: 1, level: A2}
+- {lemma: Gespräch, pos: noun, article: das, plural: Gespräche, es: "conversación, entrevista", field: arbeit, freq: 1, level: A2}
+- {lemma: Termin, pos: noun, article: der, plural: Termine, es: "cita, turno", field: arbeit, freq: 1, level: A2}
+- {lemma: Problem, pos: noun, article: das, plural: Probleme, es: "problema", field: arbeit, freq: 1, level: A2}
+- {lemma: Glück, pos: noun, article: das, plural: null, es: "suerte, felicidad", field: arbeit, freq: 1, level: A2}
+- {lemma: Hunger, pos: noun, article: der, plural: null, es: "hambre", field: arbeit, freq: 1, level: A2}
+- {lemma: hoffen, pos: verb, es: "esperar (que pase algo)", field: arbeit, freq: 1, level: A2, partizip: gehofft}
+- {lemma: denken, pos: verb, es: "pensar", field: arbeit, freq: 1, level: A2, partizip: gedacht}
+- {lemma: verdienen, pos: verb, es: "ganar (plata)", field: arbeit, freq: 2, level: A2, partizip: verdient}
+- {lemma: verpassen, pos: verb, es: "perder (el tren, el turno)", field: arbeit, freq: 2, level: A2, partizip: verpasst}
+- {lemma: unterschreiben, pos: verb, es: "firmar", field: arbeit, freq: 2, level: A2, partizip: unterschrieben}
+- {lemma: klingeln, pos: verb, es: "sonar, tocar el timbre", field: arbeit, freq: 2, level: A2, irregular: {ich: klingle}, partizip: geklingelt}
+- {lemma: Fundbüro, pos: noun, article: das, plural: Fundbüros, es: "oficina de objetos perdidos", field: fundbuero, freq: 2, level: A2}
+- {lemma: Formular, pos: noun, article: das, plural: Formulare, es: "formulario", field: fundbuero, freq: 2, level: A2}
+- {lemma: Unterschrift, pos: noun, article: die, plural: Unterschriften, es: "firma", field: fundbuero, freq: 2, level: A2}
+- {lemma: Nummer, pos: noun, article: die, plural: Nummern, es: "número", field: fundbuero, freq: 1, level: A2}
+- {lemma: Farbe, pos: noun, article: die, plural: Farben, es: "color", field: fundbuero, freq: 1, level: A2}
+- {lemma: Handschuh, pos: noun, article: der, plural: Handschuhe, es: "guante", field: fundbuero, freq: 2, level: A2}
+- {lemma: Frage, pos: noun, article: die, plural: Fragen, es: "pregunta", field: fundbuero, freq: 1, level: A2}
+- {lemma: Antwort, pos: noun, article: die, plural: Antworten, es: "respuesta", field: fundbuero, freq: 1, level: A2}
+- {lemma: Schlange, pos: noun, article: die, plural: Schlangen, es: "fila, cola; víbora", field: fundbuero, freq: 2, level: A2}
+- {lemma: Tourist, pos: noun, article: der, plural: Touristen, es: "turista", field: fundbuero, freq: 2, level: A2}
+- {lemma: wissen, pos: verb, es: "saber", field: fundbuero, freq: 1, level: A2, irregular: {ich: weiß, du: weißt, er: weiß}, partizip: gewusst}
+- {lemma: kennen, pos: verb, es: "conocer", field: fundbuero, freq: 1, level: A2, partizip: gekannt}
+- {lemma: funktionieren, pos: verb, es: "funcionar", field: fundbuero, freq: 2, level: A2, partizip: funktioniert}
+- {lemma: erklären, pos: verb, es: "explicar", field: fundbuero, freq: 1, level: A2, partizip: erklärt}

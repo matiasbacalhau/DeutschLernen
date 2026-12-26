@@ -2252,7 +2252,8 @@
         "Suppe",
         "sein",
         "haben",
-        "Oma"
+        "Oma",
+        "Hunger"
        ]
       }
      ]
@@ -2887,7 +2888,8 @@
         "helfen",
         "Mutter",
         "See",
-        "zeigen"
+        "zeigen",
+        "Arbeit"
        ]
       },
       {
@@ -3654,7 +3656,9 @@
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "Hunger"
+       ]
       },
       {
        "id": "a2u1t2-4-gap-muessen",

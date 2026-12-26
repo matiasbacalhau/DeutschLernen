@@ -184,3 +184,55 @@
 - {id: tpl-wohin-neben-indef, tag: a2.wechsel.wohin, tag_prefix: a2.wechsel.wohin, det: indef, kase: akk, verb: neben,
    context: "En el mercado de pulgas se le cayó algo a Paul (con artículo indefinido).",
    text: "Mein Handy ist neben ___ {noun} gefallen!", slot: {pos: noun, fields: [moebel], countable: true}}
+
+# Subordinadas (`kind: nebensatz`, unidad 4): una instancia por frase; el contexto muestra la oración suelta y el hueco
+# pide las mismas palabras con el verbo al final. `question: true`: la oración suelta es una pregunta.
+- id: tpl-neben-weil
+  kind: nebensatz
+  tag_prefix: a2.nebensatz
+  context: "Excusas y motivos de la semana. Uní las dos partes con las mismas palabras:"
+  items:
+    - {main: "Paul kommt nicht,", konn: weil, subject: "er", person: er, verb: sein, rest: "krank"}
+    - {main: "Mia nimmt ein Taxi,", konn: weil, subject: "sie", person: er, verb: haben, rest: "zwei Koffer"}
+    - {main: "Tom isst nichts,", konn: weil, subject: "sein Bauch", person: er, verb: sein, rest: "voll"}
+    - {main: "Lea geht schlafen,", konn: weil, subject: "ihre Arbeit", person: er, verb: anfangen, rest: "um sechs"}
+    - {main: "Ich bleibe hier,", konn: weil, subject: "ich", person: ich, verb: müssen, rest: "arbeiten"}
+    - {main: "Wir kommen zu spät,", konn: weil, subject: "wir", person: wir, verb: haben, rest: "den Bus verpasst"}
+- id: tpl-neben-dass
+  kind: nebensatz
+  tag_prefix: a2.nebensatz
+  context: "Todos opinan sobre Paul y su trabajo. Uní las dos partes con las mismas palabras:"
+  items:
+    - {main: "Oma glaubt,", konn: dass, subject: "Paul", person: er, verb: arbeiten, rest: "zu viel"}
+    - {main: "Jana sagt,", konn: dass, subject: "Paul", person: er, verb: vergessen, rest: "alles"}
+    - {main: "Ich hoffe,", konn: dass, subject: "er", person: er, verb: aufstehen, rest: "früh"}
+    - {main: "Tom findet,", konn: dass, subject: "Paul", person: er, verb: brauchen, rest: "eine Pause"}
+- id: tpl-neben-wenn
+  kind: nebensatz
+  tag_prefix: a2.nebensatz
+  context: "Condiciones del edificio. Uní las dos partes con las mismas palabras:"
+  items:
+    - {main: "Waldi bekommt eine Wurst,", konn: wenn, subject: "er", person: er, verb: sitzen, rest: "ruhig"}
+    - {main: "Paul singt nur,", konn: wenn, subject: "er", person: er, verb: sein, rest: "allein"}
+    - {main: "Ich koche heute,", konn: wenn, subject: "du", person: du, verb: einkaufen}
+    - {main: "Wir feiern im Garten,", konn: wenn, subject: "die Sonne", person: er, verb: scheinen, rest: "noch"}
+- id: tpl-indirekt-ob
+  kind: nebensatz
+  tag_prefix: a2.indirekt
+  context: "En la fila del *Fundbüro* todos preguntan. Seguí la frase con las mismas palabras:"
+  items:
+    - {main: "Der Mann fragt,", konn: ob, subject: "das Büro", person: er, verb: sein, rest: "offen", question: true}
+    - {main: "Das Kind fragt,", konn: ob, subject: "der Hund", person: er, verb: heißen, rest: "Waldi", question: true}
+    - {main: "Die Frau fragt,", konn: ob, subject: "sie", person: er, verb: müssen, rest: "bezahlen", question: true}
+    - {main: "Mia fragt,", konn: ob, subject: "Paul", person: er, verb: haben, rest: "schon gegessen", question: true}
+    - {main: "Der Tourist fragt,", konn: ob, subject: "der Zug", person: er, verb: ankommen, rest: "bald", question: true}
+- id: tpl-indirekt-w
+  kind: nebensatz
+  tag_prefix: a2.indirekt
+  context: "Paul no tiene ninguna respuesta. Seguí la frase con las mismas palabras:"
+  items:
+    - {main: "Ich weiß nicht,", konn: wo, subject: "der Schlüssel", person: er, verb: liegen, question: true}
+    - {main: "Ich weiß nicht,", konn: wann, subject: "die Chefin", person: er, verb: kommen, question: true}
+    - {main: "Ich weiß nicht,", konn: warum, subject: "Waldi", person: er, verb: schlafen, rest: "hier", question: true}
+    - {main: "Ich weiß nicht,", konn: wie, subject: "der Computer", person: er, verb: funktionieren, question: true}
+    - {main: "Ich weiß nicht,", konn: was, subject: "ich", person: ich, verb: machen, rest: "hier", question: true}

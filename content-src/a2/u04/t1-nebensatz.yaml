@@ -1,0 +1,678 @@
+# A2, unidad 4, tema 1: subordinadas con weil, dass y wenn (cuál va, verbo al final, subordinada en el primer lugar).
+# Personajes: Paul (Herr Adler, busca trabajo), Frau Brandt (la jefa), Leo (vos), Jana, Mia, Tom, Lea y Waldi.
+# Política de respuestas:
+# - Donde cabe otro conector con el mismo sentido se acepta: *da* por *weil*, *falls* y *sobald* por *wenn*.
+# - Con *glauben* o *sagen* se puede omitir *dass*, y 'porque' también es *denn*: la consigna fija el conector entre paréntesis.
+# - Se aceptan la principal o la subordinada primero, salvo que la consigna diga por dónde empezar.
+# - La coma que falta se acepta con aviso (es del motor).
+# - En spot-error, un error de orden marca un bloque de varias palabras: se escribe ese bloque entero, bien ordenado.
+# - Las reglas de error nombran la relación (motivo, contenido, condición) o el lugar del verbo; nunca el conector que va.
+topic: a2.u4.t1
+tags: [a2.nebensatz, a2.nebensatz.konn, a2.nebensatz.zuerst]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "*weil* da un motivo, *dass* cuenta qué se dice o se piensa y *wenn* pone una condición."
+    - "Los tres mandan el verbo conjugado al final. *Ich bleibe hier, weil ich müde bin.*"
+    - "Si la subordinada va primero, después de la coma viene el verbo. *Wenn es regnet, bleibe ich hier.*"
+    - "Siempre hay coma entre las dos partes."
+  table:
+    head: ["Principal", "Conector", "Medio", "Verbo al final"]
+    rows:
+      - ["Paul ist nervös,", "*weil*", "er ein Gespräch", "*hat*."]
+      - ["Jana sagt,", "*dass*", "Paul zu spät", "*kommt*."]
+      - ["Ich helfe dir,", "*wenn*", "ich Zeit", "*habe*."]
+      - ["Mia fehlt,", "*weil*", "sie arbeiten", "*muss*."]
+  more:
+    - "Con dos verbos, el conjugado cierra: *…, weil ich arbeiten muss* / *…, weil ich den Bus verpasst habe*."
+    - "Los separables se juntan al final: *Die Arbeit fängt an* → *…, wenn die Arbeit anfängt*."
+    - "*denn* también da un motivo, pero no mueve el verbo: *…, denn ich bin müde* / *…, weil ich müde bin*. Hablando, se usa mucho más *weil*."
+    - "A *Warum?* se puede contestar con la subordinada sola: *Weil ich keine Lust habe.* Con *denn*, no."
+    - "*dass* y *das* suenan igual. Con una s es artículo o pronombre; con dos, el 'que' de *creo que*."
+    - "El 'que' del español no se puede saltear, pero el alemán a veces lo saltea: *Ich glaube, Paul kommt.* Sin *dass*, el verbo vuelve al segundo lugar."
+    - "*wenn* sirve para 'si' y para 'cuando' (algo que se repite o que todavía no pasó). Para 'cuando' de una sola vez en el pasado hay otra palabra; es tema de más adelante."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Paul sucht Arbeit", context: "Lunes · 9:00 · Paul anuncia que busca trabajo; es la tercera vez este año y la primera con camisa"}
+    exercises:
+      - id: a2u4t1-1-det-ende
+        type: detective
+        tag: a2.nebensatz
+        sentences:
+          - {de: "Paul ist nervös, denn er hat ein Gespräch.", highlight: "hat"}
+          - {de: "Paul ist nervös, weil er ein Gespräch hat.", highlight: "hat"}
+          - {de: "Jana sagt, dass Paul oft zu spät kommt.", highlight: "kommt"}
+          - {de: "Paul trinkt Kaffee, wenn er müde ist.", highlight: "ist"}
+        rules:
+          - {text: "Con *weil*, *dass* y *wenn*, el verbo conjugado va al final; con *denn*, no.", correct: true}
+          - {text: "Con todos los conectores, el verbo va al final."}
+          - {text: "El verbo va al final solo si la frase habla de Paul."}
+          - {text: "Con *weil*, *dass* y *wenn*, el verbo va pegado al conector."}
+        apply:
+          - {text: "Mia lacht, weil Paul ein Hemd ___. (tragen)", answers: ["trägt"], dims: {konn: weil}}
+          - {text: "Ich glaube, dass die Chefin nett ___. (sein)", answers: ["ist"], dims: {konn: dass}}
+          - {text: "Paul singt, wenn er Angst ___. (haben)", answers: ["hat"], dims: {konn: wenn}}
+        curiosities: ["Mark Twain decía que un alemán culto se zambulle en la oración y no lo volvés a ver hasta que sale del otro lado del Atlántico con el verbo en la boca."]
+        reviewed: true
+      - id: a2u4t1-1-ch-grund
+        type: choice
+        tag: a2.nebensatz.konn
+        prompt: "Paul llega tarde y da el motivo."
+        options:
+          - {text: "Ich bin zu spät, weil mein Bus nicht gekommen ist.", correct: true}
+          - {text: "Ich bin zu spät, dass mein Bus nicht gekommen ist.", rule: "Ese conector cuenta qué se dice o se piensa; acá hace falta un motivo."}
+          - {text: "Ich bin zu spät, wenn mein Bus nicht gekommen ist.", rule: "Ese conector pone una condición; acá ya pasó, y es el motivo."}
+        dims: {konn: weil}
+        reviewed: true
+      - id: a2u4t1-1-det-konn
+        type: detective
+        tag: a2.nebensatz.konn
+        sentences:
+          - {de: "Tom bleibt im Bett, weil er krank ist.", highlight: "weil"}
+          - {de: "Tom bleibt im Bett, wenn er krank ist.", highlight: "wenn"}
+          - {de: "Lea sagt, dass Tom krank ist.", highlight: "dass"}
+          - {de: "Wir gehen in den Park, wenn die Sonne scheint.", highlight: "wenn"}
+          - {de: "Ich weiß, dass du keine Zeit hast.", highlight: "dass"}
+        rules:
+          - {text: "*weil* da el motivo, *wenn* la condición y *dass* cuenta lo que alguien dice, sabe o piensa.", correct: true}
+          - {text: "*weil* pone una condición, *wenn* da el motivo y *dass* contrasta."}
+          - {text: "Los tres significan lo mismo; cambia lo formal que suenan."}
+        apply:
+          - {text: "Oma glaubt, ___ Paul die Stelle bekommt. (Meinung)", answers: ["dass"], dims: {konn: dass}}
+          - {text: "Paul nimmt den Bus, ___ es regnet. (Bedingung)", answers: ["wenn", "falls"], dims: {konn: wenn}}
+        reviewed: true
+      - id: a2u4t1-1-ch-dass
+        type: choice
+        tag: a2.nebensatz
+        prompt: "Mia le tiene fe a Paul. ¿Cuál está bien ordenada?"
+        options:
+          - {text: "Ich glaube, dass Paul Glück hat.", correct: true}
+          - {text: "Ich glaube, dass Paul hat Glück.", rule: "Ese es el orden de una oración suelta: con este conector, el verbo no se queda en el medio."}
+          - {text: "Ich glaube, dass hat Paul Glück.", rule: "El verbo no se pega al conector: su lugar está mucho más atrás."}
+        dims: {konn: dass}
+        reviewed: true
+      - id: a2u4t1-1-det-zuerst
+        type: detective
+        tag: a2.nebensatz.zuerst
+        sentences:
+          - {de: "Paul singt, wenn er Angst hat.", highlight: "singt"}
+          - {de: "Wenn Paul Angst hat, singt er.", highlight: "singt"}
+          - {de: "Weil es regnet, bleiben wir hier.", highlight: "bleiben"}
+          - {de: "Wenn ich Zeit habe, helfe ich dir.", highlight: "helfe"}
+        rules:
+          - {text: "Si la subordinada va primero, el verbo principal viene enseguida después de la coma.", correct: true}
+          - {text: "Si la subordinada va primero, el sujeto principal viene enseguida después de la coma."}
+          - {text: "Si la subordinada va primero, los dos verbos van al final."}
+        apply:
+          - {text: "Wenn es kalt ist, ___ Tom eine Mütze. (tragen)", answers: ["trägt"], dims: {konn: wenn}}
+          - {text: "Weil Lea Hunger hat, ___ sie Nudeln. (kochen)", answers: ["kocht"], dims: {konn: weil}}
+        reviewed: true
+      # Reserva
+      - id: a2u4t1-1-ch-modal
+        type: choice
+        tag: a2.nebensatz
+        reserve: true
+        prompt: "Tom no puede acompañar a Paul: trabaja."
+        options:
+          - {text: "Ich komme nicht mit, weil ich arbeiten muss.", correct: true}
+          - {text: "Ich komme nicht mit, weil ich muss arbeiten.", rule: "Hay dos verbos, y el que cierra es el conjugado."}
+          - {text: "Ich komme nicht mit, weil muss ich arbeiten.", rule: "El verbo no se pega al conector: ese es el orden de una pregunta."}
+        dims: {konn: weil}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Das Hemd", context: "Lunes · 14:00 · la entrevista es a las tres; Paul ya se cambió de camisa cuatro veces y volvió a la primera"}
+    exercises:
+      - id: a2u4t1-2-ord-nervoes
+        type: order
+        tag: a2.nebensatz
+        prompt: "Contá por qué Paul está nervioso: tiene una entrevista. Empezá por *Paul*."
+        chunks: ["ein Gespräch", "weil", "Paul", "hat", "er", "ist nervös,"]
+        answers: [["Paul", "ist nervös,", "weil", "er", "ein Gespräch", "hat"]]
+        dims: {konn: weil}
+        reviewed: true
+      - id: a2u4t1-2-se-menschen
+        type: spot-error
+        tag: a2.nebensatz.konn
+        prompt: "Paul ensaya frente al espejo por qué quiere el puesto. Tiene un error."
+        tokens: ["Ich", "möchte", "hier", "arbeiten,", "dass", "ich", "Menschen", "liebe."]
+        wrong: 4
+        corrections: ["weil", "da"]
+        rule: "Ese conector cuenta qué se dice o se piensa; Paul está dando un motivo."
+        dims: {konn: weil}
+        reviewed: true
+      - id: a2u4t1-2-ord-spaet
+        type: order
+        tag: a2.nebensatz
+        prompt: "Contá qué dice Jana: Paul llega tarde. Empezá por *Jana*."
+        chunks: ["kommt", "Paul", "sagt,", "zu spät", "dass", "Jana"]
+        answers: [["Jana", "sagt,", "dass", "Paul", "zu spät", "kommt"]]
+        dims: {konn: dass}
+        reviewed: true
+      - id: a2u4t1-2-se-kaffee
+        type: spot-error
+        tag: a2.nebensatz
+        prompt: "Paul le cuenta a Tom cómo empezó la entrevista. Tiene un error de orden."
+        tokens: ["Die Chefin", "hat", "gesagt,", "dass", "der Kaffee", "ist kalt."]
+        wrong: 5
+        corrections: ["kalt ist"]
+        rule: "Después de ese conector, el verbo conjugado no se queda en el medio."
+        dims: {konn: dass}
+        reviewed: true
+      - id: a2u4t1-2-ch-allein
+        type: choice
+        tag: a2.nebensatz.konn
+        prompt: "Paul canta, pero con una condición: que no haya nadie."
+        options:
+          - {text: "Paul singt, wenn niemand da ist.", correct: true}
+          - {text: "Paul singt, weil niemand da ist.", rule: "Ese conector da un motivo; acá se pide una condición."}
+          - {text: "Paul singt, dass niemand da ist.", rule: "Ese conector cuenta qué se dice o se piensa, y cantar no es ni una cosa ni la otra."}
+        dims: {konn: wenn}
+        reviewed: true
+      - id: a2u4t1-2-ord-regen
+        type: order
+        tag: a2.nebensatz.zuerst
+        prompt: "Si llueve, Paul toma el autobús. Empezá por la condición."
+        chunks: ["Paul", "regnet,", "den Bus", "wenn", "nimmt", "es"]
+        answers: [["wenn", "es", "regnet,", "nimmt", "Paul", "den Bus"]]
+        dims: {konn: wenn}
+        reviewed: true
+      - id: a2u4t1-2-se-gern
+        type: spot-error
+        tag: a2.nebensatz.zuerst
+        prompt: "Mia contesta una invitación. Tiene un error de orden."
+        tokens: ["Wenn", "ich", "Zeit", "habe,", "ich komme", "gern."]
+        wrong: 4
+        corrections: ["komme ich"]
+        rule: "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."
+        dims: {konn: wenn}
+        reviewed: true
+      - id: a2u4t1-2-ord-arbeiten
+        type: order
+        tag: a2.nebensatz
+        prompt: "Contá por qué Mia no viene: tiene que trabajar. Empezá por *Mia*."
+        chunks: ["muss", "sie", "Mia", "weil", "arbeiten", "kommt nicht,"]
+        answers: [["Mia", "kommt nicht,", "weil", "sie", "arbeiten", "muss"]]
+        dims: {konn: weil}
+        reviewed: true
+      - id: a2u4t1-2-se-hund
+        type: spot-error
+        tag: a2.nebensatz.konn
+        prompt: "Frau Brandt mira los pelos en el pantalón de Paul. Tiene un error."
+        tokens: ["Ich", "sehe,", "weil", "Sie", "einen", "Hund", "haben."]
+        wrong: 2
+        corrections: ["dass"]
+        rule: "Ese conector da un motivo; acá Frau Brandt cuenta qué ve."
+        dims: {konn: dass}
+        reviewed: true
+      - id: a2u4t1-2-ord-geschlafen
+        type: order
+        tag: a2.nebensatz
+        prompt: "Contá por qué Paul está cansado: durmió mal. Empezá por *Paul*."
+        chunks: ["geschlafen", "Paul", "er", "hat", "ist müde,", "weil", "schlecht"]
+        answers: [["Paul", "ist müde,", "weil", "er", "schlecht", "geschlafen", "hat"]]
+        dims: {konn: weil}
+        reviewed: true
+      - id: a2u4t1-2-se-nass
+        type: spot-error
+        tag: a2.nebensatz
+        prompt: "Paul explica el charco debajo de la silla. Tiene un error de orden."
+        tokens: ["Ich", "bin", "nass,", "weil", "es", "hat geregnet."]
+        wrong: 5
+        corrections: ["geregnet hat"]
+        rule: "Hay dos verbos, y el que cierra la subordinada es el conjugado."
+        dims: {konn: weil}
+        reviewed: true
+      - id: a2u4t1-2-ord-hunger
+        type: order
+        tag: a2.nebensatz.zuerst
+        prompt: "Paul tiene hambre y por eso compra un pancito. Empezá por el motivo."
+        chunks: ["kauft", "Hunger", "ein Brötchen", "Paul", "weil", "er", "hat,"]
+        answers: [["weil", "Paul", "Hunger", "hat,", "kauft", "er", "ein Brötchen"], ["weil", "er", "Hunger", "hat,", "kauft", "Paul", "ein Brötchen"]]
+        dims: {konn: weil}
+        reviewed: true
+      - id: a2u4t1-2-se-sonntag
+        type: spot-error
+        tag: a2.nebensatz.konn
+        prompt: "Paul ofrece trabajar los domingos, con una condición. Tiene un error."
+        tokens: ["Ich", "komme", "auch", "am", "Sonntag,", "dass", "Sie", "mich", "brauchen."]
+        wrong: 5
+        corrections: ["wenn", "falls", "sobald"]
+        rule: "Ese conector cuenta qué se dice o se piensa; Paul está poniendo una condición."
+        dims: {konn: wenn}
+        reviewed: true
+      - id: a2u4t1-2-ch-hilft
+        type: choice
+        tag: a2.nebensatz.zuerst
+        prompt: "Cuando tiene tiempo, Jana ayuda a Paul."
+        options:
+          - {text: "Wenn Jana Zeit hat, hilft sie Paul.", correct: true}
+          - {text: "Wenn Jana Zeit hat, sie hilft Paul.", rule: "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."}
+          - {text: "Wenn Jana hat Zeit, hilft sie Paul.", rule: "La segunda parte está bien; en la primera, el verbo no está en su lugar."}
+        dims: {konn: wenn}
+        reviewed: true
+      # Reserva
+      - id: a2u4t1-2-ord-hoffen
+        type: order
+        tag: a2.nebensatz
+        reserve: true
+        prompt: "Decí qué esperás: que la jefa sea amable. Empezá por *ich*."
+        chunks: ["nett", "ich", "die Chefin", "hoffe,", "ist", "dass"]
+        answers: [["ich", "hoffe,", "dass", "die Chefin", "nett", "ist"]]
+        dims: {konn: dass}
+        reviewed: true
+      - id: a2u4t1-2-se-kochen
+        type: spot-error
+        tag: a2.nebensatz
+        reserve: true
+        prompt: "Paul enumera sus virtudes. Tiene un error de orden."
+        tokens: ["Meine Freunde", "lieben", "mich,", "weil", "ich", "kann kochen."]
+        wrong: 5
+        corrections: ["kochen kann"]
+        rule: "Hay dos verbos, y el que cierra la subordinada es el conjugado."
+        dims: {konn: weil}
+        reviewed: true
+      - id: a2u4t1-2-ord-schokolade
+        type: order
+        tag: a2.nebensatz.zuerst
+        reserve: true
+        prompt: "Cuando está nervioso, Paul come chocolate. Empezá por *wenn*."
+        chunks: ["Schokolade", "er", "wenn", "isst", "nervös", "Paul", "ist,"]
+        answers: [["wenn", "Paul", "nervös", "ist,", "isst", "er", "Schokolade"], ["wenn", "er", "nervös", "ist,", "isst", "Paul", "Schokolade"]]
+        dims: {konn: wenn}
+        reviewed: true
+      - id: a2u4t1-2-se-jana
+        type: spot-error
+        tag: a2.nebensatz.konn
+        reserve: true
+        prompt: "Jana opina en el grupo. Tiene un error."
+        tokens: ["Ich", "glaube,", "weil", "Paul", "die", "Stelle", "bekommt."]
+        wrong: 2
+        corrections: ["dass"]
+        rule: "Ese conector da un motivo; acá Jana cuenta qué piensa."
+        dims: {konn: dass}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Pauls E-Mail", context: "Lunes · 18:00 · la entrevista terminó; Paul escribe desde la computadora de la biblioteca, y ya vas a ver por qué"}
+    exercises:
+      - id: a2u4t1-3-read-mail
+        type: reading
+        title: "Das Gespräch"
+        text: |
+          Liebe Jana,
+          das Gespräch war super! Ich war zwanzig Minuten zu spät, weil mein Bus nicht gekommen ist. Frau Brandt, die Chefin, hat gesagt, dass das kein Problem ist. Sie war auch zu spät. Die Arbeit ist im Fundbüro im Bahnhof. Dort gibt es hundert Regenschirme, drei Gitarren und ein Klavier! Ich glaube, dass ich perfekt bin, weil ich immer alles verliere. Wenn Frau Brandt morgen anruft, habe ich die Stelle. Wenn sie nicht anruft, rufe ich sie an.
+          Weißt du was? Mein Handy ist weg.
+          Dein Paul
+        questions:
+          - tag: a2.nebensatz
+            prompt: "Warum war Paul zu spät?"
+            answers: ["Weil sein Bus nicht gekommen ist", "Weil der Bus nicht gekommen ist", "Er war zu spät, weil sein Bus nicht gekommen ist", "Paul war zu spät, weil sein Bus nicht gekommen ist", "Er war zu spät, weil der Bus nicht gekommen ist", "Paul war zu spät, weil der Bus nicht gekommen ist", "Sein Bus ist nicht gekommen", "Der Bus ist nicht gekommen"]
+            errors:
+              - {answer: "Weil sein Bus ist nicht gekommen", rule: "Hay dos verbos, y el que cierra la subordinada es el conjugado."}
+              - {answer: "Weil mein Bus nicht gekommen ist", rule: "El orden está bien, pero ahora el que habla no es Paul: fijate de quién es el autobús."}
+            dims: {konn: weil}
+          - tag: a2.nebensatz.konn
+            prompt: "Was hat Frau Brandt gesagt?"
+            options:
+              - {text: "Sie hat gesagt, dass das kein Problem ist.", correct: true}
+              - {text: "Sie hat gesagt, weil das kein Problem ist.", rule: "Ese conector da un motivo; la pregunta pide el contenido de lo que dijo."}
+              - {text: "Sie hat gesagt, dass Paul morgen anfängt.", rule: "La forma está bien, pero eso Paul todavía no lo sabe: releé el mail."}
+            dims: {konn: dass}
+          - tag: a2.nebensatz
+            prompt: "Warum glaubt Paul, dass er perfekt ist?"
+            answers: ["Weil er immer alles verliert", "Weil er alles verliert", "Weil Paul immer alles verliert", "Er verliert immer alles", "Paul verliert immer alles", "Er glaubt, dass er perfekt ist, weil er immer alles verliert", "Paul glaubt, dass er perfekt ist, weil er immer alles verliert"]
+            errors:
+              - {answer: "Weil er verliert immer alles", rule: "Después de ese conector, el verbo conjugado no se queda en el medio."}
+              - {answer: "Weil ich immer alles verliere", rule: "El orden está bien, pero ahora el que habla no es Paul: revisá el sujeto."}
+            dims: {konn: weil}
+          - tag: a2.nebensatz.zuerst
+            prompt: "Was macht Paul, wenn Frau Brandt nicht anruft?"
+            options:
+              - {text: "Wenn sie nicht anruft, ruft er sie an.", correct: true}
+              - {text: "Wenn sie nicht anruft, er ruft sie an.", rule: "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."}
+              - {text: "Wenn sie nicht anruft, kauft er ein Handy.", rule: "El orden está bien, pero Paul tiene otro plan: releé el mail."}
+            dims: {konn: wenn}
+        reviewed: true
+      - id: a2u4t1-3-tr-cansado
+        type: translate
+        tag: a2.nebensatz
+        from: es
+        source: "Paul está cansado porque trabaja mucho. (*weil*)"
+        answers: ["Paul ist müde, weil er viel arbeitet.", "Weil Paul viel arbeitet, ist er müde.", "Weil er viel arbeitet, ist Paul müde."]
+        dims: {konn: weil}
+        errors:
+          - {answer: "Paul ist müde, weil er arbeitet viel.", rule: "Ese es el orden de una oración suelta: con este conector, el verbo no se queda en el medio."}
+          - {answer: "Paul ist müde, denn er arbeitet viel.", rule: "Así también se dice, pero la consigna pide el otro conector, y ese mueve el verbo."}
+        reviewed: true
+      - id: a2u4t1-3-se-arbeit
+        type: spot-error
+        tag: a2.nebensatz
+        prompt: "Jana le contesta a Paul. Tiene un error de orden."
+        tokens: ["Lieber Paul,", "ich", "finde", "es", "toll,", "dass", "du", "hast Arbeit!"]
+        wrong: 7
+        corrections: ["Arbeit hast"]
+        rule: "Después de ese conector, el verbo conjugado no se queda en el medio."
+        dims: {konn: dass}
+        reviewed: true
+      - id: a2u4t1-3-tr-hope
+        type: translate
+        tag: a2.nebensatz.konn
+        from: en
+        source: "I hope that the bus is coming. (*dass*)"
+        answers: ["Ich hoffe, dass der Bus kommt."]
+        dims: {konn: dass}
+        errors:
+          - {answer: "Ich hoffe, das der Bus kommt.", rule: "Suena igual, pero así escrito es el artículo o el pronombre: el conector se escribe distinto."}
+          - {answer: "Ich hoffe, dass kommt der Bus.", rule: "El conector está bien; el verbo no va pegado a él."}
+        reviewed: true
+      - id: a2u4t1-3-se-nachricht
+        type: spot-error
+        tag: a2.nebensatz.konn
+        prompt: "Frau Brandt le habla al contestador de Paul; no sabe si él la va a escuchar. Tiene un error."
+        tokens: ["Rufen", "Sie", "mich", "bitte", "an,", "dass", "Sie", "das", "hören."]
+        wrong: 5
+        corrections: ["wenn", "sobald", "falls"]
+        rule: "Ese conector cuenta qué se dice o se piensa; acá el pedido depende de una condición."
+        dims: {konn: wenn}
+        reviewed: true
+      - id: a2u4t1-3-tr-lluvia
+        type: translate
+        tag: a2.nebensatz.zuerst
+        from: es
+        source: "Si llueve, tomamos el autobús. (*nehmen*)"
+        answers: ["Wenn es regnet, nehmen wir den Bus.", "Falls es regnet, nehmen wir den Bus.", "Wir nehmen den Bus, wenn es regnet.", "Wir nehmen den Bus, falls es regnet."]
+        dims: {konn: wenn}
+        errors:
+          - {answer: "Wenn es regnet, wir nehmen den Bus.", rule: "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."}
+          - {answer: "Wenn regnet es, nehmen wir den Bus.", rule: "La segunda parte está bien; en la primera, el verbo no va pegado al conector."}
+        reviewed: true
+      - id: a2u4t1-3-se-telefon
+        type: spot-error
+        tag: a2.nebensatz.zuerst
+        prompt: "Mia explica por qué Paul no atendió. Tiene un error de orden."
+        tokens: ["Wenn", "das", "Telefon", "klingelt,", "Paul schläft", "immer."]
+        wrong: 4
+        corrections: ["schläft Paul"]
+        rule: "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."
+        dims: {konn: wenn}
+        reviewed: true
+      - id: a2u4t1-3-tr-work
+        type: translate
+        tag: a2.nebensatz
+        from: en
+        source: "She can't come because she has to work. (*weil*)"
+        answers: ["Sie kann nicht kommen, weil sie arbeiten muss.", "Weil sie arbeiten muss, kann sie nicht kommen."]
+        dims: {konn: weil}
+        errors:
+          - {answer: "Sie kann nicht kommen, weil sie muss arbeiten.", rule: "Hay dos verbos, y el que cierra la subordinada es el conjugado."}
+          - {answer: "Weil sie arbeiten muss, sie kann nicht kommen.", rule: "La subordinada está bien; como ya ocupó el primer lugar, después de la coma no puede venir el sujeto."}
+        reviewed: true
+      - id: a2u4t1-3-se-handy
+        type: spot-error
+        tag: a2.nebensatz.konn
+        prompt: "Tom conoce a su amigo. Tiene un error."
+        tokens: ["Ich", "denke,", "wenn", "sein", "Handy", "im", "Kühlschrank", "liegt."]
+        wrong: 2
+        corrections: ["dass"]
+        rule: "Ese conector pone una condición; acá Tom cuenta qué piensa."
+        dims: {konn: dass}
+        reviewed: true
+      # Reserva
+      - id: a2u4t1-3-se-muede
+        type: spot-error
+        tag: a2.nebensatz
+        reserve: true
+        prompt: "Tom tenía razón, y Paul se defiende. Tiene un error de orden."
+        tokens: ["Es", "liegt", "im", "Kühlschrank,", "weil", "ich", "gestern", "war müde."]
+        wrong: 7
+        corrections: ["müde war"]
+        rule: "Después de ese conector, el verbo conjugado no se queda en el medio."
+        dims: {konn: weil}
+        reviewed: true
+      - id: a2u4t1-3-tr-enfermo
+        type: translate
+        tag: a2.nebensatz.konn
+        reserve: true
+        from: es
+        source: "Mia dice que Paul está enfermo. (*dass*)"
+        answers: ["Mia sagt, dass Paul krank ist."]
+        dims: {konn: dass}
+        errors:
+          - {answer: "Mia sagt, dass Paul ist krank.", rule: "El conector está bien; el verbo no se queda en el medio."}
+          - {answer: "Mia sagt, das Paul krank ist.", rule: "Suena igual, pero así escrito es el artículo o el pronombre: el conector se escribe distinto."}
+        reviewed: true
+      - id: a2u4t1-3-tr-tired
+        type: translate
+        tag: a2.nebensatz.zuerst
+        reserve: true
+        from: en
+        source: "When I'm tired, I drink coffee."
+        answers: ["Wenn ich müde bin, trinke ich Kaffee.", "Ich trinke Kaffee, wenn ich müde bin."]
+        dims: {konn: wenn}
+        errors:
+          - {answer: "Wenn ich müde bin, ich trinke Kaffee.", rule: "En inglés el sujeto sigue primero; en alemán, la subordinada ya ocupó ese lugar."}
+          - {answer: "Wann ich müde bin, trinke ich Kaffee.", rule: "Se parece a *when*, pero esa palabra solo pregunta por la hora o la fecha."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Der Vertrag", context: "Jueves · 9:00 · Frau Brandt tuvo que venir en persona a decirle que el puesto es suyo; hoy se firma"}
+    field: arbeit
+    generated: 4
+    exercises:
+      - id: a2u4t1-4-sit-telefon
+        type: situation
+        scene: {title: "Die Übung", context: "9:05 · Paul practica la charla con vos; vos hacés de Paul, que te sale mejor"}
+        prompt: "Completá con *weil*, *dass* o *wenn*."
+        bubbles:
+          - {who: them, text: "Herr Adler, warum waren Sie gestern nicht da?"}
+          - {who: me, text: "Ich war nicht da, ___ ich mein Handy gesucht habe."}
+          - {who: them, text: "Und haben Sie es gefunden?"}
+          - {who: me, text: "Ja. Meine Freunde sagen, ___ es immer im Kühlschrank liegt."}
+        gaps:
+          - tag: a2.nebensatz.konn
+            answers: ["weil"]
+            dims: {konn: weil}
+            errors:
+              - {answer: "dass", rule: "Ese conector cuenta qué se dice o se piensa; te preguntaron *warum*."}
+              - {answer: "wenn", rule: "Ese conector pone una condición; te preguntaron *warum*."}
+              - {answer: "denn", rule: "El sentido sirve, pero ese conector no manda el verbo al final, y acá está al final."}
+          - tag: a2.nebensatz.konn
+            answers: ["dass"]
+            dims: {konn: dass}
+            errors:
+              - {answer: "das", rule: "Suena igual, pero así escrito es el artículo o el pronombre: el conector se escribe distinto."}
+              - {answer: "weil", rule: "Ese conector da un motivo; acá se cuenta qué dicen los amigos."}
+              - {answer: "wenn", rule: "Ese conector pone una condición; acá se cuenta qué dicen los amigos."}
+        reviewed: true
+      - id: a2u4t1-4-tf-stelle
+        type: transform
+        tag: a2.nebensatz
+        source: "Paul tanzt. Er hat eine Stelle."
+        instruction: "Verbinde mit *weil*. Fang mit *Paul* an."
+        answers: ["Paul tanzt, weil er eine Stelle hat."]
+        dims: {konn: weil}
+        errors:
+          - {answer: "Paul tanzt, weil er hat eine Stelle.", rule: "Ese es el orden de la oración suelta: con este conector, el verbo no se queda en el medio."}
+          - {answer: "Paul tanzt, weil hat er eine Stelle.", rule: "El verbo no se pega al conector: su lugar está más atrás."}
+        reviewed: true
+      - id: a2u4t1-4-tf-regen
+        type: transform
+        tag: a2.nebensatz.zuerst
+        source: "Es regnet. Paul nimmt den Bus."
+        instruction: "Verbinde mit *wenn*. Fang mit *wenn* an."
+        answers: ["Wenn es regnet, nimmt Paul den Bus."]
+        dims: {konn: wenn}
+        errors:
+          - {answer: "Wenn es regnet, Paul nimmt den Bus.", rule: "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."}
+          - {answer: "Wenn regnet es, nimmt Paul den Bus.", rule: "La segunda parte está bien; en la primera, el verbo no va pegado al conector."}
+        reviewed: true
+      - id: a2u4t1-4-sit-pause
+        type: situation
+        scene: {title: "Im Büro", context: "9:30 · Frau Brandt quiere saber con quién trata; Waldi mira desde abajo de la mesa"}
+        prompt: "Seguís haciendo de Paul. Completá con las palabras entre paréntesis, en el orden que corresponde."
+        bubbles:
+          - {who: them, text: "Wann machen Sie Pause, Herr Adler?"}
+          - {who: me, text: "Ich mache Pause, wenn ich ___. (habe / Hunger)"}
+          - {who: them, text: "Und warum ist Ihr Hund hier?"}
+          - {who: me, text: "Weil er allein Angst hat, ___ ihn oft mit. (ich / nehme)"}
+        gaps:
+          - tag: a2.nebensatz
+            answers: ["Hunger habe"]
+            dims: {konn: wenn}
+            errors:
+              - {answer: "habe Hunger", rule: "Ese es el orden de una oración suelta: con este conector, el verbo conjugado cierra."}
+          - tag: a2.nebensatz.zuerst
+            answers: ["nehme ich"]
+            dims: {konn: weil}
+            errors:
+              - {answer: "ich nehme", rule: "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."}
+        reviewed: true
+      - id: a2u4t1-4-tf-puenktlich
+        type: transform
+        tag: a2.nebensatz
+        source: "Paul ist heute pünktlich."
+        instruction: "Schreib weiter: *Mia sagt, dass …*"
+        answers: ["Mia sagt, dass Paul heute pünktlich ist."]
+        dims: {konn: dass}
+        errors:
+          - {answer: "Mia sagt, dass Paul ist heute pünktlich.", rule: "Copiaste el orden de la oración suelta: con este conector, el verbo no se queda en el medio."}
+          - {answer: "Mia sagt, dass ist Paul heute pünktlich.", rule: "El verbo no se pega al conector: su lugar está más atrás."}
+        reviewed: true
+      - id: a2u4t1-4-gap-schluessel
+        type: gap
+        tag: a2.nebensatz.konn
+        context: "Frau Brandt muestra el contrato: sin firma no hay llave. Completá con el conector."
+        text: "Sie bekommen den Schlüssel, ___ Sie hier unterschreiben."
+        answers: ["wenn", "sobald", "falls"]
+        dims: {konn: wenn}
+        errors:
+          - {answer: "weil", rule: "Ese conector da un motivo, y Paul todavía no firmó: es una condición."}
+          - {answer: "dass", rule: "Ese conector cuenta qué se dice o se piensa; acá se pone una condición."}
+          - {answer: "ob", rule: "En español también es 'si', pero ese es para preguntas; acá se pone una condición."}
+        reviewed: true
+      - id: a2u4t1-4-gap-anfangen
+        type: gap
+        tag: a2.nebensatz
+        context: "Paul escribe al grupo. (Verb: *anfangen*, Präsens)"
+        text: "Ich kann nicht schlafen, weil die Arbeit am Montag ___."
+        answers: ["anfängt"]
+        dims: {konn: weil}
+        errors:
+          - {answer: "fängt an", rule: "Al final de una subordinada, el prefijo no queda suelto."}
+          - {answer: "anfangen", rule: "El lugar está bien, pero ese es el infinitivo: falta concordar con el sujeto."}
+        reviewed: true
+      - id: a2u4t1-4-tf-jana
+        type: transform
+        tag: a2.nebensatz
+        source: "Jana feiert nicht mit. Sie muss lernen."
+        instruction: "Verbinde mit *weil*. Fang mit *Jana* an."
+        answers: ["Jana feiert nicht mit, weil sie lernen muss."]
+        dims: {konn: weil}
+        errors:
+          - {answer: "Jana feiert nicht mit, weil sie muss lernen.", rule: "Hay dos verbos, y el que cierra la subordinada es el conjugado."}
+        reviewed: true
+      # Reserva
+      - id: a2u4t1-4-sit-feiern
+        type: situation
+        reserve: true
+        scene: {title: "Unterschrieben!", context: "12:00 · Jana te llama para saber cómo le fue a Paul, que está al lado tuyo bailando"}
+        prompt: "Completá con *weil*, *dass* o *wenn*."
+        bubbles:
+          - {who: them, text: "Und? Hat er unterschrieben?"}
+          - {who: me, text: "Ja! Frau Brandt sagt, ___ er am Montag anfängt."}
+          - {who: them, text: "Super! Feiern wir heute Abend?"}
+          - {who: me, text: "Gern, aber nur, ___ Paul nicht kocht!"}
+        gaps:
+          - tag: a2.nebensatz.konn
+            answers: ["dass"]
+            dims: {konn: dass}
+            errors:
+              - {answer: "das", rule: "Suena igual, pero así escrito es el artículo o el pronombre: el conector se escribe distinto."}
+              - {answer: "weil", rule: "Ese conector da un motivo; acá se cuenta qué dice la jefa."}
+          - tag: a2.nebensatz.konn
+            answers: ["wenn", "falls"]
+            dims: {konn: wenn}
+            errors:
+              - {answer: "weil", rule: "Ese conector da un motivo, y *nur* anuncia otra cosa: una condición."}
+              - {answer: "dass", rule: "Ese conector cuenta qué se dice o se piensa; acá se pone una condición."}
+        reviewed: true
+      - id: a2u4t1-4-tf-zeit
+        type: transform
+        tag: a2.nebensatz.zuerst
+        reserve: true
+        source: "Ich habe keine Zeit. Ich komme nicht."
+        instruction: "Verbinde mit *weil*. Fang mit *weil* an."
+        answers: ["Weil ich keine Zeit habe, komme ich nicht."]
+        dims: {konn: weil}
+        errors:
+          - {answer: "Weil ich keine Zeit habe, ich komme nicht.", rule: "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."}
+          - {answer: "Weil ich habe keine Zeit, komme ich nicht.", rule: "La segunda parte está bien; en la primera, el verbo no está en su lugar."}
+        reviewed: true
+      - id: a2u4t1-4-gap-glueck
+        type: gap
+        tag: a2.nebensatz
+        reserve: true
+        context: "Mia felicita a Paul. (*hast* / *Glück*)"
+        text: "Ich finde, dass du wirklich ___!"
+        answers: ["Glück hast"]
+        dims: {konn: dass}
+        errors:
+          - {answer: "hast Glück", rule: "Ese es el orden de una oración suelta: con este conector, el verbo conjugado cierra."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Warum? Darum!", context: "Domingo · 20:00 · mañana Paul empieza a trabajar, y vos tenés mensajes sin contestar"}
+    exercises:
+      - id: a2u4t1-5-wg-absage
+        type: writing-guided
+        topic: a2.u4.t1
+        prompt: "No podés ir a la fiesta de un amigo. Escribile: contale por qué, decile qué esperás y proponé otra cosa."
+        constraints:
+          - "Entre 40 y 60 palabras."
+          - "Al menos dos motivos con *weil*, una frase con *dass* y una con *wenn*."
+        tips:
+          - "Para el motivo: *Ich kann nicht kommen, weil ich arbeiten muss.*"
+          - "Para lo que esperás: *Ich hoffe, dass …*"
+        checklist:
+          - "En cada subordinada, el verbo conjugado está al final."
+          - "Hay coma antes de cada conector."
+          - "Mi amigo no se va a enojar."
+        model: "Lieber Tom, ich kann am Samstag leider nicht kommen, weil meine Oma Geburtstag hat. Sie ist traurig, wenn ich nicht da bin. Ich bin auch müde, weil ich die ganze Woche gearbeitet habe. Ich hoffe, dass die Party super wird! Wenn du am Sonntag Zeit hast, koche ich für uns. Dein Leo"
+        reviewed: true
+      - id: a2u4t1-5-wg-tipps
+        type: writing-guided
+        topic: a2.u4.t1
+        prompt: "Una amiga tiene mañana una entrevista y está muy nerviosa. Tranquilizala con consejos."
+        constraints:
+          - "Al menos 3 consejos con *wenn*, y dos de ellos empiezan por *wenn*."
+          - "Al menos una opinión con *Ich glaube, dass …*."
+        tips:
+          - "Consejo que empieza por la condición: *Wenn du nervös bist, trink ein Glas Wasser!*"
+          - "Para dar ánimo: *Ich weiß, dass du das kannst.*"
+        checklist:
+          - "Después de una subordinada inicial y la coma, viene el verbo."
+          - "Los conectores no se repiten sin necesidad."
+          - "Mi amiga duerme mejor después de leerme."
+        model: "Liebe Jana, ich weiß, dass du morgen ein Gespräch hast. Wenn du nervös bist, trink ein Glas Wasser! Wenn die Chefin etwas fragt, antworte ruhig. Du kannst auch fragen, wenn du etwas nicht verstehst. Ich glaube, dass du die Stelle bekommst, weil du sehr gut bist. Ruf mich an, wenn es vorbei ist! Dein Leo"
+        reviewed: true
+      - id: a2u4t1-5-wf-arbeit
+        type: writing-free
+        topic: a2.u4.t1
+        prompt: "Contá qué trabajo te gusta, real o inventado: qué hacés, por qué te gusta y qué hacés cuando algo sale mal."
+        tips:
+          - "Combiná motivos y condiciones: *Ich mag meine Arbeit, weil … / Wenn es ein Problem gibt, …*"
+          - "Contá qué dicen los demás: *Meine Freunde sagen, dass …*"
+        checklist:
+          - "Usé *weil*, *dass* y *wenn* al menos una vez cada uno."
+          - "Una de las oraciones empieza por la subordinada."
+          - "El verbo conjugado cierra cada subordinada."
+        model: "Ich arbeite in einer Bäckerei. Meine Arbeit ist toll, weil es dort immer gut riecht. Ich muss um drei Uhr aufstehen, und meine Freunde sagen, dass das verrückt ist. Wenn die Kunden am Morgen kommen, ist das Brot noch warm. Wenn ein Brot zu dunkel ist, esse ich es selbst. Meine Chefin glaubt, dass viele Brote dunkel sind, weil ich immer Hunger habe."
+        reviewed: true

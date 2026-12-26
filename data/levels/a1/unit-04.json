@@ -186,7 +186,8 @@
         "Apotheke",
         "können",
         "müssen",
-        "aufstehen"
+        "aufstehen",
+        "Arbeit"
        ]
       },
       {
@@ -721,7 +722,8 @@
        },
        "reviewed": true,
        "words": [
-        "arbeiten"
+        "arbeiten",
+        "Arbeit"
        ]
       },
       {
@@ -1096,7 +1098,9 @@
         "anrufen",
         "Krankenhaus",
         "schreiben",
-        "Sport"
+        "Sport",
+        "Arbeit",
+        "wissen"
        ]
       },
       {
@@ -1439,7 +1443,8 @@
        "reviewed": true,
        "words": [
         "arbeiten",
-        "müssen"
+        "müssen",
+        "Arbeit"
        ]
       },
       {
@@ -3648,7 +3653,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Zug"
+        "Zug",
+        "Problem"
        ]
       },
       {

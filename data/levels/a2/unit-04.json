@@ -1,0 +1,3778 @@
+{
+ "id": "a2.u04",
+ "level": "A2",
+ "title": "Paul sucht Arbeit",
+ "topics": [
+  {
+   "topic": "a2.u4.t1",
+   "tags": [
+    "a2.nebensatz",
+    "a2.nebensatz.konn",
+    "a2.nebensatz.zuerst"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "*weil* da un motivo, *dass* cuenta qué se dice o se piensa y *wenn* pone una condición.",
+     "Los tres mandan el verbo conjugado al final. *Ich bleibe hier, weil ich müde bin.*",
+     "Si la subordinada va primero, después de la coma viene el verbo. *Wenn es regnet, bleibe ich hier.*",
+     "Siempre hay coma entre las dos partes."
+    ],
+    "table": {
+     "head": [
+      "Principal",
+      "Conector",
+      "Medio",
+      "Verbo al final"
+     ],
+     "rows": [
+      [
+       "Paul ist nervös,",
+       "*weil*",
+       "er ein Gespräch",
+       "*hat*."
+      ],
+      [
+       "Jana sagt,",
+       "*dass*",
+       "Paul zu spät",
+       "*kommt*."
+      ],
+      [
+       "Ich helfe dir,",
+       "*wenn*",
+       "ich Zeit",
+       "*habe*."
+      ],
+      [
+       "Mia fehlt,",
+       "*weil*",
+       "sie arbeiten",
+       "*muss*."
+      ]
+     ]
+    },
+    "more": [
+     "Con dos verbos, el conjugado cierra: *…, weil ich arbeiten muss* / *…, weil ich den Bus verpasst habe*.",
+     "Los separables se juntan al final: *Die Arbeit fängt an* → *…, wenn die Arbeit anfängt*.",
+     "*denn* también da un motivo, pero no mueve el verbo: *…, denn ich bin müde* / *…, weil ich müde bin*. Hablando, se usa mucho más *weil*.",
+     "A *Warum?* se puede contestar con la subordinada sola: *Weil ich keine Lust habe.* Con *denn*, no.",
+     "*dass* y *das* suenan igual. Con una s es artículo o pronombre; con dos, el 'que' de *creo que*.",
+     "El 'que' del español no se puede saltear, pero el alemán a veces lo saltea: *Ich glaube, Paul kommt.* Sin *dass*, el verbo vuelve al segundo lugar.",
+     "*wenn* sirve para 'si' y para 'cuando' (algo que se repite o que todavía no pasó). Para 'cuando' de una sola vez en el pasado hay otra palabra; es tema de más adelante."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Entdecken",
+     "scene": {
+      "title": "Paul sucht Arbeit",
+      "context": "Lunes · 9:00 · Paul anuncia que busca trabajo; es la tercera vez este año y la primera con camisa"
+     },
+     "exercises": [
+      {
+       "id": "a2u4t1-1-det-ende",
+       "type": "detective",
+       "tag": "a2.nebensatz",
+       "sentences": [
+        {
+         "de": "Paul ist nervös, denn er hat ein Gespräch.",
+         "highlight": "hat"
+        },
+        {
+         "de": "Paul ist nervös, weil er ein Gespräch hat.",
+         "highlight": "hat"
+        },
+        {
+         "de": "Jana sagt, dass Paul oft zu spät kommt.",
+         "highlight": "kommt"
+        },
+        {
+         "de": "Paul trinkt Kaffee, wenn er müde ist.",
+         "highlight": "ist"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Con *weil*, *dass* y *wenn*, el verbo conjugado va al final; con *denn*, no.",
+         "correct": true
+        },
+        {
+         "text": "Con todos los conectores, el verbo va al final."
+        },
+        {
+         "text": "El verbo va al final solo si la frase habla de Paul."
+        },
+        {
+         "text": "Con *weil*, *dass* y *wenn*, el verbo va pegado al conector."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Mia lacht, weil Paul ein Hemd ___. (tragen)",
+         "answers": [
+          "trägt"
+         ],
+         "dims": {
+          "konn": "weil"
+         }
+        },
+        {
+         "text": "Ich glaube, dass die Chefin nett ___. (sein)",
+         "answers": [
+          "ist"
+         ],
+         "dims": {
+          "konn": "dass"
+         }
+        },
+        {
+         "text": "Paul singt, wenn er Angst ___. (haben)",
+         "answers": [
+          "hat"
+         ],
+         "dims": {
+          "konn": "wenn"
+         }
+        }
+       ],
+       "curiosities": [
+        "Mark Twain decía que un alemán culto se zambulle en la oración y no lo volvés a ver hasta que sale del otro lado del Atlántico con el verbo en la boca."
+       ],
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "sein",
+        "haben",
+        "tragen",
+        "Hemd",
+        "Angst",
+        "Chefin",
+        "Gespräch"
+       ]
+      },
+      {
+       "id": "a2u4t1-1-ch-grund",
+       "type": "choice",
+       "tag": "a2.nebensatz.konn",
+       "prompt": "Paul llega tarde y da el motivo.",
+       "options": [
+        {
+         "text": "Ich bin zu spät, weil mein Bus nicht gekommen ist.",
+         "correct": true
+        },
+        {
+         "text": "Ich bin zu spät, dass mein Bus nicht gekommen ist.",
+         "rule": "Ese conector cuenta qué se dice o se piensa; acá hace falta un motivo."
+        },
+        {
+         "text": "Ich bin zu spät, wenn mein Bus nicht gekommen ist.",
+         "rule": "Ese conector pone una condición; acá ya pasó, y es el motivo."
+        }
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "reviewed": true,
+       "words": [
+        "Bus"
+       ]
+      },
+      {
+       "id": "a2u4t1-1-det-konn",
+       "type": "detective",
+       "tag": "a2.nebensatz.konn",
+       "sentences": [
+        {
+         "de": "Tom bleibt im Bett, weil er krank ist.",
+         "highlight": "weil"
+        },
+        {
+         "de": "Tom bleibt im Bett, wenn er krank ist.",
+         "highlight": "wenn"
+        },
+        {
+         "de": "Lea sagt, dass Tom krank ist.",
+         "highlight": "dass"
+        },
+        {
+         "de": "Wir gehen in den Park, wenn die Sonne scheint.",
+         "highlight": "wenn"
+        },
+        {
+         "de": "Ich weiß, dass du keine Zeit hast.",
+         "highlight": "dass"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*weil* da el motivo, *wenn* la condición y *dass* cuenta lo que alguien dice, sabe o piensa.",
+         "correct": true
+        },
+        {
+         "text": "*weil* pone una condición, *wenn* da el motivo y *dass* contrasta."
+        },
+        {
+         "text": "Los tres significan lo mismo; cambia lo formal que suenan."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Oma glaubt, ___ Paul die Stelle bekommt. (Meinung)",
+         "answers": [
+          "dass"
+         ],
+         "dims": {
+          "konn": "dass"
+         }
+        },
+        {
+         "text": "Paul nimmt den Bus, ___ es regnet. (Bedingung)",
+         "answers": [
+          "wenn",
+          "falls"
+         ],
+         "dims": {
+          "konn": "wenn"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Bett",
+        "gehen",
+        "Sonne",
+        "Park",
+        "Bus",
+        "Oma",
+        "Stelle"
+       ]
+      },
+      {
+       "id": "a2u4t1-1-ch-dass",
+       "type": "choice",
+       "tag": "a2.nebensatz",
+       "prompt": "Mia le tiene fe a Paul. ¿Cuál está bien ordenada?",
+       "options": [
+        {
+         "text": "Ich glaube, dass Paul Glück hat.",
+         "correct": true
+        },
+        {
+         "text": "Ich glaube, dass Paul hat Glück.",
+         "rule": "Ese es el orden de una oración suelta: con este conector, el verbo no se queda en el medio."
+        },
+        {
+         "text": "Ich glaube, dass hat Paul Glück.",
+         "rule": "El verbo no se pega al conector: su lugar está mucho más atrás."
+        }
+       ],
+       "dims": {
+        "konn": "dass"
+       },
+       "reviewed": true,
+       "words": [
+        "Glück"
+       ]
+      },
+      {
+       "id": "a2u4t1-1-det-zuerst",
+       "type": "detective",
+       "tag": "a2.nebensatz.zuerst",
+       "sentences": [
+        {
+         "de": "Paul singt, wenn er Angst hat.",
+         "highlight": "singt"
+        },
+        {
+         "de": "Wenn Paul Angst hat, singt er.",
+         "highlight": "singt"
+        },
+        {
+         "de": "Weil es regnet, bleiben wir hier.",
+         "highlight": "bleiben"
+        },
+        {
+         "de": "Wenn ich Zeit habe, helfe ich dir.",
+         "highlight": "helfe"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Si la subordinada va primero, el verbo principal viene enseguida después de la coma.",
+         "correct": true
+        },
+        {
+         "text": "Si la subordinada va primero, el sujeto principal viene enseguida después de la coma."
+        },
+        {
+         "text": "Si la subordinada va primero, los dos verbos van al final."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Wenn es kalt ist, ___ Tom eine Mütze. (tragen)",
+         "answers": [
+          "trägt"
+         ],
+         "dims": {
+          "konn": "wenn"
+         }
+        },
+        {
+         "text": "Weil Lea Hunger hat, ___ sie Nudeln. (kochen)",
+         "answers": [
+          "kocht"
+         ],
+         "dims": {
+          "konn": "weil"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "kochen",
+        "tragen",
+        "Mütze",
+        "bleiben",
+        "Nudel",
+        "Angst",
+        "Hunger"
+       ]
+      },
+      {
+       "id": "a2u4t1-1-ch-modal",
+       "type": "choice",
+       "tag": "a2.nebensatz",
+       "reserve": true,
+       "prompt": "Tom no puede acompañar a Paul: trabaja.",
+       "options": [
+        {
+         "text": "Ich komme nicht mit, weil ich arbeiten muss.",
+         "correct": true
+        },
+        {
+         "text": "Ich komme nicht mit, weil ich muss arbeiten.",
+         "rule": "Hay dos verbos, y el que cierra es el conjugado."
+        },
+        {
+         "text": "Ich komme nicht mit, weil muss ich arbeiten.",
+         "rule": "El verbo no se pega al conector: ese es el orden de una pregunta."
+        }
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "reviewed": true,
+       "words": [
+        "arbeiten",
+        "Arbeit"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Erkennen",
+     "scene": {
+      "title": "Das Hemd",
+      "context": "Lunes · 14:00 · la entrevista es a las tres; Paul ya se cambió de camisa cuatro veces y volvió a la primera"
+     },
+     "exercises": [
+      {
+       "id": "a2u4t1-2-ord-nervoes",
+       "type": "order",
+       "tag": "a2.nebensatz",
+       "prompt": "Contá por qué Paul está nervioso: tiene una entrevista. Empezá por *Paul*.",
+       "chunks": [
+        "ein Gespräch",
+        "weil",
+        "Paul",
+        "hat",
+        "er",
+        "ist nervös,"
+       ],
+       "answers": [
+        [
+         "Paul",
+         "ist nervös,",
+         "weil",
+         "er",
+         "ein Gespräch",
+         "hat"
+        ]
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "reviewed": true,
+       "words": [
+        "Gespräch"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-se-menschen",
+       "type": "spot-error",
+       "tag": "a2.nebensatz.konn",
+       "prompt": "Paul ensaya frente al espejo por qué quiere el puesto. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "möchte",
+        "hier",
+        "arbeiten,",
+        "dass",
+        "ich",
+        "Menschen",
+        "liebe."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "weil",
+        "da"
+       ],
+       "rule": "Ese conector cuenta qué se dice o se piensa; Paul está dando un motivo.",
+       "dims": {
+        "konn": "weil"
+       },
+       "reviewed": true,
+       "words": [
+        "Mensch",
+        "arbeiten",
+        "Arbeit"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-ord-spaet",
+       "type": "order",
+       "tag": "a2.nebensatz",
+       "prompt": "Contá qué dice Jana: Paul llega tarde. Empezá por *Jana*.",
+       "chunks": [
+        "kommt",
+        "Paul",
+        "sagt,",
+        "zu spät",
+        "dass",
+        "Jana"
+       ],
+       "answers": [
+        [
+         "Jana",
+         "sagt,",
+         "dass",
+         "Paul",
+         "zu spät",
+         "kommt"
+        ]
+       ],
+       "dims": {
+        "konn": "dass"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-2-se-kaffee",
+       "type": "spot-error",
+       "tag": "a2.nebensatz",
+       "prompt": "Paul le cuenta a Tom cómo empezó la entrevista. Tiene un error de orden.",
+       "tokens": [
+        "Die Chefin",
+        "hat",
+        "gesagt,",
+        "dass",
+        "der Kaffee",
+        "ist kalt."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "kalt ist"
+       ],
+       "rule": "Después de ese conector, el verbo conjugado no se queda en el medio.",
+       "dims": {
+        "konn": "dass"
+       },
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "Chefin"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-ch-allein",
+       "type": "choice",
+       "tag": "a2.nebensatz.konn",
+       "prompt": "Paul canta, pero con una condición: que no haya nadie.",
+       "options": [
+        {
+         "text": "Paul singt, wenn niemand da ist.",
+         "correct": true
+        },
+        {
+         "text": "Paul singt, weil niemand da ist.",
+         "rule": "Ese conector da un motivo; acá se pide una condición."
+        },
+        {
+         "text": "Paul singt, dass niemand da ist.",
+         "rule": "Ese conector cuenta qué se dice o se piensa, y cantar no es ni una cosa ni la otra."
+        }
+       ],
+       "dims": {
+        "konn": "wenn"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-2-ord-regen",
+       "type": "order",
+       "tag": "a2.nebensatz.zuerst",
+       "prompt": "Si llueve, Paul toma el autobús. Empezá por la condición.",
+       "chunks": [
+        "Paul",
+        "regnet,",
+        "den Bus",
+        "wenn",
+        "nimmt",
+        "es"
+       ],
+       "answers": [
+        [
+         "wenn",
+         "es",
+         "regnet,",
+         "nimmt",
+         "Paul",
+         "den Bus"
+        ]
+       ],
+       "dims": {
+        "konn": "wenn"
+       },
+       "reviewed": true,
+       "words": [
+        "Bus"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-se-gern",
+       "type": "spot-error",
+       "tag": "a2.nebensatz.zuerst",
+       "prompt": "Mia contesta una invitación. Tiene un error de orden.",
+       "tokens": [
+        "Wenn",
+        "ich",
+        "Zeit",
+        "habe,",
+        "ich komme",
+        "gern."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "komme ich"
+       ],
+       "rule": "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto.",
+       "dims": {
+        "konn": "wenn"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-2-ord-arbeiten",
+       "type": "order",
+       "tag": "a2.nebensatz",
+       "prompt": "Contá por qué Mia no viene: tiene que trabajar. Empezá por *Mia*.",
+       "chunks": [
+        "muss",
+        "sie",
+        "Mia",
+        "weil",
+        "arbeiten",
+        "kommt nicht,"
+       ],
+       "answers": [
+        [
+         "Mia",
+         "kommt nicht,",
+         "weil",
+         "sie",
+         "arbeiten",
+         "muss"
+        ]
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "reviewed": true,
+       "words": [
+        "arbeiten",
+        "Arbeit"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-se-hund",
+       "type": "spot-error",
+       "tag": "a2.nebensatz.konn",
+       "prompt": "Frau Brandt mira los pelos en el pantalón de Paul. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "sehe,",
+        "weil",
+        "Sie",
+        "einen",
+        "Hund",
+        "haben."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "dass"
+       ],
+       "rule": "Ese conector da un motivo; acá Frau Brandt cuenta qué ve.",
+       "dims": {
+        "konn": "dass"
+       },
+       "reviewed": true,
+       "words": [
+        "haben",
+        "Hund"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-ord-geschlafen",
+       "type": "order",
+       "tag": "a2.nebensatz",
+       "prompt": "Contá por qué Paul está cansado: durmió mal. Empezá por *Paul*.",
+       "chunks": [
+        "geschlafen",
+        "Paul",
+        "er",
+        "hat",
+        "ist müde,",
+        "weil",
+        "schlecht"
+       ],
+       "answers": [
+        [
+         "Paul",
+         "ist müde,",
+         "weil",
+         "er",
+         "schlecht",
+         "geschlafen",
+         "hat"
+        ]
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-2-se-nass",
+       "type": "spot-error",
+       "tag": "a2.nebensatz",
+       "prompt": "Paul explica el charco debajo de la silla. Tiene un error de orden.",
+       "tokens": [
+        "Ich",
+        "bin",
+        "nass,",
+        "weil",
+        "es",
+        "hat geregnet."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "geregnet hat"
+       ],
+       "rule": "Hay dos verbos, y el que cierra la subordinada es el conjugado.",
+       "dims": {
+        "konn": "weil"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-2-ord-hunger",
+       "type": "order",
+       "tag": "a2.nebensatz.zuerst",
+       "prompt": "Paul tiene hambre y por eso compra un pancito. Empezá por el motivo.",
+       "chunks": [
+        "kauft",
+        "Hunger",
+        "ein Brötchen",
+        "Paul",
+        "weil",
+        "er",
+        "hat,"
+       ],
+       "answers": [
+        [
+         "weil",
+         "Paul",
+         "Hunger",
+         "hat,",
+         "kauft",
+         "er",
+         "ein Brötchen"
+        ],
+        [
+         "weil",
+         "er",
+         "Hunger",
+         "hat,",
+         "kauft",
+         "Paul",
+         "ein Brötchen"
+        ]
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "reviewed": true,
+       "words": [
+        "Brötchen",
+        "Hunger"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-se-sonntag",
+       "type": "spot-error",
+       "tag": "a2.nebensatz.konn",
+       "prompt": "Paul ofrece trabajar los domingos, con una condición. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "komme",
+        "auch",
+        "am",
+        "Sonntag,",
+        "dass",
+        "Sie",
+        "mich",
+        "brauchen."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "wenn",
+        "falls",
+        "sobald"
+       ],
+       "rule": "Ese conector cuenta qué se dice o se piensa; Paul está poniendo una condición.",
+       "dims": {
+        "konn": "wenn"
+       },
+       "reviewed": true,
+       "words": [
+        "brauchen"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-ch-hilft",
+       "type": "choice",
+       "tag": "a2.nebensatz.zuerst",
+       "prompt": "Cuando tiene tiempo, Jana ayuda a Paul.",
+       "options": [
+        {
+         "text": "Wenn Jana Zeit hat, hilft sie Paul.",
+         "correct": true
+        },
+        {
+         "text": "Wenn Jana Zeit hat, sie hilft Paul.",
+         "rule": "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."
+        },
+        {
+         "text": "Wenn Jana hat Zeit, hilft sie Paul.",
+         "rule": "La segunda parte está bien; en la primera, el verbo no está en su lugar."
+        }
+       ],
+       "dims": {
+        "konn": "wenn"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-2-ord-hoffen",
+       "type": "order",
+       "tag": "a2.nebensatz",
+       "reserve": true,
+       "prompt": "Decí qué esperás: que la jefa sea amable. Empezá por *ich*.",
+       "chunks": [
+        "nett",
+        "ich",
+        "die Chefin",
+        "hoffe,",
+        "ist",
+        "dass"
+       ],
+       "answers": [
+        [
+         "ich",
+         "hoffe,",
+         "dass",
+         "die Chefin",
+         "nett",
+         "ist"
+        ]
+       ],
+       "dims": {
+        "konn": "dass"
+       },
+       "reviewed": true,
+       "words": [
+        "Chefin"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-se-kochen",
+       "type": "spot-error",
+       "tag": "a2.nebensatz",
+       "reserve": true,
+       "prompt": "Paul enumera sus virtudes. Tiene un error de orden.",
+       "tokens": [
+        "Meine Freunde",
+        "lieben",
+        "mich,",
+        "weil",
+        "ich",
+        "kann kochen."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "kochen kann"
+       ],
+       "rule": "Hay dos verbos, y el que cierra la subordinada es el conjugado.",
+       "dims": {
+        "konn": "weil"
+       },
+       "reviewed": true,
+       "words": [
+        "Freund",
+        "kochen",
+        "lieben"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-ord-schokolade",
+       "type": "order",
+       "tag": "a2.nebensatz.zuerst",
+       "reserve": true,
+       "prompt": "Cuando está nervioso, Paul come chocolate. Empezá por *wenn*.",
+       "chunks": [
+        "Schokolade",
+        "er",
+        "wenn",
+        "isst",
+        "nervös",
+        "Paul",
+        "ist,"
+       ],
+       "answers": [
+        [
+         "wenn",
+         "Paul",
+         "nervös",
+         "ist,",
+         "isst",
+         "er",
+         "Schokolade"
+        ],
+        [
+         "wenn",
+         "er",
+         "nervös",
+         "ist,",
+         "isst",
+         "Paul",
+         "Schokolade"
+        ]
+       ],
+       "dims": {
+        "konn": "wenn"
+       },
+       "reviewed": true,
+       "words": [
+        "Schokolade"
+       ]
+      },
+      {
+       "id": "a2u4t1-2-se-jana",
+       "type": "spot-error",
+       "tag": "a2.nebensatz.konn",
+       "reserve": true,
+       "prompt": "Jana opina en el grupo. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "glaube,",
+        "weil",
+        "Paul",
+        "die",
+        "Stelle",
+        "bekommt."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "dass"
+       ],
+       "rule": "Ese conector da un motivo; acá Jana cuenta qué piensa.",
+       "dims": {
+        "konn": "dass"
+       },
+       "reviewed": true,
+       "words": [
+        "Stelle"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Im Kontext anwenden",
+     "scene": {
+      "title": "Pauls E-Mail",
+      "context": "Lunes · 18:00 · la entrevista terminó; Paul escribe desde la computadora de la biblioteca, y ya vas a ver por qué"
+     },
+     "exercises": [
+      {
+       "id": "a2u4t1-3-read-mail",
+       "type": "reading",
+       "title": "Das Gespräch",
+       "text": "Liebe Jana,\ndas Gespräch war super! Ich war zwanzig Minuten zu spät, weil mein Bus nicht gekommen ist. Frau Brandt, die Chefin, hat gesagt, dass das kein Problem ist. Sie war auch zu spät. Die Arbeit ist im Fundbüro im Bahnhof. Dort gibt es hundert Regenschirme, drei Gitarren und ein Klavier! Ich glaube, dass ich perfekt bin, weil ich immer alles verliere. Wenn Frau Brandt morgen anruft, habe ich die Stelle. Wenn sie nicht anruft, rufe ich sie an.\nWeißt du was? Mein Handy ist weg.\nDein Paul\n",
+       "questions": [
+        {
+         "tag": "a2.nebensatz",
+         "prompt": "Warum war Paul zu spät?",
+         "answers": [
+          "Weil sein Bus nicht gekommen ist",
+          "Weil der Bus nicht gekommen ist",
+          "Er war zu spät, weil sein Bus nicht gekommen ist",
+          "Paul war zu spät, weil sein Bus nicht gekommen ist",
+          "Er war zu spät, weil der Bus nicht gekommen ist",
+          "Paul war zu spät, weil der Bus nicht gekommen ist",
+          "Sein Bus ist nicht gekommen",
+          "Der Bus ist nicht gekommen"
+         ],
+         "errors": [
+          {
+           "answer": "Weil sein Bus ist nicht gekommen",
+           "rule": "Hay dos verbos, y el que cierra la subordinada es el conjugado."
+          },
+          {
+           "answer": "Weil mein Bus nicht gekommen ist",
+           "rule": "El orden está bien, pero ahora el que habla no es Paul: fijate de quién es el autobús."
+          }
+         ],
+         "dims": {
+          "konn": "weil"
+         }
+        },
+        {
+         "tag": "a2.nebensatz.konn",
+         "prompt": "Was hat Frau Brandt gesagt?",
+         "options": [
+          {
+           "text": "Sie hat gesagt, dass das kein Problem ist.",
+           "correct": true
+          },
+          {
+           "text": "Sie hat gesagt, weil das kein Problem ist.",
+           "rule": "Ese conector da un motivo; la pregunta pide el contenido de lo que dijo."
+          },
+          {
+           "text": "Sie hat gesagt, dass Paul morgen anfängt.",
+           "rule": "La forma está bien, pero eso Paul todavía no lo sabe: releé el mail."
+          }
+         ],
+         "dims": {
+          "konn": "dass"
+         }
+        },
+        {
+         "tag": "a2.nebensatz",
+         "prompt": "Warum glaubt Paul, dass er perfekt ist?",
+         "answers": [
+          "Weil er immer alles verliert",
+          "Weil er alles verliert",
+          "Weil Paul immer alles verliert",
+          "Er verliert immer alles",
+          "Paul verliert immer alles",
+          "Er glaubt, dass er perfekt ist, weil er immer alles verliert",
+          "Paul glaubt, dass er perfekt ist, weil er immer alles verliert"
+         ],
+         "errors": [
+          {
+           "answer": "Weil er verliert immer alles",
+           "rule": "Después de ese conector, el verbo conjugado no se queda en el medio."
+          },
+          {
+           "answer": "Weil ich immer alles verliere",
+           "rule": "El orden está bien, pero ahora el que habla no es Paul: revisá el sujeto."
+          }
+         ],
+         "dims": {
+          "konn": "weil"
+         }
+        },
+        {
+         "tag": "a2.nebensatz.zuerst",
+         "prompt": "Was macht Paul, wenn Frau Brandt nicht anruft?",
+         "options": [
+          {
+           "text": "Wenn sie nicht anruft, ruft er sie an.",
+           "correct": true
+          },
+          {
+           "text": "Wenn sie nicht anruft, er ruft sie an.",
+           "rule": "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."
+          },
+          {
+           "text": "Wenn sie nicht anruft, kauft er ein Handy.",
+           "rule": "El orden está bien, pero Paul tiene otro plan: releé el mail."
+          }
+         ],
+         "dims": {
+          "konn": "wenn"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "sein",
+        "Gitarre",
+        "Bus",
+        "Bahnhof",
+        "Regenschirm",
+        "Klavier",
+        "Arbeit",
+        "Stelle",
+        "Chefin",
+        "Gespräch",
+        "Problem",
+        "Fundbüro"
+       ]
+      },
+      {
+       "id": "a2u4t1-3-tr-cansado",
+       "type": "translate",
+       "tag": "a2.nebensatz",
+       "from": "es",
+       "source": "Paul está cansado porque trabaja mucho. (*weil*)",
+       "answers": [
+        "Paul ist müde, weil er viel arbeitet.",
+        "Weil Paul viel arbeitet, ist er müde.",
+        "Weil er viel arbeitet, ist Paul müde."
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "errors": [
+        {
+         "answer": "Paul ist müde, weil er arbeitet viel.",
+         "rule": "Ese es el orden de una oración suelta: con este conector, el verbo no se queda en el medio."
+        },
+        {
+         "answer": "Paul ist müde, denn er arbeitet viel.",
+         "rule": "Así también se dice, pero la consigna pide el otro conector, y ese mueve el verbo."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-3-se-arbeit",
+       "type": "spot-error",
+       "tag": "a2.nebensatz",
+       "prompt": "Jana le contesta a Paul. Tiene un error de orden.",
+       "tokens": [
+        "Lieber Paul,",
+        "ich",
+        "finde",
+        "es",
+        "toll,",
+        "dass",
+        "du",
+        "hast Arbeit!"
+       ],
+       "wrong": 7,
+       "corrections": [
+        "Arbeit hast"
+       ],
+       "rule": "Después de ese conector, el verbo conjugado no se queda en el medio.",
+       "dims": {
+        "konn": "dass"
+       },
+       "reviewed": true,
+       "words": [
+        "Arbeit"
+       ]
+      },
+      {
+       "id": "a2u4t1-3-tr-hope",
+       "type": "translate",
+       "tag": "a2.nebensatz.konn",
+       "from": "en",
+       "source": "I hope that the bus is coming. (*dass*)",
+       "answers": [
+        "Ich hoffe, dass der Bus kommt."
+       ],
+       "dims": {
+        "konn": "dass"
+       },
+       "errors": [
+        {
+         "answer": "Ich hoffe, das der Bus kommt.",
+         "rule": "Suena igual, pero así escrito es el artículo o el pronombre: el conector se escribe distinto."
+        },
+        {
+         "answer": "Ich hoffe, dass kommt der Bus.",
+         "rule": "El conector está bien; el verbo no va pegado a él."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Bus"
+       ]
+      },
+      {
+       "id": "a2u4t1-3-se-nachricht",
+       "type": "spot-error",
+       "tag": "a2.nebensatz.konn",
+       "prompt": "Frau Brandt le habla al contestador de Paul; no sabe si él la va a escuchar. Tiene un error.",
+       "tokens": [
+        "Rufen",
+        "Sie",
+        "mich",
+        "bitte",
+        "an,",
+        "dass",
+        "Sie",
+        "das",
+        "hören."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "wenn",
+        "sobald",
+        "falls"
+       ],
+       "rule": "Ese conector cuenta qué se dice o se piensa; acá el pedido depende de una condición.",
+       "dims": {
+        "konn": "wenn"
+       },
+       "reviewed": true,
+       "words": [
+        "hören"
+       ]
+      },
+      {
+       "id": "a2u4t1-3-tr-lluvia",
+       "type": "translate",
+       "tag": "a2.nebensatz.zuerst",
+       "from": "es",
+       "source": "Si llueve, tomamos el autobús. (*nehmen*)",
+       "answers": [
+        "Wenn es regnet, nehmen wir den Bus.",
+        "Falls es regnet, nehmen wir den Bus.",
+        "Wir nehmen den Bus, wenn es regnet.",
+        "Wir nehmen den Bus, falls es regnet."
+       ],
+       "dims": {
+        "konn": "wenn"
+       },
+       "errors": [
+        {
+         "answer": "Wenn es regnet, wir nehmen den Bus.",
+         "rule": "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."
+        },
+        {
+         "answer": "Wenn regnet es, nehmen wir den Bus.",
+         "rule": "La segunda parte está bien; en la primera, el verbo no va pegado al conector."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "nehmen",
+        "Bus"
+       ]
+      },
+      {
+       "id": "a2u4t1-3-se-telefon",
+       "type": "spot-error",
+       "tag": "a2.nebensatz.zuerst",
+       "prompt": "Mia explica por qué Paul no atendió. Tiene un error de orden.",
+       "tokens": [
+        "Wenn",
+        "das",
+        "Telefon",
+        "klingelt,",
+        "Paul schläft",
+        "immer."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "schläft Paul"
+       ],
+       "rule": "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto.",
+       "dims": {
+        "konn": "wenn"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-3-tr-work",
+       "type": "translate",
+       "tag": "a2.nebensatz",
+       "from": "en",
+       "source": "She can't come because she has to work. (*weil*)",
+       "answers": [
+        "Sie kann nicht kommen, weil sie arbeiten muss.",
+        "Weil sie arbeiten muss, kann sie nicht kommen."
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "errors": [
+        {
+         "answer": "Sie kann nicht kommen, weil sie muss arbeiten.",
+         "rule": "Hay dos verbos, y el que cierra la subordinada es el conjugado."
+        },
+        {
+         "answer": "Weil sie arbeiten muss, sie kann nicht kommen.",
+         "rule": "La subordinada está bien; como ya ocupó el primer lugar, después de la coma no puede venir el sujeto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "kommen",
+        "arbeiten",
+        "Arbeit"
+       ]
+      },
+      {
+       "id": "a2u4t1-3-se-handy",
+       "type": "spot-error",
+       "tag": "a2.nebensatz.konn",
+       "prompt": "Tom conoce a su amigo. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "denke,",
+        "wenn",
+        "sein",
+        "Handy",
+        "im",
+        "Kühlschrank",
+        "liegt."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "dass"
+       ],
+       "rule": "Ese conector pone una condición; acá Tom cuenta qué piensa.",
+       "dims": {
+        "konn": "dass"
+       },
+       "reviewed": true,
+       "words": [
+        "Kühlschrank",
+        "sein"
+       ]
+      },
+      {
+       "id": "a2u4t1-3-se-muede",
+       "type": "spot-error",
+       "tag": "a2.nebensatz",
+       "reserve": true,
+       "prompt": "Tom tenía razón, y Paul se defiende. Tiene un error de orden.",
+       "tokens": [
+        "Es",
+        "liegt",
+        "im",
+        "Kühlschrank,",
+        "weil",
+        "ich",
+        "gestern",
+        "war müde."
+       ],
+       "wrong": 7,
+       "corrections": [
+        "müde war"
+       ],
+       "rule": "Después de ese conector, el verbo conjugado no se queda en el medio.",
+       "dims": {
+        "konn": "weil"
+       },
+       "reviewed": true,
+       "words": [
+        "Kühlschrank"
+       ]
+      },
+      {
+       "id": "a2u4t1-3-tr-enfermo",
+       "type": "translate",
+       "tag": "a2.nebensatz.konn",
+       "reserve": true,
+       "from": "es",
+       "source": "Mia dice que Paul está enfermo. (*dass*)",
+       "answers": [
+        "Mia sagt, dass Paul krank ist."
+       ],
+       "dims": {
+        "konn": "dass"
+       },
+       "errors": [
+        {
+         "answer": "Mia sagt, dass Paul ist krank.",
+         "rule": "El conector está bien; el verbo no se queda en el medio."
+        },
+        {
+         "answer": "Mia sagt, das Paul krank ist.",
+         "rule": "Suena igual, pero así escrito es el artículo o el pronombre: el conector se escribe distinto."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-3-tr-tired",
+       "type": "translate",
+       "tag": "a2.nebensatz.zuerst",
+       "reserve": true,
+       "from": "en",
+       "source": "When I'm tired, I drink coffee.",
+       "answers": [
+        "Wenn ich müde bin, trinke ich Kaffee.",
+        "Ich trinke Kaffee, wenn ich müde bin."
+       ],
+       "dims": {
+        "konn": "wenn"
+       },
+       "errors": [
+        {
+         "answer": "Wenn ich müde bin, ich trinke Kaffee.",
+         "rule": "En inglés el sujeto sigue primero; en alemán, la subordinada ya ocupó ese lugar."
+        },
+        {
+         "answer": "Wann ich müde bin, trinke ich Kaffee.",
+         "rule": "Se parece a *when*, pero esa palabra solo pregunta por la hora o la fecha."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kaffee"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Angeleitet produzieren",
+     "scene": {
+      "title": "Der Vertrag",
+      "context": "Jueves · 9:00 · Frau Brandt tuvo que venir en persona a decirle que el puesto es suyo; hoy se firma"
+     },
+     "field": "arbeit",
+     "generated": 4,
+     "exercises": [
+      {
+       "id": "a2u4t1-4-sit-telefon",
+       "type": "situation",
+       "scene": {
+        "title": "Die Übung",
+        "context": "9:05 · Paul practica la charla con vos; vos hacés de Paul, que te sale mejor"
+       },
+       "prompt": "Completá con *weil*, *dass* o *wenn*.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Herr Adler, warum waren Sie gestern nicht da?"
+        },
+        {
+         "who": "me",
+         "text": "Ich war nicht da, ___ ich mein Handy gesucht habe."
+        },
+        {
+         "who": "them",
+         "text": "Und haben Sie es gefunden?"
+        },
+        {
+         "who": "me",
+         "text": "Ja. Meine Freunde sagen, ___ es immer im Kühlschrank liegt."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.nebensatz.konn",
+         "answers": [
+          "weil"
+         ],
+         "dims": {
+          "konn": "weil"
+         },
+         "errors": [
+          {
+           "answer": "dass",
+           "rule": "Ese conector cuenta qué se dice o se piensa; te preguntaron *warum*."
+          },
+          {
+           "answer": "wenn",
+           "rule": "Ese conector pone una condición; te preguntaron *warum*."
+          },
+          {
+           "answer": "denn",
+           "rule": "El sentido sirve, pero ese conector no manda el verbo al final, y acá está al final."
+          }
+         ]
+        },
+        {
+         "tag": "a2.nebensatz.konn",
+         "answers": [
+          "dass"
+         ],
+         "dims": {
+          "konn": "dass"
+         },
+         "errors": [
+          {
+           "answer": "das",
+           "rule": "Suena igual, pero así escrito es el artículo o el pronombre: el conector se escribe distinto."
+          },
+          {
+           "answer": "weil",
+           "rule": "Ese conector da un motivo; acá se cuenta qué dicen los amigos."
+          },
+          {
+           "answer": "wenn",
+           "rule": "Ese conector pone una condición; acá se cuenta qué dicen los amigos."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kühlschrank",
+        "Freund",
+        "haben",
+        "sagen"
+       ]
+      },
+      {
+       "id": "a2u4t1-4-tf-stelle",
+       "type": "transform",
+       "tag": "a2.nebensatz",
+       "source": "Paul tanzt. Er hat eine Stelle.",
+       "instruction": "Verbinde mit *weil*. Fang mit *Paul* an.",
+       "answers": [
+        "Paul tanzt, weil er eine Stelle hat."
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "errors": [
+        {
+         "answer": "Paul tanzt, weil er hat eine Stelle.",
+         "rule": "Ese es el orden de la oración suelta: con este conector, el verbo no se queda en el medio."
+        },
+        {
+         "answer": "Paul tanzt, weil hat er eine Stelle.",
+         "rule": "El verbo no se pega al conector: su lugar está más atrás."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Stelle"
+       ]
+      },
+      {
+       "id": "a2u4t1-4-tf-regen",
+       "type": "transform",
+       "tag": "a2.nebensatz.zuerst",
+       "source": "Es regnet. Paul nimmt den Bus.",
+       "instruction": "Verbinde mit *wenn*. Fang mit *wenn* an.",
+       "answers": [
+        "Wenn es regnet, nimmt Paul den Bus."
+       ],
+       "dims": {
+        "konn": "wenn"
+       },
+       "errors": [
+        {
+         "answer": "Wenn es regnet, Paul nimmt den Bus.",
+         "rule": "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."
+        },
+        {
+         "answer": "Wenn regnet es, nimmt Paul den Bus.",
+         "rule": "La segunda parte está bien; en la primera, el verbo no va pegado al conector."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Bus"
+       ]
+      },
+      {
+       "id": "a2u4t1-4-sit-pause",
+       "type": "situation",
+       "scene": {
+        "title": "Im Büro",
+        "context": "9:30 · Frau Brandt quiere saber con quién trata; Waldi mira desde abajo de la mesa"
+       },
+       "prompt": "Seguís haciendo de Paul. Completá con las palabras entre paréntesis, en el orden que corresponde.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Wann machen Sie Pause, Herr Adler?"
+        },
+        {
+         "who": "me",
+         "text": "Ich mache Pause, wenn ich ___. (habe / Hunger)"
+        },
+        {
+         "who": "them",
+         "text": "Und warum ist Ihr Hund hier?"
+        },
+        {
+         "who": "me",
+         "text": "Weil er allein Angst hat, ___ ihn oft mit. (ich / nehme)"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.nebensatz",
+         "answers": [
+          "Hunger habe"
+         ],
+         "dims": {
+          "konn": "wenn"
+         },
+         "errors": [
+          {
+           "answer": "habe Hunger",
+           "rule": "Ese es el orden de una oración suelta: con este conector, el verbo conjugado cierra."
+          }
+         ]
+        },
+        {
+         "tag": "a2.nebensatz.zuerst",
+         "answers": [
+          "nehme ich"
+         ],
+         "dims": {
+          "konn": "weil"
+         },
+         "errors": [
+          {
+           "answer": "ich nehme",
+           "rule": "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "machen",
+        "Hund",
+        "Pause",
+        "Angst",
+        "Hunger"
+       ]
+      },
+      {
+       "id": "a2u4t1-4-tf-puenktlich",
+       "type": "transform",
+       "tag": "a2.nebensatz",
+       "source": "Paul ist heute pünktlich.",
+       "instruction": "Schreib weiter: *Mia sagt, dass …*",
+       "answers": [
+        "Mia sagt, dass Paul heute pünktlich ist."
+       ],
+       "dims": {
+        "konn": "dass"
+       },
+       "errors": [
+        {
+         "answer": "Mia sagt, dass Paul ist heute pünktlich.",
+         "rule": "Copiaste el orden de la oración suelta: con este conector, el verbo no se queda en el medio."
+        },
+        {
+         "answer": "Mia sagt, dass ist Paul heute pünktlich.",
+         "rule": "El verbo no se pega al conector: su lugar está más atrás."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-4-gap-schluessel",
+       "type": "gap",
+       "tag": "a2.nebensatz.konn",
+       "context": "Frau Brandt muestra el contrato: sin firma no hay llave. Completá con el conector.",
+       "text": "Sie bekommen den Schlüssel, ___ Sie hier unterschreiben.",
+       "answers": [
+        "wenn",
+        "sobald",
+        "falls"
+       ],
+       "dims": {
+        "konn": "wenn"
+       },
+       "errors": [
+        {
+         "answer": "weil",
+         "rule": "Ese conector da un motivo, y Paul todavía no firmó: es una condición."
+        },
+        {
+         "answer": "dass",
+         "rule": "Ese conector cuenta qué se dice o se piensa; acá se pone una condición."
+        },
+        {
+         "answer": "ob",
+         "rule": "En español también es 'si', pero ese es para preguntas; acá se pone una condición."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Schlüssel",
+        "Frau",
+        "bekommen",
+        "Firma",
+        "unterschreiben"
+       ]
+      },
+      {
+       "id": "a2u4t1-4-gap-anfangen",
+       "type": "gap",
+       "tag": "a2.nebensatz",
+       "context": "Paul escribe al grupo. (Verb: *anfangen*, Präsens)",
+       "text": "Ich kann nicht schlafen, weil die Arbeit am Montag ___.",
+       "answers": [
+        "anfängt"
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "errors": [
+        {
+         "answer": "fängt an",
+         "rule": "Al final de una subordinada, el prefijo no queda suelto."
+        },
+        {
+         "answer": "anfangen",
+         "rule": "El lugar está bien, pero ese es el infinitivo: falta concordar con el sujeto."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "schlafen",
+        "anfangen",
+        "Arbeit"
+       ]
+      },
+      {
+       "id": "a2u4t1-4-tf-jana",
+       "type": "transform",
+       "tag": "a2.nebensatz",
+       "source": "Jana feiert nicht mit. Sie muss lernen.",
+       "instruction": "Verbinde mit *weil*. Fang mit *Jana* an.",
+       "answers": [
+        "Jana feiert nicht mit, weil sie lernen muss."
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "errors": [
+        {
+         "answer": "Jana feiert nicht mit, weil sie muss lernen.",
+         "rule": "Hay dos verbos, y el que cierra la subordinada es el conjugado."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "lernen"
+       ]
+      },
+      {
+       "id": "a2u4t1-4-sit-feiern",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Unterschrieben!",
+        "context": "12:00 · Jana te llama para saber cómo le fue a Paul, que está al lado tuyo bailando"
+       },
+       "prompt": "Completá con *weil*, *dass* o *wenn*.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Und? Hat er unterschrieben?"
+        },
+        {
+         "who": "me",
+         "text": "Ja! Frau Brandt sagt, ___ er am Montag anfängt."
+        },
+        {
+         "who": "them",
+         "text": "Super! Feiern wir heute Abend?"
+        },
+        {
+         "who": "me",
+         "text": "Gern, aber nur, ___ Paul nicht kocht!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.nebensatz.konn",
+         "answers": [
+          "dass"
+         ],
+         "dims": {
+          "konn": "dass"
+         },
+         "errors": [
+          {
+           "answer": "das",
+           "rule": "Suena igual, pero así escrito es el artículo o el pronombre: el conector se escribe distinto."
+          },
+          {
+           "answer": "weil",
+           "rule": "Ese conector da un motivo; acá se cuenta qué dice la jefa."
+          }
+         ]
+        },
+        {
+         "tag": "a2.nebensatz.konn",
+         "answers": [
+          "wenn",
+          "falls"
+         ],
+         "dims": {
+          "konn": "wenn"
+         },
+         "errors": [
+          {
+           "answer": "weil",
+           "rule": "Ese conector da un motivo, y *nur* anuncia otra cosa: una condición."
+          },
+          {
+           "answer": "dass",
+           "rule": "Ese conector cuenta qué se dice o se piensa; acá se pone una condición."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "feiern"
+       ]
+      },
+      {
+       "id": "a2u4t1-4-tf-zeit",
+       "type": "transform",
+       "tag": "a2.nebensatz.zuerst",
+       "reserve": true,
+       "source": "Ich habe keine Zeit. Ich komme nicht.",
+       "instruction": "Verbinde mit *weil*. Fang mit *weil* an.",
+       "answers": [
+        "Weil ich keine Zeit habe, komme ich nicht."
+       ],
+       "dims": {
+        "konn": "weil"
+       },
+       "errors": [
+        {
+         "answer": "Weil ich keine Zeit habe, ich komme nicht.",
+         "rule": "La subordinada ya ocupó el primer lugar: después de la coma no puede venir el sujeto."
+        },
+        {
+         "answer": "Weil ich habe keine Zeit, komme ich nicht.",
+         "rule": "La segunda parte está bien; en la primera, el verbo no está en su lugar."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-4-gap-glueck",
+       "type": "gap",
+       "tag": "a2.nebensatz",
+       "reserve": true,
+       "context": "Mia felicita a Paul. (*hast* / *Glück*)",
+       "text": "Ich finde, dass du wirklich ___!",
+       "answers": [
+        "Glück hast"
+       ],
+       "dims": {
+        "konn": "dass"
+       },
+       "errors": [
+        {
+         "answer": "hast Glück",
+         "rule": "Ese es el orden de una oración suelta: con este conector, el verbo conjugado cierra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Glück"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Freies Schreiben",
+     "scene": {
+      "title": "Warum? Darum!",
+      "context": "Domingo · 20:00 · mañana Paul empieza a trabajar, y vos tenés mensajes sin contestar"
+     },
+     "exercises": [
+      {
+       "id": "a2u4t1-5-wg-absage",
+       "type": "writing-guided",
+       "topic": "a2.u4.t1",
+       "prompt": "No podés ir a la fiesta de un amigo. Escribile: contale por qué, decile qué esperás y proponé otra cosa.",
+       "constraints": [
+        "Entre 40 y 60 palabras.",
+        "Al menos dos motivos con *weil*, una frase con *dass* y una con *wenn*."
+       ],
+       "tips": [
+        "Para el motivo: *Ich kann nicht kommen, weil ich arbeiten muss.*",
+        "Para lo que esperás: *Ich hoffe, dass …*"
+       ],
+       "checklist": [
+        "En cada subordinada, el verbo conjugado está al final.",
+        "Hay coma antes de cada conector.",
+        "Mi amigo no se va a enojar."
+       ],
+       "model": "Lieber Tom, ich kann am Samstag leider nicht kommen, weil meine Oma Geburtstag hat. Sie ist traurig, wenn ich nicht da bin. Ich bin auch müde, weil ich die ganze Woche gearbeitet habe. Ich hoffe, dass die Party super wird! Wenn du am Sonntag Zeit hast, koche ich für uns. Dein Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-5-wg-tipps",
+       "type": "writing-guided",
+       "topic": "a2.u4.t1",
+       "prompt": "Una amiga tiene mañana una entrevista y está muy nerviosa. Tranquilizala con consejos.",
+       "constraints": [
+        "Al menos 3 consejos con *wenn*, y dos de ellos empiezan por *wenn*.",
+        "Al menos una opinión con *Ich glaube, dass …*."
+       ],
+       "tips": [
+        "Consejo que empieza por la condición: *Wenn du nervös bist, trink ein Glas Wasser!*",
+        "Para dar ánimo: *Ich weiß, dass du das kannst.*"
+       ],
+       "checklist": [
+        "Después de una subordinada inicial y la coma, viene el verbo.",
+        "Los conectores no se repiten sin necesidad.",
+        "Mi amiga duerme mejor después de leerme."
+       ],
+       "model": "Liebe Jana, ich weiß, dass du morgen ein Gespräch hast. Wenn du nervös bist, trink ein Glas Wasser! Wenn die Chefin etwas fragt, antworte ruhig. Du kannst auch fragen, wenn du etwas nicht verstehst. Ich glaube, dass du die Stelle bekommst, weil du sehr gut bist. Ruf mich an, wenn es vorbei ist! Dein Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t1-5-wf-arbeit",
+       "type": "writing-free",
+       "topic": "a2.u4.t1",
+       "prompt": "Contá qué trabajo te gusta, real o inventado: qué hacés, por qué te gusta y qué hacés cuando algo sale mal.",
+       "tips": [
+        "Combiná motivos y condiciones: *Ich mag meine Arbeit, weil … / Wenn es ein Problem gibt, …*",
+        "Contá qué dicen los demás: *Meine Freunde sagen, dass …*"
+       ],
+       "checklist": [
+        "Usé *weil*, *dass* y *wenn* al menos una vez cada uno.",
+        "Una de las oraciones empieza por la subordinada.",
+        "El verbo conjugado cierra cada subordinada."
+       ],
+       "model": "Ich arbeite in einer Bäckerei. Meine Arbeit ist toll, weil es dort immer gut riecht. Ich muss um drei Uhr aufstehen, und meine Freunde sagen, dass das verrückt ist. Wenn die Kunden am Morgen kommen, ist das Brot noch warm. Wenn ein Brot zu dunkel ist, esse ich es selbst. Meine Chefin glaubt, dass viele Brote dunkel sind, weil ich immer Hunger habe.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a2.u4.t2",
+   "tags": [
+    "a2.indirekt",
+    "a2.indirekt.ob",
+    "a2.konnektor"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Una pregunta dentro de otra frase manda el verbo al final. *Wo ist das Bad?* → *Wissen Sie, wo das Bad ist?*",
+     "Si la pregunta es de sí o no, se une con *ob*. *Kommt Tom?* → *Ich weiß nicht, ob Tom kommt.*",
+     "*deshalb* es 'por eso' y *trotzdem* es 'igual, a pesar de eso'.",
+     "*deshalb* y *trotzdem* ocupan el primer lugar: enseguida va el verbo. *Es regnet, deshalb bleibe ich hier.*"
+    ],
+    "table": {
+     "head": [
+      "Pregunta directa",
+      "Pregunta indirecta"
+     ],
+     "rows": [
+      [
+       "Wo *ist* der Schlüssel?",
+       "Ich weiß nicht, *wo* der Schlüssel *ist*."
+      ],
+      [
+       "Wann *kommt* der Zug?",
+       "Wissen Sie, *wann* der Zug *kommt*?"
+      ],
+      [
+       "*Ist* der Koffer hier?",
+       "Ich frage, *ob* der Koffer hier *ist*."
+      ],
+      [
+       "*Kann* ich hier warten?",
+       "Ich frage, *ob* ich hier warten *kann*."
+      ]
+     ]
+    },
+    "more": [
+     "El signo final lo decide la primera parte: *Wissen Sie, wo das ist?* pregunta; *Ich weiß nicht, wo das ist.* no.",
+     "El 'si' del español son dos palabras en alemán. *ob* es para una duda (*no sé si viene*); *wenn*, para una condición (*si viene, comemos*). Truco: si podés agregar 'o no', es *ob*.",
+     "En inglés pasa algo parecido: *Where is it?* → *I don't know where it is*. El alemán lo lleva más lejos: el verbo va al final de todo.",
+     "Para preguntar con cortesía: *Können Sie mir sagen, …?*, *Wissen Sie, …?*, *Ich möchte fragen, …*",
+     "*weil* y *deshalb* cuentan lo mismo al revés: *Ich bleibe hier, weil es regnet.* / *Es regnet, deshalb bleibe ich hier.* Uno trae el motivo; el otro, la consecuencia.",
+     "*trotzdem* también puede ir en el medio: *Ich gehe trotzdem.* Es la frase entera de quien ya decidió.",
+     "En vez de *deshalb* vas a oír *darum* y *deswegen*. Significan lo mismo."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Entdecken",
+     "scene": {
+      "title": "Der erste Tag",
+      "context": "Lunes · 8:00 · el Fundbüro tiene 412 paraguas, un piano y, desde hoy, un Paul"
+     },
+     "exercises": [
+      {
+       "id": "a2u4t2-1-det-ende",
+       "type": "detective",
+       "tag": "a2.indirekt",
+       "sentences": [
+        {
+         "de": "Wo ist mein Koffer?",
+         "highlight": "ist"
+        },
+        {
+         "de": "Wissen Sie, wo mein Koffer ist?",
+         "highlight": "ist"
+        },
+        {
+         "de": "Wann kommt der Zug?",
+         "highlight": "kommt"
+        },
+        {
+         "de": "Ich weiß nicht, wann der Zug kommt.",
+         "highlight": "kommt"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Dentro de otra frase, la pregunta manda el verbo conjugado al final.",
+         "correct": true
+        },
+        {
+         "text": "Dentro de otra frase, la pregunta no cambia nada."
+        },
+        {
+         "text": "El verbo va al final solo en las frases formales."
+        },
+        {
+         "text": "Dentro de otra frase, la palabra interrogativa desaparece."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Wo wohnt Frau Brandt? – Weißt du, wo Frau Brandt ___?",
+         "answers": [
+          "wohnt"
+         ],
+         "dims": {
+          "word": "wo"
+         }
+        },
+        {
+         "text": "Wie heißt der Mann? – Ich weiß nicht, wie der Mann ___.",
+         "answers": [
+          "heißt"
+         ],
+         "dims": {
+          "word": "wie"
+         }
+        },
+        {
+         "text": "Was kostet das? – Ich frage, was das ___.",
+         "answers": [
+          "kostet"
+         ],
+         "dims": {
+          "word": "was"
+         }
+        }
+       ],
+       "curiosities": [
+        "*Fundbüro* sale de *finden*: es la oficina de lo encontrado. En español la nombramos al revés, por lo perdido."
+       ],
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "Mann",
+        "Frau",
+        "Zug",
+        "Frage",
+        "wissen"
+       ]
+      },
+      {
+       "id": "a2u4t2-1-ch-kasse",
+       "type": "choice",
+       "tag": "a2.indirekt",
+       "prompt": "Una señora quiere pagar y pregunta con mucha cortesía.",
+       "options": [
+        {
+         "text": "Können Sie mir sagen, wo die Kasse ist?",
+         "correct": true
+        },
+        {
+         "text": "Können Sie mir sagen, wo ist die Kasse?",
+         "rule": "Ese es el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar."
+        },
+        {
+         "text": "Können Sie mir sagen, ob wo die Kasse ist?",
+         "rule": "Hay dos conectores juntos: la palabra interrogativa ya hace ese trabajo sola."
+        }
+       ],
+       "dims": {
+        "word": "wo"
+       },
+       "reviewed": true,
+       "words": [
+        "Kasse",
+        "sagen",
+        "können"
+       ]
+      },
+      {
+       "id": "a2u4t2-1-det-ob",
+       "type": "detective",
+       "tag": "a2.indirekt.ob",
+       "sentences": [
+        {
+         "de": "Ist der Koffer hier?",
+         "highlight": "Ist"
+        },
+        {
+         "de": "Ich frage, ob der Koffer hier ist.",
+         "highlight": "ob"
+        },
+        {
+         "de": "Wer hat den Koffer?",
+         "highlight": "Wer"
+        },
+        {
+         "de": "Ich frage, wer den Koffer hat.",
+         "highlight": "wer"
+        },
+        {
+         "de": "Ich weiß nicht, ob Paul Kaffee trinkt.",
+         "highlight": "ob"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Una pregunta de sí o no se une con *ob*; una con palabra interrogativa, con esa misma palabra.",
+         "correct": true
+        },
+        {
+         "text": "Todas las preguntas se unen con *ob*."
+        },
+        {
+         "text": "*ob* se usa cuando se pregunta por una cosa, y *wer* cuando se pregunta por un lugar."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Kommt der Bus? – Weißt du, ___ der Bus kommt?",
+         "answers": [
+          "ob"
+         ],
+         "dims": {
+          "word": "ob"
+         }
+        },
+        {
+         "text": "Wann kommt der Bus? – Weißt du, ___ der Bus kommt?",
+         "answers": [
+          "wann"
+         ],
+         "dims": {
+          "word": "wann"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "Kaffee",
+        "Bus",
+        "Frage"
+       ]
+      },
+      {
+       "id": "a2u4t2-1-ch-blau",
+       "type": "choice",
+       "tag": "a2.indirekt.ob",
+       "prompt": "Paul no se acuerda del color: ¿el paraguas es azul o no?",
+       "options": [
+        {
+         "text": "Ich weiß nicht, ob der Regenschirm blau ist.",
+         "correct": true
+        },
+        {
+         "text": "Ich weiß nicht, wenn der Regenschirm blau ist.",
+         "rule": "En español los dos son 'si', pero ese pone una condición; acá hay una duda de sí o no."
+        },
+        {
+         "text": "Ich weiß nicht, ob ist der Regenschirm blau.",
+         "rule": "El conector está bien; el verbo no va pegado a él."
+        }
+       ],
+       "dims": {
+        "word": "ob"
+       },
+       "reviewed": true,
+       "words": [
+        "Regenschirm"
+       ]
+      },
+      {
+       "id": "a2u4t2-1-det-konn",
+       "type": "detective",
+       "tag": "a2.konnektor",
+       "sentences": [
+        {
+         "de": "Es regnet, deshalb nimmt Paul den Bus.",
+         "highlight": "nimmt"
+        },
+        {
+         "de": "Es regnet, trotzdem geht Paul zu Fuß.",
+         "highlight": "geht"
+        },
+        {
+         "de": "Paul ist müde. Deshalb trinkt er Kaffee.",
+         "highlight": "trinkt"
+        },
+        {
+         "de": "Paul ist müde. Trotzdem arbeitet er.",
+         "highlight": "arbeitet"
+        }
+       ],
+       "rules": [
+        {
+         "text": "*deshalb* trae la consecuencia y *trotzdem*, lo que no se esperaba; el verbo viene enseguida.",
+         "correct": true
+        },
+        {
+         "text": "*deshalb* trae el motivo y *trotzdem*, la condición; el verbo va al final."
+        },
+        {
+         "text": "Los dos traen la consecuencia; el sujeto viene enseguida."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Paul hat Hunger. ___ isst er ein Brötchen. (Folge)",
+         "answers": [
+          "Deshalb",
+          "Darum",
+          "Deswegen",
+          "Daher",
+          "Also"
+         ],
+         "dims": {
+          "konn": "deshalb"
+         }
+        },
+        {
+         "text": "Es ist sehr kalt. ___ trägt Tom keine Jacke. (Gegensatz)",
+         "answers": [
+          "Trotzdem",
+          "Dennoch"
+         ],
+         "dims": {
+          "konn": "trotzdem"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Brötchen",
+        "Kaffee",
+        "Bus",
+        "Jacke",
+        "Hunger"
+       ]
+      },
+      {
+       "id": "a2u4t2-1-ch-zug",
+       "type": "choice",
+       "tag": "a2.konnektor",
+       "reserve": true,
+       "prompt": "El tren de Mia ya salió. ¿Qué dice ella?",
+       "options": [
+        {
+         "text": "Der Zug ist weg, deshalb nehme ich den Bus.",
+         "correct": true
+        },
+        {
+         "text": "Der Zug ist weg, deshalb ich nehme den Bus.",
+         "rule": "Ese conector ocupa el primer lugar: después de él no puede venir el sujeto."
+        },
+        {
+         "text": "Der Zug ist weg, trotzdem nehme ich den Bus.",
+         "rule": "Ese conector va contra lo esperado, y sin tren lo esperable es buscar otra cosa."
+        }
+       ],
+       "dims": {
+        "konn": "deshalb"
+       },
+       "reviewed": true,
+       "words": [
+        "Zug",
+        "Bus"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Erkennen",
+     "scene": {
+      "title": "Die Schlange",
+      "context": "Lunes · 10:00 · la fila llega hasta el andén 3; todos perdieron algo negro"
+     },
+     "exercises": [
+      {
+       "id": "a2u4t2-2-ord-aufzug",
+       "type": "order",
+       "tag": "a2.indirekt",
+       "prompt": "Preguntá con cortesía dónde está el ascensor. Empezá por *wissen Sie*.",
+       "chunks": [
+        "ist",
+        "der Aufzug",
+        "wissen Sie,",
+        "wo"
+       ],
+       "answers": [
+        [
+         "wissen Sie,",
+         "wo",
+         "der Aufzug",
+         "ist"
+        ]
+       ],
+       "dims": {
+        "word": "wo"
+       },
+       "reviewed": true,
+       "words": [
+        "Aufzug",
+        "wissen"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-se-koffer",
+       "type": "spot-error",
+       "tag": "a2.indirekt.ob",
+       "prompt": "Un señor mira tres valijas iguales y duda. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "weiß",
+        "nicht,",
+        "wenn",
+        "das",
+        "mein",
+        "Koffer",
+        "ist."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "ob"
+       ],
+       "rule": "Ese conector pone una condición; acá hay una duda que se contesta con sí o no.",
+       "dims": {
+        "word": "ob"
+       },
+       "reviewed": true,
+       "words": [
+        "Koffer"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-ord-paul",
+       "type": "order",
+       "tag": "a2.indirekt.ob",
+       "prompt": "Decí que no sabés si Paul ya comió. Empezá por *ich*.",
+       "chunks": [
+        "gegessen",
+        "ich",
+        "Paul",
+        "ob",
+        "hat",
+        "weiß nicht,",
+        "schon"
+       ],
+       "answers": [
+        [
+         "ich",
+         "weiß nicht,",
+         "ob",
+         "Paul",
+         "schon",
+         "gegessen",
+         "hat"
+        ]
+       ],
+       "dims": {
+        "word": "ob"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t2-2-se-zug",
+       "type": "spot-error",
+       "tag": "a2.indirekt",
+       "prompt": "Una turista está apurada. Tiene un error de orden.",
+       "tokens": [
+        "Können",
+        "Sie",
+        "mir",
+        "sagen,",
+        "wann",
+        "kommt der Zug?"
+       ],
+       "wrong": 5,
+       "corrections": [
+        "der Zug kommt"
+       ],
+       "rule": "Ese es el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar.",
+       "dims": {
+        "word": "wann"
+       },
+       "reviewed": true,
+       "words": [
+        "sagen",
+        "Zug",
+        "können"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-ch-folge",
+       "type": "choice",
+       "tag": "a2.konnektor",
+       "prompt": "Llueve, y Mia hace lo más lógico.",
+       "options": [
+        {
+         "text": "Es regnet, deshalb nimmt Mia einen Regenschirm.",
+         "correct": true
+        },
+        {
+         "text": "Es regnet, trotzdem nimmt Mia einen Regenschirm.",
+         "rule": "Ese conector va contra lo esperado, y llevar paraguas con lluvia es lo más esperable del mundo."
+        },
+        {
+         "text": "Es regnet, deshalb Mia nimmt einen Regenschirm.",
+         "rule": "Ese conector ocupa el primer lugar: después de él no puede venir el sujeto."
+        }
+       ],
+       "dims": {
+        "konn": "deshalb"
+       },
+       "reviewed": true,
+       "words": [
+        "Regenschirm"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-ord-brot",
+       "type": "order",
+       "tag": "a2.konnektor",
+       "prompt": "Paul tiene hambre; contá la consecuencia: compra pan. Empezá por *Paul*.",
+       "chunks": [
+        "er",
+        "Brot",
+        "Paul",
+        "deshalb",
+        "hat Hunger,",
+        "kauft"
+       ],
+       "answers": [
+        [
+         "Paul",
+         "hat Hunger,",
+         "deshalb",
+         "kauft",
+         "er",
+         "Brot"
+        ]
+       ],
+       "dims": {
+        "konn": "deshalb"
+       },
+       "reviewed": true,
+       "words": [
+        "Brot",
+        "Hunger"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-se-mantel",
+       "type": "spot-error",
+       "tag": "a2.konnektor",
+       "prompt": "Jana pasa a saludar y saca conclusiones. Tiene un error de orden.",
+       "tokens": [
+        "Das Büro",
+        "ist",
+        "kalt,",
+        "deshalb",
+        "Paul trägt",
+        "einen Mantel."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "trägt Paul"
+       ],
+       "rule": "Ese conector ya ocupa el primer lugar: después de él no puede venir el sujeto.",
+       "dims": {
+        "konn": "deshalb"
+       },
+       "reviewed": true,
+       "words": [
+        "Mantel",
+        "Büro"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-ord-tanzt",
+       "type": "order",
+       "tag": "a2.konnektor",
+       "prompt": "Paul está cansado; contá lo que nadie esperaba: baila. Empezá por *Paul*.",
+       "chunks": [
+        "tanzt",
+        "trotzdem",
+        "Paul",
+        "er",
+        "ist müde,"
+       ],
+       "answers": [
+        [
+         "Paul",
+         "ist müde,",
+         "trotzdem",
+         "tanzt",
+         "er"
+        ]
+       ],
+       "dims": {
+        "konn": "trotzdem"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t2-2-se-fit",
+       "type": "spot-error",
+       "tag": "a2.konnektor",
+       "prompt": "Frau Brandt se sorprende de sí misma. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "habe",
+        "nur",
+        "drei",
+        "Stunden",
+        "geschlafen,",
+        "deshalb",
+        "bin",
+        "ich",
+        "nicht",
+        "müde."
+       ],
+       "wrong": 6,
+       "corrections": [
+        "trotzdem",
+        "dennoch"
+       ],
+       "rule": "Ese conector trae la consecuencia lógica; con tan poco sueño, lo lógico era lo contrario.",
+       "dims": {
+        "konn": "trotzdem"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t2-2-ord-gitarre",
+       "type": "order",
+       "tag": "a2.indirekt",
+       "prompt": "Preguntale a Paul quién perdió la guitarra. Empezá por *weißt du*.",
+       "chunks": [
+        "verloren",
+        "wer",
+        "hat",
+        "weißt du,",
+        "die Gitarre"
+       ],
+       "answers": [
+        [
+         "weißt du,",
+         "wer",
+         "die Gitarre",
+         "verloren",
+         "hat"
+        ]
+       ],
+       "dims": {
+        "word": "wer"
+       },
+       "reviewed": true,
+       "words": [
+        "Gitarre"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-se-puppe",
+       "type": "spot-error",
+       "tag": "a2.indirekt.ob",
+       "prompt": "Una nena llega en puntas de pie al mostrador. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "möchte",
+        "fragen,",
+        "dass",
+        "meine",
+        "Puppe",
+        "hier",
+        "ist."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "ob"
+       ],
+       "rule": "Ese conector afirma; ella todavía no sabe, y su pregunta se contesta con sí o no.",
+       "dims": {
+        "word": "ob"
+       },
+       "reviewed": true,
+       "words": [
+        "fragen",
+        "Puppe",
+        "Frage"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-ord-karte",
+       "type": "order",
+       "tag": "a2.indirekt.ob",
+       "prompt": "Contá qué pregunta Tom: si puede pagar con tarjeta. Empezá por *Tom*.",
+       "chunks": [
+        "kann",
+        "Tom",
+        "mit Karte",
+        "fragt,",
+        "er",
+        "bezahlen",
+        "ob"
+       ],
+       "answers": [
+        [
+         "Tom",
+         "fragt,",
+         "ob",
+         "er",
+         "mit Karte",
+         "bezahlen",
+         "kann"
+        ]
+       ],
+       "dims": {
+        "word": "ob"
+       },
+       "reviewed": true,
+       "words": [
+        "Karte",
+        "bezahlen"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-se-waldi",
+       "type": "spot-error",
+       "tag": "a2.indirekt",
+       "prompt": "Paul le contesta a Frau Brandt mirando para otro lado. Tiene un error de orden.",
+       "tokens": [
+        "Ich",
+        "weiß",
+        "leider",
+        "nicht,",
+        "wo",
+        "ist der Hund."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "der Hund ist"
+       ],
+       "rule": "Ese es el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar.",
+       "dims": {
+        "word": "wo"
+       },
+       "reviewed": true,
+       "words": [
+        "Hund"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-ch-mia",
+       "type": "choice",
+       "tag": "a2.indirekt.ob",
+       "prompt": "Mia no sabe la hora en que Paul vuelve a casa.",
+       "options": [
+        {
+         "text": "Mia fragt, wann Paul nach Hause kommt.",
+         "correct": true
+        },
+        {
+         "text": "Mia fragt, wenn Paul nach Hause kommt.",
+         "rule": "Se parece a *when*, pero ese conector pone una condición; acá se pregunta por la hora."
+        },
+        {
+         "text": "Mia fragt, ob wann Paul nach Hause kommt.",
+         "rule": "Hay dos conectores juntos: la palabra interrogativa ya hace ese trabajo sola."
+        }
+       ],
+       "dims": {
+        "word": "wann"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t2-2-ord-spaet",
+       "type": "order",
+       "tag": "a2.konnektor",
+       "reserve": true,
+       "prompt": "Es tarde; contá lo que nadie esperaba: Paul sigue trabajando. Empezá por *es*.",
+       "chunks": [
+        "Paul",
+        "es",
+        "arbeitet",
+        "noch",
+        "ist spät,",
+        "trotzdem"
+       ],
+       "answers": [
+        [
+         "es",
+         "ist spät,",
+         "trotzdem",
+         "arbeitet",
+         "Paul",
+         "noch"
+        ]
+       ],
+       "dims": {
+        "konn": "trotzdem"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t2-2-se-sagt",
+       "type": "spot-error",
+       "tag": "a2.indirekt",
+       "reserve": true,
+       "prompt": "Un señor habla muy bajito en la ventanilla. Tiene un error de orden.",
+       "tokens": [
+        "Ich",
+        "verstehe",
+        "nicht,",
+        "was",
+        "sagt der Mann."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "der Mann sagt"
+       ],
+       "rule": "Ese es el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar.",
+       "dims": {
+        "word": "was"
+       },
+       "reviewed": true,
+       "words": [
+        "Mann"
+       ]
+      },
+      {
+       "id": "a2u4t2-2-ord-hilfe",
+       "type": "order",
+       "tag": "a2.indirekt.ob",
+       "reserve": true,
+       "prompt": "Contá qué pregunta Jana: si Paul necesita ayuda. Empezá por *Jana*.",
+       "chunks": [
+        "Hilfe",
+        "ob",
+        "Jana",
+        "braucht",
+        "fragt,",
+        "Paul"
+       ],
+       "answers": [
+        [
+         "Jana",
+         "fragt,",
+         "ob",
+         "Paul",
+         "Hilfe",
+         "braucht"
+        ]
+       ],
+       "dims": {
+        "word": "ob"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t2-2-se-handy",
+       "type": "spot-error",
+       "tag": "a2.konnektor",
+       "reserve": true,
+       "prompt": "Tom explica el silencio de Paul. Tiene un error.",
+       "tokens": [
+        "Paul",
+        "hat",
+        "sein",
+        "Handy",
+        "verloren,",
+        "trotzdem",
+        "kann",
+        "er",
+        "nicht",
+        "anrufen."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "deshalb",
+        "darum",
+        "deswegen",
+        "daher"
+       ],
+       "rule": "Ese conector va contra lo esperado; sin teléfono, no llamar es la consecuencia lógica.",
+       "dims": {
+        "konn": "deshalb"
+       },
+       "reviewed": true,
+       "words": [
+        "sein",
+        "anrufen"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Im Kontext anwenden",
+     "scene": {
+      "title": "Allein im Büro",
+      "context": "Lunes · 13:00 · Frau Brandt se va y deja una nota pegada en el piano, el único lugar que Paul mira"
+     },
+     "exercises": [
+      {
+       "id": "a2u4t2-3-read-zettel",
+       "type": "reading",
+       "title": "Ein Zettel für Paul",
+       "text": "Lieber Herr Adler,\nich bin heute Nachmittag beim Arzt, deshalb sind Sie allein im Büro. Um drei kommt Herr Vogel. Er sucht einen Schlüssel. Fragen Sie ihn bitte, wo er den Schlüssel verloren hat und ob er einen Ausweis hat. Er hat nie einen Ausweis, trotzdem kommt er jede Woche. Geben Sie ihm den Schlüssel nicht! Ich weiß nicht, wem das Klavier gehört. Es steht seit zwanzig Jahren hier, und niemand fragt. Wenn jemand das Klavier abholt, rufen Sie mich bitte an!\nViele Grüße\nKarin Brandt\nIch weiß, dass Waldi unter dem Tisch sitzt. Er kann bleiben.\n",
+       "questions": [
+        {
+         "tag": "a2.konnektor",
+         "prompt": "Warum ist Paul am Nachmittag allein?",
+         "answers": [
+          "Weil Frau Brandt beim Arzt ist",
+          "Weil sie beim Arzt ist",
+          "Weil die Chefin beim Arzt ist",
+          "Frau Brandt ist beim Arzt",
+          "Sie ist beim Arzt",
+          "Die Chefin ist beim Arzt",
+          "Paul ist allein, weil Frau Brandt beim Arzt ist",
+          "Er ist allein, weil Frau Brandt beim Arzt ist",
+          "Frau Brandt ist beim Arzt, deshalb ist er allein",
+          "Frau Brandt ist beim Arzt, deshalb ist Paul allein"
+         ],
+         "errors": [
+          {
+           "answer": "Weil Frau Brandt ist beim Arzt",
+           "rule": "El motivo es ese; con ese conector, el verbo no se queda en el medio."
+          },
+          {
+           "answer": "Deshalb ist Frau Brandt beim Arzt",
+           "rule": "Ese conector trae la consecuencia, y la pregunta pide el motivo."
+          }
+         ],
+         "dims": {
+          "konn": "deshalb"
+         }
+        },
+        {
+         "tag": "a2.indirekt",
+         "prompt": "Was soll Paul fragen?",
+         "options": [
+          {
+           "text": "Er soll fragen, wo Herr Vogel den Schlüssel verloren hat.",
+           "correct": true
+          },
+          {
+           "text": "Er soll fragen, wo hat Herr Vogel den Schlüssel verloren.",
+           "rule": "Ese es el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar."
+          },
+          {
+           "text": "Er soll fragen, wann Herr Vogel den Schlüssel verloren hat.",
+           "rule": "El orden está bien, pero a Frau Brandt le interesa otro dato: releé la nota."
+          }
+         ],
+         "dims": {
+          "word": "wo"
+         }
+        },
+        {
+         "tag": "a2.indirekt.ob",
+         "prompt": "Weiß Frau Brandt, wem das Klavier gehört?",
+         "answers": [
+          "Nein",
+          "Nein, sie weiß es nicht",
+          "Nein, das weiß sie nicht",
+          "Nein, sie weiß nicht, wem das Klavier gehört",
+          "Nein, sie weiß nicht, wem es gehört",
+          "Sie weiß es nicht",
+          "Das weiß sie nicht",
+          "Sie weiß nicht, wem das Klavier gehört",
+          "Nein, Frau Brandt weiß es nicht",
+          "Frau Brandt weiß es nicht"
+         ],
+         "dims": {
+          "word": "wem"
+         }
+        },
+        {
+         "tag": "a2.konnektor",
+         "prompt": "Was stimmt?",
+         "options": [
+          {
+           "text": "Herr Vogel hat keinen Ausweis, trotzdem kommt er jede Woche.",
+           "correct": true
+          },
+          {
+           "text": "Herr Vogel hat keinen Ausweis, deshalb kommt er jede Woche.",
+           "rule": "Ese conector trae la consecuencia lógica; sin documento, lo lógico sería no volver."
+          },
+          {
+           "text": "Herr Vogel hat keinen Ausweis, trotzdem er kommt jede Woche.",
+           "rule": "El conector está bien, pero ocupa el primer lugar: después de él no puede venir el sujeto."
+          }
+         ],
+         "dims": {
+          "konn": "trotzdem"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Schlüssel",
+        "Ausweis",
+        "Tisch",
+        "Frau",
+        "Arzt",
+        "fragen",
+        "geben",
+        "bleiben",
+        "Büro",
+        "Klavier",
+        "Chefin",
+        "Frage"
+       ]
+      },
+      {
+       "id": "a2u4t2-3-tr-estacion",
+       "type": "translate",
+       "tag": "a2.indirekt",
+       "from": "es",
+       "source": "¿Sabe usted dónde está la estación? (*Bahnhof*)",
+       "answers": [
+        "Wissen Sie, wo der Bahnhof ist?",
+        "Wissen Sie, wo der Bahnhof liegt?"
+       ],
+       "dims": {
+        "word": "wo"
+       },
+       "errors": [
+        {
+         "answer": "Wissen Sie, wo ist der Bahnhof?",
+         "rule": "Ese es el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar."
+        },
+        {
+         "answer": "Weißt du, wo der Bahnhof ist?",
+         "rule": "El orden está bien, pero así tratás de vos, y la frase dice 'usted'."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Bahnhof",
+        "wissen"
+       ]
+      },
+      {
+       "id": "a2u4t2-3-se-ausweis",
+       "type": "spot-error",
+       "tag": "a2.indirekt.ob",
+       "prompt": "Paul recibe a Herr Vogel con la nota en la mano. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "muss",
+        "fragen,",
+        "wenn",
+        "Sie",
+        "einen",
+        "Ausweis",
+        "haben."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "ob"
+       ],
+       "rule": "Ese conector pone una condición; la pregunta de Paul se contesta con sí o no.",
+       "dims": {
+        "word": "ob"
+       },
+       "reviewed": true,
+       "words": [
+        "Ausweis",
+        "haben",
+        "fragen",
+        "Frage"
+       ]
+      },
+      {
+       "id": "a2u4t2-3-tr-know",
+       "type": "translate",
+       "tag": "a2.indirekt.ob",
+       "from": "en",
+       "source": "I don't know if he is coming.",
+       "answers": [
+        "Ich weiß nicht, ob er kommt."
+       ],
+       "dims": {
+        "word": "ob"
+       },
+       "errors": [
+        {
+         "answer": "Ich weiß nicht, wenn er kommt.",
+         "rule": "En inglés los dos son *if*, pero ese pone una condición; acá hay una duda de sí o no."
+        },
+        {
+         "answer": "Ich weiß nicht, ob kommt er.",
+         "rule": "El conector está bien; el verbo no va pegado a él."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t2-3-se-vogel",
+       "type": "spot-error",
+       "tag": "a2.konnektor",
+       "prompt": "Herr Vogel no se rinde. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "habe",
+        "keinen",
+        "Ausweis,",
+        "deshalb",
+        "möchte",
+        "ich",
+        "den",
+        "Schlüssel!"
+       ],
+       "wrong": 4,
+       "corrections": [
+        "trotzdem",
+        "dennoch"
+       ],
+       "rule": "Ese conector trae la consecuencia lógica; sin documento, pedir la llave es todo lo contrario.",
+       "dims": {
+        "konn": "trotzdem"
+       },
+       "reviewed": true,
+       "words": [
+        "Schlüssel",
+        "Ausweis"
+       ]
+      },
+      {
+       "id": "a2u4t2-3-tr-te",
+       "type": "translate",
+       "tag": "a2.konnektor",
+       "from": "es",
+       "source": "Estoy enfermo, por eso tomo té.",
+       "answers": [
+        "Ich bin krank, deshalb trinke ich Tee.",
+        "Ich bin krank. Deshalb trinke ich Tee.",
+        "Ich bin krank, darum trinke ich Tee.",
+        "Ich bin krank. Darum trinke ich Tee.",
+        "Ich bin krank, deswegen trinke ich Tee.",
+        "Ich bin krank. Deswegen trinke ich Tee.",
+        "Ich bin krank, daher trinke ich Tee.",
+        "Ich bin krank und trinke deshalb Tee."
+       ],
+       "dims": {
+        "konn": "deshalb"
+       },
+       "errors": [
+        {
+         "answer": "Ich bin krank, deshalb ich trinke Tee.",
+         "rule": "El conector está bien, pero ocupa el primer lugar: después de él no puede venir el sujeto."
+        },
+        {
+         "answer": "Ich bin krank, weil ich Tee trinke.",
+         "rule": "Así el té te enfermó: ese conector trae el motivo, y acá hace falta la consecuencia."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Tee"
+       ]
+      },
+      {
+       "id": "a2u4t2-3-se-formular",
+       "type": "spot-error",
+       "tag": "a2.indirekt",
+       "prompt": "Herr Vogel recibe un formulario y lo da vuelta. Tiene un error de orden.",
+       "tokens": [
+        "Ich",
+        "verstehe",
+        "nicht,",
+        "was",
+        "steht im Formular."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "im Formular steht"
+       ],
+       "rule": "Ese es el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar.",
+       "dims": {
+        "word": "was"
+       },
+       "reviewed": true,
+       "words": [
+        "Formular"
+       ]
+      },
+      {
+       "id": "a2u4t2-3-tr-park",
+       "type": "translate",
+       "tag": "a2.konnektor",
+       "from": "en",
+       "source": "It's raining, but we're going to the park anyway. (*trotzdem*)",
+       "answers": [
+        "Es regnet, trotzdem gehen wir in den Park.",
+        "Es regnet. Trotzdem gehen wir in den Park.",
+        "Es regnet, aber wir gehen trotzdem in den Park.",
+        "Es regnet, aber trotzdem gehen wir in den Park.",
+        "Es regnet, wir gehen trotzdem in den Park.",
+        "Es regnet, aber wir gehen trotzdem zum Park.",
+        "Es regnet, trotzdem gehen wir zum Park."
+       ],
+       "dims": {
+        "konn": "trotzdem"
+       },
+       "errors": [
+        {
+         "answer": "Es regnet, trotzdem wir gehen in den Park.",
+         "rule": "El conector está bien, pero ocupa el primer lugar: después de él no puede venir el sujeto."
+        },
+        {
+         "answer": "Es regnet, deshalb gehen wir in den Park.",
+         "rule": "Ese conector trae la consecuencia lógica; con lluvia, el parque es lo contrario."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "gehen",
+        "Park"
+       ]
+      },
+      {
+       "id": "a2u4t2-3-se-hause",
+       "type": "spot-error",
+       "tag": "a2.konnektor",
+       "prompt": "Paul le informa a Frau Brandt por teléfono. Tiene un error de orden.",
+       "tokens": [
+        "Herr Vogel",
+        "hat",
+        "keinen Ausweis,",
+        "deshalb",
+        "er geht",
+        "jetzt",
+        "nach Hause."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "geht er"
+       ],
+       "rule": "Ese conector ya ocupa el primer lugar: después de él no puede venir el sujeto.",
+       "dims": {
+        "konn": "deshalb"
+       },
+       "reviewed": true,
+       "words": [
+        "Ausweis"
+       ]
+      },
+      {
+       "id": "a2u4t2-3-tr-tienda",
+       "type": "translate",
+       "tag": "a2.indirekt.ob",
+       "reserve": true,
+       "from": "es",
+       "source": "¿Me podés decir si la tienda está abierta? (*Laden*)",
+       "answers": [
+        "Kannst du mir sagen, ob der Laden offen ist?",
+        "Kannst du mir sagen, ob der Laden geöffnet ist?",
+        "Kannst du mir sagen, ob der Laden auf ist?"
+       ],
+       "dims": {
+        "word": "ob"
+       },
+       "errors": [
+        {
+         "answer": "Kannst du mir sagen, wenn der Laden offen ist?",
+         "rule": "En español los dos son 'si', pero ese pone una condición; acá hay una pregunta de sí o no."
+        },
+        {
+         "answer": "Kannst du mir sagen, ob der Laden ist offen?",
+         "rule": "El conector está bien; el verbo no se queda en el medio."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Laden",
+        "sagen"
+       ]
+      },
+      {
+       "id": "a2u4t2-3-tr-time",
+       "type": "translate",
+       "tag": "a2.indirekt",
+       "reserve": true,
+       "from": "en",
+       "source": "Do you know what time it is? (*du*)",
+       "answers": [
+        "Weißt du, wie spät es ist?",
+        "Weißt du, wie viel Uhr es ist?"
+       ],
+       "dims": {
+        "word": "wie"
+       },
+       "errors": [
+        {
+         "answer": "Weißt du, wie spät ist es?",
+         "rule": "Ese es el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Uhr"
+       ]
+      },
+      {
+       "id": "a2u4t2-3-se-kostet",
+       "type": "spot-error",
+       "tag": "a2.indirekt",
+       "reserve": true,
+       "prompt": "Una señora quiere recuperar su sombrero. Tiene un error de orden.",
+       "tokens": [
+        "Können",
+        "Sie",
+        "mir",
+        "sagen,",
+        "was",
+        "kostet das?"
+       ],
+       "wrong": 5,
+       "corrections": [
+        "das kostet"
+       ],
+       "rule": "Ese es el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar.",
+       "dims": {
+        "word": "was"
+       },
+       "reviewed": true,
+       "words": [
+        "sagen",
+        "können"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Angeleitet produzieren",
+     "scene": {
+      "title": "Das Klavier",
+      "context": "Martes · 15:00 · entra una señora con una foto muy vieja y cuatro sobrinos muy fuertes"
+     },
+     "field": "fundbuero",
+     "generated": 4,
+     "exercises": [
+      {
+       "id": "a2u4t2-4-sit-klavier",
+       "type": "situation",
+       "scene": {
+        "title": "Ein Klavier, bitte!",
+        "context": "15:02 · Paul fue a buscar café; atendés vos"
+       },
+       "prompt": "Completá con *ob* o con la palabra interrogativa que corresponde.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Guten Tag! Ich suche mein Klavier."
+        },
+        {
+         "who": "me",
+         "text": "Ein Klavier? Können Sie mir sagen, ___ Sie es verloren haben?"
+        },
+        {
+         "who": "them",
+         "text": "Natürlich! Im Zug nach Hamburg."
+        },
+        {
+         "who": "me",
+         "text": "Aha. Und wissen Sie noch, ___ es schwarz ist?"
+        },
+        {
+         "who": "them",
+         "text": "Nein, es ist braun. Hier ist ein Foto."
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.indirekt.ob",
+         "answers": [
+          "wo"
+         ],
+         "dims": {
+          "word": "wo"
+         },
+         "errors": [
+          {
+           "answer": "ob",
+           "rule": "Ella no contesta con sí o no, sino con un lugar."
+          },
+          {
+           "answer": "wann",
+           "rule": "Esa palabra pregunta por el momento; mirá qué contesta ella."
+          }
+         ]
+        },
+        {
+         "tag": "a2.indirekt.ob",
+         "answers": [
+          "ob"
+         ],
+         "dims": {
+          "word": "ob"
+         },
+         "errors": [
+          {
+           "answer": "wenn",
+           "rule": "Ese conector pone una condición; acá hay una pregunta que se contesta con sí o no."
+          },
+          {
+           "answer": "dass",
+           "rule": "Ese conector afirma; vos estás preguntando, y ella contesta que no."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "haben",
+        "sagen",
+        "Zug",
+        "Foto",
+        "können",
+        "Klavier",
+        "wissen"
+       ]
+      },
+      {
+       "id": "a2u4t2-4-tf-zug",
+       "type": "transform",
+       "tag": "a2.indirekt",
+       "source": "Wann fährt der Zug?",
+       "instruction": "Frag höflich: *Wissen Sie, …?*",
+       "answers": [
+        "Wissen Sie, wann der Zug fährt?"
+       ],
+       "dims": {
+        "word": "wann"
+       },
+       "errors": [
+        {
+         "answer": "Wissen Sie, wann fährt der Zug?",
+         "rule": "Copiaste el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar."
+        },
+        {
+         "answer": "Wissen Sie, ob der Zug fährt?",
+         "rule": "El orden está bien, pero así preguntás por sí o no, y se perdió el dato que querías."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Zug",
+        "wissen"
+       ]
+      },
+      {
+       "id": "a2u4t2-4-tf-noch",
+       "type": "transform",
+       "tag": "a2.indirekt.ob",
+       "source": "Ist das Klavier noch da?",
+       "instruction": "Schreib weiter: *Die Frau fragt, …*",
+       "answers": [
+        "Die Frau fragt, ob das Klavier noch da ist."
+       ],
+       "dims": {
+        "word": "ob"
+       },
+       "errors": [
+        {
+         "answer": "Die Frau fragt, ist das Klavier noch da.",
+         "rule": "Falta el conector de las preguntas de sí o no, y con él cambia el orden."
+        },
+        {
+         "answer": "Die Frau fragt, wenn das Klavier noch da ist.",
+         "rule": "El orden está bien, pero ese conector pone una condición; ella pregunta por sí o no."
+        },
+        {
+         "answer": "Die Frau fragt, ob ist das Klavier noch da.",
+         "rule": "El conector está bien; el verbo no va pegado a él."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Klavier"
+       ]
+      },
+      {
+       "id": "a2u4t2-4-sit-schwer",
+       "type": "situation",
+       "scene": {
+        "title": "Eins, zwei, drei!",
+        "context": "15:20 · los cuatro sobrinos miran el piano; el piano no se inmuta"
+       },
+       "prompt": "Completá con *deshalb* o *trotzdem*.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Oh, das Klavier ist sehr schwer!"
+        },
+        {
+         "who": "me",
+         "text": "Ja. ___ rufe ich jetzt Tom und Lea an."
+        },
+        {
+         "who": "them",
+         "text": "Und Ihr Kollege? Hat er keine Rückenschmerzen?"
+        },
+        {
+         "who": "me",
+         "text": "Doch, sehr starke. ___ möchte er helfen!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.konnektor",
+         "answers": [
+          "Deshalb",
+          "Darum",
+          "Deswegen",
+          "Daher"
+         ],
+         "dims": {
+          "konn": "deshalb"
+         },
+         "errors": [
+          {
+           "answer": "Trotzdem",
+           "rule": "Ese conector va contra lo esperado; si pesa mucho, pedir ayuda es lo lógico."
+          },
+          {
+           "answer": "Weil",
+           "rule": "Ese conector trae el motivo y manda el verbo al final; acá el verbo viene enseguida."
+          }
+         ]
+        },
+        {
+         "tag": "a2.konnektor",
+         "answers": [
+          "Trotzdem",
+          "Dennoch"
+         ],
+         "dims": {
+          "konn": "trotzdem"
+         },
+         "errors": [
+          {
+           "answer": "Deshalb",
+           "rule": "Ese conector trae la consecuencia lógica; con la espalda así, lo lógico es no levantar nada."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kollege",
+        "helfen",
+        "Klavier"
+       ]
+      },
+      {
+       "id": "a2u4t2-4-tf-ruecken",
+       "type": "transform",
+       "tag": "a2.konnektor",
+       "source": "Paul ist krank. Er trägt das Klavier.",
+       "instruction": "Verbinde mit *trotzdem*.",
+       "answers": [
+        "Paul ist krank, trotzdem trägt er das Klavier.",
+        "Paul ist krank. Trotzdem trägt er das Klavier.",
+        "Paul ist krank, er trägt trotzdem das Klavier.",
+        "Paul ist krank. Er trägt trotzdem das Klavier.",
+        "Paul ist krank, aber er trägt trotzdem das Klavier.",
+        "Paul ist krank. Er trägt das Klavier trotzdem.",
+        "Paul ist krank, er trägt das Klavier trotzdem."
+       ],
+       "dims": {
+        "konn": "trotzdem"
+       },
+       "errors": [
+        {
+         "answer": "Paul ist krank, trotzdem er trägt das Klavier.",
+         "rule": "Ese conector ocupa el primer lugar: después de él no puede venir el sujeto."
+        },
+        {
+         "answer": "Paul ist krank, trotzdem er das Klavier trägt.",
+         "rule": "Ese conector no manda el verbo al final: ocupa el primer lugar de una oración común."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Klavier"
+       ]
+      },
+      {
+       "id": "a2u4t2-4-tf-fenster",
+       "type": "transform",
+       "tag": "a2.konnektor",
+       "source": "Die Tür ist klein. Wir öffnen das Fenster.",
+       "instruction": "Verbinde mit *deshalb*.",
+       "answers": [
+        "Die Tür ist klein, deshalb öffnen wir das Fenster.",
+        "Die Tür ist klein. Deshalb öffnen wir das Fenster.",
+        "Die Tür ist klein, wir öffnen deshalb das Fenster.",
+        "Die Tür ist klein. Wir öffnen deshalb das Fenster."
+       ],
+       "dims": {
+        "konn": "deshalb"
+       },
+       "errors": [
+        {
+         "answer": "Die Tür ist klein, deshalb wir öffnen das Fenster.",
+         "rule": "Ese conector ocupa el primer lugar: después de él no puede venir el sujeto."
+        },
+        {
+         "answer": "Die Tür ist klein, deshalb wir das Fenster öffnen.",
+         "rule": "Ese conector no manda el verbo al final: ocupa el primer lugar de una oración común."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Tür",
+        "Fenster",
+        "öffnen"
+       ]
+      },
+      {
+       "id": "a2u4t2-4-gap-wo",
+       "type": "gap",
+       "tag": "a2.indirekt.ob",
+       "context": "Frau Brandt vuelve y mira la pared vacía: pregunta por el lugar. Completá con una palabra.",
+       "text": "Herr Adler, wissen Sie, ___ mein Klavier ist?",
+       "answers": [
+        "wo"
+       ],
+       "dims": {
+        "word": "wo"
+       },
+       "errors": [
+        {
+         "answer": "ob",
+         "rule": "Ese conector es para preguntas de sí o no; ella pregunta por el lugar."
+        },
+        {
+         "answer": "wohin",
+         "rule": "Esa palabra pregunta por un destino, y el verbo de la frase no lleva a ningún lado."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Klavier",
+        "wissen"
+       ]
+      },
+      {
+       "id": "a2u4t2-4-gap-traurig",
+       "type": "gap",
+       "tag": "a2.indirekt",
+       "context": "Paul no entiende qué le pasa a Frau Brandt. (*sind* / *traurig*)",
+       "text": "Ich verstehe nicht, warum Sie ___.",
+       "answers": [
+        "traurig sind"
+       ],
+       "dims": {
+        "word": "warum"
+       },
+       "errors": [
+        {
+         "answer": "sind traurig",
+         "rule": "La pregunta está metida en otra frase: el verbo conjugado cierra."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau"
+       ]
+      },
+      {
+       "id": "a2u4t2-4-sit-name",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Wer war das?",
+        "context": "17:00 · Frau Brandt se sienta donde estaba el piano y pide explicaciones"
+       },
+       "prompt": "Completá: primero con una palabra interrogativa, después con *deshalb* o *trotzdem*.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Wer hat das Klavier abgeholt?"
+        },
+        {
+         "who": "me",
+         "text": "Eine Frau aus Hamburg. Ich weiß aber nicht, ___ sie heißt."
+        },
+        {
+         "who": "them",
+         "text": "Was? Hat sie einen Ausweis gezeigt?"
+        },
+        {
+         "who": "me",
+         "text": "Nein. ___ hat Paul ihr das Klavier gegeben. Sie hatte ein Foto!"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.indirekt.ob",
+         "answers": [
+          "wie"
+         ],
+         "dims": {
+          "word": "wie"
+         },
+         "errors": [
+          {
+           "answer": "ob",
+           "rule": "Ese conector es para preguntas de sí o no; acá falta un dato: el nombre."
+          },
+          {
+           "answer": "was",
+           "rule": "Esa palabra pregunta por una cosa; para el nombre, el alemán usa la misma que el español."
+          }
+         ]
+        },
+        {
+         "tag": "a2.konnektor",
+         "answers": [
+          "Trotzdem",
+          "Dennoch"
+         ],
+         "dims": {
+          "konn": "trotzdem"
+         },
+         "errors": [
+          {
+           "answer": "Deshalb",
+           "rule": "Ese conector trae la consecuencia lógica; sin documento, lo lógico era no entregar nada."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Ausweis",
+        "Frau",
+        "Foto",
+        "Klavier"
+       ]
+      },
+      {
+       "id": "a2u4t2-4-tf-paul",
+       "type": "transform",
+       "tag": "a2.indirekt",
+       "reserve": true,
+       "source": "Was macht Paul jetzt?",
+       "instruction": "Schreib weiter: *Ich weiß nicht, …*",
+       "answers": [
+        "Ich weiß nicht, was Paul jetzt macht."
+       ],
+       "dims": {
+        "word": "was"
+       },
+       "errors": [
+        {
+         "answer": "Ich weiß nicht, was macht Paul jetzt.",
+         "rule": "Copiaste el orden de la pregunta directa: metida en otra frase, el verbo cambia de lugar."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t2-4-gap-blumen",
+       "type": "gap",
+       "tag": "a2.konnektor",
+       "reserve": true,
+       "context": "Paul intenta arreglarlo: contá la consecuencia. Completá con el conector.",
+       "text": "Frau Brandt ist traurig. ___ bringt Paul ihr Blumen und eine Gitarre.",
+       "answers": [
+        "Deshalb",
+        "Darum",
+        "Deswegen",
+        "Daher",
+        "Also"
+       ],
+       "dims": {
+        "konn": "deshalb"
+       },
+       "errors": [
+        {
+         "answer": "Trotzdem",
+         "rule": "Ese conector va contra lo esperado; las flores son justamente por la tristeza."
+        },
+        {
+         "answer": "Weil",
+         "rule": "Ese conector trae el motivo y manda el verbo al final; acá el verbo viene enseguida."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Gitarre",
+        "Blume"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Freies Schreiben",
+     "scene": {
+      "title": "Ich möchte fragen, ob …",
+      "context": "Miércoles · 19:00 · Paul conservó el puesto; el piano, no. Vos también perdiste algo"
+     },
+     "exercises": [
+      {
+       "id": "a2u4t2-5-wg-verloren",
+       "type": "writing-guided",
+       "topic": "a2.u4.t2",
+       "prompt": "Perdiste algo en el tren. Escribile al Fundbüro: contá qué era y preguntá con cortesía lo que necesitás saber.",
+       "constraints": [
+        "Entre 40 y 60 palabras, de usted.",
+        "Al menos 3 preguntas indirectas: una con *ob* y dos con palabra interrogativa."
+       ],
+       "tips": [
+        "Para empezar: *Ich möchte fragen, ob …*",
+        "Para pedir un dato: *Können Sie mir sagen, wann …?*"
+       ],
+       "checklist": [
+        "En las preguntas indirectas, el verbo está al final.",
+        "Usé *ob* solo para preguntas de sí o no.",
+        "Paul puede encontrarlo con mi descripción."
+       ],
+       "model": "Guten Tag, ich habe am Montag im Zug nach Berlin meine Tasche verloren. Sie ist braun und sehr alt. Ich möchte fragen, ob Sie die Tasche gefunden haben. Können Sie mir sagen, wann Ihr Büro offen ist? Ich weiß auch nicht, was das kostet. In der Tasche ist nur ein Käsebrot, trotzdem brauche ich sie. Vielen Dank! Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t2-5-wg-tag",
+       "type": "writing-guided",
+       "topic": "a2.u4.t2",
+       "prompt": "Contale a una amiga un día en el que todo salió al revés, pero vos seguiste igual.",
+       "constraints": [
+        "Al menos 2 consecuencias con *deshalb* y 2 sorpresas con *trotzdem*.",
+        "Una cosa que todavía no sabés: *Ich weiß nicht, …*"
+       ],
+       "tips": [
+        "Para la consecuencia: *Mein Bus ist nicht gekommen, deshalb …*",
+        "Para la sorpresa: *Es hat geregnet, trotzdem …*"
+       ],
+       "checklist": [
+        "Después de *deshalb* y *trotzdem* viene el verbo.",
+        "Lo que pasó está en Perfekt o en Präteritum.",
+        "Mi amiga se ríe al menos una vez."
+       ],
+       "model": "Liebe Mia, was für ein Tag! Mein Wecker hat nicht geklingelt, deshalb war ich zu spät. Es hat geregnet, trotzdem bin ich zu Fuß gegangen. Im Büro war niemand, deshalb habe ich allein gearbeitet. Um elf hat Tom angerufen: Heute ist Sonntag! Ich weiß nicht, warum ich das vergessen habe. Trotzdem war der Tag schön. Dein Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u4t2-5-wf-fragen",
+       "type": "writing-free",
+       "topic": "a2.u4.t2",
+       "prompt": "Escribí sobre cosas que no sabés: de tus vecinos, de tu ciudad, de tu gato. ¿Qué te preguntás y qué hacés con la duda?",
+       "tips": [
+        "Variá el comienzo: *Ich weiß nicht, … / Ich möchte wissen, … / Niemand kann mir sagen, …*",
+        "Contá qué hacés igual: *Trotzdem …*"
+       ],
+       "checklist": [
+        "Hay al menos tres preguntas indirectas distintas.",
+        "El verbo conjugado cierra cada una.",
+        "Usé *deshalb* o *trotzdem* con el verbo enseguida."
+       ],
+       "model": "Mein Nachbar spielt jede Nacht um drei Klavier. Ich weiß nicht, warum er dann nicht schläft. Ich möchte auch wissen, wie er heißt und ob er tagsüber arbeitet. Niemand im Haus kann mir sagen, wer er ist. Seine Musik ist schön, deshalb öffne ich nachts das Fenster. Morgens bin ich müde, trotzdem höre ich in der nächsten Nacht wieder zu.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

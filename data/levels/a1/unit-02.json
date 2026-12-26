@@ -199,7 +199,8 @@
        "reviewed": true,
        "words": [
         "arbeiten",
-        "Hotel"
+        "Hotel",
+        "Arbeit"
        ]
       },
       {
@@ -402,7 +403,8 @@
        "words": [
         "arbeiten",
         "tanzen",
-        "Büro"
+        "Büro",
+        "Arbeit"
        ]
       }
      ]
@@ -1144,7 +1146,8 @@
        },
        "reviewed": true,
        "words": [
-        "fragen"
+        "fragen",
+        "Frage"
        ]
       },
       {
@@ -1825,7 +1828,8 @@
         "Kaffee",
         "trinken",
         "gehen",
-        "bleiben"
+        "bleiben",
+        "Problem"
        ]
       },
       {
@@ -3048,7 +3052,8 @@
         "Bahnhof",
         "Schuh",
         "Hund",
-        "Hotel"
+        "Hotel",
+        "Tourist"
        ]
       },
       {
@@ -3676,7 +3681,8 @@
        "reviewed": true,
        "words": [
         "Freund",
-        "treffen"
+        "treffen",
+        "Fundbüro"
        ]
       },
       {

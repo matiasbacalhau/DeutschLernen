@@ -1046,7 +1046,8 @@
         "Name",
         "sein",
         "fragen",
-        "Hund"
+        "Hund",
+        "Frage"
        ]
       },
       {
@@ -1132,7 +1133,8 @@
        },
        "reviewed": true,
        "words": [
-        "Küche"
+        "Küche",
+        "Hunger"
        ]
       },
       {
@@ -1269,7 +1271,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Zimmer"
+        "Zimmer",
+        "Nummer"
        ]
       },
       {
@@ -3675,7 +3678,8 @@
        "reviewed": true,
        "words": [
         "Schlüssel",
-        "Nachbar"
+        "Nachbar",
+        "Problem"
        ]
       },
       {
@@ -5251,7 +5255,8 @@
         "Kaffee",
         "Kuchen",
         "Zucker",
-        "Frau"
+        "Frau",
+        "Problem"
        ]
       }
      ]
@@ -6761,7 +6766,8 @@
        "reviewed": true,
        "words": [
         "Apfel",
-        "Wurst"
+        "Wurst",
+        "Hunger"
        ]
       },
       {
@@ -7020,7 +7026,8 @@
        "words": [
         "Banane",
         "Ei",
-        "Schokolade"
+        "Schokolade",
+        "Hunger"
        ]
       },
       {

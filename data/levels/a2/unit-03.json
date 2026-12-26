@@ -2106,7 +2106,8 @@
         "stellen",
         "stehen",
         "legen",
-        "liegen"
+        "liegen",
+        "Stelle"
        ]
       },
       {
@@ -2732,7 +2733,8 @@
        "reviewed": true,
        "words": [
         "Schrank",
-        "Glas"
+        "Glas",
+        "Stelle"
        ]
       },
       {
@@ -2849,7 +2851,8 @@
        "reviewed": true,
        "words": [
         "Kühlschrank",
-        "Milch"
+        "Milch",
+        "Stelle"
        ]
       }
      ]
@@ -2976,7 +2979,8 @@
         "sollen",
         "Kommode",
         "stellen",
-        "hängen"
+        "hängen",
+        "Stelle"
        ]
       },
       {
@@ -3005,7 +3009,8 @@
        "reviewed": true,
        "words": [
         "Tisch",
-        "Glas"
+        "Glas",
+        "Stelle"
        ]
       },
       {
@@ -3393,7 +3398,8 @@
        "words": [
         "Sofa",
         "Lampe",
-        "Flur"
+        "Flur",
+        "Stelle"
        ]
       },
       {
@@ -3421,7 +3427,8 @@
        "reviewed": true,
        "words": [
         "Tisch",
-        "Vase"
+        "Vase",
+        "Stelle"
        ]
       },
       {
@@ -3695,7 +3702,8 @@
         "Tisch",
         "Kuchen",
         "stellen",
-        "stehen"
+        "stehen",
+        "Stelle"
        ]
       },
       {
@@ -3882,7 +3890,8 @@
         "Tisch",
         "Teller",
         "stellen",
-        "stehen"
+        "stehen",
+        "Stelle"
        ]
       }
      ]

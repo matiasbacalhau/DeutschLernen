@@ -1,0 +1,6 @@
+id: a2.u04
+level: A2
+title: "Paul sucht Arbeit"
+topics:
+  - {id: a2.u4.t1, file: t1-nebensatz.yaml}
+  - {id: a2.u4.t2, file: t2-indirekt.yaml}

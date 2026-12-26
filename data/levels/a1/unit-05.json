@@ -3458,7 +3458,8 @@
         "Argentinien",
         "Bus",
         "fahren",
-        "Krankenhaus"
+        "Krankenhaus",
+        "Tourist"
        ]
       },
       {
@@ -3764,7 +3765,8 @@
        ],
        "reviewed": true,
        "words": [
-        "arbeiten"
+        "arbeiten",
+        "Arbeit"
        ]
       },
       {

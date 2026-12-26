@@ -25,7 +25,11 @@ const POSS = new Set([
   ...forms(['mein', 'dein', 'sein', 'ihr', 'unser'], ['', 'e', 'en', 'em', 'er', 'es']),
   'euer', ...forms(['eur'], ['e', 'en', 'em', 'er', 'es']),
 ]);
-const KONN = new Set(['und', 'aber', 'oder', 'denn', 'sondern', 'weil', 'dann']);
+const KONN = new Set([
+  'und', 'aber', 'oder', 'denn', 'sondern', 'weil', 'dann', 'dass', 'wenn', 'falls', 'als', 'ob', 'da',
+  'deshalb', 'darum', 'deswegen', 'daher', 'also', 'trotzdem', 'dennoch',
+]);
+const FRAGE = new Set([...KONN, 'wer', 'wen', 'wem', 'was', 'wo', 'wohin', 'woher', 'wann', 'wie', 'warum']);
 const PREFIX = new Set(['ab', 'an', 'auf', 'aus', 'ein', 'fern', 'los', 'mit', 'vor', 'weg', 'zu', 'zurück']);
 // Las palabras propias de un tema: si la diferencia toca una de ellas, el error es del tema.
 const OWN = {
@@ -37,9 +41,12 @@ const OWN = {
   'a1.praep.ort': PREP,
   'a1.konnektor': KONN,
   'a1.konnektor.position': KONN,
+  'a2.nebensatz.konn': new Set([...KONN, 'das']),
+  'a2.indirekt.ob': FRAGE,
+  'a2.konnektor': KONN,
 };
 // Temas que evalúan el orden: las mismas palabras en otro orden son un error del tema.
-const ORDER = /^(a1\.(satz|modal|trennbar|negation|imperativ|konnektor|perfekt)|a2\.(perfekt|praet))/;
+const ORDER = /^(a1\.(satz|modal|trennbar|negation|imperativ|konnektor|perfekt)|a2\.(perfekt|praet|nebensatz|indirekt|konnektor))/;
 const PRON = new Set(['ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'mich', 'dich', 'sich', 'uns', 'euch', 'mir', 'dir', 'ihm', 'ihnen']);
 
 const SEIN = new Set(['sein', 'bin', 'bist', 'ist', 'sind', 'seid', 'war', 'warst', 'waren', 'wart']);
