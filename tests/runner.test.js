@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {commitNext} from '../js/core/progress.js';
 import {addWords} from '../js/core/srs.js';
-import {correctSentence, reviewCandidates, itemInfo, exampleFor, curiosityFor, needsFicha, applyCommit, finishGroup, containsAnswer, segments, closeSaved, recordAnswer, carryResolved, stopwatch, skipExercise, applyRewrite} from '../js/core/runner.js';
+import {correctSentence, reviewCandidates, itemInfo, ownAnswer, exampleFor, curiosityFor, needsFicha, applyCommit, finishGroup, containsAnswer, segments, closeSaved, recordAnswer, carryResolved, stopwatch, skipExercise, applyRewrite} from '../js/core/runner.js';
 import {withoutAudio} from '../js/core/cards.js';
 import {scoreGroup} from '../js/core/progress.js';
 
@@ -358,4 +358,30 @@ test('applyRewrite: recuperar puntaje y limpiar marcas al corregir una escritura
   assert.equal(r.score, 0.75);
   assert.deepEqual(r.marks, []);
   assert.deepEqual(r.penalties, []);
+});
+
+test('ownAnswer: tras un error se puede releer lo respondido en todos los tipos cerrados', () => {
+  const own = (ex, answer, r = {}) => ownAnswer({id: 'x', ...ex}, answer, {key: 'x', ok: false, ...r});
+  const options = [{text: 'Bien', correct: true}, {text: 'Mal'}];
+  assert.deepEqual(own({type: 'order'}, ['Kaffee', 'Leo', 'trinkt']), {text: 'Kaffee Leo trinkt'});
+  assert.deepEqual(own({type: 'choice', options}, 1), {text: 'Mal', picked: true});
+  assert.deepEqual(own({type: 'card', rung: 1, options}, 1), {text: 'Mal', picked: true});
+  assert.deepEqual(own({type: 'reading', questions: [{}, {options}]}, ['Paul', 1], {key: 'x#1'}), {text: 'Mal', picked: true});
+  assert.deepEqual(own({type: 'reading', questions: [{}, {options}]}, ['Paul', 1], {key: 'x#0', given: 'Paul'}), {text: 'Paul'});
+  assert.deepEqual(own({type: 'detective', rules: options, apply: [{}]}, {rule: 1, apply: ['den']}, {key: 'x#0'}), {text: 'Mal', picked: true});
+  assert.deepEqual(own({type: 'translate'}, 'Ich bin', {given: 'Ich bin', wrong: [{offset: 4, length: 3}]}), {text: 'Ich bin', wrong: [{offset: 4, length: 3}]});
+  assert.equal(own({type: 'situation'}, ['den'], {key: 'x#0', given: 'den'}), null);
+});
+
+test('ownAnswer: el hueco se ve en su frase y el spot-error, con la palabra tocada', () => {
+  const marked = own => own.wrong.map(w => own.text.slice(w.offset, w.offset + w.length));
+  const gap = {id: 'x', type: 'gap', text: 'Ich warte auf ___ Bus.'};
+  const g = ownAnswer(gap, 'dem', {key: 'x', given: 'dem'});
+  assert.equal(g.text, 'Ich warte auf dem Bus.');
+  assert.deepEqual(marked(g), ['dem']);
+  assert.deepEqual(marked(ownAnswer(gap, 'mit dem', {key: 'x', given: 'mit dem', wrong: [{offset: 4, length: 3}]})), ['dem']);
+  const s = ownAnswer({id: 'x', type: 'spot-error', tokens: ['Ich', 'warte', 'für', 'dich.'], wrong: 2, corrections: ['auf']}, {index: 2, text: 'an'}, {key: 'x'});
+  assert.equal(s.text, 'Ich warte für dich.');
+  assert.deepEqual(marked(s), ['für']);
+  assert.deepEqual(s.fix, {from: 'für', to: 'an'});
 });

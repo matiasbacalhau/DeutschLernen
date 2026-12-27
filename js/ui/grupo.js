@@ -11,7 +11,7 @@ import { EVALUATED_OK } from '../core/checks/common.js';
 import { gradeWriting, countSentences, isAcceptedWord, buildAcceptedWordsSet } from '../core/checks/writing.js';
 import { buildGroup, commitNext, activeTagsFor } from '../core/progress.js';
 import { pickGlossary } from '../core/glossary.js';
-import { reviewCandidates, itemInfo, exampleFor, curiosityFor, correctSentence, needsFicha, applyCommit, closeSaved, recordAnswer, carryResolved, segments, stopwatch, skipExercise, applyRewrite } from '../core/runner.js';
+import { reviewCandidates, itemInfo, ownAnswer, exampleFor, curiosityFor, correctSentence, needsFicha, applyCommit, closeSaved, recordAnswer, carryResolved, segments, stopwatch, skipExercise, applyRewrite } from '../core/runner.js';
 import { appealContext, appealExpected, applyVerdict, canAppeal } from '../core/appeal.js';
 import { marked, markList, verdict, extras } from './escritura.js';
 import { addWords } from '../core/srs.js';
@@ -297,9 +297,7 @@ export default async function grupo(el, { store, content, params }) {
       return h('div', { class: 'item' },
         multi && info.label && h('p', { class: 'item-label', lang: 'de' }, rich(info.label)),
         r.ok ? h('span', { class: 'tag-ok' }, 'Richtig') : h('span', { class: 'tag-bad' }, 'Falsch'),
-        // Lo que escribió el usuario: la frase con lo que difiere subrayado, o la palabra suelta (la situación ya la muestra).
-        r.wrong ? underlined(r.given, r.wrong, r.rule !== EVALUATED_OK && (!r.errorType || r.errorType === 'grammar-tag'))
-          : !r.ok && r.given && ex.type !== 'situation' && h('p', { class: 'muted' }, 'Escribiste: ', h('em', { lang: 'de' }, r.given)),
+        !r.ok && written(ownAnswer(ex, answer, r), r),
         // El dictado es una tarea abierta: después de responder se muestra la frase original (regla 2).
         ex.type === 'dictation' && h('p', {}, 'La frase: ', h('em', { lang: 'de' }, ex.text)),
         !r.ok && (r.rule || r.rule_de) && (
@@ -365,6 +363,14 @@ export default async function grupo(el, { store, content, params }) {
       }
     } }, 'Mit KI prüfen');
     return h('p', { class: 'appeal' }, btn, ' ', status);
+  }
+
+  // Lo que respondió el usuario, para releerlo y buscar el error.
+  function written(own, r) {
+    if (!own) return null;
+    if (own.picked) return h('p', { class: 'written' }, 'Elegiste: ', h('em', {}, rich(own.text)));
+    if (own.fix) return [...underlined(own.text, own.wrong, false), h('p', { class: 'muted' }, 'Tu corrección: ', h('em', { lang: 'de' }, `${own.fix.from} → ${own.fix.to}`))];
+    return underlined(own.text, own.wrong ?? [], r.wrong && r.rule !== EVALUATED_OK && (!r.errorType || r.errorType === 'grammar-tag'));
   }
 
   // La frase del usuario con las palabras que no coinciden con ninguna respuesta válida, subrayadas sin corregirlas.
