@@ -102,7 +102,8 @@ Iteraciones 1 y 2, comprobadas el 2026-11-08 sobre `spec/vocabulario-escucha`; i
 - Recorrido automático: los 8 escalones cerrados respondidos bien dan 100 % y respondidos mal marcan los errores. El escalón 5 solo se abrió.
 - Las 2161 respuestas aceptadas y errores anotados de A1 u. 2 a 6 y A2 u. 1 a 5 se corrigen como corresponde.
 - Motor: generador `reflexiv`, un pronombre por persona; cada pronombre equivocado dice de quién es, o que es del otro caso.
-- Tests: 362 de JS y 33 de Python. LanguageTool sin avisos en 3976 textos. Humo E2E (copia que espera 4 s): 293 archivos en caché, 0 errores, 0 404.
+- Feedback: tras un error se ve siempre lo que respondiste (la frase ordenada, la opción elegida, el hueco dentro de su frase, la palabra tocada y tu corrección), sin la solución.
+- Tests: 364 de JS y 33 de Python. LanguageTool sin avisos en 3976 textos. Humo E2E (copia que espera 4 s): 293 archivos en caché, 0 errores, 0 404.
 
 ## No probado
 

@@ -45,6 +45,34 @@ export function correctSentence(ex, answer, results) {
   }
 }
 
+// Lo que respondió el usuario en el ítem fallado `r`, para releerlo y buscar el error; nunca la solución (regla 2). null si ya se ve
+// de otra forma (la situación) o si no hay nada que mostrar. {text, wrong?: tramos a subrayar, picked?: eligió una opción, fix?: su corrección}
+export function ownAnswer(ex, answer, r) {
+  const n = nOf(r.key);
+  const option = o => (o ? {text: o.text, picked: true} : null);
+  switch (ex.type) {
+    case 'situation': return null;
+    case 'order': return {text: answer.join(' ')};
+    case 'choice': return option(ex.options[answer]);
+    case 'reading': if (ex.questions[n].options) return option(ex.questions[n].options[answer[n]]); break;
+    case 'detective': if (n === 0) return option(ex.rules[answer.rule]); break;
+    case 'card': if (ex.rung === 1) return option(ex.options[answer]); break;
+    case 'spot-error': {
+      const before = ex.tokens.slice(0, answer.index).map(t => `${t} `).join('');
+      const token = ex.tokens[answer.index];
+      return {text: ex.tokens.join(' '), wrong: [{offset: before.length, length: token.length}], fix: {from: token, to: answer.text}};
+    }
+    case 'gap': {
+      const at = ex.text.indexOf('___');
+      if (at < 0 || !r.given) break;
+      // La frase entera con la palabra en su lugar: los tramos de `wrong` se corren hasta el hueco.
+      const wrong = r.wrong ?? [{offset: 0, length: r.given.length}];
+      return {text: ex.text.replace('___', () => r.given), wrong: wrong.map(w => ({...w, offset: w.offset + at}))};
+    }
+  }
+  return r.given ? {text: r.given, ...(r.wrong && {wrong: r.wrong})} : null;
+}
+
 // {tag, dims, answers, label} del ítem `key` de `ex`. `answers` son las formas aceptadas (texto).
 export function itemInfo(ex, key) {
   const n = nOf(key);
