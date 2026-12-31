@@ -31,6 +31,7 @@ Iteraciones 1 y 2, comprobadas el 2026-11-08 sobre `spec/vocabulario-escucha`; i
   - Si el error está en otra palabra, el feedback no culpa al tema: dice que lo que practica el ejercicio está bien y subraya lo que difiere, en todas las frases escritas.
   - En el buscador de errores, tocar una palabra correcta muestra la regla del ítem.
   - El reloj de cada ejercicio se pausa con la app en segundo plano, y el cierre del grupo registra además `activeMs` (tiempo neto sin segundo plano).
+  - Voz pregrabada (Piper, voz mediana de Thorsten) en 🔊 y dictado, por ahora solo A1 u1: 969 audios, 16 MB, que se bajan al abrir un grupo y quedan para usar sin conexión. Una frase sin audio usa la voz del sistema. Se generan en la Mac con `tools/build_audio.py`, después de cambiar frases de una unidad grabada. Probado en Chrome con y sin conexión; **falta en el iPhone**.
   - 🔊 en el ejemplo del feedback, el glosario y el modelo de la escritura, con la voz predeterminada.
   - Generador de *sein* × persona: 24 huecos en los escalones 3 y 4 del tema 1, con un diagnóstico que nombra la persona de lo escrito.
 - Escritura: corregida con LanguageTool y `lt-map`. Sin red, queda pendiente.
@@ -103,7 +104,7 @@ Iteraciones 1 y 2, comprobadas el 2026-11-08 sobre `spec/vocabulario-escucha`; i
 - Las 2161 respuestas aceptadas y errores anotados de A1 u. 2 a 6 y A2 u. 1 a 5 se corrigen como corresponde.
 - Motor: generador `reflexiv`, un pronombre por persona; cada pronombre equivocado dice de quién es, o que es del otro caso.
 - Feedback: tras un error se ve siempre lo que respondiste (la frase ordenada, la opción elegida, el hueco dentro de su frase, la palabra tocada y tu corrección), sin la solución.
-- Tests: 364 de JS y 33 de Python. LanguageTool sin avisos en 3976 textos. Humo E2E (copia que espera 4 s): 293 archivos en caché, 0 errores, 0 404.
+- Tests: 368 de JS y 33 de Python. LanguageTool sin avisos en 3976 textos. Humo E2E (copia que espera 4 s): 293 archivos en caché, 0 errores, 0 404.
 
 ## No probado
 

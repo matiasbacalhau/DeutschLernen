@@ -12,4 +12,8 @@ Licencias del contenido (carpetas data/ y content-src/)
 
 4. Contenido propio (ejercicios, fichas, textos redactados): CC BY-SA 4.0.
 
+5. Audios (carpeta audio/): lectura del contenido propio generada con Piper y la voz
+   de_DE-thorsten-medium, entrenada con grabaciones CC0 (Thorsten-Voice, de Thorsten Müller, y rdh).
+   https://github.com/thorstenMueller/Thorsten-Voice
+
 El código de la app está bajo la licencia MIT (archivo LICENSE).
