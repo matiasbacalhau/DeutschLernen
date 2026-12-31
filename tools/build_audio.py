@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Genera los audios de una unidad con Piper y la voz de Thorsten (CC0). Solo en Mac: usa afconvert para pasar a AAC.
 
-Uso: python tools/build_audio.py <de_DE-thorsten-medium.onnx> a1.u01 [a1.u02 ...]
+Uso: python tools/build_audio.py <de_DE-thorsten-medium.onnx> palabras a1.u01 [a1.u02 ...]
 Piper (pip install piper-tts, 1.5 o más nuevo) y la voz no van en el repo ni en la CI. La voz es la mediana de
 https://huggingface.co/rhasspy/piper-voices (main): la versión vieja y la "high" derivan de una voz con licencia restringida.
-Solo sintetiza lo que falta. data/audio.json dice qué audios tiene cada unidad.
+Solo sintetiza lo que falta. data/audio.json dice qué audios tiene cada unidad; `palabras` es todo el léxico.
 """
 import json
 import subprocess
