@@ -7,7 +7,7 @@ const urlOf = id => `audio/${id}.m4a`;
 
 const recorded = new Set(); // ids con audio pregrabado
 const saved = new Set(); // ids ya guardados para usar sin conexión
-const saving = new Set(); // unidades que se están bajando
+let saving = false;
 let player;
 let turn = 0;
 let interrupt = () => {};
@@ -25,15 +25,16 @@ export function germanVoices(timeout = 2000) {
   });
 }
 
-// `index`: data/audio.json ({unidad: [ids]}). Habilita los audios y baja de fondo los de `unitId` para usarlos sin conexión.
+// `index`: data/audio.json ({unidad: [ids], palabras: [ids]}). Habilita los audios y baja de fondo los de `unitId` y
+// los de las palabras (el glosario y las tarjetas mezclan las de todas las unidades) para usarlos sin conexión.
 export async function useRecordings(index, unitId) {
   Object.values(index).flat().forEach(id => recorded.add(id));
-  if (!('caches' in window) || saving.has(unitId)) return;
-  saving.add(unitId);
+  if (!('caches' in window) || saving) return;
+  saving = true;
   try {
     const cache = await caches.open(CACHE);
     for (const { url } of await cache.keys()) saved.add(url.match(/([^/]+)\.m4a$/)?.[1]);
-    const pending = (index[unitId] ?? []).filter(id => !saved.has(id));
+    const pending = [...(index[unitId] ?? []), ...(index.palabras ?? [])].filter(id => !saved.has(id));
     const worker = async () => {
       for (let id = pending.shift(); id; id = pending.shift()) {
         await cache.add(urlOf(id));
@@ -44,7 +45,7 @@ export async function useRecordings(index, unitId) {
   } catch {
     // Sin red o sin espacio: lo que falta se baja la próxima vez que se abra un grupo.
   } finally {
-    saving.delete(unitId);
+    saving = false;
   }
 }
 

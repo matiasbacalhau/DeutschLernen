@@ -1,5 +1,5 @@
 // Las frases que la app puede leer en voz alta en una unidad: [{id, text}] en JSON, para tools/build_audio.py.
-// Uso: node tools/audio_texts.mjs a1.u01
+// Uso: node tools/audio_texts.mjs a1.u01 (o `palabras`: todo el léxico, porque el glosario y las tarjetas mezclan palabras de todas las unidades)
 import { readFileSync } from 'node:fs';
 import { audioId } from '../js/core/voice.js';
 import { dictationPool } from '../js/core/dictation.js';
@@ -32,15 +32,19 @@ export function audioTexts(unit, { templates, lexicon, curriculum }) {
   const topics = unit.topics.filter(t => !t.draft);
   const tags = topics.flatMap(t => t.tags);
   const steps = topics.flatMap(t => t.steps ?? []);
-  const fields = new Set(steps.map(s => s.field).filter(Boolean));
-  const texts = [
+  return unique([
     ...steps.flatMap(s => s.exercises).flatMap(exerciseTexts),
     ...dictationPool({ unit }, [], lexicon).map(e => e.text),
-    ...tags.flatMap(t => curriculum.tags[t]?.examples ?? []).map(e => e.de),
+    // También los ejemplos de las reglas hijas (a1.perfekt.hilfsverb), que solo aparecen en los errores de escritura.
+    ...Object.entries(curriculum.tags).filter(([k]) => tags.some(t => k === t || k.startsWith(`${t}.`))).flatMap(([, t]) => t.examples ?? []).map(e => e.de),
     ...templates.filter(t => tags.some(tag => tag.startsWith(t.tag_prefix)))
       .flatMap(t => instancesOf(t, lexicon)).flatMap(e => e.answers.map(a => e.text.replace('___', a))),
-    ...lexicon.filter(w => fields.has(w.field)).flatMap(w => (w.article ? [w.lemma, `${w.article} ${w.lemma}`] : [w.lemma])),
-  ];
+  ]);
+}
+
+export const wordTexts = lexicon => unique(lexicon.flatMap(w => (w.article ? [w.lemma, `${w.article} ${w.lemma}`] : [w.lemma])));
+
+function unique(texts) {
   const byId = new Map();
   for (const raw of texts) {
     if (raw.includes('___')) continue;
@@ -53,8 +57,8 @@ export function audioTexts(unit, { templates, lexicon, curriculum }) {
 }
 
 if (process.argv[1] === new URL(import.meta.url).pathname) {
-  const [level, num] = process.argv[2].split('.');
-  const unit = data(`levels/${level}/unit-${num.slice(1)}.json`);
+  const pack = process.argv[2];
+  const [level, num] = pack.split('.');
   const ctx = { templates: data('templates.json'), lexicon: data('lexicon.json'), curriculum: data('curriculum.json') };
-  console.log(JSON.stringify(audioTexts(unit, ctx)));
+  console.log(JSON.stringify(pack === 'palabras' ? wordTexts(ctx.lexicon) : audioTexts(data(`levels/${level}/unit-${num.slice(1)}.json`), ctx)));
 }

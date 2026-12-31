@@ -31,7 +31,7 @@ Iteraciones 1 y 2, comprobadas el 2026-11-08 sobre `spec/vocabulario-escucha`; i
   - Si el error está en otra palabra, el feedback no culpa al tema: dice que lo que practica el ejercicio está bien y subraya lo que difiere, en todas las frases escritas.
   - En el buscador de errores, tocar una palabra correcta muestra la regla del ítem.
   - El reloj de cada ejercicio se pausa con la app en segundo plano, y el cierre del grupo registra además `activeMs` (tiempo neto sin segundo plano).
-  - Voz pregrabada (Piper, voz mediana de Thorsten) en 🔊 y dictado, por ahora solo A1 u1: 969 audios, 16 MB, que se bajan al abrir un grupo y quedan para usar sin conexión. Una frase sin audio usa la voz del sistema. Se generan en la Mac con `tools/build_audio.py`, después de cambiar frases de una unidad grabada. Probado en Chrome con y sin conexión; **falta en el iPhone**.
+  - Voz pregrabada (Piper, voz mediana de Thorsten) en 🔊 y dictado: 3465 audios (57 MB) para A1 u1–6, A2 u1–5 y todo el léxico. Al abrir un grupo se bajan los de su unidad y los del léxico (11 a 23 MB la primera vez) y quedan para usar sin conexión. Una frase sin audio usa la voz del sistema. Se generan en la Mac con `tools/build_audio.py`, después de cambiar frases o palabras. Con A1 u1 anda en el iPhone (2026-12-31); el resto, probado en Chrome con y sin conexión.
   - 🔊 en el ejemplo del feedback, el glosario y el modelo de la escritura, con la voz predeterminada.
   - Generador de *sein* × persona: 24 huecos en los escalones 3 y 4 del tema 1, con un diagnóstico que nombra la persona de lo escrito.
 - Escritura: corregida con LanguageTool y `lt-map`. Sin red, queda pendiente.
