@@ -52,6 +52,9 @@ const OWN = {
   'a2.konnektor': KONN,
   'a2.verbpraep': PREP,
   'a2.verbpraep.frage': FRAGE_PRAEP,
+  'a2.komparativ': new Set(['mehr']),
+  'a2.komparativ.als': new Set(['als', 'wie', 'so', 'genauso']),
+  'a2.superlativ': new Set(['am', 'mehr']),
 };
 // Temas que evalúan el orden: las mismas palabras en otro orden son un error del tema.
 const ORDER = /^(a1\.(satz|modal|trennbar|negation|imperativ|konnektor|perfekt)|a2\.(perfekt|praet|nebensatz|indirekt|konnektor|reflexiv))/;
@@ -77,17 +80,23 @@ function indexOf(lexicon) {
       }
     }
     const words = new Set(lexicon.flatMap(w => [w.lemma, w.plural].filter(Boolean).map(lower)));
-    indexes.set(lexicon, { verbs, words });
+    const adjs = new Map(lexicon.filter(w => w.pos === 'adj').flatMap(w => [w.lemma, w.stem, w.komparativ, w.superlativ].filter(Boolean).map(f => [root(f), w.lemma])));
+    indexes.set(lexicon, { verbs, words, adjs });
   }
   return indexes.get(lexicon);
 }
 
-// Formas de verbos irregulares: en los tags con `umlaut` la diéresis es lo que se evalúa (*fahrt* / *fährt*).
+// Adjetivos: dos formas del mismo adjetivo (*gut* / *besser*, *rote* / *roten*). Las del léxico, por su lema; el resto, por la raíz.
+const ADJ_TAG = /^a2\.(komparativ|superlativ|adjektiv)/;
+const root = w => fold(w).replace(/^(.{2,}?)(er|e?st)?(e|en|er|es|em)?$/, '$1');
+const sameAdj = (a, b, idx) => (idx.adjs.get(root(a)) ?? root(a)) === (idx.adjs.get(root(b)) ?? root(b));
+
+// Formas de verbos irregulares y grados de los adjetivos: en los tags con `umlaut` la diéresis es lo que se evalúa (*fahrt* / *fährt*).
 const vowelForms = new WeakMap();
 export function vowelVerb(lexicon) {
   if (!vowelForms.has(lexicon)) {
     const verbs = lexicon.filter(w => w.pos === 'verb' && w.irregular);
-    vowelForms.set(lexicon, new Set(verbs.flatMap(v => [v.lemma, ...[...PERSONS.flatMap(p => [...present(v, p), ...praeteritum(v, p)]), ...IMPERATIVES.flatMap(p => imperative(v, p))].map(f => f.split(' ')[0])]).map(lower)));
+    vowelForms.set(lexicon, new Set(verbs.flatMap(v => [v.lemma, ...[...PERSONS.flatMap(p => [...present(v, p), ...praeteritum(v, p)]), ...IMPERATIVES.flatMap(p => imperative(v, p))].map(f => f.split(' ')[0])]).concat(lexicon.filter(w => w.pos === 'adj').flatMap(w => [w.komparativ, w.superlativ, w.superlativ && `${w.superlativ}n`].filter(Boolean))).map(lower)));
   }
   return w => vowelForms.get(lexicon).has(lower(w));
 }
@@ -110,6 +119,7 @@ export function tagFamilies(tag = '') {
   if (/^a1\.(nom|akk|possessiv)/.test(tag) || /^a2\.(dativ|wechsel|verbpraep\.kasus)/.test(tag)) return ['det'];
   if (tag === 'a2.pron.dativ' || tag.startsWith('a2.reflexiv')) return ['pron'];
   if (tag === 'a2.verb.dativ') return ['det', 'pron'];
+  if (ADJ_TAG.test(tag)) return ['adj']; // los artículos y verbos son de otro tema; los adjetivos se comparan en kindOf
   if (tag === 'a1.sein.praesens') return ['verb:sein'];
   if (tag === 'a1.haben.praesens') return ['verb:haben'];
   if (/^a1\.(praesens|modal|trennbar|imperativ|perfekt)/.test(tag) || /^a2\.(perfekt|praet|position)/.test(tag)) return ['verb', 'verb:sein', 'verb:haben'];
@@ -164,6 +174,7 @@ const endingChanged = (w, t) => fold(w).slice(-2) !== fold(t).slice(-2);
 function kindOf({ a, t }, tag, idx) {
   const w = a?.w ?? null;
   if (OWN[tag]?.has(lower(w ?? '')) || OWN[tag]?.has(lower(t ?? ''))) return 'grammar-tag';
+  if (w && t && ADJ_TAG.test(tag) && !familyOf(w, idx) && !familyOf(t, idx) && sameAdj(w, t, idx)) return 'grammar-tag';
   if (w && t && fold(w) === fold(t)) return 'accent';
   const fw = w && familyOf(w, idx), ft = t && familyOf(t, idx);
   const fams = tagFamilies(tag);

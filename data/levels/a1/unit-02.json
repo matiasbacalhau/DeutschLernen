@@ -167,7 +167,9 @@
         "Frau",
         "wohnen",
         "lernen",
-        "Schule"
+        "Schule",
+        "gut",
+        "schnell"
        ]
       },
       {
@@ -687,7 +689,8 @@
        },
        "reviewed": true,
        "words": [
-        "tanzen"
+        "tanzen",
+        "gut"
        ]
       },
       {
@@ -881,7 +884,9 @@
         "person": "du"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "blau"
+       ]
       },
       {
        "id": "u2t1-2-se-wir",
@@ -1151,7 +1156,8 @@
        "reviewed": true,
        "words": [
         "fragen",
-        "Frage"
+        "Frage",
+        "gut"
        ]
       },
       {
@@ -1487,7 +1493,8 @@
         "Freund",
         "Gitarre",
         "Spiel",
-        "Klavier"
+        "Klavier",
+        "gut"
        ]
       },
       {
@@ -2252,7 +2259,8 @@
         "sprechen",
         "Buch",
         "vergessen",
-        "Oma"
+        "Oma",
+        "schnell"
        ]
       },
       {
@@ -2390,7 +2398,9 @@
         "Zug",
         "Bus",
         "Bahnhof",
-        "laufen"
+        "laufen",
+        "schnell",
+        "langsam"
        ]
       }
      ]
@@ -3063,7 +3073,9 @@
         "Hund",
         "Hotel",
         "Tourist",
-        "Abend"
+        "Abend",
+        "klein",
+        "gut"
        ]
       },
       {

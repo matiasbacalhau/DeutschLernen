@@ -167,7 +167,9 @@
        "words": [
         "Zimmer",
         "Rucksack",
-        "Dusche"
+        "Dusche",
+        "schwer",
+        "neu"
        ]
       },
       {
@@ -235,7 +237,8 @@
        "words": [
         "Rezeption",
         "Bad",
-        "Frühstück"
+        "Frühstück",
+        "alt"
        ]
       },
       {
@@ -402,7 +405,10 @@
         "Bett",
         "WLAN",
         "Küche",
-        "Chile"
+        "Chile",
+        "klein",
+        "schnell",
+        "laut"
        ]
       }
      ]
@@ -890,7 +896,9 @@
         "word": "wie"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "alt"
+       ]
       },
       {
        "id": "t1-2-se-wlan",
@@ -915,7 +923,8 @@
        },
        "reviewed": true,
        "words": [
-        "WLAN"
+        "WLAN",
+        "langsam"
        ]
       },
       {
@@ -1107,7 +1116,9 @@
         "El inglés y el alemán *son* años (*I am 30*); el español y el portugués los *tienen*."
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "alt"
+       ]
       },
       {
        "id": "t1-4-se-wohin",
@@ -1168,7 +1179,9 @@
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "alt"
+       ]
       },
       {
        "id": "t1-4-tr-who",
@@ -1228,7 +1241,8 @@
        },
        "reviewed": true,
        "words": [
-        "Hostel"
+        "Hostel",
+        "klein"
        ]
       },
       {
@@ -1352,7 +1366,8 @@
        "reviewed": true,
        "words": [
         "Zimmer",
-        "Gast"
+        "Gast",
+        "laut"
        ]
       },
       {
@@ -1557,7 +1572,8 @@
        "reviewed": true,
        "words": [
         "Etagenbett",
-        "Ohrstöpsel"
+        "Ohrstöpsel",
+        "laut"
        ]
       },
       {
@@ -1646,7 +1662,8 @@
        "words": [
         "Bett",
         "Argentinien",
-        "Chile"
+        "Chile",
+        "neu"
        ]
       },
       {
@@ -1693,7 +1710,10 @@
         "*seid* (de *sein*) y *seit* (desde) suenan igual: hasta muchos alemanes los confunden por escrito."
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "laut",
+        "leise"
+       ]
       },
       {
        "id": "t1-3-sit-schluessel",
@@ -2050,7 +2070,8 @@
        "words": [
         "Rucksack",
         "Reservierung",
-        "Tür"
+        "Tür",
+        "schwer"
        ]
       },
       {
@@ -2378,7 +2399,11 @@
         "Heizung",
         "Hausordnung",
         "Briefkasten",
-        "Flur"
+        "Flur",
+        "klein",
+        "alt",
+        "neu",
+        "schön"
        ]
       },
       {
@@ -2489,7 +2514,10 @@
         "Kaffeemaschine",
         "Keller",
         "Schreibtisch",
-        "Kleiderschrank"
+        "Kleiderschrank",
+        "groß",
+        "klein",
+        "kaputt"
        ]
       },
       {
@@ -2598,7 +2626,9 @@
         "Päckchen",
         "Mädchen",
         "Katze",
-        "Kätzchen"
+        "Kätzchen",
+        "alt",
+        "warm"
        ]
       },
       {
@@ -2722,7 +2752,14 @@
         "Keller",
         "Fahrrad",
         "stehen",
-        "hängen"
+        "hängen",
+        "alt",
+        "kurz",
+        "neu",
+        "schön",
+        "kaputt",
+        "bequem",
+        "grün"
        ]
       }
      ]
@@ -3283,7 +3320,8 @@
        },
        "reviewed": true,
        "words": [
-        "Klingel"
+        "Klingel",
+        "kaputt"
        ]
       },
       {
@@ -3468,7 +3506,8 @@
        },
        "reviewed": true,
        "words": [
-        "Spiegel"
+        "Spiegel",
+        "kaputt"
        ]
       },
       {
@@ -3646,7 +3685,10 @@
         "Techniker",
         "Mieter",
         "gehören",
-        "Liebe"
+        "Liebe",
+        "kalt",
+        "neu",
+        "kaputt"
        ]
       },
       {
@@ -3847,7 +3889,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Messer"
+        "Messer",
+        "neu"
        ]
       },
       {
@@ -3913,7 +3956,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Mädchen"
+        "Mädchen",
+        "alt"
        ]
       },
       {
@@ -3945,7 +3989,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Stuhl"
+        "Stuhl",
+        "neu"
        ]
       },
       {
@@ -4070,7 +4115,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Wohnung"
+        "Wohnung",
+        "klein"
        ]
       }
      ]
@@ -4271,7 +4317,8 @@
         "Kaffeemaschine",
         "Kaffee",
         "Tee",
-        "Idee"
+        "Idee",
+        "kaputt"
        ]
       },
       {
@@ -5112,7 +5159,9 @@
        "reviewed": true,
        "words": [
         "Brot",
-        "Schokolade"
+        "Schokolade",
+        "gut",
+        "warm"
        ]
       },
       {
@@ -5258,7 +5307,9 @@
         "Kuchen",
         "Zucker",
         "Frau",
-        "Problem"
+        "Problem",
+        "gut",
+        "schwarz"
        ]
       }
      ]
@@ -6334,7 +6385,8 @@
        },
        "reviewed": true,
        "words": [
-        "Kühlschrank"
+        "Kühlschrank",
+        "gut"
        ]
       },
       {
@@ -6876,7 +6928,9 @@
        "words": [
         "Wein",
         "Geburtstag",
-        "Kerze"
+        "Kerze",
+        "rot",
+        "weiß"
        ]
       },
       {

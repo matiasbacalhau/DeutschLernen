@@ -262,3 +262,77 @@
 - {id: tpl-vp-angst, tag: a2.verbpraep.kasus, tag_prefix: a2.verbpraep.kasus, det: def, kase: dat, verb: Angst haben vor,
    context: "Waldi es valiente, con una sola excepción (con artículo definido).",
    text: "Waldi hat Angst vor ___ {noun}.", slot: {pos: noun, fields: [moebel]}}
+
+# Comparativo y superlativo (`kind: steigerung`, unidad 6): una instancia por frase; las formas salen del léxico.
+- id: tpl-steig-komp
+  kind: steigerung
+  tag_prefix: a2.komparativ
+  context: "Discusión en el patio: todo se compara con todo."
+  items:
+    - {adj: groß, text: "Der Schrank ist ___ als die Tür."}
+    - {adj: klein, text: "Die Katze ist ___ als der Hund."}
+    - {adj: alt, text: "Das Haus ist ___ als der Baum."}
+    - {adj: jung, text: "Meine Schwester ist ___ als ich."}
+    - {adj: gut, text: "Der Kuchen schmeckt ___ als die Suppe."}
+    - {adj: laut, text: "Die Kinder sind ___ als das Radio."}
+    - {adj: stark, text: "Der Kaffee ist ___ als der Tee."}
+    - {adj: lang, text: "Die Hose ist ___ als der Rock."}
+    - {adj: kurz, text: "Der Film ist ___ als das Buch."}
+    - {adj: billig, text: "Der Bus ist ___ als der Zug."}
+    - {adj: teuer, text: "Das Klavier ist ___ als die Gitarre."}
+    - {adj: schwer, text: "Der Koffer ist ___ als die Tasche."}
+- id: tpl-steig-sup
+  kind: steigerung
+  tag_prefix: a2.superlativ
+  context: "Los récords de la casa, según Frau Keller."
+  items:
+    - {adj: schnell, sup: true, text: "Von allen läuft Nora am ___."}
+    - {adj: laut, sup: true, text: "Von allen singt Paul am ___."}
+    - {adj: hoch, sup: true, text: "Von allen springt Lea am ___."}
+    - {adj: gut, sup: true, text: "Von allen kocht Tom am ___."}
+    - {adj: kalt, sup: true, text: "Im Keller ist es am ___."}
+    - {adj: alt, sup: true, text: "Von allen Nachbarn ist Frau Keller am ___."}
+    - {adj: langsam, sup: true, text: "Von allen arbeitet Paul am ___."}
+    - {adj: warm, sup: true, text: "In der Küche ist es am ___."}
+
+# Adjetivo tras artículo (`kind: adjektiv`, unidad 6): una instancia por par sustantivo + adjetivo.
+- id: tpl-adj-def-nom
+  kind: adjektiv
+  tag_prefix: a2.adjektiv
+  det: def
+  kase: nom
+  context: "En la mesa de Paul hay de todo, y todo tiene precio."
+  text: "Was kostet {art} ___ {noun}?"
+  items: [{noun: Hut, adj: schwarz}, {noun: Lampe, adj: grün}, {noun: Radio, adj: klein}, {noun: Spiegel, adj: groß}, {noun: Kanne, adj: weiß}, {noun: Bild, adj: bunt}]
+- id: tpl-adj-def-akk
+  kind: adjektiv
+  tag_prefix: a2.adjektiv
+  det: def
+  kase: akk
+  context: "Nora ya eligió."
+  text: "Ich nehme {art} ___ {noun}."
+  items: [{noun: Mantel, adj: warm}, {noun: Teppich, adj: rot}, {noun: Vase, adj: blau}, {noun: Fahrrad, adj: alt}, {noun: Sessel, adj: gelb}, {noun: Uhr, adj: teuer}]
+- id: tpl-adj-indef-nom
+  kind: adjektiv
+  tag_prefix: a2.adjektiv.indef
+  det: indef
+  kase: nom
+  context: "Paul presenta su mercadería como si fuera un museo."
+  text: "Das ist {art} ___ {noun}."
+  items: [{noun: Koffer, adj: alt}, {noun: Schallplatte, adj: neu}, {noun: Klavier, adj: klein}, {noun: Regenschirm, adj: schwarz}, {noun: Kleid, adj: schön}, {noun: Puppe, adj: hässlich}]
+- id: tpl-adj-indef-akk
+  kind: adjektiv
+  tag_prefix: a2.adjektiv.indef
+  det: indef
+  kase: akk
+  context: "Lista de compras de Lea para el departamento."
+  text: "Ich suche {art} ___ {noun}."
+  items: [{noun: Tisch, adj: rot}, {noun: Decke, adj: warm}, {noun: Sofa, adj: bequem}, {noun: Vorhang, adj: dunkel}, {noun: Regal, adj: hoch}, {noun: Tasse, adj: bunt}]
+- id: tpl-adj-indef-dat
+  kind: adjektiv
+  tag_prefix: a2.adjektiv.dativ
+  det: indef
+  kase: dat
+  context: "Desfile de vecinos: cada uno baja al patio con algo."
+  text: "Tom kommt mit {art} ___ {noun}."
+  items: [{noun: Stuhl, adj: kaputt}, {noun: Leiter, adj: lang}, {noun: Bild, adj: hässlich}, {noun: Eimer, adj: blau}, {noun: Pflanze, adj: groß}, {noun: Aquarium, adj: leicht}]

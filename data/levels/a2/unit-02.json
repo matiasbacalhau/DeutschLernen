@@ -170,7 +170,12 @@
         "Herd",
         "Pflanze",
         "machen",
-        "Kiste"
+        "Kiste",
+        "groß",
+        "alt",
+        "schwer",
+        "neu",
+        "kaputt"
        ]
       },
       {
@@ -408,7 +413,10 @@
         "Freund",
         "essen",
         "machen",
-        "helfen"
+        "helfen",
+        "groß",
+        "alt",
+        "neu"
        ]
       }
      ]
@@ -1107,7 +1115,8 @@
         "bekommen",
         "Party",
         "stehen",
-        "Liebe"
+        "Liebe",
+        "kaputt"
        ]
       },
       {
@@ -1309,7 +1318,8 @@
        "reviewed": true,
        "words": [
         "Auto",
-        "Kiste"
+        "Kiste",
+        "schwer"
        ]
       },
       {
@@ -1402,7 +1412,8 @@
        "reviewed": true,
        "words": [
         "Tablette",
-        "Apotheke"
+        "Apotheke",
+        "kurz"
        ]
       },
       {
@@ -1690,7 +1701,8 @@
        "words": [
         "Sofa",
         "wohnen",
-        "Abend"
+        "Abend",
+        "schnell"
        ]
       },
       {
@@ -2188,7 +2200,8 @@
         "Post",
         "schenken",
         "zeigen",
-        "Hunger"
+        "Hunger",
+        "neu"
        ]
       },
       {
@@ -3072,7 +3085,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Wohnung"
+        "Wohnung",
+        "gut"
        ]
       },
       {
@@ -3610,7 +3624,8 @@
         "helfen",
         "Oma",
         "zeigen",
-        "Blume"
+        "Blume",
+        "schön"
        ]
       },
       {
@@ -3950,7 +3965,8 @@
        "words": [
         "Decke",
         "Oma",
-        "Onkel"
+        "Onkel",
+        "schön"
        ]
       },
       {

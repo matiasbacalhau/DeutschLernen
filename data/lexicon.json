@@ -5127,5 +5127,404 @@
   "freq": 1,
   "level": "A2",
   "partizip": "telefoniert"
+ },
+ {
+  "lemma": "groß",
+  "pos": "adj",
+  "es": "grande, alto (personas)",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "größer",
+  "superlativ": "größte"
+ },
+ {
+  "lemma": "klein",
+  "pos": "adj",
+  "es": "chico, bajo",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "kleiner",
+  "superlativ": "kleinste"
+ },
+ {
+  "lemma": "alt",
+  "pos": "adj",
+  "es": "viejo",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "älter",
+  "superlativ": "älteste"
+ },
+ {
+  "lemma": "jung",
+  "pos": "adj",
+  "es": "joven",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "jünger",
+  "superlativ": "jüngste"
+ },
+ {
+  "lemma": "gut",
+  "pos": "adj",
+  "es": "bueno, bien",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "besser",
+  "superlativ": "beste",
+  "unregel": true
+ },
+ {
+  "lemma": "schnell",
+  "pos": "adj",
+  "es": "rápido",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "schneller",
+  "superlativ": "schnellste"
+ },
+ {
+  "lemma": "langsam",
+  "pos": "adj",
+  "es": "lento",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "langsamer",
+  "superlativ": "langsamste"
+ },
+ {
+  "lemma": "laut",
+  "pos": "adj",
+  "es": "ruidoso, fuerte (sonido)",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "lauter",
+  "superlativ": "lauteste"
+ },
+ {
+  "lemma": "leise",
+  "pos": "adj",
+  "es": "silencioso, bajito",
+  "field": "vergleich",
+  "freq": 2,
+  "level": "A2",
+  "komparativ": "leiser",
+  "superlativ": "leiseste",
+  "stem": "leis"
+ },
+ {
+  "lemma": "stark",
+  "pos": "adj",
+  "es": "fuerte",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "stärker",
+  "superlativ": "stärkste"
+ },
+ {
+  "lemma": "hoch",
+  "pos": "adj",
+  "es": "alto (cosas)",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "höher",
+  "superlativ": "höchste",
+  "stem": "hoh"
+ },
+ {
+  "lemma": "lang",
+  "pos": "adj",
+  "es": "largo",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "länger",
+  "superlativ": "längste"
+ },
+ {
+  "lemma": "kurz",
+  "pos": "adj",
+  "es": "corto",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "kürzer",
+  "superlativ": "kürzeste"
+ },
+ {
+  "lemma": "kalt",
+  "pos": "adj",
+  "es": "frío",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "kälter",
+  "superlativ": "kälteste"
+ },
+ {
+  "lemma": "warm",
+  "pos": "adj",
+  "es": "cálido, abrigado",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "wärmer",
+  "superlativ": "wärmste"
+ },
+ {
+  "lemma": "billig",
+  "pos": "adj",
+  "es": "barato",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "billiger",
+  "superlativ": "billigste"
+ },
+ {
+  "lemma": "teuer",
+  "pos": "adj",
+  "es": "caro",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "teurer",
+  "superlativ": "teuerste",
+  "stem": "teur"
+ },
+ {
+  "lemma": "schwer",
+  "pos": "adj",
+  "es": "pesado, difícil",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "schwerer",
+  "superlativ": "schwerste"
+ },
+ {
+  "lemma": "leicht",
+  "pos": "adj",
+  "es": "liviano, fácil",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2",
+  "komparativ": "leichter",
+  "superlativ": "leichteste"
+ },
+ {
+  "lemma": "Wettbewerb",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Wettbewerbe",
+  "es": "concurso, competencia",
+  "field": "vergleich",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Punkt",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Punkte",
+  "es": "punto",
+  "field": "vergleich",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Mannschaft",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Mannschaften",
+  "es": "equipo",
+  "field": "vergleich",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "neu",
+  "pos": "adj",
+  "es": "nuevo",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "schön",
+  "pos": "adj",
+  "es": "lindo",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "hässlich",
+  "pos": "adj",
+  "es": "feo",
+  "field": "flohmarkt",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "kaputt",
+  "pos": "adj",
+  "es": "roto",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "bequem",
+  "pos": "adj",
+  "es": "cómodo",
+  "field": "flohmarkt",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "dunkel",
+  "pos": "adj",
+  "es": "oscuro",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2",
+  "stem": "dunkl"
+ },
+ {
+  "lemma": "rot",
+  "pos": "adj",
+  "es": "rojo",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "blau",
+  "pos": "adj",
+  "es": "azul",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "grün",
+  "pos": "adj",
+  "es": "verde",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "gelb",
+  "pos": "adj",
+  "es": "amarillo",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "schwarz",
+  "pos": "adj",
+  "es": "negro",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "weiß",
+  "pos": "adj",
+  "es": "blanco",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "bunt",
+  "pos": "adj",
+  "es": "colorido",
+  "field": "flohmarkt",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Flohmarkt",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Flohmärkte",
+  "es": "mercado de pulgas",
+  "field": "flohmarkt",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Stand",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Stände",
+  "es": "puesto",
+  "field": "flohmarkt",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Hut",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Hüte",
+  "es": "sombrero",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Radio",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Radios",
+  "es": "radio",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
+ },
+ {
+  "lemma": "Kanne",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Kannen",
+  "es": "jarra, tetera",
+  "field": "flohmarkt",
+  "freq": 2,
+  "level": "A2"
+ },
+ {
+  "lemma": "Schallplatte",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Schallplatten",
+  "es": "disco de vinilo",
+  "field": "flohmarkt",
+  "freq": 3,
+  "level": "A2"
+ },
+ {
+  "lemma": "Sache",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Sachen",
+  "es": "cosa",
+  "field": "flohmarkt",
+  "freq": 1,
+  "level": "A2"
  }
 ]

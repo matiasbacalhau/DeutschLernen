@@ -134,3 +134,47 @@ test('reflexivos y verbos con preposición: pronombre, orden y preposición son 
   assert.equal(type('a2.verbpraep', 'Ich warte auf Tom.', 'Ich warte für Tom.'), 'grammar-tag');
   assert.equal(type('a2.verbpraep.frage', 'Worauf wartest du?', 'Wofür wartest du?'), 'grammar-tag');
 });
+
+test('steigerung: formas del léxico, con la diéresis exigida y cada error con su regla', () => {
+  const [komp, sup] = ['tpl-steig-komp', 'tpl-steig-sup'].map(id => templates.find(t => t.id === id));
+  for (const t of [komp, sup]) assert.equal(instancesOf(t, lexicon).length, t.items.length, t.id);
+  const get = (t, adj) => instancesOf(t, lexicon).find(e => e.dims.adj === adj);
+  assert.deepEqual(['groß', 'gut', 'teuer'].map(a => get(komp, a).answers[0]), ['größer', 'besser', 'teurer']);
+  assert.deepEqual(['hoch', 'alt', 'kalt'].map(a => get(sup, a).answers[0]), ['höchsten', 'ältesten', 'kältesten']);
+  const ctx = {curriculum: {tags}, lexicon};
+  const rule = (e, a) => checkWritten('k', e, a, ctx).rule;
+  assert.ok(checkWritten('k', get(komp, 'groß'), 'groesser', ctx).ok);
+  assert.match(rule(get(komp, 'groß'), 'großer'), /vocal/);
+  assert.match(rule(get(komp, 'gut'), 'guter'), /irregular/);
+  assert.match(rule(get(komp, 'laut'), 'mehr laut'), /mehr/);
+  assert.match(rule(get(sup, 'alt'), 'älter'), /todas/);
+  for (const t of [komp, sup]) for (const e of instancesOf(t, lexicon)) for (const x of e.errors) {
+    const r = checkWritten('k', e, x.answer, ctx);
+    assert.ok(!r.ok && r.rule === x.rule, `${e.id}: ${x.answer}`);
+  }
+});
+
+test('adjektiv: terminación según artículo, caso y género, y ningún error coincide con la respuesta', () => {
+  const tpls = templates.filter(t => t.kind === 'adjektiv');
+  assert.equal(tpls.length, 5);
+  const ctx = {curriculum: {tags}, lexicon};
+  const all = tpls.flatMap(t => { const es = instancesOf(t, lexicon); assert.equal(es.length, t.items.length, t.id); return es; });
+  const answer = id => { const e = all.find(x => x.id === id); return [e.text, e.answers[0]]; };
+  assert.deepEqual(answer('tpl-adj-def-akk:Mantel'), ['Ich nehme den ___ Mantel.', 'warmen']);
+  assert.deepEqual(answer('tpl-adj-indef-nom:Koffer'), ['Das ist ein ___ Koffer.', 'alter']);
+  assert.deepEqual(answer('tpl-adj-indef-akk:Regal'), ['Ich suche ein ___ Regal.', 'hohes']);
+  assert.deepEqual(answer('tpl-adj-indef-akk:Vorhang'), ['Ich suche einen ___ Vorhang.', 'dunklen']);
+  assert.deepEqual(answer('tpl-adj-indef-dat:Leiter'), ['Tom kommt mit einer ___ Leiter.', 'langen']);
+  for (const e of all) for (const x of e.errors) assert.ok(!checkWritten('k', e, x.answer, ctx).ok, `${e.id}: ${x.answer}`);
+});
+
+test('comparativo y adjetivos: grado, terminación y als/wie son errores del tema; el artículo, de otro', () => {
+  const ctx = {curriculum: {tags}, lexicon};
+  const type = (tag, ok, given) => checkWritten('k', {tag, answers: [ok]}, given, ctx).errorType;
+  assert.equal(type('a2.komparativ', 'Tom ist größer als Mia.', 'Tom ist großer als Mia.'), 'grammar-tag');
+  assert.equal(type('a2.komparativ', 'Das ist besser.', 'Das ist guter.'), 'grammar-tag');
+  assert.equal(type('a2.komparativ.als', 'Tom ist größer als Mia.', 'Tom ist größer wie Mia.'), 'grammar-tag');
+  assert.equal(type('a2.adjektiv', 'Ich nehme den roten Hut.', 'Ich nehme den rote Hut.'), 'grammar-tag');
+  assert.equal(type('a2.adjektiv', 'Ich nehme den roten Hut.', 'Ich nehme der roten Hut.'), 'grammar-other');
+  assert.equal(type('a2.adjektiv.indef', 'Das ist ein rundes Bild.', 'Das ist ein runde Bild.'), 'grammar-tag');
+});

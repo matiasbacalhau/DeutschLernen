@@ -23,8 +23,8 @@ topics:
   - {id: a2.u4.t2, level: A2, unit: a2.u04, title: "Preguntas indirectas (ob, W-Wort), deshalb y trotzdem"}
   - {id: a2.u5.t1, level: A2, unit: a2.u05, title: "Reflexivos"}
   - {id: a2.u5.t2, level: A2, unit: a2.u05, title: "Verbos con preposición"}
-  - {id: a2.u6.t1, level: A2, title: "Comparativo y superlativo"}
-  - {id: a2.u6.t2, level: A2, title: "Adjetivo tras artículo"}
+  - {id: a2.u6.t1, level: A2, unit: a2.u06, title: "Comparativo y superlativo"}
+  - {id: a2.u6.t2, level: A2, unit: a2.u06, title: "Adjetivo tras artículo"}
   - {id: a2.u7.t1, level: A2, title: "Konjunktiv II de cortesía"}
   - {id: a2.u7.t2, level: A2, title: "werden, man/jemand/etwas/nichts y genitivo -s"}
   - {id: b1.t1, level: B1, title: "Präteritum y Plusquamperfekt"}
@@ -620,13 +620,71 @@ tags:
       - {de: "Auf wen wartest du? Auf Tom.", es: "¿A quién esperás? A Tom.", dims: {"frage": "person"}}
       - {de: "Wovon träumst du? Von Pizza.", es: "¿Con qué soñás? Con pizza.", dims: {"frage": "sache"}}
   a2.komparativ:
-    title: "Comparativo y superlativo"
-    requires: [a1.praesens.regular]
+    title: "Comparativo: la forma"
+    requires: [a1.sein.praesens]
     orthographic: false
+    umlaut: true
+    rule: "Para decir 'más', el alemán no agrega una palabra: cambia el final del adjetivo. Muchos cortos cambian también la vocal, y unos pocos son irregulares."
+    rule_de: "Der Komparativ hat eine eigene Endung; viele kurze Adjektive ändern auch den Vokal."
+    examples:
+      - {de: "Der Zug ist schneller als der Bus.", es: "El tren es más rápido que el autobús.", dims: {"adj": "schnell"}}
+      - {de: "Mein Bruder ist älter als ich.", es: "Mi hermano es mayor que yo.", dims: {"adj": "alt"}}
+      - {de: "Kuchen schmeckt besser als Brot.", es: "La torta es más rica que el pan.", dims: {"adj": "gut"}}
+      - {de: "Ich trinke lieber Tee.", es: "Prefiero tomar té.", dims: {"adj": "gern"}}
+    curiosities: ["*gut, besser, am besten* y el inglés *good, better, best* son primos hermanos, y los dos dejaron plantada a la regla."]
+  a2.komparativ.als:
+    title: "Comparar: als y so … wie"
+    requires: [a2.komparativ]
+    orthographic: false
+    umlaut: true
+    rule: "Si hay diferencia, el comparativo va con una palabra; si son iguales, el adjetivo queda en su forma base entre otras dos."
+    rule_de: "Unterschied: Komparativ + *als*. Gleich: *so* + Grundform + *wie*."
+    examples:
+      - {de: "Mia ist größer als Lea.", es: "Mia es más alta que Lea.", dims: {"vergleich": "als"}}
+      - {de: "Tom ist so alt wie Paul.", es: "Tom es tan grande como Paul.", dims: {"vergleich": "wie"}}
+      - {de: "Heute ist es nicht so kalt wie gestern.", es: "Hoy no hace tanto frío como ayer.", dims: {"vergleich": "wie"}}
+  a2.superlativ:
+    title: "Superlativo con am"
+    requires: [a2.komparativ]
+    orthographic: false
+    umlaut: true
+    rule: "El que les gana a todos lleva *am* y una terminación propia en el adjetivo. Si el comparativo cambia la vocal, el superlativo también."
+    rule_de: "Der Superlativ steht mit *am* und hat eine eigene Endung."
+    examples:
+      - {de: "Im Sommer ist es am wärmsten.", es: "En verano es cuando más calor hace.", dims: {"adj": "warm"}}
+      - {de: "Lea tanzt am besten.", es: "Lea es la que mejor baila.", dims: {"adj": "gut"}}
+      - {de: "Am liebsten esse ich Pizza.", es: "Lo que más me gusta comer es pizza.", dims: {"adj": "gern"}}
   a2.adjektiv:
-    title: "Adjetivo tras artículo"
-    requires: [a1.praesens.regular]
+    title: "Adjetivo tras der, die, das"
+    requires: [a1.nom.mask, a1.akk.mask]
     orthographic: false
+    rule: "Delante del sustantivo, el adjetivo lleva terminación. Detrás del artículo definido es corta, porque el artículo ya dice el género; solo se alarga cuando *der* cambia a otro caso y en plural."
+    rule_de: "Nach *der, die, das* zeigt schon der Artikel das Genus: Das Adjektiv hat eine kurze Endung."
+    examples:
+      - {de: "Der alte Schrank steht im Keller.", es: "El armario viejo está en el sótano.", dims: {"gender": "m", "kase": "nom"}}
+      - {de: "Ich mag die gelbe Tasse.", es: "Me gusta la taza amarilla.", dims: {"gender": "f", "kase": "akk"}}
+      - {de: "Tom kauft den blauen Pullover.", es: "Tom compra el pulóver azul.", dims: {"gender": "m", "kase": "akk"}}
+    curiosities: ["Después del verbo el adjetivo no se declina: *Der Schrank ist alt.* Es el único descanso que da la gramática alemana."]
+  a2.adjektiv.indef:
+    title: "Adjetivo tras ein, kein, mein"
+    requires: [a2.adjektiv]
+    orthographic: false
+    rule: "*ein*, *kein* y *mein* sin terminación no dicen si la palabra es masculina o neutra: entonces lo muestra el adjetivo, con el final de su artículo definido."
+    rule_de: "*ein, kein, mein* zeigen das Genus nicht immer: Dann zeigt es das Adjektiv."
+    examples:
+      - {de: "Das ist ein guter Film.", es: "Es una buena película.", dims: {"gender": "m", "kase": "nom"}}
+      - {de: "Wir haben ein kleines Bad.", es: "Tenemos un baño chico.", dims: {"gender": "n", "kase": "akk"}}
+      - {de: "Mia hat eine neue Brille.", es: "Mia tiene anteojos nuevos.", dims: {"gender": "f", "kase": "akk"}}
+  a2.adjektiv.dativ:
+    title: "Adjetivo en Dativ y en plural"
+    requires: [a2.adjektiv, a2.dativ.mask]
+    orthographic: false
+    rule: "En Dativ, y en plural con artículo, el adjetivo tiene una sola terminación para todos los géneros y todos los artículos."
+    rule_de: "Im Dativ und im Plural mit Artikel hat das Adjektiv immer dieselbe Endung."
+    examples:
+      - {de: "Wir wohnen in einem alten Haus.", es: "Vivimos en una casa vieja.", dims: {"gender": "n", "kase": "dat"}}
+      - {de: "Mia fährt mit dem neuen Fahrrad.", es: "Mia va con la bici nueva.", dims: {"gender": "n", "kase": "dat"}}
+      - {de: "Die kleinen Kinder schlafen schon.", es: "Los chicos chiquitos ya duermen.", dims: {"gender": "pl", "kase": "nom"}}
   a2.nebensatz:
     title: "Subordinadas: el verbo al final"
     requires: [a1.satz.v2, a1.konnektor.position]

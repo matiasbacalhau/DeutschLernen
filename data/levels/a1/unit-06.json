@@ -166,7 +166,9 @@
         "Sonne",
         "See",
         "Zelt",
-        "Stiefel"
+        "Stiefel",
+        "kalt",
+        "schön"
        ]
       },
       {
@@ -193,7 +195,8 @@
        },
        "reviewed": true,
        "words": [
-        "Wasser"
+        "Wasser",
+        "kalt"
        ]
       },
       {
@@ -263,7 +266,9 @@
         "Gitarre",
         "kochen",
         "See",
-        "Hunger"
+        "Hunger",
+        "kalt",
+        "warm"
        ]
       },
       {
@@ -443,7 +448,8 @@
        },
        "reviewed": true,
        "words": [
-        "Zelt"
+        "Zelt",
+        "kaputt"
        ]
       },
       {
@@ -474,7 +480,8 @@
        },
        "reviewed": true,
        "words": [
-        "Sonne"
+        "Sonne",
+        "kalt"
        ]
       },
       {
@@ -708,7 +715,8 @@
        "reviewed": true,
        "words": [
         "Wind",
-        "Himmel"
+        "Himmel",
+        "kalt"
        ]
       },
       {
@@ -827,7 +835,9 @@
        "reviewed": true,
        "words": [
         "Wasser",
-        "See"
+        "See",
+        "kalt",
+        "schön"
        ]
       },
       {
@@ -1022,7 +1032,8 @@
         "See",
         "Wald",
         "Zelt",
-        "Dorf"
+        "Dorf",
+        "kalt"
        ]
       },
       {
@@ -1084,7 +1095,8 @@
        },
        "reviewed": true,
        "words": [
-        "Regenschirm"
+        "Regenschirm",
+        "teuer"
        ]
       },
       {
@@ -1288,7 +1300,8 @@
        "reviewed": true,
        "words": [
         "Nacht",
-        "Pullover"
+        "Pullover",
+        "kalt"
        ]
       },
       {
@@ -1348,7 +1361,9 @@
        "reviewed": true,
        "words": [
         "Wasser",
-        "See"
+        "See",
+        "kalt",
+        "schön"
        ]
       }
      ]
@@ -1461,7 +1476,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Sonne"
+        "Sonne",
+        "kalt"
        ]
       },
       {
@@ -1516,7 +1532,8 @@
        "reviewed": true,
        "words": [
         "Sonne",
-        "Himmel"
+        "Himmel",
+        "blau"
        ]
       },
       {
@@ -1588,7 +1605,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Wasser"
+        "Wasser",
+        "kalt"
        ]
       },
       {
@@ -1791,7 +1809,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Zelt"
+        "Zelt",
+        "kaputt"
        ]
       },
       {
@@ -2599,7 +2618,9 @@
         "verb": "schlafen"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "gut"
+       ]
       },
       {
        "id": "u6t2-2-ch-tanzen",
@@ -3400,7 +3421,9 @@
        "words": [
         "Tee",
         "Suppe",
-        "haben"
+        "haben",
+        "gut",
+        "schön"
        ]
       },
       {

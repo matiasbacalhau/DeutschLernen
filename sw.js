@@ -35,6 +35,7 @@ const SHELL = [
   'js/core/dictation.js',
   'js/core/feedback.js',
   'js/core/extras.js',
+  'js/core/generators/adjektiv.js',
   'js/core/generators/articulo-caso.js',
   'js/core/generators/imperativ.js',
   'js/core/generators/index.js',
@@ -300,6 +301,7 @@ const SHELL = [
   'data/levels/a2/unit-03.json',
   'data/levels/a2/unit-04.json',
   'data/levels/a2/unit-05.json',
+  'data/levels/a2/unit-06.json',
 ];
 
 self.addEventListener('install', e => {

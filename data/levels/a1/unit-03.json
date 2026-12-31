@@ -178,7 +178,8 @@
        "reviewed": true,
        "words": [
         "sein",
-        "Pullover"
+        "Pullover",
+        "neu"
        ]
       },
       {
@@ -267,7 +268,10 @@
         "Schuh",
         "Mantel",
         "Kleid",
-        "passen"
+        "passen",
+        "teuer",
+        "neu",
+        "schön"
        ]
       },
       {
@@ -395,7 +399,10 @@
         "Mantel",
         "Mütze",
         "Schal",
-        "Brille"
+        "Brille",
+        "alt",
+        "warm",
+        "Hut"
        ]
       }
      ]
@@ -534,7 +541,8 @@
        },
        "reviewed": true,
        "words": [
-        "Euro"
+        "Euro",
+        "teuer"
        ]
       },
       {
@@ -646,7 +654,8 @@
        "reviewed": true,
        "words": [
         "haben",
-        "Hose"
+        "Hose",
+        "blau"
        ]
       },
       {
@@ -672,7 +681,8 @@
        },
        "reviewed": true,
        "words": [
-        "Hemd"
+        "Hemd",
+        "schön"
        ]
       },
       {
@@ -840,7 +850,8 @@
        },
        "reviewed": true,
        "words": [
-        "Kleid"
+        "Kleid",
+        "neu"
        ]
       },
       {
@@ -897,7 +908,8 @@
        },
        "reviewed": true,
        "words": [
-        "Rock"
+        "Rock",
+        "kurz"
        ]
       }
      ]
@@ -1015,7 +1027,10 @@
         "rauchen",
         "Problem",
         "Farbe",
-        "Frage"
+        "Frage",
+        "schnell",
+        "warm",
+        "neu"
        ]
       },
       {
@@ -1175,7 +1190,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Mantel"
+        "Mantel",
+        "teuer"
        ]
       },
       {
@@ -1320,7 +1336,10 @@
         "neg": "nicht"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "groß",
+        "warm"
+       ]
       },
       {
        "id": "u3t1-3-tr-wissen",
@@ -1468,7 +1487,8 @@
        "words": [
         "Hose",
         "Pullover",
-        "Zelt"
+        "Zelt",
+        "warm"
        ]
       },
       {
@@ -1806,7 +1826,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Hemd"
+        "Hemd",
+        "neu"
        ]
       },
       {
@@ -2225,7 +2246,8 @@
         "Kleid",
         "Opa",
         "Hund",
-        "Kamera"
+        "Kamera",
+        "Hut"
        ]
       },
       {
@@ -2469,7 +2491,9 @@
         "haben",
         "Auto",
         "Schal",
-        "Baby"
+        "Baby",
+        "klein",
+        "schön"
        ]
       }
      ]
@@ -2507,7 +2531,9 @@
         "owner": "er"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "lang"
+       ]
       },
       {
        "id": "u3t2-2-ord-oma",
@@ -2748,7 +2774,8 @@
        },
        "reviewed": true,
        "words": [
-        "Wohnung"
+        "Wohnung",
+        "groß"
        ]
       },
       {
@@ -3340,7 +3367,8 @@
        },
        "reviewed": true,
        "words": [
-        "Musik"
+        "Musik",
+        "laut"
        ]
       },
       {
@@ -3502,7 +3530,9 @@
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "klein"
+       ]
       },
       {
        "id": "u3t2-3-tr-tochter",
@@ -3764,7 +3794,8 @@
         "Argentinien",
         "Mutter",
         "Foto",
-        "Kopf"
+        "Kopf",
+        "Hut"
        ]
       },
       {
@@ -3845,7 +3876,8 @@
        ],
        "reviewed": true,
        "words": [
-        "Schuh"
+        "Schuh",
+        "kaputt"
        ]
       },
       {
@@ -3926,7 +3958,8 @@
         "Sofa",
         "haben",
         "kommen",
-        "Baby"
+        "Baby",
+        "klein"
        ]
       },
       {

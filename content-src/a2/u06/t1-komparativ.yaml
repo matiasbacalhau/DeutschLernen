@@ -1,0 +1,684 @@
+# A2, unidad 6, tema 1: comparativo (forma), als / so … wie y superlativo con am.
+# Personajes: Frau Keller (74, gana todo), Nora, Paul, Tom, Lea, Jana, Mia, Leo (vos), Herr Krause, Waldi y Luna.
+# Política de respuestas:
+# - El adjetivo está siempre dado o fijado por la consigna.
+# - *größer wie* se oye en dialecto, pero no es estándar: se marca como error y la ficha lo dice.
+# - *genauso … wie* se acepta donde se pide *so … wie*.
+# - La diéresis del comparativo se exige (`umlaut: true`): *großer* no es *größer*.
+# - Las reglas de error nombran el tipo de cambio (vocal, terminación, irregular); nunca la forma que va.
+topic: a2.u6.t1
+tags: [a2.komparativ, a2.komparativ.als, a2.superlativ]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "'Más rápido' es una sola palabra: *schneller*. El alemán suma *-er* al adjetivo, no usa *mehr*."
+    - "Muchos cortos cambian la vocal: *alt → älter, groß → größer, jung → jünger*."
+    - "Con diferencia, *als*: *größer als Mia*. Iguales, *so … wie*: *so groß wie Mia*."
+    - "El que gana a todos: *am … -sten*. *Nora läuft am schnellsten.*"
+  table:
+    head: ["", "Más que otro", "Más que todos"]
+    rows:
+      - ["schnell", "schneller", "am schnellsten"]
+      - ["alt", "älter", "am ältesten"]
+      - ["groß", "größer", "am größten"]
+      - ["hoch", "höher", "am höchsten"]
+      - ["teuer", "teurer", "am teuersten"]
+      - ["gut", "besser", "am besten"]
+      - ["viel", "mehr", "am meisten"]
+      - ["gern", "lieber", "am liebsten"]
+  more:
+    - "Si el adjetivo termina en *t, d, s* o *ß*, entra una *e* para poder pronunciarlo: *am lautesten, am kältesten*. *groß* se la ahorra: *am größten*."
+    - "*mehr* existe, pero para cantidades: *mehr Kaffee, mehr Zeit*. Lo contrario es *weniger*."
+    - "*Ich trinke lieber Tee als Kaffee* es 'prefiero el té al café'."
+    - "Para negar la igualdad: *nicht so … wie*. *Tom ist nicht so groß wie Nora.*"
+    - "En algunas regiones vas a oír *größer wie*. Los alemanes que lo oyen corrigen antes de escuchar el resto."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Die Hofolympiade", context: "Domingo · 10:00 · fiesta en el patio; Jana organizó competencias y Frau Keller, 74, se está atando las zapatillas"}
+    exercises:
+      - id: a2u6t1-1-det-form
+        type: detective
+        tag: a2.komparativ
+        sentences:
+          - {de: "Mia ist schnell.", highlight: "schnell"}
+          - {de: "Nora ist schneller.", highlight: "schneller"}
+          - {de: "Tom ist groß.", highlight: "groß"}
+          - {de: "Paul ist größer.", highlight: "größer"}
+          - {de: "Herr Krause ist alt.", highlight: "alt"}
+          - {de: "Frau Keller ist älter.", highlight: "älter"}
+        rules:
+          - {text: "Para decir 'más', el adjetivo suma *-er*, y algunos cortos cambian también la vocal.", correct: true}
+          - {text: "La terminación *-er* se usa solo cuando el sujeto es masculino."}
+          - {text: "La diéresis indica que el adjetivo está en plural."}
+          - {text: "Se agrega *-er* cuando el adjetivo es negativo."}
+        apply:
+          - {text: "Lea ist klein, Jana ist ___. (klein)", answers: ["kleiner"], dims: {adj: klein}}
+          - {text: "Das Wasser ist kalt, das Eis ist ___. (kalt)", answers: ["kälter"], dims: {adj: kalt}}
+          - {text: "Tom ist laut, Paul ist ___. (laut)", answers: ["lauter"], dims: {adj: laut}}
+        curiosities: ["Frau Keller entrena desde 1968. Nadie le preguntó para qué, y hoy se van a enterar."]
+        reviewed: true
+      - id: a2u6t1-1-ch-schneller
+        type: choice
+        tag: a2.komparativ
+        prompt: "Nora y Tom corrieron hasta la reja. Ganó Nora."
+        options:
+          - {text: "Nora ist schneller als Tom.", correct: true}
+          - {text: "Nora ist mehr schnell als Tom.", rule: "Esa es la receta del español: en alemán cambia el adjetivo, sin una palabra aparte."}
+          - {text: "Nora ist schnell als Tom.", rule: "El adjetivo quedó en su forma base: falta marcar que una le gana al otro."}
+        dims: {adj: schnell}
+        reviewed: true
+      - id: a2u6t1-1-det-als
+        type: detective
+        tag: a2.komparativ.als
+        sentences:
+          - {de: "Paul ist größer als Tom.", highlight: "größer als"}
+          - {de: "Mia ist so groß wie Lea.", highlight: "so groß wie"}
+          - {de: "Waldi ist lauter als Luna.", highlight: "lauter als"}
+          - {de: "Paul singt so laut wie Waldi.", highlight: "so laut wie"}
+        rules:
+          - {text: "Si hay diferencia, comparativo y *als*; si son iguales, *so*, la forma base y *wie*.", correct: true}
+          - {text: "*als* es para personas y *wie* para animales."}
+          - {text: "*als* y *wie* significan lo mismo: se elige el que suena mejor."}
+        apply:
+          - {text: "Nora ist älter ___ Mia.", answers: ["als"], dims: {vergleich: als}}
+          - {text: "Tom ist so alt ___ Paul.", answers: ["wie"], dims: {vergleich: wie}}
+        reviewed: true
+      - id: a2u6t1-1-ch-gleich
+        type: choice
+        tag: a2.komparativ.als
+        prompt: "Lea y Mia saltaron lo mismo: un metro veinte."
+        options:
+          - {text: "Lea springt so hoch wie Mia.", correct: true}
+          - {text: "Lea springt so hoch als Mia.", rule: "Esa segunda palabra es la de la diferencia, y acá empataron."}
+          - {text: "Lea springt höher als Mia.", rule: "La frase está bien armada, pero así gana Lea, y empataron."}
+        dims: {vergleich: wie}
+        reviewed: true
+      - id: a2u6t1-1-det-sup
+        type: detective
+        tag: a2.superlativ
+        sentences:
+          - {de: "Tom läuft schnell.", highlight: "schnell"}
+          - {de: "Nora läuft schneller.", highlight: "schneller"}
+          - {de: "Frau Keller läuft am schnellsten.", highlight: "am schnellsten"}
+          - {de: "Paul singt am lautesten.", highlight: "am lautesten"}
+        rules:
+          - {text: "El que les gana a todos lleva *am* y el adjetivo termina en *-sten* o *-esten*.", correct: true}
+          - {text: "*am* indica dónde se hizo la competencia."}
+          - {text: "La terminación *-sten* es la del plural del comparativo."}
+        apply:
+          - {text: "Von allen ist Luna am ___. (klein)", answers: ["kleinsten"], dims: {adj: klein}}
+          - {text: "Von allen arbeitet Jana am ___. (schnell)", answers: ["schnellsten"], dims: {adj: schnell}}
+        reviewed: true
+      # Reserva
+      - id: a2u6t1-1-ch-lieber
+        type: choice
+        tag: a2.komparativ
+        reserve: true
+        prompt: "Mia no quiere correr: prefiere bailar."
+        options:
+          - {text: "Mia tanzt lieber.", correct: true}
+          - {text: "Mia tanzt gerner.", rule: "La idea es buena, pero *gern* es irregular: cambia toda la palabra."}
+          - {text: "Mia tanzt mehr gern.", rule: "Esa es la receta del español, y además *gern* es irregular: cambia toda la palabra."}
+        dims: {adj: gern}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Der erste Wettbewerb", context: "Domingo · 11:00 · Jana anota los resultados en una caja de pizza; Paul discute todos"}
+    exercises:
+      - id: a2u6t1-2-ord-nora
+        type: order
+        tag: a2.komparativ.als
+        prompt: "Compará: Nora mide 1,80 y Mia, 1,60. Empezá por *Nora*."
+        chunks: ["als", "Nora", "größer", "Mia", "ist"]
+        answers: [["Nora", "ist", "größer", "als", "Mia"]]
+        dims: {vergleich: als}
+        reviewed: true
+      - id: a2u6t1-2-se-waldi
+        type: spot-error
+        tag: a2.komparativ
+        prompt: "Tom comenta la primera carrera. Tiene un error."
+        tokens: ["Waldi", "läuft", "mehr schnell", "als", "Paul."]
+        wrong: 2
+        corrections: ["schneller"]
+        rule: "Esa es la receta del español: en alemán cambia el final del adjetivo, sin una palabra aparte."
+        dims: {adj: schnell}
+        reviewed: true
+      - id: a2u6t1-2-ord-laut
+        type: order
+        tag: a2.komparativ.als
+        prompt: "Empate en volumen: Tom canta tan fuerte como Paul. Empezá por *Tom*."
+        chunks: ["wie", "singt", "laut", "Tom", "so", "Paul"]
+        answers: [["Tom", "singt", "so", "laut", "wie", "Paul"]]
+        dims: {vergleich: wie}
+        reviewed: true
+      - id: a2u6t1-2-se-leiter
+        type: spot-error
+        tag: a2.komparativ
+        prompt: "Lea arma la pista de obstáculos. Tiene un error."
+        tokens: ["Die", "Leiter", "ist", "langer", "als", "der", "Tisch."]
+        wrong: 3
+        corrections: ["länger"]
+        rule: "La terminación está bien, pero este adjetivo corto cambia también la vocal."
+        dims: {adj: lang}
+        reviewed: true
+      - id: a2u6t1-2-ch-keller
+        type: choice
+        tag: a2.superlativ
+        prompt: "Frau Keller tiene 74; nadie en la casa tiene más."
+        options:
+          - {text: "Frau Keller ist am ältesten.", correct: true}
+          - {text: "Frau Keller ist am älter.", rule: "La vocal está bien, pero esa forma compara dos personas, y acá compite toda la casa."}
+          - {text: "Frau Keller ist am altesten.", rule: "La terminación está bien, pero falta el mismo cambio de vocal que en el comparativo."}
+        dims: {adj: alt}
+        reviewed: true
+      - id: a2u6t1-2-ord-schnellsten
+        type: order
+        tag: a2.superlativ
+        prompt: "Contá quién corre más rápido de todos: Frau Keller. Empezá por *Frau Keller*."
+        chunks: ["am", "läuft", "schnellsten", "Frau Keller"]
+        answers: [["Frau Keller", "läuft", "am", "schnellsten"]]
+        dims: {adj: schnell}
+        reviewed: true
+      - id: a2u6t1-2-se-kuchen
+        type: spot-error
+        tag: a2.komparativ.als
+        prompt: "Mia opina sobre el almuerzo. Tiene un error."
+        tokens: ["Der", "Kuchen", "schmeckt", "besser", "wie", "die", "Wurst."]
+        wrong: 4
+        corrections: ["als"]
+        rule: "Uno le gana al otro, y esa palabra es la de los empates."
+        dims: {vergleich: als}
+        reviewed: true
+      - id: a2u6t1-2-ord-tee
+        type: order
+        tag: a2.komparativ
+        prompt: "Contá qué prefiere Paul: té antes que café. Empezá por *Paul*."
+        chunks: ["lieber", "trinkt", "als Kaffee", "Paul", "Tee"]
+        answers: [["Paul", "trinkt", "lieber", "Tee", "als Kaffee"], ["Paul", "trinkt", "Tee", "lieber", "als Kaffee"]]
+        dims: {adj: gern}
+        reviewed: true
+      - id: a2u6t1-2-se-springt
+        type: spot-error
+        tag: a2.superlativ
+        prompt: "Jana anuncia el resultado del salto. Tiene un error."
+        tokens: ["Von", "allen", "springt", "Lea", "am", "höher."]
+        wrong: 5
+        corrections: ["höchsten"]
+        rule: "Esa forma compara dos cosas, y Lea les ganó a todos."
+        dims: {adj: hoch}
+        reviewed: true
+      - id: a2u6t1-2-ord-wer
+        type: order
+        tag: a2.superlativ
+        prompt: "Preguntá quién baila mejor de todos."
+        chunks: ["besten", "tanzt", "am", "wer"]
+        answers: [["wer", "tanzt", "am", "besten"]]
+        dims: {adj: gut}
+        reviewed: true
+      - id: a2u6t1-2-se-eis
+        type: spot-error
+        tag: a2.komparativ.als
+        prompt: "Herr Krause se queja del café. Tiene un error."
+        tokens: ["Mein", "Kaffee", "ist", "so", "kälter", "wie", "das", "Eis."]
+        wrong: 4
+        corrections: ["kalt"]
+        rule: "Entre esas dos palabritas hay un empate, y en un empate el adjetivo no cambia."
+        dims: {vergleich: wie}
+        reviewed: true
+      - id: a2u6t1-2-ord-waldi
+        type: order
+        tag: a2.komparativ
+        prompt: "Contá quién come más: Waldi le gana a Tom. Empezá por *Waldi*."
+        chunks: ["mehr", "als Tom", "isst", "Waldi"]
+        answers: [["Waldi", "isst", "mehr", "als Tom"]]
+        dims: {adj: viel}
+        reviewed: true
+      - id: a2u6t1-2-se-idee
+        type: spot-error
+        tag: a2.komparativ
+        prompt: "Paul propone cambiar las reglas. Tiene un error."
+        tokens: ["Meine", "Idee", "ist", "guter", "als", "deine", "Idee!"]
+        wrong: 3
+        corrections: ["besser"]
+        rule: "Este es irregular: cambia toda la palabra, como en español, que tampoco dice 'más bueno'."
+        dims: {adj: gut}
+        reviewed: true
+      - id: a2u6t1-2-ch-liebsten
+        type: choice
+        tag: a2.superlativ
+        prompt: "Luna tiene mil lugares para dormir y un favorito: la cabeza de Paul."
+        options:
+          - {text: "Am liebsten schläft Luna auf Paul.", correct: true}
+          - {text: "Am gernsten schläft Luna auf Paul.", rule: "La terminación está bien, pero *gern* es irregular: cambia toda la palabra."}
+          - {text: "Lieber schläft Luna auf Paul.", rule: "La palabra está bien elegida, pero así compara dos lugares, y son mil."}
+        dims: {adj: gern}
+        reviewed: true
+      # Reserva
+      - id: a2u6t1-2-ord-luna
+        type: order
+        tag: a2.komparativ.als
+        reserve: true
+        prompt: "Decí que Luna no es tan rápida como Waldi. Empezá por *Luna*."
+        chunks: ["schnell", "wie Waldi", "nicht", "Luna", "so", "ist"]
+        answers: [["Luna", "ist", "nicht", "so", "schnell", "wie Waldi"]]
+        dims: {vergleich: wie}
+        reviewed: true
+      - id: a2u6t1-2-se-gern
+        type: spot-error
+        tag: a2.komparativ
+        reserve: true
+        prompt: "Frau Keller rechaza el café frío. Tiene un error."
+        tokens: ["Ich", "trinke", "mehr gern", "Tee", "als", "Kaffee."]
+        wrong: 2
+        corrections: ["lieber"]
+        rule: "*gern* es irregular: para decir que preferís algo, cambia toda la palabra."
+        dims: {adj: gern}
+        reviewed: true
+      - id: a2u6t1-2-ord-heute
+        type: order
+        tag: a2.komparativ
+        reserve: true
+        prompt: "Decí que hoy hace más calor que ayer. Empezá por *heute*."
+        chunks: ["es", "wärmer", "heute", "als gestern", "ist"]
+        answers: [["heute", "ist", "es", "wärmer", "als gestern"]]
+        dims: {adj: warm}
+        reviewed: true
+      - id: a2u6t1-2-se-tanzt
+        type: spot-error
+        tag: a2.superlativ
+        reserve: true
+        prompt: "El jurado, que es Paul, vota por Nora. Tiene un error."
+        tokens: ["Von", "allen", "tanzt", "Nora", "am", "gutesten."]
+        wrong: 5
+        corrections: ["besten"]
+        rule: "La terminación está bien, pero este es irregular: cambia toda la palabra."
+        dims: {adj: gut}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Die Ergebnisse", context: "Domingo · 13:00 · Jana pega los resultados en la puerta del edificio; Herr Krause pide que los despeguen"}
+    exercises:
+      - id: a2u6t1-3-read-ergebnisse
+        type: reading
+        title: "Die Hofolympiade: Ergebnisse"
+        text: |
+          Liebe Nachbarn,
+          hier sind die Ergebnisse von heute. Beim Laufen war Nora schneller als Tom, aber Frau Keller war am schnellsten. Sie ist 74 und trainiert jeden Tag auf der Treppe. Lea ist so hoch gesprungen wie Mia, also haben wir zwei erste Plätze. Paul hat am lautesten gesungen. Das war leider kein Wettbewerb. Waldi hat mehr Würste gegessen als alle Gäste zusammen. Am Ende war das Eis wärmer als der Kaffee, und Herr Krause war müder als die Kinder. Nächstes Jahr machen wir weniger Spiele und mehr Pausen!
+          Eure Jana
+        questions:
+          - tag: a2.superlativ
+            prompt: "Wer war am schnellsten?"
+            answers: ["Frau Keller", "Frau Keller war am schnellsten", "Am schnellsten war Frau Keller"]
+            errors:
+              - {answer: "Nora", rule: "Nora le ganó a Tom, pero alguien le ganó a Nora: seguí leyendo."}
+              - {answer: "Nora war am schnellsten", rule: "La forma está bien, pero alguien le ganó a Nora: seguí leyendo."}
+            dims: {adj: schnell}
+          - tag: a2.komparativ.als
+            prompt: "Wer ist höher gesprungen, Lea oder Mia?"
+            options:
+              - {text: "Lea ist so hoch gesprungen wie Mia.", correct: true}
+              - {text: "Lea ist höher gesprungen als Mia.", rule: "La frase está bien armada, pero hubo dos primeros puestos: releé."}
+              - {text: "Lea ist so hoch gesprungen als Mia.", rule: "El resultado es ese, pero la segunda palabra es la de la diferencia, y hubo empate."}
+            dims: {vergleich: wie}
+          - tag: a2.komparativ
+            prompt: "Wie war das Eis am Ende?"
+            answers: ["Wärmer als der Kaffee", "Es war wärmer als der Kaffee", "Das Eis war wärmer als der Kaffee", "Am Ende war das Eis wärmer als der Kaffee", "Am Ende war es wärmer als der Kaffee"]
+            errors:
+              - {answer: "Es war warmer als der Kaffee", rule: "La terminación está bien, pero este adjetivo corto cambia también la vocal."}
+              - {answer: "Es war wärmer wie der Kaffee", rule: "El adjetivo está bien, pero hay diferencia, y esa palabra es la de los empates."}
+            dims: {adj: warm}
+          - tag: a2.superlativ
+            prompt: "Was hat Paul gemacht?"
+            options:
+              - {text: "Er hat am lautesten gesungen.", correct: true}
+              - {text: "Er hat am lauter gesungen.", rule: "Esa forma compara dos cosas, y Paul les ganó a todos."}
+              - {text: "Er hat am schönsten gesungen.", rule: "La forma está bien, pero Jana no dijo eso, y lo pensó bastante: releé."}
+            dims: {adj: laut}
+        reviewed: true
+      - id: a2u6t1-3-tr-alta
+        type: translate
+        tag: a2.komparativ
+        from: es
+        source: "Nora es más alta que Mia. (*groß*)"
+        answers: ["Nora ist größer als Mia."]
+        dims: {adj: groß}
+        errors:
+          - {answer: "Nora ist mehr groß als Mia.", rule: "Esa es la receta del español: en alemán cambia el adjetivo, sin una palabra aparte."}
+          - {answer: "Nora ist großer als Mia.", rule: "La terminación está bien, pero este adjetivo corto cambia también la vocal."}
+          - {answer: "Nora ist größer wie Mia.", rule: "El adjetivo está bien, pero hay diferencia, y esa palabra es la de los empates."}
+        reviewed: true
+      - id: a2u6t1-3-se-schwimmen
+        type: spot-error
+        tag: a2.komparativ.als
+        prompt: "Mia comenta la nota de Jana. Tiene un error."
+        tokens: ["Tanzen", "ist", "leichter", "wie", "Laufen."]
+        wrong: 3
+        corrections: ["als"]
+        rule: "Una cosa le gana a la otra, y esa palabra es la de los empates."
+        dims: {vergleich: als}
+        reviewed: true
+      - id: a2u6t1-3-tr-prefer
+        type: translate
+        tag: a2.komparativ
+        from: en
+        source: "I prefer to drink tea. (*gern*)"
+        answers: ["Ich trinke lieber Tee.", "Tee trinke ich lieber.", "Lieber trinke ich Tee."]
+        dims: {adj: gern}
+        errors:
+          - {answer: "Ich trinke mehr gern Tee.", rule: "*gern* es irregular: cambia toda la palabra, sin nada delante."}
+          - {answer: "Ich trinke gerner Tee.", rule: "La idea es buena, pero *gern* es irregular: cambia toda la palabra."}
+          - {answer: "Ich trinke gern Tee.", rule: "Así decís que te gusta, no que lo preferís: falta la comparación."}
+        reviewed: true
+      - id: a2u6t1-3-se-keller
+        type: spot-error
+        tag: a2.superlativ
+        prompt: "Frau Keller explica dónde entrena. Tiene un error."
+        tokens: ["Im", "Sommer", "ist", "es", "auf", "der", "Treppe", "am", "warmsten."]
+        wrong: 8
+        corrections: ["wärmsten"]
+        rule: "La terminación está bien, pero falta el mismo cambio de vocal que en el comparativo."
+        dims: {adj: warm}
+        reviewed: true
+      - id: a2u6t1-3-tr-quien
+        type: translate
+        tag: a2.superlativ
+        from: es
+        source: "¿Quién corre más rápido de todos? (*laufen*)"
+        answers: ["Wer läuft am schnellsten?", "Wer läuft am schnellsten von allen?", "Wer läuft von allen am schnellsten?", "Wer von allen läuft am schnellsten?"]
+        dims: {adj: schnell}
+        errors:
+          - {answer: "Wer läuft schneller?", rule: "Así preguntás entre dos, y compiten todos."}
+          - {answer: "Wer läuft am schneller?", rule: "La primera palabra está bien, pero el adjetivo quedó en la forma que compara dos."}
+          - {answer: "Wer läuft mehr schnell?", rule: "Esa es la receta del español: en alemán cambia el adjetivo, sin *mehr*."}
+        reviewed: true
+      - id: a2u6t1-3-se-baum
+        type: spot-error
+        tag: a2.komparativ
+        prompt: "Tom explica por qué Luna está arriba. Tiene un error."
+        tokens: ["Der", "Baum", "ist", "hocher", "als", "das", "Haus!"]
+        wrong: 3
+        corrections: ["höher"]
+        rule: "Este adjetivo es especial: además de la vocal, pierde una letra en el medio."
+        dims: {adj: hoch}
+        reviewed: true
+      - id: a2u6t1-3-tr-old
+        type: translate
+        tag: a2.komparativ.als
+        from: en
+        source: "Tom is as old as Paul."
+        answers: ["Tom ist so alt wie Paul.", "Tom ist genauso alt wie Paul.", "Tom ist ebenso alt wie Paul.", "Tom ist gleich alt wie Paul.", "Tom und Paul sind gleich alt."]
+        dims: {vergleich: wie}
+        errors:
+          - {answer: "Tom ist so alt als Paul.", rule: "Empatan, y esa segunda palabra es la de la diferencia."}
+          - {answer: "Tom ist als alt als Paul.", rule: "En inglés se repite la misma palabra; en alemán, el empate usa dos distintas."}
+          - {answer: "Tom ist so älter wie Paul.", rule: "Las dos palabritas están bien, pero en un empate el adjetivo no cambia."}
+        reviewed: true
+      - id: a2u6t1-3-se-jung
+        type: spot-error
+        tag: a2.komparativ
+        prompt: "Herr Krause justifica su último puesto. Tiene un error."
+        tokens: ["Tom", "ist", "schneller,", "weil", "er", "mehr jung", "ist."]
+        wrong: 5
+        corrections: ["jünger"]
+        rule: "El alemán no compara con una palabra aparte: cambia el adjetivo, y este es de los cortos."
+        dims: {adj: jung}
+        reviewed: true
+      # Reserva
+      - id: a2u6t1-3-se-suppe
+        type: spot-error
+        tag: a2.komparativ
+        reserve: true
+        prompt: "Lea defiende su receta. Tiene un error."
+        tokens: ["Meine", "Suppe", "schmeckt", "mehr gut", "als", "die", "Wurst."]
+        wrong: 3
+        corrections: ["besser"]
+        rule: "Este es irregular: cambia toda la palabra, sin nada delante."
+        dims: {adj: gut}
+        reviewed: true
+      - id: a2u6t1-3-tr-frio
+        type: translate
+        tag: a2.komparativ
+        reserve: true
+        from: es
+        source: "Hoy hace más frío que ayer."
+        answers: ["Heute ist es kälter als gestern.", "Es ist heute kälter als gestern."]
+        dims: {adj: kalt}
+        errors:
+          - {answer: "Heute ist es kalter als gestern.", rule: "La terminación está bien, pero este adjetivo corto cambia también la vocal."}
+          - {answer: "Heute ist es mehr kalt als gestern.", rule: "Esa es la receta del español: en alemán cambia el adjetivo, sin una palabra aparte."}
+          - {answer: "Heute macht es kälter als gestern.", rule: "El adjetivo está bien, pero en alemán el frío no se hace: se es."}
+        reviewed: true
+      - id: a2u6t1-3-tr-most
+        type: translate
+        tag: a2.superlativ
+        reserve: true
+        from: en
+        source: "Most of all I like to sleep. (*gern*)"
+        answers: ["Am liebsten schlafe ich.", "Ich schlafe am liebsten."]
+        dims: {adj: gern}
+        errors:
+          - {answer: "Ich schlafe am gernsten.", rule: "La terminación está bien, pero *gern* es irregular: cambia toda la palabra."}
+          - {answer: "Ich schlafe lieber.", rule: "Así elegís entre dos cosas; la frase dice que les gana a todas."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Das große Finale", context: "Domingo · 14:00 · última prueba, la carrera de huevos; Frau Keller pidió un huevo más pesado, 'para que sea justo'"}
+    field: vergleich
+    generated: 4
+    exercises:
+      - id: a2u6t1-4-sit-wette
+        type: situation
+        scene: {title: "Die Wette", context: "14:02 · Tom quiere apostar una pizza y te pide consejo"}
+        prompt: "Completá con el adjetivo entre paréntesis, en la forma que corresponda."
+        bubbles:
+          - {who: them, text: "Wer gewinnt, Nora oder Paul?"}
+          - {who: me, text: "Nora! Sie ist viel ___ als Paul. (schnell)"}
+          - {who: them, text: "Und Frau Keller?"}
+          - {who: me, text: "Von allen ist sie am ___. Du verlierst die Pizza. (stark)"}
+        gaps:
+          - tag: a2.komparativ
+            answers: ["schneller"]
+            dims: {adj: schnell}
+            errors:
+              - {answer: "schnell", rule: "Esa es la forma base, y acá una le gana al otro."}
+              - {answer: "mehr schnell", rule: "Esa es la receta del español: en alemán cambia el adjetivo mismo."}
+          - tag: a2.superlativ
+            answers: ["stärksten"]
+            dims: {adj: stark}
+            errors:
+              - {answer: "stärker", rule: "La vocal está bien, pero esa forma compara dos, y acá compiten todos."}
+              - {answer: "starksten", rule: "La terminación está bien, pero falta el cambio de vocal."}
+        reviewed: true
+      - id: a2u6t1-4-tf-lea
+        type: transform
+        tag: a2.komparativ.als
+        source: "Mia ist so schnell wie Lea."
+        instruction: "Jetzt gewinnt Mia. Schreib neu mit *als*."
+        answers: ["Mia ist schneller als Lea."]
+        dims: {vergleich: als}
+        errors:
+          - {answer: "Mia ist so schnell als Lea.", rule: "La palabra nueva está bien, pero si gana, ya no hay empate: cambia también el adjetivo."}
+          - {answer: "Mia ist mehr schnell als Lea.", rule: "Esa es la receta del español: en alemán cambia el adjetivo, sin una palabra aparte."}
+        reviewed: true
+      - id: a2u6t1-4-tf-tee
+        type: transform
+        tag: a2.komparativ
+        source: "Der Kaffee ist teurer als der Tee."
+        instruction: "Vergleiche umgekehrt. Beginne mit *der Tee* und benutze *billig*."
+        answers: ["Der Tee ist billiger als der Kaffee."]
+        dims: {adj: billig}
+        errors:
+          - {answer: "Der Tee ist billig als der Kaffee.", rule: "El adjetivo quedó en su forma base: falta marcar que uno le gana al otro."}
+          - {answer: "Der Tee ist billiger wie der Kaffee.", rule: "El adjetivo está bien, pero hay diferencia, y esa palabra es la de los empates."}
+        reviewed: true
+      - id: a2u6t1-4-sit-grill
+        type: situation
+        scene: {title: "Am Grill", context: "14:20 · Lea reparte lo que quedó; Waldi la sigue de cerca"}
+        prompt: "Completá con la palabra entre paréntesis, en la forma que corresponda."
+        bubbles:
+          - {who: them, text: "Möchtest du Wurst oder Salat?"}
+          - {who: me, text: "___ Salat. Die Wurst hat Waldi schon probiert. (gern)"}
+          - {who: them, text: "Und was möchtest du trinken? Das Bier ist leider warm."}
+          - {who: me, text: "Dann ein Wasser. Das ist ___ als das Bier. (kalt)"}
+        gaps:
+          - tag: a2.komparativ
+            answers: ["Lieber"]
+            dims: {adj: gern}
+            errors:
+              - {answer: "Gern", rule: "Así decís que te gusta, pero te hacen elegir entre dos: falta la comparación."}
+              - {answer: "Gerner", rule: "La idea es buena, pero esta palabra es irregular: cambia entera."}
+          - tag: a2.komparativ
+            answers: ["kälter"]
+            dims: {adj: kalt}
+            errors:
+              - {answer: "kalter", rule: "La terminación está bien, pero este adjetivo corto cambia también la vocal."}
+              - {answer: "kalt", rule: "Esa es la forma base, y acá uno le gana al otro."}
+        reviewed: true
+      - id: a2u6t1-4-tf-singt
+        type: transform
+        tag: a2.superlativ
+        source: "Nora singt gut."
+        instruction: "Nora ist die Nummer eins von allen. Schreib neu mit *am*."
+        answers: ["Nora singt am besten.", "Nora singt von allen am besten.", "Nora singt am besten von allen.", "Von allen singt Nora am besten.", "Am besten singt Nora."]
+        dims: {adj: gut}
+        errors:
+          - {answer: "Nora singt am gutesten.", rule: "La terminación está bien, pero este es irregular: cambia toda la palabra."}
+          - {answer: "Nora singt am besser.", rule: "Es el irregular que corresponde, pero en la forma que compara dos."}
+        reviewed: true
+      - id: a2u6t1-4-tf-baum
+        type: transform
+        tag: a2.komparativ.als
+        source: "Der Turm ist höher als der Baum."
+        instruction: "Schreib neu mit *nicht so … wie*. Beginne mit *der Baum*."
+        answers: ["Der Baum ist nicht so hoch wie der Turm."]
+        dims: {vergleich: wie}
+        errors:
+          - {answer: "Der Baum ist nicht so höher wie der Turm.", rule: "Copiaste la forma de la diferencia: entre *so* y *wie*, el adjetivo no cambia."}
+          - {answer: "Der Baum ist nicht so hoch als der Turm.", rule: "El adjetivo está bien; la última palabrita es la que acompaña a *so*, no la de la diferencia."}
+        reviewed: true
+      - id: a2u6t1-4-gap-wuerste
+        type: gap
+        tag: a2.komparativ
+        context: "Herr Krause paga las salchichas y pide explicaciones. (*viel*)"
+        text: "Waldi hat ___ gegessen als alle Gäste."
+        answers: ["mehr"]
+        dims: {adj: viel}
+        errors:
+          - {answer: "vieler", rule: "La idea es buena, pero *viel* es irregular: cambia toda la palabra."}
+          - {answer: "viel", rule: "Esa es la forma base, y Waldi les ganó a los demás."}
+        reviewed: true
+      - id: a2u6t1-4-gap-schwester
+        type: gap
+        tag: a2.komparativ
+        context: "Frau Keller tiene 74; su hermana, 80. (*jung*)"
+        text: "Frau Keller ist ___ als ihre Schwester."
+        answers: ["jünger"]
+        dims: {adj: jung}
+        errors:
+          - {answer: "junger", rule: "La terminación está bien, pero este adjetivo corto cambia también la vocal."}
+          - {answer: "mehr jung", rule: "Esa es la receta del español: en alemán cambia el adjetivo mismo."}
+        reviewed: true
+      # Reserva
+      - id: a2u6t1-4-sit-pokal
+        type: situation
+        reserve: true
+        scene: {title: "Der Preis", context: "14:40 · el premio es una olla; Frau Keller la mira por todos lados y te llama aparte"}
+        prompt: "Completá con el adjetivo entre paréntesis, en la forma que corresponda."
+        bubbles:
+          - {who: them, text: "Ist das mein Preis? Mein Topf zu Hause ist ja größer!"}
+          - {who: me, text: "Aber dieser hier ist ___ als Ihr Topf, Frau Keller. (leicht)"}
+          - {who: them, text: "Na gut. Und wer bekommt den Kuchen?"}
+          - {who: me, text: "Paul. Er hat am ___ gelacht. (laut)"}
+        gaps:
+          - tag: a2.komparativ
+            answers: ["leichter"]
+            dims: {adj: leicht}
+            errors:
+              - {answer: "leicht", rule: "Esa es la forma base, y acá una olla le gana a la otra."}
+          - tag: a2.superlativ
+            answers: ["lautesten"]
+            dims: {adj: laut}
+            errors:
+              - {answer: "lauter", rule: "Esa forma compara dos, y Paul les ganó a todos."}
+              - {answer: "lautsten", rule: "Casi: entre dos consonantes así, la terminación necesita una vocal para poder pronunciarse."}
+        reviewed: true
+      - id: a2u6t1-4-tf-gern
+        type: transform
+        tag: a2.superlativ
+        reserve: true
+        source: "Ich trinke gern Tee."
+        instruction: "Tee ist deine Nummer eins. Schreib neu mit *am*."
+        answers: ["Ich trinke am liebsten Tee.", "Am liebsten trinke ich Tee.", "Tee trinke ich am liebsten."]
+        dims: {adj: gern}
+        errors:
+          - {answer: "Ich trinke am gernsten Tee.", rule: "La terminación está bien, pero *gern* es irregular: cambia toda la palabra."}
+          - {answer: "Ich trinke am lieber Tee.", rule: "Es el irregular que corresponde, pero en la forma que compara dos."}
+        reviewed: true
+      - id: a2u6t1-4-gap-gross
+        type: gap
+        tag: a2.superlativ
+        reserve: true
+        context: "Foto del equipo: Nora va atrás. (*groß*)"
+        text: "Von allen ist Nora am ___."
+        answers: ["größten"]
+        dims: {adj: groß}
+        errors:
+          - {answer: "größer", rule: "La vocal está bien, pero esa forma compara dos, y en la foto hay ocho."}
+          - {answer: "großten", rule: "La terminación está bien, pero falta el cambio de vocal."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Alles ist relativ", context: "Domingo · 21:00 · el patio está vacío, Frau Keller tiene una olla nueva y a vos te duelen músculos que no conocías"}
+    exercises:
+      - id: a2u6t1-5-wg-stadt
+        type: writing-guided
+        topic: a2.u6.t1
+        prompt: "Una amiga duda entre dos ciudades, o dos barrios, para mudarse. Comparáselas y decile cuál preferís."
+        constraints:
+          - "Entre 40 y 60 palabras."
+          - "Al menos 3 comparativos con *als* y uno con *so … wie*."
+        tips:
+          - "Podés comparar precios, tamaño, clima y ruido: *Die Mieten sind höher als …*"
+          - "Para elegir: *Ich wohne lieber in …*"
+        checklist:
+          - "Ningún adjetivo lleva *mehr* delante."
+          - "Revisé la diéresis de los adjetivos cortos."
+          - "Mi amiga sabe cuál prefiero y por qué."
+        model: "Liebe Mia, Berlin ist größer als Leipzig, aber Leipzig ist billiger. Die Wohnungen in Berlin sind teurer, und die Straßen sind lauter. In Leipzig ist es so schön wie in Berlin, und man findet schneller ein Zimmer. Ich wohne lieber in Leipzig, weil ich dort mit dem Fahrrad fahren kann. Dein Leo"
+        reviewed: true
+      - id: a2u6t1-5-wg-familie
+        type: writing-guided
+        topic: a2.u6.t1
+        prompt: "Presentá a tu familia o a tus amigos con sus récords: quién es el más rápido, el más ruidoso, el que mejor cocina."
+        constraints:
+          - "Al menos 4 superlativos con *am*."
+          - "Al menos una comparación entre dos personas con *als*."
+        tips:
+          - "Para empezar: *In meiner Familie …*"
+          - "Los irregulares lucen mucho: *am besten, am liebsten, am meisten*."
+        checklist:
+          - "Cada superlativo lleva *am* y termina en *-sten* o *-esten*."
+          - "La comparación entre dos usa el comparativo."
+          - "Nadie de mi familia se va a ofender. Mucho."
+        model: "In meiner Familie kocht mein Vater am besten. Meine Schwester spricht am schnellsten, und mein Bruder isst am meisten. Meine Oma ist kleiner als wir alle, aber sie lacht am lautesten. Am liebsten sitzen wir zusammen in der Küche. Dort ist es am wärmsten, und der Kuchen ist nicht weit weg."
+        reviewed: true
+      - id: a2u6t1-5-wf-frueher
+        type: writing-free
+        topic: a2.u6.t1
+        prompt: "¿Qué era mejor antes y qué es mejor ahora? Compará tu vida de hoy con la de hace diez años."
+        tips:
+          - "Para el pasado: *Früher war … / Früher hatte ich …*"
+          - "También podés empatar: *Mein Zimmer ist so klein wie früher.*"
+        checklist:
+          - "Usé al menos cinco comparaciones."
+          - "Hay al menos un irregular (*besser, mehr, lieber*)."
+          - "*als* para la diferencia, *wie* para el empate."
+        model: "Früher hatte ich mehr Zeit und weniger Geld. Meine Wohnung war kleiner als heute, aber meine Partys waren lauter. Heute stehe ich früher auf und gehe früher schlafen. Der Kaffee ist teurer, aber er schmeckt auch besser. Mein Rücken ist leider nicht so stark wie früher. Trotzdem lebe ich heute lieber: Am schönsten ist es mit meinen Freunden."
+        reviewed: true

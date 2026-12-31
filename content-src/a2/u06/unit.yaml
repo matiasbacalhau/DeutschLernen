@@ -1,0 +1,6 @@
+id: a2.u06
+level: A2
+title: "Das Hoffest"
+topics:
+  - {id: a2.u6.t1, file: t1-komparativ.yaml}
+  - {id: a2.u6.t2, file: t2-adjektiv.yaml}

@@ -1072,7 +1072,8 @@
         "Hof",
         "Katze",
         "haben",
-        "Auto"
+        "Auto",
+        "alt"
        ]
       },
       {
@@ -1263,7 +1264,9 @@
         "det": "def"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "Punkt"
+       ]
       },
       {
        "id": "a2u3t1-3-tr-fell",
@@ -1821,7 +1824,8 @@
         "Tee",
         "Hof",
         "kommen",
-        "Pullover"
+        "Pullover",
+        "schnell"
        ]
       },
       {

@@ -113,6 +113,7 @@ export function pickCards(srs, {now, rng, lexicon, templates, topic, groupExerci
     const entry = srs[lemma];
     let rung = entry.rung;
     if (rung === 3 && word.pos === 'verb' && !tagUnlocked(word.tag ?? 'a1.praesens.regular', mastery, curriculum)) rung = 2;
+    if (rung === 3 && word.pos === 'adj') rung = 2; // sin hueco de nivel 3 para adjetivos
     let ex = null;
     if (rung === 3 && audio && entry.listenUnlocked?.[3] && rng() < 0.5) {
       const reveals = revealing([...groupExercises, ...out]);

@@ -1,0 +1,3858 @@
+{
+ "id": "a2.u06",
+ "level": "A2",
+ "title": "Das Hoffest",
+ "topics": [
+  {
+   "topic": "a2.u6.t1",
+   "tags": [
+    "a2.komparativ",
+    "a2.komparativ.als",
+    "a2.superlativ"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "'Más rápido' es una sola palabra: *schneller*. El alemán suma *-er* al adjetivo, no usa *mehr*.",
+     "Muchos cortos cambian la vocal: *alt → älter, groß → größer, jung → jünger*.",
+     "Con diferencia, *als*: *größer als Mia*. Iguales, *so … wie*: *so groß wie Mia*.",
+     "El que gana a todos: *am … -sten*. *Nora läuft am schnellsten.*"
+    ],
+    "table": {
+     "head": [
+      "",
+      "Más que otro",
+      "Más que todos"
+     ],
+     "rows": [
+      [
+       "schnell",
+       "schneller",
+       "am schnellsten"
+      ],
+      [
+       "alt",
+       "älter",
+       "am ältesten"
+      ],
+      [
+       "groß",
+       "größer",
+       "am größten"
+      ],
+      [
+       "hoch",
+       "höher",
+       "am höchsten"
+      ],
+      [
+       "teuer",
+       "teurer",
+       "am teuersten"
+      ],
+      [
+       "gut",
+       "besser",
+       "am besten"
+      ],
+      [
+       "viel",
+       "mehr",
+       "am meisten"
+      ],
+      [
+       "gern",
+       "lieber",
+       "am liebsten"
+      ]
+     ]
+    },
+    "more": [
+     "Si el adjetivo termina en *t, d, s* o *ß*, entra una *e* para poder pronunciarlo: *am lautesten, am kältesten*. *groß* se la ahorra: *am größten*.",
+     "*mehr* existe, pero para cantidades: *mehr Kaffee, mehr Zeit*. Lo contrario es *weniger*.",
+     "*Ich trinke lieber Tee als Kaffee* es 'prefiero el té al café'.",
+     "Para negar la igualdad: *nicht so … wie*. *Tom ist nicht so groß wie Nora.*",
+     "En algunas regiones vas a oír *größer wie*. Los alemanes que lo oyen corrigen antes de escuchar el resto."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Entdecken",
+     "scene": {
+      "title": "Die Hofolympiade",
+      "context": "Domingo · 10:00 · fiesta en el patio; Jana organizó competencias y Frau Keller, 74, se está atando las zapatillas"
+     },
+     "exercises": [
+      {
+       "id": "a2u6t1-1-det-form",
+       "type": "detective",
+       "tag": "a2.komparativ",
+       "sentences": [
+        {
+         "de": "Mia ist schnell.",
+         "highlight": "schnell"
+        },
+        {
+         "de": "Nora ist schneller.",
+         "highlight": "schneller"
+        },
+        {
+         "de": "Tom ist groß.",
+         "highlight": "groß"
+        },
+        {
+         "de": "Paul ist größer.",
+         "highlight": "größer"
+        },
+        {
+         "de": "Herr Krause ist alt.",
+         "highlight": "alt"
+        },
+        {
+         "de": "Frau Keller ist älter.",
+         "highlight": "älter"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Para decir 'más', el adjetivo suma *-er*, y algunos cortos cambian también la vocal.",
+         "correct": true
+        },
+        {
+         "text": "La terminación *-er* se usa solo cuando el sujeto es masculino."
+        },
+        {
+         "text": "La diéresis indica que el adjetivo está en plural."
+        },
+        {
+         "text": "Se agrega *-er* cuando el adjetivo es negativo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Lea ist klein, Jana ist ___. (klein)",
+         "answers": [
+          "kleiner"
+         ],
+         "dims": {
+          "adj": "klein"
+         }
+        },
+        {
+         "text": "Das Wasser ist kalt, das Eis ist ___. (kalt)",
+         "answers": [
+          "kälter"
+         ],
+         "dims": {
+          "adj": "kalt"
+         }
+        },
+        {
+         "text": "Tom ist laut, Paul ist ___. (laut)",
+         "answers": [
+          "lauter"
+         ],
+         "dims": {
+          "adj": "laut"
+         }
+        }
+       ],
+       "curiosities": [
+        "Frau Keller entrena desde 1968. Nadie le preguntó para qué, y hoy se van a enterar."
+       ],
+       "reviewed": true,
+       "words": [
+        "Wasser",
+        "Frau",
+        "Keller",
+        "Eis",
+        "groß",
+        "klein",
+        "alt",
+        "schnell",
+        "laut",
+        "kalt"
+       ]
+      },
+      {
+       "id": "a2u6t1-1-ch-schneller",
+       "type": "choice",
+       "tag": "a2.komparativ",
+       "prompt": "Nora y Tom corrieron hasta la reja. Ganó Nora.",
+       "options": [
+        {
+         "text": "Nora ist schneller als Tom.",
+         "correct": true
+        },
+        {
+         "text": "Nora ist mehr schnell als Tom.",
+         "rule": "Esa es la receta del español: en alemán cambia el adjetivo, sin una palabra aparte."
+        },
+        {
+         "text": "Nora ist schnell als Tom.",
+         "rule": "El adjetivo quedó en su forma base: falta marcar que una le gana al otro."
+        }
+       ],
+       "dims": {
+        "adj": "schnell"
+       },
+       "reviewed": true,
+       "words": [
+        "schnell"
+       ]
+      },
+      {
+       "id": "a2u6t1-1-det-als",
+       "type": "detective",
+       "tag": "a2.komparativ.als",
+       "sentences": [
+        {
+         "de": "Paul ist größer als Tom.",
+         "highlight": "größer als"
+        },
+        {
+         "de": "Mia ist so groß wie Lea.",
+         "highlight": "so groß wie"
+        },
+        {
+         "de": "Waldi ist lauter als Luna.",
+         "highlight": "lauter als"
+        },
+        {
+         "de": "Paul singt so laut wie Waldi.",
+         "highlight": "so laut wie"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Si hay diferencia, comparativo y *als*; si son iguales, *so*, la forma base y *wie*.",
+         "correct": true
+        },
+        {
+         "text": "*als* es para personas y *wie* para animales."
+        },
+        {
+         "text": "*als* y *wie* significan lo mismo: se elige el que suena mejor."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Nora ist älter ___ Mia.",
+         "answers": [
+          "als"
+         ],
+         "dims": {
+          "vergleich": "als"
+         }
+        },
+        {
+         "text": "Tom ist so alt ___ Paul.",
+         "answers": [
+          "wie"
+         ],
+         "dims": {
+          "vergleich": "wie"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "groß",
+        "alt",
+        "laut"
+       ]
+      },
+      {
+       "id": "a2u6t1-1-ch-gleich",
+       "type": "choice",
+       "tag": "a2.komparativ.als",
+       "prompt": "Lea y Mia saltaron lo mismo: un metro veinte.",
+       "options": [
+        {
+         "text": "Lea springt so hoch wie Mia.",
+         "correct": true
+        },
+        {
+         "text": "Lea springt so hoch als Mia.",
+         "rule": "Esa segunda palabra es la de la diferencia, y acá empataron."
+        },
+        {
+         "text": "Lea springt höher als Mia.",
+         "rule": "La frase está bien armada, pero así gana Lea, y empataron."
+        }
+       ],
+       "dims": {
+        "vergleich": "wie"
+       },
+       "reviewed": true,
+       "words": [
+        "hoch"
+       ]
+      },
+      {
+       "id": "a2u6t1-1-det-sup",
+       "type": "detective",
+       "tag": "a2.superlativ",
+       "sentences": [
+        {
+         "de": "Tom läuft schnell.",
+         "highlight": "schnell"
+        },
+        {
+         "de": "Nora läuft schneller.",
+         "highlight": "schneller"
+        },
+        {
+         "de": "Frau Keller läuft am schnellsten.",
+         "highlight": "am schnellsten"
+        },
+        {
+         "de": "Paul singt am lautesten.",
+         "highlight": "am lautesten"
+        }
+       ],
+       "rules": [
+        {
+         "text": "El que les gana a todos lleva *am* y el adjetivo termina en *-sten* o *-esten*.",
+         "correct": true
+        },
+        {
+         "text": "*am* indica dónde se hizo la competencia."
+        },
+        {
+         "text": "La terminación *-sten* es la del plural del comparativo."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Von allen ist Luna am ___. (klein)",
+         "answers": [
+          "kleinsten"
+         ],
+         "dims": {
+          "adj": "klein"
+         }
+        },
+        {
+         "text": "Von allen arbeitet Jana am ___. (schnell)",
+         "answers": [
+          "schnellsten"
+         ],
+         "dims": {
+          "adj": "schnell"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Keller",
+        "klein",
+        "schnell"
+       ]
+      },
+      {
+       "id": "a2u6t1-1-ch-lieber",
+       "type": "choice",
+       "tag": "a2.komparativ",
+       "reserve": true,
+       "prompt": "Mia no quiere correr: prefiere bailar.",
+       "options": [
+        {
+         "text": "Mia tanzt lieber.",
+         "correct": true
+        },
+        {
+         "text": "Mia tanzt gerner.",
+         "rule": "La idea es buena, pero *gern* es irregular: cambia toda la palabra."
+        },
+        {
+         "text": "Mia tanzt mehr gern.",
+         "rule": "Esa es la receta del español, y además *gern* es irregular: cambia toda la palabra."
+        }
+       ],
+       "dims": {
+        "adj": "gern"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Erkennen",
+     "scene": {
+      "title": "Der erste Wettbewerb",
+      "context": "Domingo · 11:00 · Jana anota los resultados en una caja de pizza; Paul discute todos"
+     },
+     "exercises": [
+      {
+       "id": "a2u6t1-2-ord-nora",
+       "type": "order",
+       "tag": "a2.komparativ.als",
+       "prompt": "Compará: Nora mide 1,80 y Mia, 1,60. Empezá por *Nora*.",
+       "chunks": [
+        "als",
+        "Nora",
+        "größer",
+        "Mia",
+        "ist"
+       ],
+       "answers": [
+        [
+         "Nora",
+         "ist",
+         "größer",
+         "als",
+         "Mia"
+        ]
+       ],
+       "dims": {
+        "vergleich": "als"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-2-se-waldi",
+       "type": "spot-error",
+       "tag": "a2.komparativ",
+       "prompt": "Tom comenta la primera carrera. Tiene un error.",
+       "tokens": [
+        "Waldi",
+        "läuft",
+        "mehr schnell",
+        "als",
+        "Paul."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "schneller"
+       ],
+       "rule": "Esa es la receta del español: en alemán cambia el final del adjetivo, sin una palabra aparte.",
+       "dims": {
+        "adj": "schnell"
+       },
+       "reviewed": true,
+       "words": [
+        "schnell"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-ord-laut",
+       "type": "order",
+       "tag": "a2.komparativ.als",
+       "prompt": "Empate en volumen: Tom canta tan fuerte como Paul. Empezá por *Tom*.",
+       "chunks": [
+        "wie",
+        "singt",
+        "laut",
+        "Tom",
+        "so",
+        "Paul"
+       ],
+       "answers": [
+        [
+         "Tom",
+         "singt",
+         "so",
+         "laut",
+         "wie",
+         "Paul"
+        ]
+       ],
+       "dims": {
+        "vergleich": "wie"
+       },
+       "reviewed": true,
+       "words": [
+        "laut"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-se-leiter",
+       "type": "spot-error",
+       "tag": "a2.komparativ",
+       "prompt": "Lea arma la pista de obstáculos. Tiene un error.",
+       "tokens": [
+        "Die",
+        "Leiter",
+        "ist",
+        "langer",
+        "als",
+        "der",
+        "Tisch."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "länger"
+       ],
+       "rule": "La terminación está bien, pero este adjetivo corto cambia también la vocal.",
+       "dims": {
+        "adj": "lang"
+       },
+       "reviewed": true,
+       "words": [
+        "Tisch",
+        "Leiter"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-ch-keller",
+       "type": "choice",
+       "tag": "a2.superlativ",
+       "prompt": "Frau Keller tiene 74; nadie en la casa tiene más.",
+       "options": [
+        {
+         "text": "Frau Keller ist am ältesten.",
+         "correct": true
+        },
+        {
+         "text": "Frau Keller ist am älter.",
+         "rule": "La vocal está bien, pero esa forma compara dos personas, y acá compite toda la casa."
+        },
+        {
+         "text": "Frau Keller ist am altesten.",
+         "rule": "La terminación está bien, pero falta el mismo cambio de vocal que en el comparativo."
+        }
+       ],
+       "dims": {
+        "adj": "alt"
+       },
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Keller"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-ord-schnellsten",
+       "type": "order",
+       "tag": "a2.superlativ",
+       "prompt": "Contá quién corre más rápido de todos: Frau Keller. Empezá por *Frau Keller*.",
+       "chunks": [
+        "am",
+        "läuft",
+        "schnellsten",
+        "Frau Keller"
+       ],
+       "answers": [
+        [
+         "Frau Keller",
+         "läuft",
+         "am",
+         "schnellsten"
+        ]
+       ],
+       "dims": {
+        "adj": "schnell"
+       },
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Keller"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-se-kuchen",
+       "type": "spot-error",
+       "tag": "a2.komparativ.als",
+       "prompt": "Mia opina sobre el almuerzo. Tiene un error.",
+       "tokens": [
+        "Der",
+        "Kuchen",
+        "schmeckt",
+        "besser",
+        "wie",
+        "die",
+        "Wurst."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "als"
+       ],
+       "rule": "Uno le gana al otro, y esa palabra es la de los empates.",
+       "dims": {
+        "vergleich": "als"
+       },
+       "reviewed": true,
+       "words": [
+        "Kuchen",
+        "Wurst"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-ord-tee",
+       "type": "order",
+       "tag": "a2.komparativ",
+       "prompt": "Contá qué prefiere Paul: té antes que café. Empezá por *Paul*.",
+       "chunks": [
+        "lieber",
+        "trinkt",
+        "als Kaffee",
+        "Paul",
+        "Tee"
+       ],
+       "answers": [
+        [
+         "Paul",
+         "trinkt",
+         "lieber",
+         "Tee",
+         "als Kaffee"
+        ],
+        [
+         "Paul",
+         "trinkt",
+         "Tee",
+         "lieber",
+         "als Kaffee"
+        ]
+       ],
+       "dims": {
+        "adj": "gern"
+       },
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "Tee"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-se-springt",
+       "type": "spot-error",
+       "tag": "a2.superlativ",
+       "prompt": "Jana anuncia el resultado del salto. Tiene un error.",
+       "tokens": [
+        "Von",
+        "allen",
+        "springt",
+        "Lea",
+        "am",
+        "höher."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "höchsten"
+       ],
+       "rule": "Esa forma compara dos cosas, y Lea les ganó a todos.",
+       "dims": {
+        "adj": "hoch"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-2-ord-wer",
+       "type": "order",
+       "tag": "a2.superlativ",
+       "prompt": "Preguntá quién baila mejor de todos.",
+       "chunks": [
+        "besten",
+        "tanzt",
+        "am",
+        "wer"
+       ],
+       "answers": [
+        [
+         "wer",
+         "tanzt",
+         "am",
+         "besten"
+        ]
+       ],
+       "dims": {
+        "adj": "gut"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-2-se-eis",
+       "type": "spot-error",
+       "tag": "a2.komparativ.als",
+       "prompt": "Herr Krause se queja del café. Tiene un error.",
+       "tokens": [
+        "Mein",
+        "Kaffee",
+        "ist",
+        "so",
+        "kälter",
+        "wie",
+        "das",
+        "Eis."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "kalt"
+       ],
+       "rule": "Entre esas dos palabritas hay un empate, y en un empate el adjetivo no cambia.",
+       "dims": {
+        "vergleich": "wie"
+       },
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "Eis",
+        "kalt"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-ord-waldi",
+       "type": "order",
+       "tag": "a2.komparativ",
+       "prompt": "Contá quién come más: Waldi le gana a Tom. Empezá por *Waldi*.",
+       "chunks": [
+        "mehr",
+        "als Tom",
+        "isst",
+        "Waldi"
+       ],
+       "answers": [
+        [
+         "Waldi",
+         "isst",
+         "mehr",
+         "als Tom"
+        ]
+       ],
+       "dims": {
+        "adj": "viel"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-2-se-idee",
+       "type": "spot-error",
+       "tag": "a2.komparativ",
+       "prompt": "Paul propone cambiar las reglas. Tiene un error.",
+       "tokens": [
+        "Meine",
+        "Idee",
+        "ist",
+        "guter",
+        "als",
+        "deine",
+        "Idee!"
+       ],
+       "wrong": 3,
+       "corrections": [
+        "besser"
+       ],
+       "rule": "Este es irregular: cambia toda la palabra, como en español, que tampoco dice 'más bueno'.",
+       "dims": {
+        "adj": "gut"
+       },
+       "reviewed": true,
+       "words": [
+        "Idee"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-ch-liebsten",
+       "type": "choice",
+       "tag": "a2.superlativ",
+       "prompt": "Luna tiene mil lugares para dormir y un favorito: la cabeza de Paul.",
+       "options": [
+        {
+         "text": "Am liebsten schläft Luna auf Paul.",
+         "correct": true
+        },
+        {
+         "text": "Am gernsten schläft Luna auf Paul.",
+         "rule": "La terminación está bien, pero *gern* es irregular: cambia toda la palabra."
+        },
+        {
+         "text": "Lieber schläft Luna auf Paul.",
+         "rule": "La palabra está bien elegida, pero así compara dos lugares, y son mil."
+        }
+       ],
+       "dims": {
+        "adj": "gern"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-2-ord-luna",
+       "type": "order",
+       "tag": "a2.komparativ.als",
+       "reserve": true,
+       "prompt": "Decí que Luna no es tan rápida como Waldi. Empezá por *Luna*.",
+       "chunks": [
+        "schnell",
+        "wie Waldi",
+        "nicht",
+        "Luna",
+        "so",
+        "ist"
+       ],
+       "answers": [
+        [
+         "Luna",
+         "ist",
+         "nicht",
+         "so",
+         "schnell",
+         "wie Waldi"
+        ]
+       ],
+       "dims": {
+        "vergleich": "wie"
+       },
+       "reviewed": true,
+       "words": [
+        "schnell"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-se-gern",
+       "type": "spot-error",
+       "tag": "a2.komparativ",
+       "reserve": true,
+       "prompt": "Frau Keller rechaza el café frío. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "trinke",
+        "mehr gern",
+        "Tee",
+        "als",
+        "Kaffee."
+       ],
+       "wrong": 2,
+       "corrections": [
+        "lieber"
+       ],
+       "rule": "*gern* es irregular: para decir que preferís algo, cambia toda la palabra.",
+       "dims": {
+        "adj": "gern"
+       },
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "Tee"
+       ]
+      },
+      {
+       "id": "a2u6t1-2-ord-heute",
+       "type": "order",
+       "tag": "a2.komparativ",
+       "reserve": true,
+       "prompt": "Decí que hoy hace más calor que ayer. Empezá por *heute*.",
+       "chunks": [
+        "es",
+        "wärmer",
+        "heute",
+        "als gestern",
+        "ist"
+       ],
+       "answers": [
+        [
+         "heute",
+         "ist",
+         "es",
+         "wärmer",
+         "als gestern"
+        ]
+       ],
+       "dims": {
+        "adj": "warm"
+       },
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-2-se-tanzt",
+       "type": "spot-error",
+       "tag": "a2.superlativ",
+       "reserve": true,
+       "prompt": "El jurado, que es Paul, vota por Nora. Tiene un error.",
+       "tokens": [
+        "Von",
+        "allen",
+        "tanzt",
+        "Nora",
+        "am",
+        "gutesten."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "besten"
+       ],
+       "rule": "La terminación está bien, pero este es irregular: cambia toda la palabra.",
+       "dims": {
+        "adj": "gut"
+       },
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Im Kontext anwenden",
+     "scene": {
+      "title": "Die Ergebnisse",
+      "context": "Domingo · 13:00 · Jana pega los resultados en la puerta del edificio; Herr Krause pide que los despeguen"
+     },
+     "exercises": [
+      {
+       "id": "a2u6t1-3-read-ergebnisse",
+       "type": "reading",
+       "title": "Die Hofolympiade: Ergebnisse",
+       "text": "Liebe Nachbarn,\nhier sind die Ergebnisse von heute. Beim Laufen war Nora schneller als Tom, aber Frau Keller war am schnellsten. Sie ist 74 und trainiert jeden Tag auf der Treppe. Lea ist so hoch gesprungen wie Mia, also haben wir zwei erste Plätze. Paul hat am lautesten gesungen. Das war leider kein Wettbewerb. Waldi hat mehr Würste gegessen als alle Gäste zusammen. Am Ende war das Eis wärmer als der Kaffee, und Herr Krause war müder als die Kinder. Nächstes Jahr machen wir weniger Spiele und mehr Pausen!\nEure Jana\n",
+       "questions": [
+        {
+         "tag": "a2.superlativ",
+         "prompt": "Wer war am schnellsten?",
+         "answers": [
+          "Frau Keller",
+          "Frau Keller war am schnellsten",
+          "Am schnellsten war Frau Keller"
+         ],
+         "errors": [
+          {
+           "answer": "Nora",
+           "rule": "Nora le ganó a Tom, pero alguien le ganó a Nora: seguí leyendo."
+          },
+          {
+           "answer": "Nora war am schnellsten",
+           "rule": "La forma está bien, pero alguien le ganó a Nora: seguí leyendo."
+          }
+         ],
+         "dims": {
+          "adj": "schnell"
+         }
+        },
+        {
+         "tag": "a2.komparativ.als",
+         "prompt": "Wer ist höher gesprungen, Lea oder Mia?",
+         "options": [
+          {
+           "text": "Lea ist so hoch gesprungen wie Mia.",
+           "correct": true
+          },
+          {
+           "text": "Lea ist höher gesprungen als Mia.",
+           "rule": "La frase está bien armada, pero hubo dos primeros puestos: releé."
+          },
+          {
+           "text": "Lea ist so hoch gesprungen als Mia.",
+           "rule": "El resultado es ese, pero la segunda palabra es la de la diferencia, y hubo empate."
+          }
+         ],
+         "dims": {
+          "vergleich": "wie"
+         }
+        },
+        {
+         "tag": "a2.komparativ",
+         "prompt": "Wie war das Eis am Ende?",
+         "answers": [
+          "Wärmer als der Kaffee",
+          "Es war wärmer als der Kaffee",
+          "Das Eis war wärmer als der Kaffee",
+          "Am Ende war das Eis wärmer als der Kaffee",
+          "Am Ende war es wärmer als der Kaffee"
+         ],
+         "errors": [
+          {
+           "answer": "Es war warmer als der Kaffee",
+           "rule": "La terminación está bien, pero este adjetivo corto cambia también la vocal."
+          },
+          {
+           "answer": "Es war wärmer wie der Kaffee",
+           "rule": "El adjetivo está bien, pero hay diferencia, y esa palabra es la de los empates."
+          }
+         ],
+         "dims": {
+          "adj": "warm"
+         }
+        },
+        {
+         "tag": "a2.superlativ",
+         "prompt": "Was hat Paul gemacht?",
+         "options": [
+          {
+           "text": "Er hat am lautesten gesungen.",
+           "correct": true
+          },
+          {
+           "text": "Er hat am lauter gesungen.",
+           "rule": "Esa forma compara dos cosas, y Paul les ganó a todos."
+          },
+          {
+           "text": "Er hat am schönsten gesungen.",
+           "rule": "La forma está bien, pero Jana no dijo eso, y lo pensó bastante: releé."
+          }
+         ],
+         "dims": {
+          "adj": "laut"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Gast",
+        "Treppe",
+        "Kaffee",
+        "Wurst",
+        "Frau",
+        "Kind",
+        "Nachbar",
+        "Keller",
+        "haben",
+        "machen",
+        "Spiel",
+        "Platz",
+        "laufen",
+        "Eis",
+        "Pause",
+        "Liebe",
+        "hoch",
+        "Wettbewerb"
+       ]
+      },
+      {
+       "id": "a2u6t1-3-tr-alta",
+       "type": "translate",
+       "tag": "a2.komparativ",
+       "from": "es",
+       "source": "Nora es más alta que Mia. (*groß*)",
+       "answers": [
+        "Nora ist größer als Mia."
+       ],
+       "dims": {
+        "adj": "groß"
+       },
+       "errors": [
+        {
+         "answer": "Nora ist mehr groß als Mia.",
+         "rule": "Esa es la receta del español: en alemán cambia el adjetivo, sin una palabra aparte."
+        },
+        {
+         "answer": "Nora ist großer als Mia.",
+         "rule": "La terminación está bien, pero este adjetivo corto cambia también la vocal."
+        },
+        {
+         "answer": "Nora ist größer wie Mia.",
+         "rule": "El adjetivo está bien, pero hay diferencia, y esa palabra es la de los empates."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-3-se-schwimmen",
+       "type": "spot-error",
+       "tag": "a2.komparativ.als",
+       "prompt": "Mia comenta la nota de Jana. Tiene un error.",
+       "tokens": [
+        "Tanzen",
+        "ist",
+        "leichter",
+        "wie",
+        "Laufen."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "als"
+       ],
+       "rule": "Una cosa le gana a la otra, y esa palabra es la de los empates.",
+       "dims": {
+        "vergleich": "als"
+       },
+       "reviewed": true,
+       "words": [
+        "tanzen",
+        "laufen"
+       ]
+      },
+      {
+       "id": "a2u6t1-3-tr-prefer",
+       "type": "translate",
+       "tag": "a2.komparativ",
+       "from": "en",
+       "source": "I prefer to drink tea. (*gern*)",
+       "answers": [
+        "Ich trinke lieber Tee.",
+        "Tee trinke ich lieber.",
+        "Lieber trinke ich Tee."
+       ],
+       "dims": {
+        "adj": "gern"
+       },
+       "errors": [
+        {
+         "answer": "Ich trinke mehr gern Tee.",
+         "rule": "*gern* es irregular: cambia toda la palabra, sin nada delante."
+        },
+        {
+         "answer": "Ich trinke gerner Tee.",
+         "rule": "La idea es buena, pero *gern* es irregular: cambia toda la palabra."
+        },
+        {
+         "answer": "Ich trinke gern Tee.",
+         "rule": "Así decís que te gusta, no que lo preferís: falta la comparación."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Tee"
+       ]
+      },
+      {
+       "id": "a2u6t1-3-se-keller",
+       "type": "spot-error",
+       "tag": "a2.superlativ",
+       "prompt": "Frau Keller explica dónde entrena. Tiene un error.",
+       "tokens": [
+        "Im",
+        "Sommer",
+        "ist",
+        "es",
+        "auf",
+        "der",
+        "Treppe",
+        "am",
+        "warmsten."
+       ],
+       "wrong": 8,
+       "corrections": [
+        "wärmsten"
+       ],
+       "rule": "La terminación está bien, pero falta el mismo cambio de vocal que en el comparativo.",
+       "dims": {
+        "adj": "warm"
+       },
+       "reviewed": true,
+       "words": [
+        "Treppe"
+       ]
+      },
+      {
+       "id": "a2u6t1-3-tr-quien",
+       "type": "translate",
+       "tag": "a2.superlativ",
+       "from": "es",
+       "source": "¿Quién corre más rápido de todos? (*laufen*)",
+       "answers": [
+        "Wer läuft am schnellsten?",
+        "Wer läuft am schnellsten von allen?",
+        "Wer läuft von allen am schnellsten?",
+        "Wer von allen läuft am schnellsten?"
+       ],
+       "dims": {
+        "adj": "schnell"
+       },
+       "errors": [
+        {
+         "answer": "Wer läuft schneller?",
+         "rule": "Así preguntás entre dos, y compiten todos."
+        },
+        {
+         "answer": "Wer läuft am schneller?",
+         "rule": "La primera palabra está bien, pero el adjetivo quedó en la forma que compara dos."
+        },
+        {
+         "answer": "Wer läuft mehr schnell?",
+         "rule": "Esa es la receta del español: en alemán cambia el adjetivo, sin *mehr*."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-3-se-baum",
+       "type": "spot-error",
+       "tag": "a2.komparativ",
+       "prompt": "Tom explica por qué Luna está arriba. Tiene un error.",
+       "tokens": [
+        "Der",
+        "Baum",
+        "ist",
+        "hocher",
+        "als",
+        "das",
+        "Haus!"
+       ],
+       "wrong": 3,
+       "corrections": [
+        "höher"
+       ],
+       "rule": "Este adjetivo es especial: además de la vocal, pierde una letra en el medio.",
+       "dims": {
+        "adj": "hoch"
+       },
+       "reviewed": true,
+       "words": [
+        "Baum"
+       ]
+      },
+      {
+       "id": "a2u6t1-3-tr-old",
+       "type": "translate",
+       "tag": "a2.komparativ.als",
+       "from": "en",
+       "source": "Tom is as old as Paul.",
+       "answers": [
+        "Tom ist so alt wie Paul.",
+        "Tom ist genauso alt wie Paul.",
+        "Tom ist ebenso alt wie Paul.",
+        "Tom ist gleich alt wie Paul.",
+        "Tom und Paul sind gleich alt."
+       ],
+       "dims": {
+        "vergleich": "wie"
+       },
+       "errors": [
+        {
+         "answer": "Tom ist so alt als Paul.",
+         "rule": "Empatan, y esa segunda palabra es la de la diferencia."
+        },
+        {
+         "answer": "Tom ist als alt als Paul.",
+         "rule": "En inglés se repite la misma palabra; en alemán, el empate usa dos distintas."
+        },
+        {
+         "answer": "Tom ist so älter wie Paul.",
+         "rule": "Las dos palabritas están bien, pero en un empate el adjetivo no cambia."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "alt"
+       ]
+      },
+      {
+       "id": "a2u6t1-3-se-jung",
+       "type": "spot-error",
+       "tag": "a2.komparativ",
+       "prompt": "Herr Krause justifica su último puesto. Tiene un error.",
+       "tokens": [
+        "Tom",
+        "ist",
+        "schneller,",
+        "weil",
+        "er",
+        "mehr jung",
+        "ist."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "jünger"
+       ],
+       "rule": "El alemán no compara con una palabra aparte: cambia el adjetivo, y este es de los cortos.",
+       "dims": {
+        "adj": "jung"
+       },
+       "reviewed": true,
+       "words": [
+        "jung"
+       ]
+      },
+      {
+       "id": "a2u6t1-3-se-suppe",
+       "type": "spot-error",
+       "tag": "a2.komparativ",
+       "reserve": true,
+       "prompt": "Lea defiende su receta. Tiene un error.",
+       "tokens": [
+        "Meine",
+        "Suppe",
+        "schmeckt",
+        "mehr gut",
+        "als",
+        "die",
+        "Wurst."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "besser"
+       ],
+       "rule": "Este es irregular: cambia toda la palabra, sin nada delante.",
+       "dims": {
+        "adj": "gut"
+       },
+       "reviewed": true,
+       "words": [
+        "Suppe",
+        "Wurst",
+        "gut"
+       ]
+      },
+      {
+       "id": "a2u6t1-3-tr-frio",
+       "type": "translate",
+       "tag": "a2.komparativ",
+       "reserve": true,
+       "from": "es",
+       "source": "Hoy hace más frío que ayer.",
+       "answers": [
+        "Heute ist es kälter als gestern.",
+        "Es ist heute kälter als gestern."
+       ],
+       "dims": {
+        "adj": "kalt"
+       },
+       "errors": [
+        {
+         "answer": "Heute ist es kalter als gestern.",
+         "rule": "La terminación está bien, pero este adjetivo corto cambia también la vocal."
+        },
+        {
+         "answer": "Heute ist es mehr kalt als gestern.",
+         "rule": "Esa es la receta del español: en alemán cambia el adjetivo, sin una palabra aparte."
+        },
+        {
+         "answer": "Heute macht es kälter als gestern.",
+         "rule": "El adjetivo está bien, pero en alemán el frío no se hace: se es."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-3-tr-most",
+       "type": "translate",
+       "tag": "a2.superlativ",
+       "reserve": true,
+       "from": "en",
+       "source": "Most of all I like to sleep. (*gern*)",
+       "answers": [
+        "Am liebsten schlafe ich.",
+        "Ich schlafe am liebsten."
+       ],
+       "dims": {
+        "adj": "gern"
+       },
+       "errors": [
+        {
+         "answer": "Ich schlafe am gernsten.",
+         "rule": "La terminación está bien, pero *gern* es irregular: cambia toda la palabra."
+        },
+        {
+         "answer": "Ich schlafe lieber.",
+         "rule": "Así elegís entre dos cosas; la frase dice que les gana a todas."
+        }
+       ],
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Angeleitet produzieren",
+     "scene": {
+      "title": "Das große Finale",
+      "context": "Domingo · 14:00 · última prueba, la carrera de huevos; Frau Keller pidió un huevo más pesado, 'para que sea justo'"
+     },
+     "field": "vergleich",
+     "generated": 4,
+     "exercises": [
+      {
+       "id": "a2u6t1-4-sit-wette",
+       "type": "situation",
+       "scene": {
+        "title": "Die Wette",
+        "context": "14:02 · Tom quiere apostar una pizza y te pide consejo"
+       },
+       "prompt": "Completá con el adjetivo entre paréntesis, en la forma que corresponda.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Wer gewinnt, Nora oder Paul?"
+        },
+        {
+         "who": "me",
+         "text": "Nora! Sie ist viel ___ als Paul. (schnell)"
+        },
+        {
+         "who": "them",
+         "text": "Und Frau Keller?"
+        },
+        {
+         "who": "me",
+         "text": "Von allen ist sie am ___. Du verlierst die Pizza. (stark)"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.komparativ",
+         "answers": [
+          "schneller"
+         ],
+         "dims": {
+          "adj": "schnell"
+         },
+         "errors": [
+          {
+           "answer": "schnell",
+           "rule": "Esa es la forma base, y acá una le gana al otro."
+          },
+          {
+           "answer": "mehr schnell",
+           "rule": "Esa es la receta del español: en alemán cambia el adjetivo mismo."
+          }
+         ]
+        },
+        {
+         "tag": "a2.superlativ",
+         "answers": [
+          "stärksten"
+         ],
+         "dims": {
+          "adj": "stark"
+         },
+         "errors": [
+          {
+           "answer": "stärker",
+           "rule": "La vocal está bien, pero esa forma compara dos, y acá compiten todos."
+          },
+          {
+           "answer": "starksten",
+           "rule": "La terminación está bien, pero falta el cambio de vocal."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Keller",
+        "schnell",
+        "stark"
+       ]
+      },
+      {
+       "id": "a2u6t1-4-tf-lea",
+       "type": "transform",
+       "tag": "a2.komparativ.als",
+       "source": "Mia ist so schnell wie Lea.",
+       "instruction": "Jetzt gewinnt Mia. Schreib neu mit *als*.",
+       "answers": [
+        "Mia ist schneller als Lea."
+       ],
+       "dims": {
+        "vergleich": "als"
+       },
+       "errors": [
+        {
+         "answer": "Mia ist so schnell als Lea.",
+         "rule": "La palabra nueva está bien, pero si gana, ya no hay empate: cambia también el adjetivo."
+        },
+        {
+         "answer": "Mia ist mehr schnell als Lea.",
+         "rule": "Esa es la receta del español: en alemán cambia el adjetivo, sin una palabra aparte."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "schnell"
+       ]
+      },
+      {
+       "id": "a2u6t1-4-tf-tee",
+       "type": "transform",
+       "tag": "a2.komparativ",
+       "source": "Der Kaffee ist teurer als der Tee.",
+       "instruction": "Vergleiche umgekehrt. Beginne mit *der Tee* und benutze *billig*.",
+       "answers": [
+        "Der Tee ist billiger als der Kaffee."
+       ],
+       "dims": {
+        "adj": "billig"
+       },
+       "errors": [
+        {
+         "answer": "Der Tee ist billig als der Kaffee.",
+         "rule": "El adjetivo quedó en su forma base: falta marcar que uno le gana al otro."
+        },
+        {
+         "answer": "Der Tee ist billiger wie der Kaffee.",
+         "rule": "El adjetivo está bien, pero hay diferencia, y esa palabra es la de los empates."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kaffee",
+        "Tee"
+       ]
+      },
+      {
+       "id": "a2u6t1-4-sit-grill",
+       "type": "situation",
+       "scene": {
+        "title": "Am Grill",
+        "context": "14:20 · Lea reparte lo que quedó; Waldi la sigue de cerca"
+       },
+       "prompt": "Completá con la palabra entre paréntesis, en la forma que corresponda.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Möchtest du Wurst oder Salat?"
+        },
+        {
+         "who": "me",
+         "text": "___ Salat. Die Wurst hat Waldi schon probiert. (gern)"
+        },
+        {
+         "who": "them",
+         "text": "Und was möchtest du trinken? Das Bier ist leider warm."
+        },
+        {
+         "who": "me",
+         "text": "Dann ein Wasser. Das ist ___ als das Bier. (kalt)"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.komparativ",
+         "answers": [
+          "Lieber"
+         ],
+         "dims": {
+          "adj": "gern"
+         },
+         "errors": [
+          {
+           "answer": "Gern",
+           "rule": "Así decís que te gusta, pero te hacen elegir entre dos: falta la comparación."
+          },
+          {
+           "answer": "Gerner",
+           "rule": "La idea es buena, pero esta palabra es irregular: cambia entera."
+          }
+         ]
+        },
+        {
+         "tag": "a2.komparativ",
+         "answers": [
+          "kälter"
+         ],
+         "dims": {
+          "adj": "kalt"
+         },
+         "errors": [
+          {
+           "answer": "kalter",
+           "rule": "La terminación está bien, pero este adjetivo corto cambia también la vocal."
+          },
+          {
+           "answer": "kalt",
+           "rule": "Esa es la forma base, y acá uno le gana al otro."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Wasser",
+        "Bier",
+        "Salat",
+        "Wurst",
+        "trinken",
+        "kalt",
+        "warm"
+       ]
+      },
+      {
+       "id": "a2u6t1-4-tf-singt",
+       "type": "transform",
+       "tag": "a2.superlativ",
+       "source": "Nora singt gut.",
+       "instruction": "Nora ist die Nummer eins von allen. Schreib neu mit *am*.",
+       "answers": [
+        "Nora singt am besten.",
+        "Nora singt von allen am besten.",
+        "Nora singt am besten von allen.",
+        "Von allen singt Nora am besten.",
+        "Am besten singt Nora."
+       ],
+       "dims": {
+        "adj": "gut"
+       },
+       "errors": [
+        {
+         "answer": "Nora singt am gutesten.",
+         "rule": "La terminación está bien, pero este es irregular: cambia toda la palabra."
+        },
+        {
+         "answer": "Nora singt am besser.",
+         "rule": "Es el irregular que corresponde, pero en la forma que compara dos."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "gut"
+       ]
+      },
+      {
+       "id": "a2u6t1-4-tf-baum",
+       "type": "transform",
+       "tag": "a2.komparativ.als",
+       "source": "Der Turm ist höher als der Baum.",
+       "instruction": "Schreib neu mit *nicht so … wie*. Beginne mit *der Baum*.",
+       "answers": [
+        "Der Baum ist nicht so hoch wie der Turm."
+       ],
+       "dims": {
+        "vergleich": "wie"
+       },
+       "errors": [
+        {
+         "answer": "Der Baum ist nicht so höher wie der Turm.",
+         "rule": "Copiaste la forma de la diferencia: entre *so* y *wie*, el adjetivo no cambia."
+        },
+        {
+         "answer": "Der Baum ist nicht so hoch als der Turm.",
+         "rule": "El adjetivo está bien; la última palabrita es la que acompaña a *so*, no la de la diferencia."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Turm",
+        "Baum",
+        "hoch"
+       ]
+      },
+      {
+       "id": "a2u6t1-4-gap-wuerste",
+       "type": "gap",
+       "tag": "a2.komparativ",
+       "context": "Herr Krause paga las salchichas y pide explicaciones. (*viel*)",
+       "text": "Waldi hat ___ gegessen als alle Gäste.",
+       "answers": [
+        "mehr"
+       ],
+       "dims": {
+        "adj": "viel"
+       },
+       "errors": [
+        {
+         "answer": "vieler",
+         "rule": "La idea es buena, pero *viel* es irregular: cambia toda la palabra."
+        },
+        {
+         "answer": "viel",
+         "rule": "Esa es la forma base, y Waldi les ganó a los demás."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Gast"
+       ]
+      },
+      {
+       "id": "a2u6t1-4-gap-schwester",
+       "type": "gap",
+       "tag": "a2.komparativ",
+       "context": "Frau Keller tiene 74; su hermana, 80. (*jung*)",
+       "text": "Frau Keller ist ___ als ihre Schwester.",
+       "answers": [
+        "jünger"
+       ],
+       "dims": {
+        "adj": "jung"
+       },
+       "errors": [
+        {
+         "answer": "junger",
+         "rule": "La terminación está bien, pero este adjetivo corto cambia también la vocal."
+        },
+        {
+         "answer": "mehr jung",
+         "rule": "Esa es la receta del español: en alemán cambia el adjetivo mismo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Frau",
+        "Schwester",
+        "Keller",
+        "jung"
+       ]
+      },
+      {
+       "id": "a2u6t1-4-sit-pokal",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Der Preis",
+        "context": "14:40 · el premio es una olla; Frau Keller la mira por todos lados y te llama aparte"
+       },
+       "prompt": "Completá con el adjetivo entre paréntesis, en la forma que corresponda.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Ist das mein Preis? Mein Topf zu Hause ist ja größer!"
+        },
+        {
+         "who": "me",
+         "text": "Aber dieser hier ist ___ als Ihr Topf, Frau Keller. (leicht)"
+        },
+        {
+         "who": "them",
+         "text": "Na gut. Und wer bekommt den Kuchen?"
+        },
+        {
+         "who": "me",
+         "text": "Paul. Er hat am ___ gelacht. (laut)"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.komparativ",
+         "answers": [
+          "leichter"
+         ],
+         "dims": {
+          "adj": "leicht"
+         },
+         "errors": [
+          {
+           "answer": "leicht",
+           "rule": "Esa es la forma base, y acá una olla le gana a la otra."
+          }
+         ]
+        },
+        {
+         "tag": "a2.superlativ",
+         "answers": [
+          "lautesten"
+         ],
+         "dims": {
+          "adj": "laut"
+         },
+         "errors": [
+          {
+           "answer": "lauter",
+           "rule": "Esa forma compara dos, y Paul les ganó a todos."
+          },
+          {
+           "answer": "lautsten",
+           "rule": "Casi: entre dos consonantes así, la terminación necesita una vocal para poder pronunciarse."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Topf",
+        "Kuchen",
+        "Preis",
+        "Frau",
+        "Keller",
+        "gut",
+        "laut",
+        "leicht"
+       ]
+      },
+      {
+       "id": "a2u6t1-4-tf-gern",
+       "type": "transform",
+       "tag": "a2.superlativ",
+       "reserve": true,
+       "source": "Ich trinke gern Tee.",
+       "instruction": "Tee ist deine Nummer eins. Schreib neu mit *am*.",
+       "answers": [
+        "Ich trinke am liebsten Tee.",
+        "Am liebsten trinke ich Tee.",
+        "Tee trinke ich am liebsten."
+       ],
+       "dims": {
+        "adj": "gern"
+       },
+       "errors": [
+        {
+         "answer": "Ich trinke am gernsten Tee.",
+         "rule": "La terminación está bien, pero *gern* es irregular: cambia toda la palabra."
+        },
+        {
+         "answer": "Ich trinke am lieber Tee.",
+         "rule": "Es el irregular que corresponde, pero en la forma que compara dos."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Tee"
+       ]
+      },
+      {
+       "id": "a2u6t1-4-gap-gross",
+       "type": "gap",
+       "tag": "a2.superlativ",
+       "reserve": true,
+       "context": "Foto del equipo: Nora va atrás. (*groß*)",
+       "text": "Von allen ist Nora am ___.",
+       "answers": [
+        "größten"
+       ],
+       "dims": {
+        "adj": "groß"
+       },
+       "errors": [
+        {
+         "answer": "größer",
+         "rule": "La vocal está bien, pero esa forma compara dos, y en la foto hay ocho."
+        },
+        {
+         "answer": "großten",
+         "rule": "La terminación está bien, pero falta el cambio de vocal."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Foto",
+        "groß"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Freies Schreiben",
+     "scene": {
+      "title": "Alles ist relativ",
+      "context": "Domingo · 21:00 · el patio está vacío, Frau Keller tiene una olla nueva y a vos te duelen músculos que no conocías"
+     },
+     "exercises": [
+      {
+       "id": "a2u6t1-5-wg-stadt",
+       "type": "writing-guided",
+       "topic": "a2.u6.t1",
+       "prompt": "Una amiga duda entre dos ciudades, o dos barrios, para mudarse. Comparáselas y decile cuál preferís.",
+       "constraints": [
+        "Entre 40 y 60 palabras.",
+        "Al menos 3 comparativos con *als* y uno con *so … wie*."
+       ],
+       "tips": [
+        "Podés comparar precios, tamaño, clima y ruido: *Die Mieten sind höher als …*",
+        "Para elegir: *Ich wohne lieber in …*"
+       ],
+       "checklist": [
+        "Ningún adjetivo lleva *mehr* delante.",
+        "Revisé la diéresis de los adjetivos cortos.",
+        "Mi amiga sabe cuál prefiero y por qué."
+       ],
+       "model": "Liebe Mia, Berlin ist größer als Leipzig, aber Leipzig ist billiger. Die Wohnungen in Berlin sind teurer, und die Straßen sind lauter. In Leipzig ist es so schön wie in Berlin, und man findet schneller ein Zimmer. Ich wohne lieber in Leipzig, weil ich dort mit dem Fahrrad fahren kann. Dein Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-5-wg-familie",
+       "type": "writing-guided",
+       "topic": "a2.u6.t1",
+       "prompt": "Presentá a tu familia o a tus amigos con sus récords: quién es el más rápido, el más ruidoso, el que mejor cocina.",
+       "constraints": [
+        "Al menos 4 superlativos con *am*.",
+        "Al menos una comparación entre dos personas con *als*."
+       ],
+       "tips": [
+        "Para empezar: *In meiner Familie …*",
+        "Los irregulares lucen mucho: *am besten, am liebsten, am meisten*."
+       ],
+       "checklist": [
+        "Cada superlativo lleva *am* y termina en *-sten* o *-esten*.",
+        "La comparación entre dos usa el comparativo.",
+        "Nadie de mi familia se va a ofender. Mucho."
+       ],
+       "model": "In meiner Familie kocht mein Vater am besten. Meine Schwester spricht am schnellsten, und mein Bruder isst am meisten. Meine Oma ist kleiner als wir alle, aber sie lacht am lautesten. Am liebsten sitzen wir zusammen in der Küche. Dort ist es am wärmsten, und der Kuchen ist nicht weit weg.",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t1-5-wf-frueher",
+       "type": "writing-free",
+       "topic": "a2.u6.t1",
+       "prompt": "¿Qué era mejor antes y qué es mejor ahora? Compará tu vida de hoy con la de hace diez años.",
+       "tips": [
+        "Para el pasado: *Früher war … / Früher hatte ich …*",
+        "También podés empatar: *Mein Zimmer ist so klein wie früher.*"
+       ],
+       "checklist": [
+        "Usé al menos cinco comparaciones.",
+        "Hay al menos un irregular (*besser, mehr, lieber*).",
+        "*als* para la diferencia, *wie* para el empate."
+       ],
+       "model": "Früher hatte ich mehr Zeit und weniger Geld. Meine Wohnung war kleiner als heute, aber meine Partys waren lauter. Heute stehe ich früher auf und gehe früher schlafen. Der Kaffee ist teurer, aber er schmeckt auch besser. Mein Rücken ist leider nicht so stark wie früher. Trotzdem lebe ich heute lieber: Am schönsten ist es mit meinen Freunden.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "a2.u6.t2",
+   "tags": [
+    "a2.adjektiv",
+    "a2.adjektiv.indef",
+    "a2.adjektiv.dativ"
+   ],
+   "arbitrary": false,
+   "hides": [],
+   "ficha": {
+    "short": [
+     "Después del verbo, el adjetivo no cambia: *Der Hut ist rot.* Delante del sustantivo, sí: *der rote Hut*.",
+     "Con *der, die, das*: *-e*. Si *der* pasa a *den*: *-en*.",
+     "*ein* no dice si es masculino o neutro, así que lo dice el adjetivo: *ein roter Hut, ein rotes Kleid*.",
+     "En Dativ y en plural con artículo, siempre *-en*: *mit dem roten Hut, die roten Hüte*."
+    ],
+    "table": {
+     "head": [
+      "",
+      "der / die / das",
+      "ein / eine / ein"
+     ],
+     "rows": [
+      [
+       "mask. (sujeto)",
+       "der rot*e* Hut",
+       "ein rot*er* Hut"
+      ],
+      [
+       "mask. (objeto)",
+       "den rot*en* Hut",
+       "einen rot*en* Hut"
+      ],
+      [
+       "fem.",
+       "die rot*e* Lampe",
+       "eine rot*e* Lampe"
+      ],
+      [
+       "neutro",
+       "das rot*e* Kleid",
+       "ein rot*es* Kleid"
+      ],
+      [
+       "Dativ",
+       "dem / der rot*en* …",
+       "einem / einer rot*en* …"
+      ],
+      [
+       "plural",
+       "die rot*en* Hüte",
+       "keine rot*en* Hüte"
+      ]
+     ]
+    },
+    "more": [
+     "El truco para *ein*: el adjetivo se queda con la última letra del artículo definido: *der → ein roter*, *das → ein rotes*.",
+     "*kein* y los posesivos (*mein, dein, sein…*) funcionan como *ein*: *mein alter Koffer*.",
+     "El adjetivo va siempre antes del sustantivo, nunca después como en español.",
+     "Algunos pierden una letra: *teuer → der teure Hut, dunkel → der dunkle Hut, hoch → der hohe Turm*.",
+     "Los colores son adjetivos como los demás. *rosa* y *lila* son vagos: no llevan terminación."
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "name": "Entdecken",
+     "scene": {
+      "title": "Flohmarkt im Hof",
+      "context": "Domingo · 15:00 · después de las competencias hay mercado de pulgas en el patio; Paul puso una mesa con cosas del sótano, y no todas son suyas"
+     },
+     "exercises": [
+      {
+       "id": "a2u6t2-1-det-def",
+       "type": "detective",
+       "tag": "a2.adjektiv",
+       "sentences": [
+        {
+         "de": "Der alte Sessel ist bequem.",
+         "highlight": "alte"
+        },
+        {
+         "de": "Die alte Lampe ist kaputt.",
+         "highlight": "alte"
+        },
+        {
+         "de": "Das alte Radio funktioniert.",
+         "highlight": "alte"
+        },
+        {
+         "de": "Nora kauft die alte Lampe.",
+         "highlight": "alte"
+        },
+        {
+         "de": "Tom kauft den alten Sessel.",
+         "highlight": "alten"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Con *der, die, das*, el adjetivo termina en *-e*; cuando *der* pasa a *den*, en *-en*.",
+         "correct": true
+        },
+        {
+         "text": "El adjetivo termina en *-e* con cosas y en *-en* con personas."
+        },
+        {
+         "text": "La terminación del adjetivo depende de si la frase es corta o larga."
+        },
+        {
+         "text": "El adjetivo termina en *-e* en singular y en *-en* cuando compra Tom."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Der ___ Stuhl ist kaputt. (neu)",
+         "answers": [
+          "neue"
+         ],
+         "dims": {
+          "gender": "m",
+          "kase": "nom"
+         }
+        },
+        {
+         "text": "Das ___ Bild kostet drei Euro. (bunt)",
+         "answers": [
+          "bunte"
+         ],
+         "dims": {
+          "gender": "n",
+          "kase": "nom"
+         }
+        },
+        {
+         "text": "Ich nehme den ___ Koffer. (groß)",
+         "answers": [
+          "großen"
+         ],
+         "dims": {
+          "gender": "m",
+          "kase": "akk"
+         }
+        }
+       ],
+       "curiosities": [
+        "Mark Twain cuenta de un estudiante que prefería rechazar dos tragos antes que declinar un adjetivo alemán. Con *der, die, das* le alcanzaba con aprender dos terminaciones."
+       ],
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "Stuhl",
+        "Lampe",
+        "Bild",
+        "Euro",
+        "Sessel",
+        "groß",
+        "neu",
+        "kaputt",
+        "bequem",
+        "bunt",
+        "Radio"
+       ]
+      },
+      {
+       "id": "a2u6t2-1-ch-lampe",
+       "type": "choice",
+       "tag": "a2.adjektiv",
+       "prompt": "Nora señala una lámpara roja que le encanta.",
+       "options": [
+        {
+         "text": "Die rote Lampe ist schön.",
+         "correct": true
+        },
+        {
+         "text": "Die Lampe rot ist schön.",
+         "rule": "Ese es el orden del español: en alemán el adjetivo va antes del sustantivo."
+        },
+        {
+         "text": "Die rot Lampe ist schön.",
+         "rule": "El lugar está bien, pero delante del sustantivo el adjetivo no va sin terminación."
+        }
+       ],
+       "dims": {
+        "gender": "f",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Lampe",
+        "schön",
+        "rot"
+       ]
+      },
+      {
+       "id": "a2u6t2-1-det-indef",
+       "type": "detective",
+       "tag": "a2.adjektiv.indef",
+       "sentences": [
+        {
+         "de": "Das ist ein alter Hut.",
+         "highlight": "alter"
+        },
+        {
+         "de": "Das ist eine alte Kanne.",
+         "highlight": "alte"
+        },
+        {
+         "de": "Das ist ein altes Radio.",
+         "highlight": "altes"
+        },
+        {
+         "de": "Das ist mein alter Koffer.",
+         "highlight": "alter"
+        },
+        {
+         "de": "Der Koffer ist alt.",
+         "highlight": "alt"
+        }
+       ],
+       "rules": [
+        {
+         "text": "Como *ein* y *mein* no muestran si es *der* o *das*, lo muestra el adjetivo; después del verbo no cambia.",
+         "correct": true
+        },
+        {
+         "text": "El adjetivo termina en *-er* porque es un comparativo: más viejo."
+        },
+        {
+         "text": "La terminación depende de cuántos años tiene la cosa."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Das ist ein ___ Stuhl. (neu)",
+         "answers": [
+          "neuer"
+         ],
+         "dims": {
+          "gender": "m",
+          "kase": "nom"
+         }
+        },
+        {
+         "text": "Das ist ein ___ Fahrrad. (neu)",
+         "answers": [
+          "neues"
+         ],
+         "dims": {
+          "gender": "n",
+          "kase": "nom"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "Stuhl",
+        "Fahrrad",
+        "alt",
+        "neu",
+        "Hut",
+        "Radio",
+        "Kanne"
+       ]
+      },
+      {
+       "id": "a2u6t2-1-ch-fahrrad",
+       "type": "choice",
+       "tag": "a2.adjektiv.indef",
+       "prompt": "Tom busca una bicicleta barata.",
+       "options": [
+        {
+         "text": "Tom sucht ein billiges Fahrrad.",
+         "correct": true
+        },
+        {
+         "text": "Tom sucht ein billige Fahrrad.",
+         "rule": "Así no se sabe el género: *ein* no lo dice, y el adjetivo tampoco."
+        },
+        {
+         "text": "Tom sucht ein billiger Fahrrad.",
+         "rule": "Esa terminación es la de los masculinos, y *Fahrrad* no lo es."
+        }
+       ],
+       "dims": {
+        "gender": "n",
+        "kase": "akk"
+       },
+       "reviewed": true,
+       "words": [
+        "Fahrrad"
+       ]
+      },
+      {
+       "id": "a2u6t2-1-det-dativ",
+       "type": "detective",
+       "tag": "a2.adjektiv.dativ",
+       "sentences": [
+        {
+         "de": "Lea kommt mit dem alten Koffer.",
+         "highlight": "alten"
+        },
+        {
+         "de": "Lea kommt mit einer alten Lampe.",
+         "highlight": "alten"
+        },
+        {
+         "de": "Lea kommt mit einem alten Fahrrad.",
+         "highlight": "alten"
+        },
+        {
+         "de": "Die alten Bücher sind gratis.",
+         "highlight": "alten"
+        }
+       ],
+       "rules": [
+        {
+         "text": "En Dativ y en plural con artículo, el adjetivo termina siempre en *-en*.",
+         "correct": true
+        },
+        {
+         "text": "La terminación *-en* aparece con todo lo que trae Lea."
+        },
+        {
+         "text": "Con *mit* el adjetivo va siempre en plural."
+        }
+       ],
+       "apply": [
+        {
+         "text": "Mia sitzt auf einem ___ Stuhl. (grün)",
+         "answers": [
+          "grünen"
+         ],
+         "dims": {
+          "gender": "m",
+          "kase": "dat"
+         }
+        },
+        {
+         "text": "Die ___ Tassen kosten einen Euro. (klein)",
+         "answers": [
+          "kleinen"
+         ],
+         "dims": {
+          "gender": "pl",
+          "kase": "nom"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Koffer",
+        "Stuhl",
+        "Lampe",
+        "Tasse",
+        "Euro",
+        "Fahrrad",
+        "Buch",
+        "kosten",
+        "klein",
+        "grün"
+       ]
+      },
+      {
+       "id": "a2u6t2-1-ch-mantel",
+       "type": "choice",
+       "tag": "a2.adjektiv.indef",
+       "reserve": true,
+       "prompt": "Paul perdió la campera y necesita un abrigo.",
+       "options": [
+        {
+         "text": "Paul braucht einen warmen Mantel.",
+         "correct": true
+        },
+        {
+         "text": "Paul braucht einen warmer Mantel.",
+         "rule": "Esa es la terminación del sujeto, y acá el abrigo es el objeto."
+        },
+        {
+         "text": "Paul braucht einen warm Mantel.",
+         "rule": "Delante del sustantivo, el adjetivo no va sin terminación."
+        }
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "akk"
+       },
+       "reviewed": true,
+       "words": [
+        "Mantel",
+        "warm"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Erkennen",
+     "scene": {
+      "title": "Alles für zwei Euro",
+      "context": "Domingo · 15:30 · llegan los primeros vecinos; Paul escribe los carteles con más entusiasmo que gramática"
+     },
+     "exercises": [
+      {
+       "id": "a2u6t2-2-ord-sessel",
+       "type": "order",
+       "tag": "a2.adjektiv",
+       "prompt": "Contá que el sillón viejo es muy cómodo.",
+       "chunks": [
+        "alte",
+        "bequem",
+        "der",
+        "sehr",
+        "Sessel",
+        "ist"
+       ],
+       "answers": [
+        [
+         "der",
+         "alte",
+         "Sessel",
+         "ist",
+         "sehr",
+         "bequem"
+        ]
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Sessel",
+        "bequem"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-se-vase",
+       "type": "spot-error",
+       "tag": "a2.adjektiv",
+       "prompt": "Primer cartel de Paul. Tiene un error.",
+       "tokens": [
+        "Die",
+        "klein",
+        "Vase",
+        "kostet",
+        "zwei",
+        "Euro."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "kleine"
+       ],
+       "rule": "Delante del sustantivo, el adjetivo no va sin terminación.",
+       "dims": {
+        "gender": "f",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Euro",
+        "Vase",
+        "klein"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-ord-mantel",
+       "type": "order",
+       "tag": "a2.adjektiv.indef",
+       "prompt": "Decí que buscás un abrigo que abrigue. Empezá por *ich*.",
+       "chunks": [
+        "warmen",
+        "suche",
+        "Mantel",
+        "ich",
+        "einen"
+       ],
+       "answers": [
+        [
+         "ich",
+         "suche",
+         "einen",
+         "warmen",
+         "Mantel"
+        ]
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "akk"
+       },
+       "reviewed": true,
+       "words": [
+        "Mantel"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-se-hut",
+       "type": "spot-error",
+       "tag": "a2.adjektiv.indef",
+       "prompt": "Mia se prueba algo frente al espejo. Tiene un error.",
+       "tokens": [
+        "Das",
+        "ist",
+        "ein",
+        "schöne",
+        "Hut!"
+       ],
+       "wrong": 3,
+       "corrections": [
+        "schöner"
+       ],
+       "rule": "*Hut* es masculino y *ein* no lo muestra: lo tiene que mostrar el adjetivo.",
+       "dims": {
+        "gender": "m",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Hut"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-ch-kleid",
+       "type": "choice",
+       "tag": "a2.adjektiv",
+       "prompt": "Nora se decide por el vestido azul.",
+       "options": [
+        {
+         "text": "Nora kauft das blaue Kleid.",
+         "correct": true
+        },
+        {
+         "text": "Nora kauft das blaues Kleid.",
+         "rule": "El artículo ya muestra que es neutro: no hace falta decirlo dos veces."
+        },
+        {
+         "text": "Nora kauft das blauen Kleid.",
+         "rule": "Esa terminación va cuando cambia el artículo, y acá *das* sigue igual."
+        }
+       ],
+       "dims": {
+        "gender": "n",
+        "kase": "akk"
+       },
+       "reviewed": true,
+       "words": [
+        "Kleid"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-ord-kamera",
+       "type": "order",
+       "tag": "a2.adjektiv.dativ",
+       "prompt": "Contá con qué saca fotos Paul: con una cámara vieja. Empezá por *Paul*.",
+       "chunks": [
+        "alten",
+        "fotografiert",
+        "einer",
+        "Kamera",
+        "mit",
+        "Paul"
+       ],
+       "answers": [
+        [
+         "Paul",
+         "fotografiert",
+         "mit",
+         "einer",
+         "alten",
+         "Kamera"
+        ]
+       ],
+       "dims": {
+        "gender": "f",
+        "kase": "dat"
+       },
+       "reviewed": true,
+       "words": [
+        "Kamera"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-se-radio",
+       "type": "spot-error",
+       "tag": "a2.adjektiv",
+       "prompt": "Tom hace lugar en la mesa. Tiene un error.",
+       "tokens": [
+        "Paul",
+        "verkauft",
+        "das",
+        "altes",
+        "Radio",
+        "für",
+        "fünf",
+        "Euro."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "alte"
+       ],
+       "rule": "El artículo ya muestra que es neutro: el adjetivo no lo repite.",
+       "dims": {
+        "gender": "n",
+        "kase": "akk"
+       },
+       "reviewed": true,
+       "words": [
+        "Euro",
+        "Radio"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-ord-regenschirm",
+       "type": "order",
+       "tag": "a2.adjektiv",
+       "prompt": "Preguntá de quién es el paraguas negro. (*gehören*)",
+       "chunks": [
+        "der",
+        "gehört",
+        "Regenschirm",
+        "wem",
+        "schwarze"
+       ],
+       "answers": [
+        [
+         "wem",
+         "gehört",
+         "der",
+         "schwarze",
+         "Regenschirm"
+        ]
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Regenschirm"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-se-stuhl",
+       "type": "spot-error",
+       "tag": "a2.adjektiv",
+       "prompt": "Lea ya eligió asiento. Tiene un error.",
+       "tokens": [
+        "Ich",
+        "nehme",
+        "den",
+        "gelbe",
+        "Stuhl."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "gelben"
+       ],
+       "rule": "El artículo cambió porque la silla es el objeto, y el adjetivo cambia con él.",
+       "dims": {
+        "gender": "m",
+        "kase": "akk"
+       },
+       "reviewed": true,
+       "words": [
+        "Stuhl"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-ord-preis",
+       "type": "order",
+       "tag": "a2.adjektiv.indef",
+       "prompt": "Frau Keller regatea con Paul: ese no es un buen precio. Empezá por *das*.",
+       "chunks": [
+        "guter",
+        "das",
+        "kein",
+        "Preis",
+        "ist"
+       ],
+       "answers": [
+        [
+         "das",
+         "ist",
+         "kein",
+         "guter",
+         "Preis"
+        ]
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Preis"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-se-fahrrad",
+       "type": "spot-error",
+       "tag": "a2.adjektiv.dativ",
+       "prompt": "Jana mira hacia la reja. Tiene un error.",
+       "tokens": [
+        "Tom",
+        "kommt",
+        "mit",
+        "einem",
+        "neue",
+        "Fahrrad!"
+       ],
+       "wrong": 4,
+       "corrections": [
+        "neuen"
+       ],
+       "rule": "Después de *mit* va Dativ, y ahí el adjetivo tiene una sola terminación para todos.",
+       "dims": {
+        "gender": "n",
+        "kase": "dat"
+       },
+       "reviewed": true,
+       "words": [
+        "Fahrrad"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-ord-nachbarn",
+       "type": "order",
+       "tag": "a2.adjektiv.dativ",
+       "prompt": "Contá que los vecinos nuevos son muy simpáticos.",
+       "chunks": [
+        "Nachbarn",
+        "sehr nett",
+        "neuen",
+        "sind",
+        "die"
+       ],
+       "answers": [
+        [
+         "die",
+         "neuen",
+         "Nachbarn",
+         "sind",
+         "sehr nett"
+        ]
+       ],
+       "dims": {
+        "gender": "pl",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Nachbar"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-se-jacke",
+       "type": "spot-error",
+       "tag": "a2.adjektiv.indef",
+       "prompt": "Mia le da un consejo a Paul. Tiene un error.",
+       "tokens": [
+        "Du",
+        "brauchst",
+        "eine",
+        "neuer",
+        "Jacke."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "neue"
+       ],
+       "rule": "*eine* ya muestra que es femenino, y esa terminación es la de los masculinos.",
+       "dims": {
+        "gender": "f",
+        "kase": "akk"
+       },
+       "reviewed": true,
+       "words": [
+        "Jacke"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-ch-sofa",
+       "type": "choice",
+       "tag": "a2.adjektiv.dativ",
+       "prompt": "Frau Keller probó el sofá rojo y no se levanta más.",
+       "options": [
+        {
+         "text": "Sie sitzt auf dem roten Sofa.",
+         "correct": true
+        },
+        {
+         "text": "Sie sitzt auf dem rotem Sofa.",
+         "rule": "El artículo ya muestra el Dativ: el adjetivo no lo repite."
+        },
+        {
+         "text": "Sie sitzt auf dem rote Sofa.",
+         "rule": "El artículo cambió por el Dativ, y el adjetivo tiene que cambiar con él."
+        }
+       ],
+       "dims": {
+        "gender": "n",
+        "kase": "dat"
+       },
+       "reviewed": true,
+       "words": [
+        "Sofa"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-ord-tassen",
+       "type": "order",
+       "tag": "a2.adjektiv.dativ",
+       "reserve": true,
+       "prompt": "Preguntá cuánto cuestan las tazas verdes.",
+       "chunks": [
+        "Tassen",
+        "kosten",
+        "die",
+        "was",
+        "grünen"
+       ],
+       "answers": [
+        [
+         "was",
+         "kosten",
+         "die",
+         "grünen",
+         "Tassen"
+        ]
+       ],
+       "dims": {
+        "gender": "pl",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Tasse",
+        "kosten"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-se-buecher",
+       "type": "spot-error",
+       "tag": "a2.adjektiv.dativ",
+       "reserve": true,
+       "prompt": "Otro cartel de Paul. Tiene un error.",
+       "tokens": [
+        "Die",
+        "alte",
+        "Bücher",
+        "sind",
+        "heute",
+        "gratis!"
+       ],
+       "wrong": 1,
+       "corrections": [
+        "alten"
+       ],
+       "rule": "Los libros son varios, y esa terminación es la del singular.",
+       "dims": {
+        "gender": "pl",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Buch"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-ord-karton",
+       "type": "order",
+       "tag": "a2.adjektiv.indef",
+       "reserve": true,
+       "prompt": "Preguntale a Lea si tiene una caja grande. Empezá por el verbo.",
+       "chunks": [
+        "einen",
+        "du",
+        "Karton",
+        "hast",
+        "großen"
+       ],
+       "answers": [
+        [
+         "hast",
+         "du",
+         "einen",
+         "großen",
+         "Karton"
+        ]
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "akk"
+       },
+       "reviewed": true,
+       "words": [
+        "Karton"
+       ]
+      },
+      {
+       "id": "a2u6t2-2-se-freund",
+       "type": "spot-error",
+       "tag": "a2.adjektiv.indef",
+       "reserve": true,
+       "prompt": "Nora presenta a Paul a su tía. Tiene un error.",
+       "tokens": [
+        "Das",
+        "ist",
+        "mein",
+        "neue",
+        "Freund",
+        "Paul."
+       ],
+       "wrong": 3,
+       "corrections": [
+        "neuer"
+       ],
+       "rule": "*mein* funciona como *ein*: no muestra que es masculino, y lo tiene que mostrar el adjetivo.",
+       "dims": {
+        "gender": "m",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Freund"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Im Kontext anwenden",
+     "scene": {
+      "title": "Die Lampe von Herrn Krause",
+      "context": "Domingo · 16:00 · Paul pegó un anuncio en la puerta del edificio; Herr Krause lo lee dos veces y se pone los anteojos para leerlo una tercera"
+     },
+     "exercises": [
+      {
+       "id": "a2u6t2-3-read-anzeige",
+       "type": "reading",
+       "title": "Kommt zum Flohmarkt!",
+       "text": "Liebe Nachbarn,\nheute ist Flohmarkt im Hof! Bei mir gibt es eine alte Lampe, ein kleines Radio und einen roten Hut. Das kleine Radio funktioniert nur am Sonntag. Der rote Hut ist von meinem Opa und riecht ein bisschen nach Käse. Die alte Lampe habe ich im Keller gefunden. Sie ist sehr schön, aber ich weiß nicht, wem sie gehört. Ich stehe an dem blauen Tisch neben der Tür. Die kleinen Gäste bekommen einen Saft, und die großen Gäste bekommen einen starken Kaffee.\nEuer Paul\n",
+       "questions": [
+        {
+         "tag": "a2.adjektiv",
+         "prompt": "Was funktioniert nur am Sonntag?",
+         "answers": [
+          "Das kleine Radio",
+          "Das Radio",
+          "Das kleine Radio funktioniert nur am Sonntag",
+          "Das Radio funktioniert nur am Sonntag",
+          "Nur das kleine Radio"
+         ],
+         "errors": [
+          {
+           "answer": "Das kleines Radio",
+           "rule": "Esa terminación va con *ein*: acá el artículo ya muestra que es neutro."
+          },
+          {
+           "answer": "Die alte Lampe",
+           "rule": "La forma está bien, pero la lámpara tiene otro problema: releé."
+          }
+         ],
+         "dims": {
+          "gender": "n",
+          "kase": "nom"
+         }
+        },
+        {
+         "tag": "a2.adjektiv.indef",
+         "prompt": "Was hat Paul im Keller gefunden?",
+         "options": [
+          {
+           "text": "Eine alte Lampe.",
+           "correct": true
+          },
+          {
+           "text": "Eine alten Lampe.",
+           "rule": "La cosa es esa, pero *eine* no cambió: el adjetivo lleva la terminación corta."
+          },
+          {
+           "text": "Einen roten Hut.",
+           "rule": "La forma está bien, pero el sombrero tiene otro origen, y otro olor: releé."
+          }
+         ],
+         "dims": {
+          "gender": "f",
+          "kase": "akk"
+         }
+        },
+        {
+         "tag": "a2.adjektiv.dativ",
+         "prompt": "An welchem Tisch steht Paul?",
+         "answers": [
+          "An dem blauen Tisch",
+          "Am blauen Tisch",
+          "An dem blauen Tisch neben der Tür",
+          "Am blauen Tisch neben der Tür",
+          "Er steht an dem blauen Tisch",
+          "Er steht am blauen Tisch",
+          "Paul steht an dem blauen Tisch",
+          "Paul steht am blauen Tisch",
+          "Er steht an dem blauen Tisch neben der Tür",
+          "Er steht am blauen Tisch neben der Tür",
+          "Paul steht am blauen Tisch neben der Tür",
+          "Paul steht an dem blauen Tisch neben der Tür"
+         ],
+         "errors": [
+          {
+           "answer": "An dem blaue Tisch",
+           "rule": "El artículo está en Dativ, y el adjetivo tiene que cambiar con él."
+          },
+          {
+           "answer": "Am blaue Tisch",
+           "rule": "*am* esconde un artículo en Dativ, y el adjetivo tiene que cambiar con él."
+          }
+         ],
+         "dims": {
+          "gender": "m",
+          "kase": "dat"
+         }
+        },
+        {
+         "tag": "a2.adjektiv.indef",
+         "prompt": "Was bekommen die großen Gäste?",
+         "options": [
+          {
+           "text": "Einen starken Kaffee.",
+           "correct": true
+          },
+          {
+           "text": "Einen starker Kaffee.",
+           "rule": "Esa es la terminación del sujeto, y acá el café es el objeto."
+          },
+          {
+           "text": "Einen kalten Saft.",
+           "rule": "La forma está bien, pero eso no es para los grandes: releé."
+          }
+         ],
+         "dims": {
+          "gender": "m",
+          "kase": "akk"
+         }
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Gast",
+        "Tür",
+        "Tisch",
+        "Lampe",
+        "Käse",
+        "Kaffee",
+        "Saft",
+        "Nachbar",
+        "Keller",
+        "Hof",
+        "Opa",
+        "bekommen",
+        "Liebe",
+        "schön",
+        "weiß",
+        "Flohmarkt",
+        "Hut",
+        "Radio"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-tr-vestido",
+       "type": "translate",
+       "tag": "a2.adjektiv",
+       "from": "es",
+       "source": "El vestido azul es lindo.",
+       "answers": [
+        "Das blaue Kleid ist schön.",
+        "Das blaue Kleid ist hübsch."
+       ],
+       "dims": {
+        "gender": "n",
+        "kase": "nom"
+       },
+       "errors": [
+        {
+         "answer": "Das Kleid blaue ist schön.",
+         "rule": "La terminación está bien, pero ese es el orden del español: el adjetivo va antes."
+        },
+        {
+         "answer": "Das Kleid blau ist schön.",
+         "rule": "Ese es el orden del español: el adjetivo va antes del sustantivo y lleva terminación."
+        },
+        {
+         "answer": "Das blaues Kleid ist schön.",
+         "rule": "El artículo ya muestra que es neutro: el adjetivo no lo repite."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Kleid",
+        "schön"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-se-krause",
+       "type": "spot-error",
+       "tag": "a2.adjektiv.indef",
+       "prompt": "Herr Krause cruza el patio a paso rápido. Tiene un error.",
+       "tokens": [
+        "Moment!",
+        "Das",
+        "ist",
+        "meine",
+        "alten",
+        "Lampe!"
+       ],
+       "wrong": 4,
+       "corrections": [
+        "alte"
+       ],
+       "rule": "Es una sola lámpara y es el sujeto: *meine* ya muestra el género, y el adjetivo lleva la terminación corta.",
+       "dims": {
+        "gender": "f",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Lampe"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-tr-radio",
+       "type": "translate",
+       "tag": "a2.adjektiv.indef",
+       "from": "en",
+       "source": "I'm looking for an old radio.",
+       "answers": [
+        "Ich suche ein altes Radio."
+       ],
+       "dims": {
+        "gender": "n",
+        "kase": "akk"
+       },
+       "errors": [
+        {
+         "answer": "Ich suche ein alte Radio.",
+         "rule": "Así no se sabe el género: *ein* no lo dice, y lo tiene que decir el adjetivo."
+        },
+        {
+         "answer": "Ich suche einen alten Radio.",
+         "rule": "El artículo y el adjetivo combinan, pero son los de un masculino: revisá el género de *Radio*."
+        },
+        {
+         "answer": "Ich suche ein alt Radio.",
+         "rule": "Delante del sustantivo, el adjetivo no va sin terminación."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Radio"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-se-karton",
+       "type": "spot-error",
+       "tag": "a2.adjektiv.dativ",
+       "prompt": "Paul se defiende. Tiene un error.",
+       "tokens": [
+        "Sie",
+        "war",
+        "in",
+        "einem",
+        "großer",
+        "Karton",
+        "ohne",
+        "Namen."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "großen"
+       ],
+       "rule": "El artículo está en Dativ, y ahí el adjetivo tiene una sola terminación para todos.",
+       "dims": {
+        "gender": "m",
+        "kase": "dat"
+       },
+       "reviewed": true,
+       "words": [
+        "Name",
+        "Karton"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-tr-lampara",
+       "type": "translate",
+       "tag": "a2.adjektiv",
+       "from": "es",
+       "source": "Compro el sombrero rojo. (*der Hut*)",
+       "answers": [
+        "Ich kaufe den roten Hut.",
+        "Den roten Hut kaufe ich."
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "akk"
+       },
+       "errors": [
+        {
+         "answer": "Ich kaufe den rote Hut.",
+         "rule": "El artículo cambió porque es el objeto, y el adjetivo tiene que cambiar con él."
+        },
+        {
+         "answer": "Ich kaufe der rote Hut.",
+         "rule": "Esa pareja es la del sujeto, y acá el sombrero es lo que comprás."
+        },
+        {
+         "answer": "Ich kaufe den Hut rot.",
+         "rule": "Así lo comprás y se vuelve rojo: el adjetivo va antes del sustantivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Hut"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-se-hund",
+       "type": "spot-error",
+       "tag": "a2.adjektiv.indef",
+       "prompt": "Mia revisa la mesa de Paul. Tiene un error.",
+       "tokens": [
+        "Zwischen",
+        "den",
+        "Büchern",
+        "schläft",
+        "ein",
+        "klein",
+        "Hund."
+       ],
+       "wrong": 5,
+       "corrections": [
+        "kleiner"
+       ],
+       "rule": "Delante del sustantivo, el adjetivo no va sin terminación, y *ein* no muestra el género.",
+       "dims": {
+        "gender": "m",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "Hund",
+        "klein"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-tr-friend",
+       "type": "translate",
+       "tag": "a2.adjektiv.dativ",
+       "from": "en",
+       "source": "She is coming with a new friend. (*der Freund*)",
+       "answers": [
+        "Sie kommt mit einem neuen Freund."
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "dat"
+       },
+       "errors": [
+        {
+         "answer": "Sie kommt mit einem neuem Freund.",
+         "rule": "El artículo ya muestra el Dativ: el adjetivo no lo repite."
+        },
+        {
+         "answer": "Sie kommt mit einem neuer Freund.",
+         "rule": "Esa es la terminación del sujeto, y después de *mit* va Dativ."
+        },
+        {
+         "answer": "Sie kommt mit einen neuen Freund.",
+         "rule": "El adjetivo está bien, pero ese artículo es el del objeto, y *mit* pide Dativ."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Freund"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-se-preis",
+       "type": "spot-error",
+       "tag": "a2.adjektiv",
+       "prompt": "Al final, Herr Krause compra su propia lámpara. Tiene un error.",
+       "tokens": [
+        "Er",
+        "bezahlt",
+        "sogar",
+        "den",
+        "volle",
+        "Preis."
+       ],
+       "wrong": 4,
+       "corrections": [
+        "vollen"
+       ],
+       "rule": "El artículo cambió porque el precio es el objeto, y el adjetivo cambia con él.",
+       "dims": {
+        "gender": "m",
+        "kase": "akk"
+       },
+       "reviewed": true,
+       "words": [
+        "Preis"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-se-sachen",
+       "type": "spot-error",
+       "tag": "a2.adjektiv.dativ",
+       "reserve": true,
+       "prompt": "Paul saca conclusiones. Tiene un error.",
+       "tokens": [
+        "Die",
+        "schöne",
+        "Sachen",
+        "gehören",
+        "immer",
+        "Herrn",
+        "Krause."
+       ],
+       "wrong": 1,
+       "corrections": [
+        "schönen"
+       ],
+       "rule": "Las cosas son varias, y esa terminación es la del singular.",
+       "dims": {
+        "gender": "pl",
+        "kase": "nom"
+       },
+       "reviewed": true,
+       "words": [
+        "gehören",
+        "Sache"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-tr-perro",
+       "type": "translate",
+       "tag": "a2.adjektiv.indef",
+       "reserve": true,
+       "from": "es",
+       "source": "Tengo un perro chico.",
+       "answers": [
+        "Ich habe einen kleinen Hund."
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "akk"
+       },
+       "errors": [
+        {
+         "answer": "Ich habe einen kleiner Hund.",
+         "rule": "Esa es la terminación del sujeto, y acá el perro es el objeto."
+        },
+        {
+         "answer": "Ich habe ein kleiner Hund.",
+         "rule": "Esa pareja es la del sujeto, y acá el perro es el objeto."
+        },
+        {
+         "answer": "Ich habe einen Hund klein.",
+         "rule": "Ese es el orden del español: el adjetivo va antes del sustantivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Hund"
+       ]
+      },
+      {
+       "id": "a2u6t2-3-tr-neighbors",
+       "type": "translate",
+       "tag": "a2.adjektiv.dativ",
+       "reserve": true,
+       "from": "en",
+       "source": "The new neighbors are nice.",
+       "answers": [
+        "Die neuen Nachbarn sind nett.",
+        "Die neuen Nachbarn sind freundlich.",
+        "Die neuen Nachbarn sind sympathisch."
+       ],
+       "dims": {
+        "gender": "pl",
+        "kase": "nom"
+       },
+       "errors": [
+        {
+         "answer": "Die neue Nachbarn sind nett.",
+         "rule": "Los vecinos son varios, y esa terminación es la del singular."
+        },
+        {
+         "answer": "Die neu Nachbarn sind nett.",
+         "rule": "En inglés el adjetivo no cambia; en alemán, delante del sustantivo, sí."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Nachbar"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Angeleitet produzieren",
+     "scene": {
+      "title": "Letzte Angebote",
+      "context": "Domingo · 17:30 · quedan un sillón, un perro dormido y la mitad de las tazas; Paul te deja a cargo de la mesa"
+     },
+     "field": "flohmarkt",
+     "generated": 4,
+     "exercises": [
+      {
+       "id": "a2u6t2-4-sit-kundin",
+       "type": "situation",
+       "scene": {
+        "title": "Die erste Kundin",
+        "context": "17:32 · la tía de Nora revisa la mesa con dos dedos"
+       },
+       "prompt": "Completá con el adjetivo entre paréntesis y su terminación.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Guten Tag! Haben Sie auch Taschen?"
+        },
+        {
+         "who": "me",
+         "text": "Ja, ich habe hier eine ___ Tasche. (schwarz)"
+        },
+        {
+         "who": "them",
+         "text": "Hm. Und was kostet der Hut da?"
+        },
+        {
+         "who": "me",
+         "text": "Der ___ Hut kostet drei Euro. Der Käse ist gratis. (rot)"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.adjektiv.indef",
+         "answers": [
+          "schwarze"
+         ],
+         "dims": {
+          "gender": "f",
+          "kase": "akk"
+         },
+         "errors": [
+          {
+           "answer": "schwarzen",
+           "rule": "En femenino, el objeto no cambia el artículo ni el adjetivo."
+          },
+          {
+           "answer": "schwarz",
+           "rule": "Delante del sustantivo, el adjetivo no va sin terminación."
+          }
+         ]
+        },
+        {
+         "tag": "a2.adjektiv",
+         "answers": [
+          "rote"
+         ],
+         "dims": {
+          "gender": "m",
+          "kase": "nom"
+         },
+         "errors": [
+          {
+           "answer": "roter",
+           "rule": "Esa terminación va con *ein*: acá el artículo ya muestra que es masculino."
+          },
+          {
+           "answer": "roten",
+           "rule": "Esa terminación va cuando el artículo cambia, y acá el sombrero es el sujeto."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Tasche",
+        "Käse",
+        "Euro",
+        "haben",
+        "rot",
+        "schwarz",
+        "Hut"
+       ]
+      },
+      {
+       "id": "a2u6t2-4-tf-stuhl",
+       "type": "transform",
+       "tag": "a2.adjektiv",
+       "source": "Der Stuhl ist alt. Er ist kaputt.",
+       "instruction": "Schreib einen Satz. Beginne mit *Der alt…*",
+       "answers": [
+        "Der alte Stuhl ist kaputt."
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "nom"
+       },
+       "errors": [
+        {
+         "answer": "Der alter Stuhl ist kaputt.",
+         "rule": "El artículo ya muestra que es masculino: el adjetivo no lo repite."
+        },
+        {
+         "answer": "Der alt Stuhl ist kaputt.",
+         "rule": "Ahora el adjetivo está delante del sustantivo: necesita terminación."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Stuhl",
+        "alt",
+        "kaputt"
+       ]
+      },
+      {
+       "id": "a2u6t2-4-tf-fahrrad",
+       "type": "transform",
+       "tag": "a2.adjektiv.indef",
+       "source": "Das ist das neue Fahrrad.",
+       "instruction": "Schreib neu mit *ein*.",
+       "answers": [
+        "Das ist ein neues Fahrrad."
+       ],
+       "dims": {
+        "gender": "n",
+        "kase": "nom"
+       },
+       "errors": [
+        {
+         "answer": "Das ist ein neue Fahrrad.",
+         "rule": "Con *das*, el artículo mostraba el género; ahora lo tiene que mostrar el adjetivo."
+        },
+        {
+         "answer": "Das ist ein neuer Fahrrad.",
+         "rule": "Esa terminación es la de los masculinos, y *Fahrrad* no lo es."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Fahrrad"
+       ]
+      },
+      {
+       "id": "a2u6t2-4-sit-tante",
+       "type": "situation",
+       "scene": {
+        "title": "Wer ist das?",
+        "context": "17:50 · Mia te llama desde el balcón: ve gente, pero no los anteojos"
+       },
+       "prompt": "Completá con el adjetivo entre paréntesis y su terminación.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Wer ist denn die Frau mit dem Hut?"
+        },
+        {
+         "who": "me",
+         "text": "Die Frau mit dem ___ Hut? Das ist Noras Tante. (rot)"
+        },
+        {
+         "who": "them",
+         "text": "Und was macht Herr Krause da?"
+        },
+        {
+         "who": "me",
+         "text": "Er sitzt auf einem ___ Stuhl und putzt seine Lampe. (klein)"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.adjektiv.dativ",
+         "answers": [
+          "roten"
+         ],
+         "dims": {
+          "gender": "m",
+          "kase": "dat"
+         },
+         "errors": [
+          {
+           "answer": "rote",
+           "rule": "El artículo cambió por el Dativ, y el adjetivo tiene que cambiar con él."
+          },
+          {
+           "answer": "rotem",
+           "rule": "El artículo ya muestra el Dativ: el adjetivo no lo repite."
+          }
+         ]
+        },
+        {
+         "tag": "a2.adjektiv.dativ",
+         "answers": [
+          "kleinen"
+         ],
+         "dims": {
+          "gender": "m",
+          "kase": "dat"
+         },
+         "errors": [
+          {
+           "answer": "kleiner",
+           "rule": "Esa es la terminación del sujeto, y acá la frase contesta *Wo?*, con Dativ."
+          },
+          {
+           "answer": "kleinem",
+           "rule": "El artículo ya muestra el Dativ: el adjetivo no lo repite."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Stuhl",
+        "Lampe",
+        "Frau",
+        "Tante",
+        "klein",
+        "rot",
+        "Hut"
+       ]
+      },
+      {
+       "id": "a2u6t2-4-tf-mantel",
+       "type": "transform",
+       "tag": "a2.adjektiv",
+       "source": "Der Mantel ist warm. Ich nehme den Mantel.",
+       "instruction": "Schreib einen Satz. Beginne mit *Ich nehme den …*",
+       "answers": [
+        "Ich nehme den warmen Mantel."
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "akk"
+       },
+       "errors": [
+        {
+         "answer": "Ich nehme den warme Mantel.",
+         "rule": "El artículo cambió porque es el objeto, y el adjetivo tiene que cambiar con él."
+        },
+        {
+         "answer": "Ich nehme den Mantel warm.",
+         "rule": "Ese es el orden del español: el adjetivo va antes del sustantivo."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Mantel",
+        "warm"
+       ]
+      },
+      {
+       "id": "a2u6t2-4-tf-auto",
+       "type": "transform",
+       "tag": "a2.adjektiv.dativ",
+       "source": "Das Auto ist gelb. Tom fährt mit dem Auto.",
+       "instruction": "Schreib einen Satz. Beginne mit *Tom fährt mit dem …*",
+       "answers": [
+        "Tom fährt mit dem gelben Auto."
+       ],
+       "dims": {
+        "gender": "n",
+        "kase": "dat"
+       },
+       "errors": [
+        {
+         "answer": "Tom fährt mit dem gelbe Auto.",
+         "rule": "El artículo cambió por el Dativ, y el adjetivo tiene que cambiar con él."
+        },
+        {
+         "answer": "Tom fährt mit dem gelbem Auto.",
+         "rule": "El artículo ya muestra el Dativ: el adjetivo no lo repite."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Auto",
+        "gelb"
+       ]
+      },
+      {
+       "id": "a2u6t2-4-gap-vase",
+       "type": "gap",
+       "tag": "a2.adjektiv.indef",
+       "context": "Lea ve algo para la mesa del living. (*grün*)",
+       "text": "Schau mal, Tom! So ein ___ Glas haben wir noch nicht.",
+       "answers": [
+        "grünes"
+       ],
+       "dims": {
+        "gender": "n",
+        "kase": "akk"
+       },
+       "errors": [
+        {
+         "answer": "grüne",
+         "rule": "*Glas* es neutro y *ein* no lo muestra: lo tiene que mostrar el adjetivo."
+        },
+        {
+         "answer": "grüner",
+         "rule": "Esa terminación es la de los masculinos, y *Glas* no lo es."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Glas",
+        "haben",
+        "grün"
+       ]
+      },
+      {
+       "id": "a2u6t2-4-gap-tassen",
+       "type": "gap",
+       "tag": "a2.adjektiv.dativ",
+       "context": "Frau Keller se lleva seis de una vez. (*weiß*)",
+       "text": "Ich nehme die ___ Tassen. Alle!",
+       "answers": [
+        "weißen"
+       ],
+       "dims": {
+        "gender": "pl",
+        "kase": "akk"
+       },
+       "errors": [
+        {
+         "answer": "weiße",
+         "rule": "Las tazas son seis, y esa terminación es la del singular."
+        },
+        {
+         "answer": "weiß",
+         "rule": "Delante del sustantivo, el adjetivo no va sin terminación."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Tasse",
+        "Frau",
+        "Keller",
+        "weiß"
+       ]
+      },
+      {
+       "id": "a2u6t2-4-sit-sessel",
+       "type": "situation",
+       "reserve": true,
+       "scene": {
+        "title": "Der letzte Sessel",
+        "context": "18:00 · Tom mira el sillón, mira la escalera y te mira a vos"
+       },
+       "prompt": "Completá con el adjetivo entre paréntesis y su terminación.",
+       "bubbles": [
+        {
+         "who": "them",
+         "text": "Ist das ein guter Sessel?"
+        },
+        {
+         "who": "me",
+         "text": "Ja, das ist ein sehr ___ Sessel. (bequem)"
+        },
+        {
+         "who": "them",
+         "text": "Er ist aber groß. Hast du noch einen kleinen Tisch?"
+        },
+        {
+         "who": "me",
+         "text": "Nein, aber ich habe ein ___ Regal. Das ist leichter. (neu)"
+        }
+       ],
+       "gaps": [
+        {
+         "tag": "a2.adjektiv.indef",
+         "answers": [
+          "bequemer"
+         ],
+         "dims": {
+          "gender": "m",
+          "kase": "nom"
+         },
+         "errors": [
+          {
+           "answer": "bequeme",
+           "rule": "*Sessel* es masculino y *ein* no lo muestra: lo tiene que mostrar el adjetivo."
+          },
+          {
+           "answer": "bequem",
+           "rule": "Delante del sustantivo, el adjetivo no va sin terminación."
+          }
+         ]
+        },
+        {
+         "tag": "a2.adjektiv.indef",
+         "answers": [
+          "neues"
+         ],
+         "dims": {
+          "gender": "n",
+          "kase": "akk"
+         },
+         "errors": [
+          {
+           "answer": "neue",
+           "rule": "*Regal* es neutro y *ein* no lo muestra: lo tiene que mostrar el adjetivo."
+          },
+          {
+           "answer": "neuen",
+           "rule": "Esa terminación es la de un masculino como objeto, y *Regal* no lo es."
+          }
+         ]
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Tisch",
+        "Regal",
+        "Sessel",
+        "groß",
+        "neu",
+        "bequem"
+       ]
+      },
+      {
+       "id": "a2u6t2-4-tf-hund",
+       "type": "transform",
+       "tag": "a2.adjektiv.indef",
+       "reserve": true,
+       "source": "Das ist der kleine Hund.",
+       "instruction": "Schreib neu mit *ein*.",
+       "answers": [
+        "Das ist ein kleiner Hund."
+       ],
+       "dims": {
+        "gender": "m",
+        "kase": "nom"
+       },
+       "errors": [
+        {
+         "answer": "Das ist ein kleine Hund.",
+         "rule": "Con *der*, el artículo mostraba el género; ahora lo tiene que mostrar el adjetivo."
+        },
+        {
+         "answer": "Das ist ein kleines Hund.",
+         "rule": "Esa terminación es la de los neutros, y *Hund* no lo es."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "Hund"
+       ]
+      },
+      {
+       "id": "a2u6t2-4-gap-schuhe",
+       "type": "gap",
+       "tag": "a2.adjektiv.dativ",
+       "reserve": true,
+       "context": "Nora explica cómo ganó la carrera. (*alt*)",
+       "text": "Ich laufe immer mit meinen ___ Schuhen.",
+       "answers": [
+        "alten"
+       ],
+       "dims": {
+        "gender": "pl",
+        "kase": "dat"
+       },
+       "errors": [
+        {
+         "answer": "alte",
+         "rule": "Después de *mit* va Dativ, y ahí el adjetivo tiene una sola terminación para todos."
+        },
+        {
+         "answer": "alt",
+         "rule": "Delante del sustantivo, el adjetivo no va sin terminación."
+        }
+       ],
+       "reviewed": true,
+       "words": [
+        "alt"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Freies Schreiben",
+     "scene": {
+      "title": "Zu verkaufen",
+      "context": "Domingo · 20:00 · Paul vendió todo, menos un sombrero que nadie quiere oler; a vos te quedó una idea para tu placard"
+     },
+     "exercises": [
+      {
+       "id": "a2u6t2-5-wg-anzeige",
+       "type": "writing-guided",
+       "topic": "a2.u6.t2",
+       "prompt": "Vas a vender tres cosas en internet. Escribí el aviso: qué son, cómo son y cuánto cuestan.",
+       "constraints": [
+        "Entre 40 y 60 palabras.",
+        "Al menos 5 adjetivos delante del sustantivo, con *ein/eine* y con *der/die/das*."
+       ],
+       "tips": [
+        "Primero presentás con *ein*: *Ich verkaufe ein altes Radio.*",
+        "Después volvés a nombrar con *das*: *Das alte Radio kostet …*"
+       ],
+       "checklist": [
+        "Cada adjetivo delante de un sustantivo tiene terminación.",
+        "Con *ein*, el adjetivo muestra el género.",
+        "Quien lo lea sabe qué vendo y cuánto pido."
+       ],
+       "model": "Hallo! Ich verkaufe einen bequemen Sessel, eine kleine Lampe und ein altes Fahrrad. Der bequeme Sessel ist grün und kostet zwanzig Euro. Die kleine Lampe ist neu und kostet nur fünf Euro. Das alte Fahrrad fährt noch gut, aber es hat kein Licht. Ihr könnt die Sachen am Samstag abholen. Euer Leo",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t2-5-wg-verloren",
+       "type": "writing-guided",
+       "topic": "a2.u6.t2",
+       "prompt": "Perdiste una mochila en el tren. Escribile a la oficina de objetos perdidos: cómo es y qué tiene adentro.",
+       "constraints": [
+        "Empezá con *Sehr geehrte Damen und Herren* y tratá de *Sie*.",
+        "Al menos 5 adjetivos delante del sustantivo, uno de ellos en Dativ (*mit einem …*)."
+       ],
+       "tips": [
+        "Para describir: *ein blauer Rucksack mit einer großen Tasche*.",
+        "Para el contenido: *Im Rucksack sind ein …, eine … und ein ….*"
+       ],
+       "checklist": [
+        "Los adjetivos en Dativ terminan todos igual.",
+        "Los que van después de *ein* muestran el género.",
+        "Con mi descripción se puede encontrar la mochila."
+       ],
+       "model": "Sehr geehrte Damen und Herren, ich habe gestern im Zug meinen blauen Rucksack verloren. Es ist ein großer Rucksack mit einer kleinen Tasche vorne. Im Rucksack sind ein warmer Pullover, eine alte Kamera und ein grünes Buch. Der Zug ist um zehn Uhr in Leipzig angekommen. Haben Sie den Rucksack gefunden? Vielen Dank für Ihre Hilfe!",
+       "reviewed": true,
+       "words": []
+      },
+      {
+       "id": "a2u6t2-5-wf-zimmer",
+       "type": "writing-free",
+       "topic": "a2.u6.t2",
+       "prompt": "Describí tu cuarto, o el lugar donde más te gusta estar, para alguien que nunca lo vio.",
+       "tips": [
+        "Para ubicar: *An der weißen Wand hängt …, neben dem alten Schrank steht …*",
+        "Alterná: algo con *ein* y después lo mismo con *der, die, das*."
+       ],
+       "checklist": [
+        "Usé al menos seis adjetivos delante de un sustantivo.",
+        "Hay al menos dos en Dativ.",
+        "Los que van después del verbo quedaron sin terminación."
+       ],
+       "model": "Mein Lieblingsplatz ist die kleine Küche. An der gelben Wand hängt ein buntes Bild von meiner Schwester. Neben dem alten Kühlschrank steht ein runder Tisch mit zwei Stühlen. Der eine Stuhl ist bequem, der andere ist nur schön. Am Morgen trinke ich dort einen starken Kaffee aus der großen Tasse. Dann kommt die dicke Katze und legt sich auf meine Zeitung.",
+       "reviewed": true,
+       "words": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -187,7 +187,9 @@
         "können",
         "müssen",
         "aufstehen",
-        "Arbeit"
+        "Arbeit",
+        "gut",
+        "leise"
        ]
       },
       {
@@ -425,7 +427,8 @@
         "können",
         "dürfen",
         "rauchen",
-        "Klavier"
+        "Klavier",
+        "gut"
        ]
       }
      ]
@@ -494,7 +497,8 @@
        "reviewed": true,
        "words": [
         "sprechen",
-        "Hals"
+        "Hals",
+        "Kanne"
        ]
       },
       {
@@ -1796,7 +1800,8 @@
        "reviewed": true,
        "words": [
         "sein",
-        "müssen"
+        "müssen",
+        "leise"
        ]
       },
       {
@@ -1902,7 +1907,8 @@
         "Freund",
         "nehmen",
         "bezahlen",
-        "Tablette"
+        "Tablette",
+        "weiß"
        ]
       },
       {
@@ -2932,7 +2938,8 @@
        },
        "reviewed": true,
        "words": [
-        "Fenster"
+        "Fenster",
+        "kalt"
        ]
       }
      ]
@@ -3066,7 +3073,8 @@
         "kochen",
         "Oma",
         "Flughafen",
-        "Liebe"
+        "Liebe",
+        "lang"
        ]
       },
       {
@@ -3523,7 +3531,9 @@
        "reviewed": true,
        "words": [
         "Wohnzimmer",
-        "Markt"
+        "Markt",
+        "gut",
+        "weiß"
        ]
       },
       {
@@ -3810,7 +3820,8 @@
        "reviewed": true,
        "words": [
         "aufstehen",
-        "Party"
+        "Party",
+        "gut"
        ]
       },
       {

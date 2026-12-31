@@ -247,7 +247,8 @@
         "Park",
         "Bus",
         "Oma",
-        "Stelle"
+        "Stelle",
+        "weiß"
        ]
       },
       {
@@ -339,7 +340,8 @@
         "bleiben",
         "Nudel",
         "Angst",
-        "Hunger"
+        "Hunger",
+        "kalt"
        ]
       },
       {
@@ -497,7 +499,8 @@
        "reviewed": true,
        "words": [
         "Kaffee",
-        "Chefin"
+        "Chefin",
+        "kalt"
        ]
       },
       {
@@ -2032,7 +2035,8 @@
         "Frau",
         "Zug",
         "Frage",
-        "wissen"
+        "wissen",
+        "weiß"
        ]
       },
       {
@@ -2127,7 +2131,8 @@
         "Koffer",
         "Kaffee",
         "Bus",
-        "Frage"
+        "Frage",
+        "weiß"
        ]
       },
       {
@@ -2154,7 +2159,9 @@
        },
        "reviewed": true,
        "words": [
-        "Regenschirm"
+        "Regenschirm",
+        "blau",
+        "weiß"
        ]
       },
       {
@@ -2223,7 +2230,8 @@
         "Bus",
         "Jacke",
         "Hunger",
-        "Fuß"
+        "Fuß",
+        "kalt"
        ]
       },
       {
@@ -2318,7 +2326,8 @@
        },
        "reviewed": true,
        "words": [
-        "Koffer"
+        "Koffer",
+        "weiß"
        ]
       },
       {
@@ -2350,7 +2359,9 @@
         "word": "ob"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "weiß"
+       ]
       },
       {
        "id": "a2u4t2-2-se-zug",
@@ -2463,7 +2474,8 @@
        "reviewed": true,
        "words": [
         "Mantel",
-        "Büro"
+        "Büro",
+        "kalt"
        ]
       },
       {
@@ -2639,7 +2651,8 @@
        },
        "reviewed": true,
        "words": [
-        "Hund"
+        "Hund",
+        "weiß"
        ]
       },
       {
@@ -2910,7 +2923,8 @@
         "Büro",
         "Klavier",
         "Chefin",
-        "Frage"
+        "Frage",
+        "weiß"
        ]
       },
       {
@@ -2996,7 +3010,9 @@
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "weiß"
+       ]
       },
       {
        "id": "a2u4t2-3-se-vogel",
@@ -3323,7 +3339,8 @@
         "Foto",
         "können",
         "Klavier",
-        "wissen"
+        "wissen",
+        "schwarz"
        ]
       },
       {
@@ -3456,7 +3473,8 @@
        "words": [
         "Kollege",
         "helfen",
-        "Klavier"
+        "Klavier",
+        "schwer"
        ]
       },
       {
@@ -3521,7 +3539,8 @@
        "words": [
         "Tür",
         "Fenster",
-        "öffnen"
+        "öffnen",
+        "klein"
        ]
       },
       {
@@ -3645,7 +3664,8 @@
         "Ausweis",
         "Frau",
         "Foto",
-        "Klavier"
+        "Klavier",
+        "weiß"
        ]
       },
       {
@@ -3668,7 +3688,9 @@
         }
        ],
        "reviewed": true,
-       "words": []
+       "words": [
+        "weiß"
+       ]
       },
       {
        "id": "a2u4t2-4-gap-blumen",

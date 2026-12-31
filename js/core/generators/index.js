@@ -1,4 +1,5 @@
 // Instancias de una plantilla según su generador (`kind`); sin `kind`, la plantilla es de artículos.
+import { adjektiv, steigerung } from './adjektiv.js';
 import { instances as articuloCaso } from './articulo-caso.js';
 import { instances as imperativ } from './imperativ.js';
 import { instances as nebensatz } from './nebensatz.js';
@@ -15,6 +16,8 @@ export const instancesOf = (template, lexicon) => {
   if (template.kind === 'praet') return praeteritum(template, lexicon);
   if (template.kind === 'nebensatz') return nebensatz(template, lexicon);
   if (template.kind === 'reflexiv') return reflexiv(template, lexicon);
+  if (template.kind === 'steigerung') return steigerung(template, lexicon);
+  if (template.kind === 'adjektiv') return adjektiv(template, lexicon);
   if (template.kind === 'imperativ') return imperativ(template, lexicon);
   return articuloCaso(template, lexicon);
 };

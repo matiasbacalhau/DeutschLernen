@@ -335,7 +335,8 @@
         "Hand",
         "Zahn",
         "Haar",
-        "anziehen"
+        "anziehen",
+        "schnell"
        ]
       },
       {
@@ -500,7 +501,9 @@
         "verb": "anziehen"
        },
        "reviewed": true,
-       "words": []
+       "words": [
+        "schnell"
+       ]
       },
       {
        "id": "a2u5t1-2-ord-haende",
@@ -687,7 +690,8 @@
        },
        "reviewed": true,
        "words": [
-        "haben"
+        "haben",
+        "gut"
        ]
       },
       {
@@ -972,7 +976,8 @@
         "beeilen",
         "entscheiden",
         "Liebe",
-        "Abend"
+        "Abend",
+        "gut"
        ]
       },
       {
@@ -1140,7 +1145,8 @@
        },
        "reviewed": true,
        "words": [
-        "Haar"
+        "Haar",
+        "schnell"
        ]
       },
       {
@@ -1167,7 +1173,8 @@
        ],
        "reviewed": true,
        "words": [
-        "anziehen"
+        "anziehen",
+        "schnell"
        ]
       },
       {
@@ -1666,7 +1673,8 @@
        "words": [
         "Bad",
         "machen",
-        "Krawatte"
+        "Krawatte",
+        "schön"
        ]
       },
       {
@@ -2799,7 +2807,9 @@
         "Chefin",
         "Café",
         "Kellner",
-        "Abend"
+        "Abend",
+        "langsam",
+        "leise"
        ]
       },
       {
@@ -3322,7 +3332,8 @@
         "Film",
         "Tante",
         "Schraube",
-        "Klavier"
+        "Klavier",
+        "gut"
        ]
       },
       {
@@ -3437,7 +3448,8 @@
        "reviewed": true,
        "words": [
         "Schuh",
-        "lachen"
+        "lachen",
+        "blau"
        ]
       },
       {

@@ -1,0 +1,682 @@
+# A2, unidad 6, tema 2: adjetivo tras artículo definido (der, die, das), indefinido (ein, kein, mein) y en Dativ.
+# Personajes: Paul (vende cosas, algunas ajenas), Nora, Herr Krause (dueño de la lámpara), Frau Keller, Tom, Lea, Mia, Jana, Leo (vos), Waldi.
+# Política de respuestas:
+# - El adjetivo está siempre dado o fijado por la consigna; el género del sustantivo se conoce de unidades anteriores.
+# - No aparecen adjetivos sin artículo delante del sustantivo (*starker Kaffee*): son de B1.
+# - *an dem* y *am* valen lo mismo; se aceptan las dos.
+# - Las reglas de error nombran el género, el caso o quién muestra el género; nunca la terminación que va.
+topic: a2.u6.t2
+tags: [a2.adjektiv, a2.adjektiv.indef, a2.adjektiv.dativ]
+arbitrary: false
+hides: []
+ficha:
+  short:
+    - "Después del verbo, el adjetivo no cambia: *Der Hut ist rot.* Delante del sustantivo, sí: *der rote Hut*."
+    - "Con *der, die, das*: *-e*. Si *der* pasa a *den*: *-en*."
+    - "*ein* no dice si es masculino o neutro, así que lo dice el adjetivo: *ein roter Hut, ein rotes Kleid*."
+    - "En Dativ y en plural con artículo, siempre *-en*: *mit dem roten Hut, die roten Hüte*."
+  table:
+    head: ["", "der / die / das", "ein / eine / ein"]
+    rows:
+      - ["mask. (sujeto)", "der rot*e* Hut", "ein rot*er* Hut"]
+      - ["mask. (objeto)", "den rot*en* Hut", "einen rot*en* Hut"]
+      - ["fem.", "die rot*e* Lampe", "eine rot*e* Lampe"]
+      - ["neutro", "das rot*e* Kleid", "ein rot*es* Kleid"]
+      - ["Dativ", "dem / der rot*en* …", "einem / einer rot*en* …"]
+      - ["plural", "die rot*en* Hüte", "keine rot*en* Hüte"]
+  more:
+    - "El truco para *ein*: el adjetivo se queda con la última letra del artículo definido: *der → ein roter*, *das → ein rotes*."
+    - "*kein* y los posesivos (*mein, dein, sein…*) funcionan como *ein*: *mein alter Koffer*."
+    - "El adjetivo va siempre antes del sustantivo, nunca después como en español."
+    - "Algunos pierden una letra: *teuer → der teure Hut, dunkel → der dunkle Hut, hoch → der hohe Turm*."
+    - "Los colores son adjetivos como los demás. *rosa* y *lila* son vagos: no llevan terminación."
+
+steps:
+  - n: 1
+    name: "Entdecken"
+    scene: {title: "Flohmarkt im Hof", context: "Domingo · 15:00 · después de las competencias hay mercado de pulgas en el patio; Paul puso una mesa con cosas del sótano, y no todas son suyas"}
+    exercises:
+      - id: a2u6t2-1-det-def
+        type: detective
+        tag: a2.adjektiv
+        sentences:
+          - {de: "Der alte Sessel ist bequem.", highlight: "alte"}
+          - {de: "Die alte Lampe ist kaputt.", highlight: "alte"}
+          - {de: "Das alte Radio funktioniert.", highlight: "alte"}
+          - {de: "Nora kauft die alte Lampe.", highlight: "alte"}
+          - {de: "Tom kauft den alten Sessel.", highlight: "alten"}
+        rules:
+          - {text: "Con *der, die, das*, el adjetivo termina en *-e*; cuando *der* pasa a *den*, en *-en*.", correct: true}
+          - {text: "El adjetivo termina en *-e* con cosas y en *-en* con personas."}
+          - {text: "La terminación del adjetivo depende de si la frase es corta o larga."}
+          - {text: "El adjetivo termina en *-e* en singular y en *-en* cuando compra Tom."}
+        apply:
+          - {text: "Der ___ Stuhl ist kaputt. (neu)", answers: ["neue"], dims: {gender: m, kase: nom}}
+          - {text: "Das ___ Bild kostet drei Euro. (bunt)", answers: ["bunte"], dims: {gender: n, kase: nom}}
+          - {text: "Ich nehme den ___ Koffer. (groß)", answers: ["großen"], dims: {gender: m, kase: akk}}
+        curiosities: ["Mark Twain cuenta de un estudiante que prefería rechazar dos tragos antes que declinar un adjetivo alemán. Con *der, die, das* le alcanzaba con aprender dos terminaciones."]
+        reviewed: true
+      - id: a2u6t2-1-ch-lampe
+        type: choice
+        tag: a2.adjektiv
+        prompt: "Nora señala una lámpara roja que le encanta."
+        options:
+          - {text: "Die rote Lampe ist schön.", correct: true}
+          - {text: "Die Lampe rot ist schön.", rule: "Ese es el orden del español: en alemán el adjetivo va antes del sustantivo."}
+          - {text: "Die rot Lampe ist schön.", rule: "El lugar está bien, pero delante del sustantivo el adjetivo no va sin terminación."}
+        dims: {gender: f, kase: nom}
+        reviewed: true
+      - id: a2u6t2-1-det-indef
+        type: detective
+        tag: a2.adjektiv.indef
+        sentences:
+          - {de: "Das ist ein alter Hut.", highlight: "alter"}
+          - {de: "Das ist eine alte Kanne.", highlight: "alte"}
+          - {de: "Das ist ein altes Radio.", highlight: "altes"}
+          - {de: "Das ist mein alter Koffer.", highlight: "alter"}
+          - {de: "Der Koffer ist alt.", highlight: "alt"}
+        rules:
+          - {text: "Como *ein* y *mein* no muestran si es *der* o *das*, lo muestra el adjetivo; después del verbo no cambia.", correct: true}
+          - {text: "El adjetivo termina en *-er* porque es un comparativo: más viejo."}
+          - {text: "La terminación depende de cuántos años tiene la cosa."}
+        apply:
+          - {text: "Das ist ein ___ Stuhl. (neu)", answers: ["neuer"], dims: {gender: m, kase: nom}}
+          - {text: "Das ist ein ___ Fahrrad. (neu)", answers: ["neues"], dims: {gender: n, kase: nom}}
+        reviewed: true
+      - id: a2u6t2-1-ch-fahrrad
+        type: choice
+        tag: a2.adjektiv.indef
+        prompt: "Tom busca una bicicleta barata."
+        options:
+          - {text: "Tom sucht ein billiges Fahrrad.", correct: true}
+          - {text: "Tom sucht ein billige Fahrrad.", rule: "Así no se sabe el género: *ein* no lo dice, y el adjetivo tampoco."}
+          - {text: "Tom sucht ein billiger Fahrrad.", rule: "Esa terminación es la de los masculinos, y *Fahrrad* no lo es."}
+        dims: {gender: n, kase: akk}
+        reviewed: true
+      - id: a2u6t2-1-det-dativ
+        type: detective
+        tag: a2.adjektiv.dativ
+        sentences:
+          - {de: "Lea kommt mit dem alten Koffer.", highlight: "alten"}
+          - {de: "Lea kommt mit einer alten Lampe.", highlight: "alten"}
+          - {de: "Lea kommt mit einem alten Fahrrad.", highlight: "alten"}
+          - {de: "Die alten Bücher sind gratis.", highlight: "alten"}
+        rules:
+          - {text: "En Dativ y en plural con artículo, el adjetivo termina siempre en *-en*.", correct: true}
+          - {text: "La terminación *-en* aparece con todo lo que trae Lea."}
+          - {text: "Con *mit* el adjetivo va siempre en plural."}
+        apply:
+          - {text: "Mia sitzt auf einem ___ Stuhl. (grün)", answers: ["grünen"], dims: {gender: m, kase: dat}}
+          - {text: "Die ___ Tassen kosten einen Euro. (klein)", answers: ["kleinen"], dims: {gender: pl, kase: nom}}
+        reviewed: true
+      # Reserva
+      - id: a2u6t2-1-ch-mantel
+        type: choice
+        tag: a2.adjektiv.indef
+        reserve: true
+        prompt: "Paul perdió la campera y necesita un abrigo."
+        options:
+          - {text: "Paul braucht einen warmen Mantel.", correct: true}
+          - {text: "Paul braucht einen warmer Mantel.", rule: "Esa es la terminación del sujeto, y acá el abrigo es el objeto."}
+          - {text: "Paul braucht einen warm Mantel.", rule: "Delante del sustantivo, el adjetivo no va sin terminación."}
+        dims: {gender: m, kase: akk}
+        reviewed: true
+
+  - n: 2
+    name: "Erkennen"
+    scene: {title: "Alles für zwei Euro", context: "Domingo · 15:30 · llegan los primeros vecinos; Paul escribe los carteles con más entusiasmo que gramática"}
+    exercises:
+      - id: a2u6t2-2-ord-sessel
+        type: order
+        tag: a2.adjektiv
+        prompt: "Contá que el sillón viejo es muy cómodo."
+        chunks: ["alte", "bequem", "der", "sehr", "Sessel", "ist"]
+        answers: [["der", "alte", "Sessel", "ist", "sehr", "bequem"]]
+        dims: {gender: m, kase: nom}
+        reviewed: true
+      - id: a2u6t2-2-se-vase
+        type: spot-error
+        tag: a2.adjektiv
+        prompt: "Primer cartel de Paul. Tiene un error."
+        tokens: ["Die", "klein", "Vase", "kostet", "zwei", "Euro."]
+        wrong: 1
+        corrections: ["kleine"]
+        rule: "Delante del sustantivo, el adjetivo no va sin terminación."
+        dims: {gender: f, kase: nom}
+        reviewed: true
+      - id: a2u6t2-2-ord-mantel
+        type: order
+        tag: a2.adjektiv.indef
+        prompt: "Decí que buscás un abrigo que abrigue. Empezá por *ich*."
+        chunks: ["warmen", "suche", "Mantel", "ich", "einen"]
+        answers: [["ich", "suche", "einen", "warmen", "Mantel"]]
+        dims: {gender: m, kase: akk}
+        reviewed: true
+      - id: a2u6t2-2-se-hut
+        type: spot-error
+        tag: a2.adjektiv.indef
+        prompt: "Mia se prueba algo frente al espejo. Tiene un error."
+        tokens: ["Das", "ist", "ein", "schöne", "Hut!"]
+        wrong: 3
+        corrections: ["schöner"]
+        rule: "*Hut* es masculino y *ein* no lo muestra: lo tiene que mostrar el adjetivo."
+        dims: {gender: m, kase: nom}
+        reviewed: true
+      - id: a2u6t2-2-ch-kleid
+        type: choice
+        tag: a2.adjektiv
+        prompt: "Nora se decide por el vestido azul."
+        options:
+          - {text: "Nora kauft das blaue Kleid.", correct: true}
+          - {text: "Nora kauft das blaues Kleid.", rule: "El artículo ya muestra que es neutro: no hace falta decirlo dos veces."}
+          - {text: "Nora kauft das blauen Kleid.", rule: "Esa terminación va cuando cambia el artículo, y acá *das* sigue igual."}
+        dims: {gender: n, kase: akk}
+        reviewed: true
+      - id: a2u6t2-2-ord-kamera
+        type: order
+        tag: a2.adjektiv.dativ
+        prompt: "Contá con qué saca fotos Paul: con una cámara vieja. Empezá por *Paul*."
+        chunks: ["alten", "fotografiert", "einer", "Kamera", "mit", "Paul"]
+        answers: [["Paul", "fotografiert", "mit", "einer", "alten", "Kamera"]]
+        dims: {gender: f, kase: dat}
+        reviewed: true
+      - id: a2u6t2-2-se-radio
+        type: spot-error
+        tag: a2.adjektiv
+        prompt: "Tom hace lugar en la mesa. Tiene un error."
+        tokens: ["Paul", "verkauft", "das", "altes", "Radio", "für", "fünf", "Euro."]
+        wrong: 3
+        corrections: ["alte"]
+        rule: "El artículo ya muestra que es neutro: el adjetivo no lo repite."
+        dims: {gender: n, kase: akk}
+        reviewed: true
+      - id: a2u6t2-2-ord-regenschirm
+        type: order
+        tag: a2.adjektiv
+        prompt: "Preguntá de quién es el paraguas negro. (*gehören*)"
+        chunks: ["der", "gehört", "Regenschirm", "wem", "schwarze"]
+        answers: [["wem", "gehört", "der", "schwarze", "Regenschirm"]]
+        dims: {gender: m, kase: nom}
+        reviewed: true
+      - id: a2u6t2-2-se-stuhl
+        type: spot-error
+        tag: a2.adjektiv
+        prompt: "Lea ya eligió asiento. Tiene un error."
+        tokens: ["Ich", "nehme", "den", "gelbe", "Stuhl."]
+        wrong: 3
+        corrections: ["gelben"]
+        rule: "El artículo cambió porque la silla es el objeto, y el adjetivo cambia con él."
+        dims: {gender: m, kase: akk}
+        reviewed: true
+      - id: a2u6t2-2-ord-preis
+        type: order
+        tag: a2.adjektiv.indef
+        prompt: "Frau Keller regatea con Paul: ese no es un buen precio. Empezá por *das*."
+        chunks: ["guter", "das", "kein", "Preis", "ist"]
+        answers: [["das", "ist", "kein", "guter", "Preis"]]
+        dims: {gender: m, kase: nom}
+        reviewed: true
+      - id: a2u6t2-2-se-fahrrad
+        type: spot-error
+        tag: a2.adjektiv.dativ
+        prompt: "Jana mira hacia la reja. Tiene un error."
+        tokens: ["Tom", "kommt", "mit", "einem", "neue", "Fahrrad!"]
+        wrong: 4
+        corrections: ["neuen"]
+        rule: "Después de *mit* va Dativ, y ahí el adjetivo tiene una sola terminación para todos."
+        dims: {gender: n, kase: dat}
+        reviewed: true
+      - id: a2u6t2-2-ord-nachbarn
+        type: order
+        tag: a2.adjektiv.dativ
+        prompt: "Contá que los vecinos nuevos son muy simpáticos."
+        chunks: ["Nachbarn", "sehr nett", "neuen", "sind", "die"]
+        answers: [["die", "neuen", "Nachbarn", "sind", "sehr nett"]]
+        dims: {gender: pl, kase: nom}
+        reviewed: true
+      - id: a2u6t2-2-se-jacke
+        type: spot-error
+        tag: a2.adjektiv.indef
+        prompt: "Mia le da un consejo a Paul. Tiene un error."
+        tokens: ["Du", "brauchst", "eine", "neuer", "Jacke."]
+        wrong: 3
+        corrections: ["neue"]
+        rule: "*eine* ya muestra que es femenino, y esa terminación es la de los masculinos."
+        dims: {gender: f, kase: akk}
+        reviewed: true
+      - id: a2u6t2-2-ch-sofa
+        type: choice
+        tag: a2.adjektiv.dativ
+        prompt: "Frau Keller probó el sofá rojo y no se levanta más."
+        options:
+          - {text: "Sie sitzt auf dem roten Sofa.", correct: true}
+          - {text: "Sie sitzt auf dem rotem Sofa.", rule: "El artículo ya muestra el Dativ: el adjetivo no lo repite."}
+          - {text: "Sie sitzt auf dem rote Sofa.", rule: "El artículo cambió por el Dativ, y el adjetivo tiene que cambiar con él."}
+        dims: {gender: n, kase: dat}
+        reviewed: true
+      # Reserva
+      - id: a2u6t2-2-ord-tassen
+        type: order
+        tag: a2.adjektiv.dativ
+        reserve: true
+        prompt: "Preguntá cuánto cuestan las tazas verdes."
+        chunks: ["Tassen", "kosten", "die", "was", "grünen"]
+        answers: [["was", "kosten", "die", "grünen", "Tassen"]]
+        dims: {gender: pl, kase: nom}
+        reviewed: true
+      - id: a2u6t2-2-se-buecher
+        type: spot-error
+        tag: a2.adjektiv.dativ
+        reserve: true
+        prompt: "Otro cartel de Paul. Tiene un error."
+        tokens: ["Die", "alte", "Bücher", "sind", "heute", "gratis!"]
+        wrong: 1
+        corrections: ["alten"]
+        rule: "Los libros son varios, y esa terminación es la del singular."
+        dims: {gender: pl, kase: nom}
+        reviewed: true
+      - id: a2u6t2-2-ord-karton
+        type: order
+        tag: a2.adjektiv.indef
+        reserve: true
+        prompt: "Preguntale a Lea si tiene una caja grande. Empezá por el verbo."
+        chunks: ["einen", "du", "Karton", "hast", "großen"]
+        answers: [["hast", "du", "einen", "großen", "Karton"]]
+        dims: {gender: m, kase: akk}
+        reviewed: true
+      - id: a2u6t2-2-se-freund
+        type: spot-error
+        tag: a2.adjektiv.indef
+        reserve: true
+        prompt: "Nora presenta a Paul a su tía. Tiene un error."
+        tokens: ["Das", "ist", "mein", "neue", "Freund", "Paul."]
+        wrong: 3
+        corrections: ["neuer"]
+        rule: "*mein* funciona como *ein*: no muestra que es masculino, y lo tiene que mostrar el adjetivo."
+        dims: {gender: m, kase: nom}
+        reviewed: true
+
+  - n: 3
+    name: "Im Kontext anwenden"
+    scene: {title: "Die Lampe von Herrn Krause", context: "Domingo · 16:00 · Paul pegó un anuncio en la puerta del edificio; Herr Krause lo lee dos veces y se pone los anteojos para leerlo una tercera"}
+    exercises:
+      - id: a2u6t2-3-read-anzeige
+        type: reading
+        title: "Kommt zum Flohmarkt!"
+        text: |
+          Liebe Nachbarn,
+          heute ist Flohmarkt im Hof! Bei mir gibt es eine alte Lampe, ein kleines Radio und einen roten Hut. Das kleine Radio funktioniert nur am Sonntag. Der rote Hut ist von meinem Opa und riecht ein bisschen nach Käse. Die alte Lampe habe ich im Keller gefunden. Sie ist sehr schön, aber ich weiß nicht, wem sie gehört. Ich stehe an dem blauen Tisch neben der Tür. Die kleinen Gäste bekommen einen Saft, und die großen Gäste bekommen einen starken Kaffee.
+          Euer Paul
+        questions:
+          - tag: a2.adjektiv
+            prompt: "Was funktioniert nur am Sonntag?"
+            answers: ["Das kleine Radio", "Das Radio", "Das kleine Radio funktioniert nur am Sonntag", "Das Radio funktioniert nur am Sonntag", "Nur das kleine Radio"]
+            errors:
+              - {answer: "Das kleines Radio", rule: "Esa terminación va con *ein*: acá el artículo ya muestra que es neutro."}
+              - {answer: "Die alte Lampe", rule: "La forma está bien, pero la lámpara tiene otro problema: releé."}
+            dims: {gender: n, kase: nom}
+          - tag: a2.adjektiv.indef
+            prompt: "Was hat Paul im Keller gefunden?"
+            options:
+              - {text: "Eine alte Lampe.", correct: true}
+              - {text: "Eine alten Lampe.", rule: "La cosa es esa, pero *eine* no cambió: el adjetivo lleva la terminación corta."}
+              - {text: "Einen roten Hut.", rule: "La forma está bien, pero el sombrero tiene otro origen, y otro olor: releé."}
+            dims: {gender: f, kase: akk}
+          - tag: a2.adjektiv.dativ
+            prompt: "An welchem Tisch steht Paul?"
+            answers: ["An dem blauen Tisch", "Am blauen Tisch", "An dem blauen Tisch neben der Tür", "Am blauen Tisch neben der Tür", "Er steht an dem blauen Tisch", "Er steht am blauen Tisch", "Paul steht an dem blauen Tisch", "Paul steht am blauen Tisch", "Er steht an dem blauen Tisch neben der Tür", "Er steht am blauen Tisch neben der Tür", "Paul steht am blauen Tisch neben der Tür", "Paul steht an dem blauen Tisch neben der Tür"]
+            errors:
+              - {answer: "An dem blaue Tisch", rule: "El artículo está en Dativ, y el adjetivo tiene que cambiar con él."}
+              - {answer: "Am blaue Tisch", rule: "*am* esconde un artículo en Dativ, y el adjetivo tiene que cambiar con él."}
+            dims: {gender: m, kase: dat}
+          - tag: a2.adjektiv.indef
+            prompt: "Was bekommen die großen Gäste?"
+            options:
+              - {text: "Einen starken Kaffee.", correct: true}
+              - {text: "Einen starker Kaffee.", rule: "Esa es la terminación del sujeto, y acá el café es el objeto."}
+              - {text: "Einen kalten Saft.", rule: "La forma está bien, pero eso no es para los grandes: releé."}
+            dims: {gender: m, kase: akk}
+        reviewed: true
+      - id: a2u6t2-3-tr-vestido
+        type: translate
+        tag: a2.adjektiv
+        from: es
+        source: "El vestido azul es lindo."
+        answers: ["Das blaue Kleid ist schön.", "Das blaue Kleid ist hübsch."]
+        dims: {gender: n, kase: nom}
+        errors:
+          - {answer: "Das Kleid blaue ist schön.", rule: "La terminación está bien, pero ese es el orden del español: el adjetivo va antes."}
+          - {answer: "Das Kleid blau ist schön.", rule: "Ese es el orden del español: el adjetivo va antes del sustantivo y lleva terminación."}
+          - {answer: "Das blaues Kleid ist schön.", rule: "El artículo ya muestra que es neutro: el adjetivo no lo repite."}
+        reviewed: true
+      - id: a2u6t2-3-se-krause
+        type: spot-error
+        tag: a2.adjektiv.indef
+        prompt: "Herr Krause cruza el patio a paso rápido. Tiene un error."
+        tokens: ["Moment!", "Das", "ist", "meine", "alten", "Lampe!"]
+        wrong: 4
+        corrections: ["alte"]
+        rule: "Es una sola lámpara y es el sujeto: *meine* ya muestra el género, y el adjetivo lleva la terminación corta."
+        dims: {gender: f, kase: nom}
+        reviewed: true
+      - id: a2u6t2-3-tr-radio
+        type: translate
+        tag: a2.adjektiv.indef
+        from: en
+        source: "I'm looking for an old radio."
+        answers: ["Ich suche ein altes Radio."]
+        dims: {gender: n, kase: akk}
+        errors:
+          - {answer: "Ich suche ein alte Radio.", rule: "Así no se sabe el género: *ein* no lo dice, y lo tiene que decir el adjetivo."}
+          - {answer: "Ich suche einen alten Radio.", rule: "El artículo y el adjetivo combinan, pero son los de un masculino: revisá el género de *Radio*."}
+          - {answer: "Ich suche ein alt Radio.", rule: "Delante del sustantivo, el adjetivo no va sin terminación."}
+        reviewed: true
+      - id: a2u6t2-3-se-karton
+        type: spot-error
+        tag: a2.adjektiv.dativ
+        prompt: "Paul se defiende. Tiene un error."
+        tokens: ["Sie", "war", "in", "einem", "großer", "Karton", "ohne", "Namen."]
+        wrong: 4
+        corrections: ["großen"]
+        rule: "El artículo está en Dativ, y ahí el adjetivo tiene una sola terminación para todos."
+        dims: {gender: m, kase: dat}
+        reviewed: true
+      - id: a2u6t2-3-tr-lampara
+        type: translate
+        tag: a2.adjektiv
+        from: es
+        source: "Compro el sombrero rojo. (*der Hut*)"
+        answers: ["Ich kaufe den roten Hut.", "Den roten Hut kaufe ich."]
+        dims: {gender: m, kase: akk}
+        errors:
+          - {answer: "Ich kaufe den rote Hut.", rule: "El artículo cambió porque es el objeto, y el adjetivo tiene que cambiar con él."}
+          - {answer: "Ich kaufe der rote Hut.", rule: "Esa pareja es la del sujeto, y acá el sombrero es lo que comprás."}
+          - {answer: "Ich kaufe den Hut rot.", rule: "Así lo comprás y se vuelve rojo: el adjetivo va antes del sustantivo."}
+        reviewed: true
+      - id: a2u6t2-3-se-hund
+        type: spot-error
+        tag: a2.adjektiv.indef
+        prompt: "Mia revisa la mesa de Paul. Tiene un error."
+        tokens: ["Zwischen", "den", "Büchern", "schläft", "ein", "klein", "Hund."]
+        wrong: 5
+        corrections: ["kleiner"]
+        rule: "Delante del sustantivo, el adjetivo no va sin terminación, y *ein* no muestra el género."
+        dims: {gender: m, kase: nom}
+        reviewed: true
+      - id: a2u6t2-3-tr-friend
+        type: translate
+        tag: a2.adjektiv.dativ
+        from: en
+        source: "She is coming with a new friend. (*der Freund*)"
+        answers: ["Sie kommt mit einem neuen Freund."]
+        dims: {gender: m, kase: dat}
+        errors:
+          - {answer: "Sie kommt mit einem neuem Freund.", rule: "El artículo ya muestra el Dativ: el adjetivo no lo repite."}
+          - {answer: "Sie kommt mit einem neuer Freund.", rule: "Esa es la terminación del sujeto, y después de *mit* va Dativ."}
+          - {answer: "Sie kommt mit einen neuen Freund.", rule: "El adjetivo está bien, pero ese artículo es el del objeto, y *mit* pide Dativ."}
+        reviewed: true
+      - id: a2u6t2-3-se-preis
+        type: spot-error
+        tag: a2.adjektiv
+        prompt: "Al final, Herr Krause compra su propia lámpara. Tiene un error."
+        tokens: ["Er", "bezahlt", "sogar", "den", "volle", "Preis."]
+        wrong: 4
+        corrections: ["vollen"]
+        rule: "El artículo cambió porque el precio es el objeto, y el adjetivo cambia con él."
+        dims: {gender: m, kase: akk}
+        reviewed: true
+      # Reserva
+      - id: a2u6t2-3-se-sachen
+        type: spot-error
+        tag: a2.adjektiv.dativ
+        reserve: true
+        prompt: "Paul saca conclusiones. Tiene un error."
+        tokens: ["Die", "schöne", "Sachen", "gehören", "immer", "Herrn", "Krause."]
+        wrong: 1
+        corrections: ["schönen"]
+        rule: "Las cosas son varias, y esa terminación es la del singular."
+        dims: {gender: pl, kase: nom}
+        reviewed: true
+      - id: a2u6t2-3-tr-perro
+        type: translate
+        tag: a2.adjektiv.indef
+        reserve: true
+        from: es
+        source: "Tengo un perro chico."
+        answers: ["Ich habe einen kleinen Hund."]
+        dims: {gender: m, kase: akk}
+        errors:
+          - {answer: "Ich habe einen kleiner Hund.", rule: "Esa es la terminación del sujeto, y acá el perro es el objeto."}
+          - {answer: "Ich habe ein kleiner Hund.", rule: "Esa pareja es la del sujeto, y acá el perro es el objeto."}
+          - {answer: "Ich habe einen Hund klein.", rule: "Ese es el orden del español: el adjetivo va antes del sustantivo."}
+        reviewed: true
+      - id: a2u6t2-3-tr-neighbors
+        type: translate
+        tag: a2.adjektiv.dativ
+        reserve: true
+        from: en
+        source: "The new neighbors are nice."
+        answers: ["Die neuen Nachbarn sind nett.", "Die neuen Nachbarn sind freundlich.", "Die neuen Nachbarn sind sympathisch."]
+        dims: {gender: pl, kase: nom}
+        errors:
+          - {answer: "Die neue Nachbarn sind nett.", rule: "Los vecinos son varios, y esa terminación es la del singular."}
+          - {answer: "Die neu Nachbarn sind nett.", rule: "En inglés el adjetivo no cambia; en alemán, delante del sustantivo, sí."}
+        reviewed: true
+
+  - n: 4
+    name: "Angeleitet produzieren"
+    scene: {title: "Letzte Angebote", context: "Domingo · 17:30 · quedan un sillón, un perro dormido y la mitad de las tazas; Paul te deja a cargo de la mesa"}
+    field: flohmarkt
+    generated: 4
+    exercises:
+      - id: a2u6t2-4-sit-kundin
+        type: situation
+        scene: {title: "Die erste Kundin", context: "17:32 · la tía de Nora revisa la mesa con dos dedos"}
+        prompt: "Completá con el adjetivo entre paréntesis y su terminación."
+        bubbles:
+          - {who: them, text: "Guten Tag! Haben Sie auch Taschen?"}
+          - {who: me, text: "Ja, ich habe hier eine ___ Tasche. (schwarz)"}
+          - {who: them, text: "Hm. Und was kostet der Hut da?"}
+          - {who: me, text: "Der ___ Hut kostet drei Euro. Der Käse ist gratis. (rot)"}
+        gaps:
+          - tag: a2.adjektiv.indef
+            answers: ["schwarze"]
+            dims: {gender: f, kase: akk}
+            errors:
+              - {answer: "schwarzen", rule: "En femenino, el objeto no cambia el artículo ni el adjetivo."}
+              - {answer: "schwarz", rule: "Delante del sustantivo, el adjetivo no va sin terminación."}
+          - tag: a2.adjektiv
+            answers: ["rote"]
+            dims: {gender: m, kase: nom}
+            errors:
+              - {answer: "roter", rule: "Esa terminación va con *ein*: acá el artículo ya muestra que es masculino."}
+              - {answer: "roten", rule: "Esa terminación va cuando el artículo cambia, y acá el sombrero es el sujeto."}
+        reviewed: true
+      - id: a2u6t2-4-tf-stuhl
+        type: transform
+        tag: a2.adjektiv
+        source: "Der Stuhl ist alt. Er ist kaputt."
+        instruction: "Schreib einen Satz. Beginne mit *Der alt…*"
+        answers: ["Der alte Stuhl ist kaputt."]
+        dims: {gender: m, kase: nom}
+        errors:
+          - {answer: "Der alter Stuhl ist kaputt.", rule: "El artículo ya muestra que es masculino: el adjetivo no lo repite."}
+          - {answer: "Der alt Stuhl ist kaputt.", rule: "Ahora el adjetivo está delante del sustantivo: necesita terminación."}
+        reviewed: true
+      - id: a2u6t2-4-tf-fahrrad
+        type: transform
+        tag: a2.adjektiv.indef
+        source: "Das ist das neue Fahrrad."
+        instruction: "Schreib neu mit *ein*."
+        answers: ["Das ist ein neues Fahrrad."]
+        dims: {gender: n, kase: nom}
+        errors:
+          - {answer: "Das ist ein neue Fahrrad.", rule: "Con *das*, el artículo mostraba el género; ahora lo tiene que mostrar el adjetivo."}
+          - {answer: "Das ist ein neuer Fahrrad.", rule: "Esa terminación es la de los masculinos, y *Fahrrad* no lo es."}
+        reviewed: true
+      - id: a2u6t2-4-sit-tante
+        type: situation
+        scene: {title: "Wer ist das?", context: "17:50 · Mia te llama desde el balcón: ve gente, pero no los anteojos"}
+        prompt: "Completá con el adjetivo entre paréntesis y su terminación."
+        bubbles:
+          - {who: them, text: "Wer ist denn die Frau mit dem Hut?"}
+          - {who: me, text: "Die Frau mit dem ___ Hut? Das ist Noras Tante. (rot)"}
+          - {who: them, text: "Und was macht Herr Krause da?"}
+          - {who: me, text: "Er sitzt auf einem ___ Stuhl und putzt seine Lampe. (klein)"}
+        gaps:
+          - tag: a2.adjektiv.dativ
+            answers: ["roten"]
+            dims: {gender: m, kase: dat}
+            errors:
+              - {answer: "rote", rule: "El artículo cambió por el Dativ, y el adjetivo tiene que cambiar con él."}
+              - {answer: "rotem", rule: "El artículo ya muestra el Dativ: el adjetivo no lo repite."}
+          - tag: a2.adjektiv.dativ
+            answers: ["kleinen"]
+            dims: {gender: m, kase: dat}
+            errors:
+              - {answer: "kleiner", rule: "Esa es la terminación del sujeto, y acá la frase contesta *Wo?*, con Dativ."}
+              - {answer: "kleinem", rule: "El artículo ya muestra el Dativ: el adjetivo no lo repite."}
+        reviewed: true
+      - id: a2u6t2-4-tf-mantel
+        type: transform
+        tag: a2.adjektiv
+        source: "Der Mantel ist warm. Ich nehme den Mantel."
+        instruction: "Schreib einen Satz. Beginne mit *Ich nehme den …*"
+        answers: ["Ich nehme den warmen Mantel."]
+        dims: {gender: m, kase: akk}
+        errors:
+          - {answer: "Ich nehme den warme Mantel.", rule: "El artículo cambió porque es el objeto, y el adjetivo tiene que cambiar con él."}
+          - {answer: "Ich nehme den Mantel warm.", rule: "Ese es el orden del español: el adjetivo va antes del sustantivo."}
+        reviewed: true
+      - id: a2u6t2-4-tf-auto
+        type: transform
+        tag: a2.adjektiv.dativ
+        source: "Das Auto ist gelb. Tom fährt mit dem Auto."
+        instruction: "Schreib einen Satz. Beginne mit *Tom fährt mit dem …*"
+        answers: ["Tom fährt mit dem gelben Auto."]
+        dims: {gender: n, kase: dat}
+        errors:
+          - {answer: "Tom fährt mit dem gelbe Auto.", rule: "El artículo cambió por el Dativ, y el adjetivo tiene que cambiar con él."}
+          - {answer: "Tom fährt mit dem gelbem Auto.", rule: "El artículo ya muestra el Dativ: el adjetivo no lo repite."}
+        reviewed: true
+      - id: a2u6t2-4-gap-vase
+        type: gap
+        tag: a2.adjektiv.indef
+        context: "Lea ve algo para la mesa del living. (*grün*)"
+        text: "Schau mal, Tom! So ein ___ Glas haben wir noch nicht."
+        answers: ["grünes"]
+        dims: {gender: n, kase: akk}
+        errors:
+          - {answer: "grüne", rule: "*Glas* es neutro y *ein* no lo muestra: lo tiene que mostrar el adjetivo."}
+          - {answer: "grüner", rule: "Esa terminación es la de los masculinos, y *Glas* no lo es."}
+        reviewed: true
+      - id: a2u6t2-4-gap-tassen
+        type: gap
+        tag: a2.adjektiv.dativ
+        context: "Frau Keller se lleva seis de una vez. (*weiß*)"
+        text: "Ich nehme die ___ Tassen. Alle!"
+        answers: ["weißen"]
+        dims: {gender: pl, kase: akk}
+        errors:
+          - {answer: "weiße", rule: "Las tazas son seis, y esa terminación es la del singular."}
+          - {answer: "weiß", rule: "Delante del sustantivo, el adjetivo no va sin terminación."}
+        reviewed: true
+      # Reserva
+      - id: a2u6t2-4-sit-sessel
+        type: situation
+        reserve: true
+        scene: {title: "Der letzte Sessel", context: "18:00 · Tom mira el sillón, mira la escalera y te mira a vos"}
+        prompt: "Completá con el adjetivo entre paréntesis y su terminación."
+        bubbles:
+          - {who: them, text: "Ist das ein guter Sessel?"}
+          - {who: me, text: "Ja, das ist ein sehr ___ Sessel. (bequem)"}
+          - {who: them, text: "Er ist aber groß. Hast du noch einen kleinen Tisch?"}
+          - {who: me, text: "Nein, aber ich habe ein ___ Regal. Das ist leichter. (neu)"}
+        gaps:
+          - tag: a2.adjektiv.indef
+            answers: ["bequemer"]
+            dims: {gender: m, kase: nom}
+            errors:
+              - {answer: "bequeme", rule: "*Sessel* es masculino y *ein* no lo muestra: lo tiene que mostrar el adjetivo."}
+              - {answer: "bequem", rule: "Delante del sustantivo, el adjetivo no va sin terminación."}
+          - tag: a2.adjektiv.indef
+            answers: ["neues"]
+            dims: {gender: n, kase: akk}
+            errors:
+              - {answer: "neue", rule: "*Regal* es neutro y *ein* no lo muestra: lo tiene que mostrar el adjetivo."}
+              - {answer: "neuen", rule: "Esa terminación es la de un masculino como objeto, y *Regal* no lo es."}
+        reviewed: true
+      - id: a2u6t2-4-tf-hund
+        type: transform
+        tag: a2.adjektiv.indef
+        reserve: true
+        source: "Das ist der kleine Hund."
+        instruction: "Schreib neu mit *ein*."
+        answers: ["Das ist ein kleiner Hund."]
+        dims: {gender: m, kase: nom}
+        errors:
+          - {answer: "Das ist ein kleine Hund.", rule: "Con *der*, el artículo mostraba el género; ahora lo tiene que mostrar el adjetivo."}
+          - {answer: "Das ist ein kleines Hund.", rule: "Esa terminación es la de los neutros, y *Hund* no lo es."}
+        reviewed: true
+      - id: a2u6t2-4-gap-schuhe
+        type: gap
+        tag: a2.adjektiv.dativ
+        reserve: true
+        context: "Nora explica cómo ganó la carrera. (*alt*)"
+        text: "Ich laufe immer mit meinen ___ Schuhen."
+        answers: ["alten"]
+        dims: {gender: pl, kase: dat}
+        errors:
+          - {answer: "alte", rule: "Después de *mit* va Dativ, y ahí el adjetivo tiene una sola terminación para todos."}
+          - {answer: "alt", rule: "Delante del sustantivo, el adjetivo no va sin terminación."}
+        reviewed: true
+
+  - n: 5
+    name: "Freies Schreiben"
+    scene: {title: "Zu verkaufen", context: "Domingo · 20:00 · Paul vendió todo, menos un sombrero que nadie quiere oler; a vos te quedó una idea para tu placard"}
+    exercises:
+      - id: a2u6t2-5-wg-anzeige
+        type: writing-guided
+        topic: a2.u6.t2
+        prompt: "Vas a vender tres cosas en internet. Escribí el aviso: qué son, cómo son y cuánto cuestan."
+        constraints:
+          - "Entre 40 y 60 palabras."
+          - "Al menos 5 adjetivos delante del sustantivo, con *ein/eine* y con *der/die/das*."
+        tips:
+          - "Primero presentás con *ein*: *Ich verkaufe ein altes Radio.*"
+          - "Después volvés a nombrar con *das*: *Das alte Radio kostet …*"
+        checklist:
+          - "Cada adjetivo delante de un sustantivo tiene terminación."
+          - "Con *ein*, el adjetivo muestra el género."
+          - "Quien lo lea sabe qué vendo y cuánto pido."
+        model: "Hallo! Ich verkaufe einen bequemen Sessel, eine kleine Lampe und ein altes Fahrrad. Der bequeme Sessel ist grün und kostet zwanzig Euro. Die kleine Lampe ist neu und kostet nur fünf Euro. Das alte Fahrrad fährt noch gut, aber es hat kein Licht. Ihr könnt die Sachen am Samstag abholen. Euer Leo"
+        reviewed: true
+      - id: a2u6t2-5-wg-verloren
+        type: writing-guided
+        topic: a2.u6.t2
+        prompt: "Perdiste una mochila en el tren. Escribile a la oficina de objetos perdidos: cómo es y qué tiene adentro."
+        constraints:
+          - "Empezá con *Sehr geehrte Damen und Herren* y tratá de *Sie*."
+          - "Al menos 5 adjetivos delante del sustantivo, uno de ellos en Dativ (*mit einem …*)."
+        tips:
+          - "Para describir: *ein blauer Rucksack mit einer großen Tasche*."
+          - "Para el contenido: *Im Rucksack sind ein …, eine … und ein ….*"
+        checklist:
+          - "Los adjetivos en Dativ terminan todos igual."
+          - "Los que van después de *ein* muestran el género."
+          - "Con mi descripción se puede encontrar la mochila."
+        model: "Sehr geehrte Damen und Herren, ich habe gestern im Zug meinen blauen Rucksack verloren. Es ist ein großer Rucksack mit einer kleinen Tasche vorne. Im Rucksack sind ein warmer Pullover, eine alte Kamera und ein grünes Buch. Der Zug ist um zehn Uhr in Leipzig angekommen. Haben Sie den Rucksack gefunden? Vielen Dank für Ihre Hilfe!"
+        reviewed: true
+      - id: a2u6t2-5-wf-zimmer
+        type: writing-free
+        topic: a2.u6.t2
+        prompt: "Describí tu cuarto, o el lugar donde más te gusta estar, para alguien que nunca lo vio."
+        tips:
+          - "Para ubicar: *An der weißen Wand hängt …, neben dem alten Schrank steht …*"
+          - "Alterná: algo con *ein* y después lo mismo con *der, die, das*."
+        checklist:
+          - "Usé al menos seis adjetivos delante de un sustantivo."
+          - "Hay al menos dos en Dativ."
+          - "Los que van después del verbo quedaron sin terminación."
+        model: "Mein Lieblingsplatz ist die kleine Küche. An der gelben Wand hängt ein buntes Bild von meiner Schwester. Neben dem alten Kühlschrank steht ein runder Tisch mit zwei Stühlen. Der eine Stuhl ist bequem, der andere ist nur schön. Am Morgen trinke ich dort einen starken Kaffee aus der großen Tasse. Dann kommt die dicke Katze und legt sich auf meine Zeitung."
+        reviewed: true
