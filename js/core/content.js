@@ -2,17 +2,18 @@
 const get = async path => (await fetch(path)).json();
 
 export async function loadContent() {
-  const [curriculum, lexicon, ltMap, templates, lieder] = await Promise.all([
+  const [curriculum, lexicon, ltMap, templates, lieder, audio] = await Promise.all([
     get('data/curriculum.json'),
     get('data/lexicon.json'),
     get('data/lt-map.json'),
     get('data/templates.json'),
     get('data/lieder.json'),
+    get('data/audio.json'),
   ]);
   const ids = [...new Set(curriculum.topics.filter(t => t.unit).map(t => t.unit))];
   const units = Object.fromEntries(await Promise.all(ids.map(async id => {
     const [level, num] = id.split('.');
     return [id, await get(`data/levels/${level}/unit-${num.slice(1)}.json`)];
   })));
-  return { curriculum, lexicon, ltMap, templates, lieder, units };
+  return { curriculum, lexicon, ltMap, templates, lieder, audio, units };
 }

@@ -44,6 +44,7 @@ export default async function grupo(el, { store, content, params }) {
     el.append(h('p', {}, 'Diese Stufe hat noch keinen Inhalt.'), h('a', { class: 'button secondary', href: '#/' }, 'Start'));
     return;
   }
+  tts.useRecordings(C.audio, unit.id);
   const titleOf = id => C.curriculum.topics.find(t => t.id === id)?.title ?? id;
   const defOf = id => Object.values(C.units).flatMap(u => u.topics).find(t => t.topic === id);
 

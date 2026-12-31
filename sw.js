@@ -1,5 +1,7 @@
 // La CI reemplaza 'dev' por el commit; cada deploy crea una caché nueva.
 const CACHE = 'dev';
+// Audios pregrabados: los guarda js/services/tts.js por unidad y sobreviven a los deploys. Cambiar el número en los dos si cambia la voz.
+const AUDIO = 'audio-1';
 
 // tests/sw.test.js verifica que esta lista tenga todos los archivos de la app.
 const SHELL = [
@@ -57,6 +59,7 @@ const SHELL = [
   'js/core/scheduler.js',
   'js/core/srs.js',
   'js/core/store.js',
+  'js/core/voice.js',
   'js/exercises/card.js',
   'js/exercises/choice.js',
   'js/exercises/common.js',
@@ -279,6 +282,7 @@ const SHELL = [
   'fonts/InstrumentSans-600.woff2',
   'fonts/InstrumentSerif-Regular.woff2',
   'fonts/OFL.txt',
+  'data/audio.json',
   'data/credits.json',
   'data/curriculum.json',
   'data/lexicon.json',
@@ -306,7 +310,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== AUDIO).map(k => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
@@ -315,9 +319,22 @@ self.addEventListener('message', e => {
   if (e.data === 'skipWaiting') self.skipWaiting();
 });
 
+// Safari pide el audio por rangos y no reproduce una respuesta 200 a un pedido con Range: se le da el tramo con un 206.
+async function ranged(request, hit) {
+  const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.get('range') ?? '');
+  if (!range) return hit;
+  const body = await hit.arrayBuffer();
+  const start = Number(range[1]);
+  const end = Math.min(range[2] ? Number(range[2]) : Infinity, body.byteLength - 1);
+  return new Response(body.slice(start, end + 1), {
+    status: 206,
+    headers: { 'Content-Type': 'audio/mp4', 'Content-Range': `bytes ${start}-${end}/${body.byteLength}`, 'Content-Length': String(end - start + 1), 'Accept-Ranges': 'bytes' },
+  });
+}
+
 // Cache-first para archivos propios; lo externo (LanguageTool, YouTube) va directo a la red.
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
-  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then(hit => hit || fetch(e.request)));
+  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then(hit => (hit ? ranged(e.request, hit) : fetch(e.request))));
 });
